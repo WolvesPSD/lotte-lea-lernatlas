@@ -1,5 +1,5 @@
 window.LOTTE_CATALOG = {
-  "version": "2026.11.28-datenspur.1",
+  "version": "2026.11.28-cestius.1",
   "status": "familienversion",
   "subjects": [
     {
@@ -26289,6 +26289,92 @@ window.LOTTE_CATALOG = {
                 "url": "https://support.google.com/chrome/answer/95589?co=GENIE.Platform%3DDesktop&hl=de"
               }
             ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ma-cestiuspyramide-flaechen-kanten",
+      "subjectId": "ma",
+      "title": "Die Cestiuspyramide von oben",
+      "released": true,
+      "draftOnly": false,
+      "schoolModes": [
+        "gymnasium"
+      ],
+      "materialOnly": true,
+      "levelStatus": "grade8-outlook",
+      "scope": "Nachbarflächen, Körperkante und Plattenfuge an einem antiken Bauwerk selbst unterscheiden. Mathematik-Zielstand Ende Klasse 8; freiwilliger Vorgriff für Klasse 7 im Rahmen 7/8. Die konkrete schulische Reihenfolge ist offen.",
+      "prerequisite": "Du brauchst eine gut erkennbare Ansicht des verlinkten Fotos. Du kannst am Bildschirm zeigen und erklären oder auf Papier skizzieren und daran erklären.",
+      "tasks": [],
+      "releaseEvidence": {
+        "competencyRef": "Thüringer Lehrplan Mathematik, Gymnasium, Erprobungsfassung 2026, § 2.2.14, PDF-S. 32; ergänzender historischer Bauwerksfall im dokumentierten KB-Kontext. Die begrenzte M14-Teilannahme vom 23.11.2026 trägt die eigene Unterscheidung von Nachbarflächen, Körperkante und Plattenfuge sowie eine Sichtgrenze. Zielhorizont Ende Klasse 8, freiwilliger Vorgriff in 7/8; konkrete Schulfolge offen.",
+        "checkedAt": "2026-11-28",
+        "reviewNote": "Die vorhandenen M14-Rollen stammen aus der begrenzten Materialannahme vom 23.11.2026. Am 28.11.2026 wurden ihre vollständige Apptext-Überleitung und der exakt begrenzte Kinderquellenvertrag unabhängig geprüft. Der normale Fotozugang wurde separat im Desktopbrowser und bei 390 px mit nativer Vergrösserung tatsächlich gesehen. Dieser Vermerk ist kein Laufzeit-, Sicherungs-, Druck-, physischer Geräte-, Kinder- oder Jahrespass. Die offenen Ausgabegates stehen im RELEASE-CHECK. Das Foto wird nur verlinkt, nicht kopiert oder in den Ausdruck eingebettet. Freiwilliger Vorgriff auf Ende Klasse 8 im Rahmen 7/8, konkrete Schulfolge offen."
+      },
+      "materialGuide": {
+        "child": [
+          {
+            "type": "sourceParagraph",
+            "text": "Diese antike Pyramide in Rom ist ein Grabmal. Öffne das Foto und vergrössere es bei Bedarf, bis du einzelne Linien auf dem Bauwerk erkennen kannst. Falls das Bild für dich undeutlich bleibt, kannst du die Aufgabe auslassen. Foto von Fabio Caricchia bei Turismo Roma · Objektseite der Stadt Rom",
+            "links": [
+              {
+                "label": "Foto von Fabio Caricchia bei Turismo Roma",
+                "url": "https://www.turismoroma.it/sites/default/files/Piramide%20Cestia%20Ph.%20Fabio%20Caricchia.jpg"
+              },
+              {
+                "label": "Objektseite der Stadt Rom",
+                "url": "https://www.turismoroma.it/en/places/pyramid-caius-cestius"
+              }
+            ]
+          },
+          {
+            "type": "orderedList",
+            "items": [
+              "Suche zwei Seitenflächen der Pyramide, die aneinandergrenzen. Zeige auf jede der beiden Flächen. Fahre dann mit dem Finger oder dem Zeiger an ihrer gemeinsamen Kante entlang.",
+              "Suche eine Fuge zwischen zwei Steinplatten. Zeige die Fuge und die Körperkante noch einmal. Woran erkennst du am Bauwerk den Unterschied? Erkläre es in eigenen Worten.",
+              "Was würdest du von der Pyramide gern noch sehen, das dir dieses Foto aus seiner Blickrichtung nicht zeigt?"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Du kannst am Foto zeigen und mündlich erklären oder deine Beobachtung auf Papier skizzieren und daran erklären. Ein paar Striche reichen. Die Aufgabe ist freiwillig und gibt keine Zusatzpunkte."
+          },
+          {
+            "type": "paragraph",
+            "text": "Hilfe bei Bedarf: Suche dir eine Stelle, an der du die Linien gut erkennst. Schau bei jeder gewählten Linie zuerst auf die eine, dann auf die andere Seite. Was fällt dir auf?"
+          }
+        ],
+        "adult": [
+          {
+            "type": "heading",
+            "text": "Begleitung zur Cestiuspyramide"
+          },
+          {
+            "type": "paragraph",
+            "text": "Freiwilliger Vorgriff im Verlauf der Klassen 7/8, Zielhorizont Ende Klasse 8. Der Zusatz gibt 0 Punkte. Für den eigenen Versuch die Kinderansicht und das ausreichend erkennbare Foto bereitstellen. Zeigen mit mündlicher Erklärung und Erklären an einer eigenen Skizze sind gleichwertig. Für die Rückmeldung zählen die Bildstellen und die Begründung. Messwerte und zeichnerische Genauigkeit sind entbehrlich."
+          },
+          {
+            "type": "paragraph",
+            "text": "Während des Versuchs. Lassen Sie das Kind die Flächen und Linien selbst auswählen. Bei Bedarf können Sie die Ansicht vergrössern oder die Hilfe der Kinderkarte vorlesen. Bleibt die Ansicht unzugänglich oder sind die Linien für das Kind nicht unterscheidbar, lautet der Beobachtungsstand „eigene Bilduntersuchung nicht erhoben“. Eine gehörte Beschreibung kann ein Gespräch ermöglichen. Sie belegt keine eigene Sicht."
+          },
+          {
+            "type": "sourceParagraph",
+            "text": "Mögliches Modell erst nach dem eigenen Versuch. Auf der Aufnahme lässt sich oben rechts eine schräge Linie vom äusseren Eckbereich bis zur Spitze nahe der Bildmitte verfolgen. Dort treffen die obere und die rechte Seitenfläche zusammen. Die beiden Flächen sind unterschiedlich geneigt. Eine kurze Plattenfuge innerhalb der oberen Fläche trennt zwei Steine. Auf beiden Seiten dieser Fuge setzt sich dieselbe geneigte Seitenfläche fort. Als Sichtgrenze eignet sich etwa die Unterseite des Baus. Die städtische Objektseite beschreibt eine quadratische Basis. Die Aufnahme von oben erlaubt keinen Blick unter das Bauwerk. Foto von Fabio Caricchia bei Turismo Roma · Objektseite der Stadt Rom",
+            "links": [
+              {
+                "label": "Foto von Fabio Caricchia bei Turismo Roma",
+                "url": "https://www.turismoroma.it/sites/default/files/Piramide%20Cestia%20Ph.%20Fabio%20Caricchia.jpg"
+              },
+              {
+                "label": "Objektseite der Stadt Rom",
+                "url": "https://www.turismoroma.it/en/places/pyramid-caius-cestius"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Rückmeldung. Lassen sich die zwei gewählten Nachbarflächen und ihre gemeinsame Kante an der gezeigten oder skizzierten Stelle nachvollziehen? Erklärt das Kind den Unterschied zur ausgewählten Fuge anhand dessen, was beiderseits der Linie liegt? Passt seine Sichtgrenze zur Blickrichtung oder zu einer erkennbaren Verdeckung? Andere passende Bildstellen und eigene Wörter gelten ebenso. Halten Sie bei Bedarf kurz fest, was das Kind selbst gezeigt hat und welche Hilfe es genutzt hat."
           }
         ]
       }

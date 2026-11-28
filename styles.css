@@ -512,3 +512,9 @@ body[data-print-mode^="child"] #print-surface .print-topic:has(.print-task[data-
 @media print {
   #print-surface .print-own-trace-adult .material-guide-content > h3:last-of-type { break-after: avoid; page-break-after: avoid; }
 }
+
+@media screen {
+  :is(#work-content, #adult-content) .material-guide-content > a.source-link[href="https://www.turismoroma.it/sites/default/files/Piramide%20Cestia%20Ph.%20Fabio%20Caricchia.jpg"] + a.source-link[href="https://www.turismoroma.it/en/places/pyramid-caius-cestius"] {
+    margin-inline-start: 1rem;
+  }
+}

@@ -30,7 +30,7 @@
     } catch { return null; }
   }
 
-  function validGuideBlock(block, role) {
+  function validGuideBlock(block, role, topicId) {
     switch (block?.type) {
       case 'heading':
       case 'paragraph':
@@ -40,8 +40,18 @@
         return guideShape(block, ['type', 'items']) && Array.isArray(block.items)
           && block.items.length > 0 && [...block.items].every(nonemptyGuideText);
       case 'sourceParagraph':
-        if (role !== 'adult' || !guideShape(block, ['type', 'text', 'links']) || !nonemptyGuideText(block.text)
+        if (!guideShape(block, ['type', 'text', 'links']) || !nonemptyGuideText(block.text)
           || !Array.isArray(block.links) || !block.links.length) return false;
+        if (role !== 'adult') {
+          // Only this reviewed image case may carry its exact two child-view source links.
+          const approved = topicId === 'ma-cestiuspyramide-flaechen-kanten' ? new Set([
+            "https://www.turismoroma.it/sites/default/files/Piramide%20Cestia%20Ph.%20Fabio%20Caricchia.jpg",
+            "https://www.turismoroma.it/en/places/pyramid-caius-cestius"
+          ]) : null;
+          if (role !== 'child' || !approved || block.links.length !== approved.size
+            || new Set(block.links.map(link => link?.url)).size !== approved.size
+            || !block.links.every(link => approved.has(link?.url))) return false;
+        }
         return [...block.links].every(link => guideShape(link, ['label', 'url']) && nonemptyGuideText(link.label)
           && block.text.includes(link.label) && guideSourceUrl(link.url))
           && new Set(block.links.map(link => link.label)).size === block.links.length;
@@ -66,7 +76,10 @@
       || !nonemptyGuideText(topic.releaseEvidence?.checkedAt))) return false;
     return ['child', 'adult'].every(role => {
       const blocks = topic.materialGuide[role];
-      return Array.isArray(blocks) && blocks.length > 0 && [...blocks].every(block => validGuideBlock(block, role));
+      return Array.isArray(blocks) && blocks.length > 0
+        && (topic.id !== 'ma-cestiuspyramide-flaechen-kanten' || role !== 'child'
+          || blocks.filter(block => block?.type === 'sourceParagraph').length === 1)
+        && [...blocks].every(block => validGuideBlock(block, role, topic.id));
     });
   }
 

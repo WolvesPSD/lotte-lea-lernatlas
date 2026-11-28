@@ -1,158 +1,112 @@
 {
-  "version": "2026.11.28-datenspur.1",
-  "builtAt": "2026-11-28T19:57:02.505Z",
-  "status": "SCOPED_LOCAL_GUIDE_EVIDENCE_ACCEPTED_EXTERNAL_FINAL_REVIEW_AND_PUBLIC_DELIVERY_REQUIRED",
+  "version": "2026.11.28-cestius.1",
+  "builtAt": "2026-11-28T21:28:10.753Z",
+  "status": "LOCAL_SCOPED_CESTIUS_GATES_ACCEPTED_FINAL_PACKAGE_AND_PUBLICATION_PENDING",
   "baseline": {
-    "candidate": "app/output/release-candidate-ma-restschuld-20261128-final-v4",
-    "version": "2026.11.28-restschuld.1",
-    "commit": "9e3d3638c62745d0846981b77d044483ed219dbf",
+    "candidate": "app/output/release-candidate-mbi-datenspur-20261128-final-v5",
+    "version": "2026.11.28-datenspur.1",
+    "commit": "4b7a699806f8440a74b96e78f3a70efebc69313e",
     "pin": {
       "path": "app/current-public-baseline.json",
-      "bytes": 5514,
-      "sha256": "F9C6E51C3ACAB0975C54DA7383EC0A9B37638213D247DAED854A3378C953E73E"
+      "bytes": 5441,
+      "sha256": "14ACC4D75A76F463A20E32C83931AB6D9B930156917655987B085396A6CE54AB"
     },
     "manifest": {
-      "path": "output/release-ma-restschuld-20261128/candidate-build-manifest-final-v4.json",
-      "bytes": 53055,
-      "sha256": "F8E153ED7D1902F2ACF37C3FE23D77B447E05393E0DC2E479FFDBF7C5E85C422"
+      "path": "output/release-mbi-datenspur-20261128/candidate-build-manifest-final-v5.json",
+      "bytes": 53781,
+      "sha256": "33F2471298024C2095AE85EB5902DF2761EA3A3D13F9A44FF86AE91BB0A212A1"
     }
   },
-  "scope": "One directly selectable voluntary static role guide. Complete optional native browser action retained; app collects no activity, result, private history, observation or performance. Navigation selection only.",
+  "scope": "One additional directly selectable source-linked voluntary existing role guide. Own photo observation and optional sketch/explanation remain complete. No task objects, points, answer/observation collection or image asset.",
   "change": {
     "newTopics": [
-      "mbi-i6-eigene-datenspur"
+      "ma-cestiuspyramide-flaechen-kanten"
     ],
     "newTasks": 0,
-    "oldTopicsUnchanged": 241,
+    "oldTopicsUnchanged": 242,
     "oldTasksUnchanged": 1082,
     "rendererChanged": true,
     "cssChanged": true,
     "stateSchemaChanged": false,
     "newAssets": [],
-    "topicSpecificForcedFinalStepBreak": true,
-    "latestDeltaAdultSourceHeadingOnly": true
+    "cssScope": "319-byte screen-only append: exact consecutive Cestius photo/object links in work/adult content, margin-inline-start 1rem; print CSS unchanged."
   },
   "evidence": [
     {
-      "path": "output/leitung-20261128/website-mbi-own-trace-renderer-draft/delta-v2/root-static-code-adoption.json",
-      "bytes": 3803,
-      "sha256": "670BF8F29D2AE0E7B48A47620A897700CFC962CB98497DB2CE025ABE439ED6DC"
+      "path": "output/leitung-20261128/website-ma-cestius-app-draft/root-isolated-candidate-scope-adoption.json",
+      "bytes": 4928,
+      "sha256": "243039036BA6A7ADBBCC9FB17C82289D58574242853A55C07A98673ABCD90B13"
     },
     {
-      "path": "output/release-mbi-datenspur-20261128/child-print-layout-draft/root-static-adoption.json",
-      "bytes": 2560,
-      "sha256": "1C20F78482DCB7C570E4555F675ADA1A55C0A399B6E74B283CA311328E140EEE"
+      "path": "output/release-ma-cestius-20261128/root-local-runtime-finalization-gate.json",
+      "bytes": 5172,
+      "sha256": "C85C7F7F51381EE1AB20B7C654CBF3ACC470CC1E2AC4B4FD1D2EE0A50F1F9F5E"
     },
     {
-      "path": "output/release-mbi-datenspur-20261128/root-screen-state-adoption.json",
-      "bytes": 10427,
-      "sha256": "30E2E95C84AE7A68728A2889F62025B089B162FD3DF0A88BF72EFE03EB958B94"
+      "path": "output/release-ma-cestius-20261128/runtime-v2-pure-a4/manifest.json",
+      "bytes": 41638,
+      "sha256": "01E89221CDB1D84E78EF088D16C8140C7E1F933D2E8183ED2CBCFC4D337B9C8A"
     },
     {
-      "path": "output/release-mbi-datenspur-20261128/root-print-layout-finding-adoption.json",
-      "bytes": 3090,
-      "sha256": "3F7F32C8658BC784A923D76FC0DF738D85813EE94CCACDF3FA851D103E908C1A"
+      "path": "output/release-ma-cestius-20261128/root-first-rest-partial-evidence-adoption.json",
+      "bytes": 1349,
+      "sha256": "071B8B70C8CEDAF76D9222BC2BFF4482E4444E46D882E3BB601C0A2A4025F494"
     },
     {
-      "path": "output/release-mbi-datenspur-20261128/child-print-layout-draft-v3/root-static-adoption.json",
-      "bytes": 7537,
-      "sha256": "798E42F77B3DE69D2FC7237D202A1E6B831746F884EAD8DBA6470173B0E1C51C"
+      "path": "output/release-ma-cestius-20261128/runtime-v2-remaining-source-continuation/manifest.json",
+      "bytes": 66574,
+      "sha256": "FF102143D2555C9EEF7C8A796A21372C371E76418DF4F1A92449C7A0974292C3"
     },
     {
-      "path": "output/release-mbi-datenspur-20261128/adult-source-heading-draft-v4/root-static-adoption.json",
-      "bytes": 5078,
-      "sha256": "70D48CDBD16AADBA3CD48166875A74D7CB1A9298C0DD70B495A8F54537B2904B"
+      "path": "output/release-ma-cestius-20261128/independent-v2-source-continuation-evidence-review/manifest.json",
+      "bytes": 56854,
+      "sha256": "97E4EC4BEB73F8D6E6599DD4559A9A3644F6A8072EFBA0D26509325A0F8D5E03"
     },
     {
-      "path": "output/release-mbi-datenspur-20261128/root-v3-print-remainder-finding-adoption.json",
-      "bytes": 29822,
-      "sha256": "80056C183949CC1C2D9C11406EFA2C05F50B5BAF1B4895A46D2E18042D7D2D33"
+      "path": "output/release-ma-cestius-20261128/root-v2-pure-a4-css-and-next-runtime-gate.json",
+      "bytes": 3303,
+      "sha256": "B724E9C23033BAA88A26AD95E2AD961A1CC9716A6A65B3CA5B8AB85417DEFF66"
     },
     {
-      "path": "output/release-mbi-datenspur-20261128/root-final-print-reuse-adoption.json",
-      "bytes": 37815,
-      "sha256": "DB290A2F41B6F52AC1E0A6A1C1C71432E9D63193FEF826487CA5E99D523D414F"
-    },
-    {
-      "path": "output/release-mbi-datenspur-20261128/root-independent-nonprint-reuse-adoption.json",
-      "bytes": 49811,
-      "sha256": "7B753B23CBCEF03E26DC7288800386A4A02341B99731DFE6C32423DC34A2D228"
-    },
-    {
-      "path": "output/release-mbi-datenspur-20261128/root-candidate-v4-static-adoption.json",
-      "bytes": 10707,
-      "sha256": "85E4C3446D1BBDFA530DD8A182159061CB577F8BB09CB693CA64278D3E957270"
-    },
-    {
-      "path": "output/release-mbi-datenspur-20261128/root-v2-pilot-failure-adoption.json",
-      "bytes": 16527,
-      "sha256": "34249C4586985B309E5DEA8B121052142AF777F7F91797F44EC8703028AD5931"
+      "path": "output/release-ma-cestius-20261128/runtime-v2-remaining/profile.json",
+      "bytes": 18074,
+      "sha256": "7C31404591744F8B48A240E1ABFC5CD025FD18F6C72625DF67C01595435791E8"
     }
   ],
   "validation": {
-    "textRoles": "SCOPED_ROOT_ACCEPTED",
-    "staticCode": "SCOPED_INDEPENDENT_ROOT_ACCEPTED",
-    "actualDOM": "SCOPED_INDEPENDENT_V1_EVIDENCE_AND_EXACT_V4_PRINT_ONLY_DELTA_NONPRINT_REUSE",
-    "actualGuideAndMixedA4": "SCOPED_V4_ACTUAL_ADULT_THREE_CASES_PLUS_THREE_EXACT_V3_CHILD_AND_TWO_V1_LEGACY_ONLY_REUSE",
-    "mobileContactSourcesStateFreshImport": "SCOPED_INDEPENDENT_V1_EVIDENCE_AND_EXACT_V4_PRINT_ONLY_DELTA_NONPRINT_REUSE",
-    "finalPackage": "SEPARATE_EXTERNAL_REVIEW_REQUIRED_BEFORE_PUBLICATION",
-    "publicDelivery": "POSTPUBLICATION_SEPARATE_GATE"
+    "sourceAccess": "SCOPED_ROOT_ACCEPTED_NATIVE_DESKTOP_AND390_ZOOM_ONLY",
+    "textRoles": "SCOPED_INDEPENDENT_ROOT_ACCEPTED",
+    "validatorContract": "V1_44_OF47_EXIT1_PLUS_V2_SEVEN_TARGETED_GROUPS_EXIT0_F1_CLOSED_NOT_SINGLE_SERIES",
+    "actualDOM": "SCOPED_V1_PARTIAL_PLUS_V2_PARITY",
+    "actualRoleAndMixedA4": "TWO_PURE_AND_FOUR_MIXED_ACTUAL_PDFS_INDEPENDENT_SCOPED_EVIDENCE_ACCEPTED",
+    "mobileSourcesLinksStateFreshImport": "SEPARATE_FIRST_REST_28_CHECKS_EXIT1_AND_CONTINUATION_14_CHECKS_EXIT0_NO_SINGLE_SERIES_PASS",
+    "independentPackage": "FINAL_V3_METADATA_AND_PACKAGE_REVIEW_PENDING",
+    "publicDelivery": "PENDING"
   },
   "openGates": [
-    "Independent external final package review and explicit Root publication approval.",
-    "Fresh main lease, Git/Pages, canonical HTTPS files, actual public UI and central delivery adoption.",
-    "Native permission/device availability, real learner action/protection effect, school sequence, physical printer and all eleven subject/year acceptance remain open."
+    "Independent final metadata/package review and explicit Root publication approval.",
+    "Fresh expected main lease, matching Git/Pages, all canonical HTTPS files, and actual public UI.",
+    "Actual child photo investigation, physical device/printer, accessibility, school sequence and all eleven whole subject/year acceptances remain open."
   ],
-  "printLayoutParent": {
-    "manifest": {
-      "path": "output/release-mbi-datenspur-20261128/candidate-build-manifest-v3.json",
-      "bytes": 52975,
-      "sha256": "26FC8241BAD2E889E24799AB5FB2A4F99D97F9255D6C7363DD450D179AEB163B"
-    },
-    "finding": {
-      "path": "output/release-mbi-datenspur-20261128/root-v3-print-remainder-finding-adoption.json",
-      "bytes": 29822,
-      "sha256": "80056C183949CC1C2D9C11406EFA2C05F50B5BAF1B4895A46D2E18042D7D2D33"
-    },
-    "delta": {
-      "path": "output/release-mbi-datenspur-20261128/adult-source-heading-draft-v4/delta.json",
-      "bytes": 3165,
-      "sha256": "3919342132C509FD1AE32F24EE4F94A95EBF60708AFC5BCF4F74F9EA23275341"
-    }
+  "historicalContractFailure": {
+    "v1": "Actual47groups:44passed/3failed,Exit1.Whole source block absent/plain replacement/duplication wrongly accepted.",
+    "v2": "Exactly one required child source block added for this topic only;seven targeted groups Exit0, other44 reused under byteinverse."
   },
-  "historicalFailures": [
-    {
-      "version": "V1",
-      "finding": "Last mixed child print ended with a lone final paragraph.",
-      "processExit": 0,
-      "visualPass": false,
-      "evidence": {
-        "path": "output/release-mbi-datenspur-20261128/root-print-layout-finding-adoption.json",
-        "bytes": 3090,
-        "sha256": "3F7F32C8658BC784A923D76FC0DF738D85813EE94CCACDF3FA851D103E908C1A"
-      }
+  "finalizedAt": "2026-11-28T22:14:52.691Z",
+  "historicalRuntimeFailures": {
+    "firstRest": {
+      "chunk": "1a9f90",
+      "nodeExit": 1,
+      "shellExit": 1,
+      "passedChecks": 28,
+      "notRecreated": true
     },
-    {
-      "version": "V2",
-      "finding": "Last mixed child print moved all guide content to page4, leaving title/scope alone on page3.",
-      "processExit": 0,
-      "visualPass": false,
-      "evidence": {
-        "path": "output/release-mbi-datenspur-20261128/root-v2-pilot-failure-adoption.json",
-        "bytes": 16527,
-        "sha256": "34249C4586985B309E5DEA8B121052142AF777F7F91797F44EC8703028AD5931"
-      }
+    "continuation": {
+      "chunk": "4e35d4",
+      "checks": 14,
+      "nodeExit": 0,
+      "shellExit": 0
     },
-    {
-      "version": "V3",
-      "finding": "Last mixed adult print separated the final source heading from its explanation across pages4/5.",
-      "processExit": 0,
-      "visualPass": false,
-      "evidence": {
-        "path": "output/release-mbi-datenspur-20261128/root-v3-print-remainder-finding-adoption.json",
-        "bytes": 29822,
-        "sha256": "80056C183949CC1C2D9C11406EFA2C05F50B5BAF1B4895A46D2E18042D7D2D33"
-      }
-    }
-  ]
+    "noSingleSeriesPass": true
+  }
 }

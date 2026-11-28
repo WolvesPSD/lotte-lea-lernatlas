@@ -493,3 +493,6 @@ body[data-print-mode^="child"] #print-surface .print-topic:has(.print-task[data-
     page-break-inside: avoid;
   }
 }
+
+/* Restschuld: Aufgabe B im Erwachsenen-Druck zusammenhalten. */
+@media print{body[data-print-mode^="adult"] .print-task[data-task-id="ma-zins-2"]{break-inside:avoid;page-break-inside:avoid}}

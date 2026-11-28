@@ -1,62 +1,102 @@
 {
-  "version": "2026.11.27-thueringen-staedte.1",
-  "builtAt": "2026-11-27T12:41:15.266Z",
-  "status": "LOCAL_SCOPED_GATES_ACCEPTED_FINAL_PACKAGE_INDEPENDENT_REVIEW_AND_PUBLIC_DELIVERY_PENDING",
+  "version": "2026.11.28-restschuld.1",
+  "builtAt": "2026-11-28T17:06:01.107Z",
+  "status": "SCOPED_LOCAL_GATES_ACCEPTED_FINAL_PACKAGE_INDEPENDENT_REVIEW_AND_PUBLIC_DELIVERY_PENDING",
   "baseline": {
-    "candidate": "app/output/release-candidate-fr-two-ateliers-20261127-final-v3",
-    "version": "2026.11.27-deux-ateliers.1",
-    "commit": "ca7db595bd0147aa33de9bf32d9117fdb4bce4f4",
+    "candidate": "app/output/release-candidate-geo-thuringian-cities-20261127-final-v4",
+    "version": "2026.11.27-thueringen-staedte.1",
+    "commit": "f7dabcee8d5adad1daf23eade7f51b50d1e5cc1c",
     "pin": {
       "path": "app/current-public-baseline.json",
-      "bytes": 5628,
-      "sha256": "FECA3F9C79144AD2E8C5124F7E18A0E7B5572F1221DAC277B0709813ACCD05DD"
+      "bytes": 5434,
+      "sha256": "1E69B763AA4A9257D72A0CC95C1AC10D376B68A133E65397B3B5B08D0E417EC1"
     },
     "manifest": {
-      "path": "output/release-fr-two-ateliers-20261127/candidate-build-manifest-final-v3.json",
-      "bytes": 50217,
-      "sha256": "234A3CBD55A1F739D5556D971B707398AD916A4B8222F02910CC6D0B035EEC38"
-    },
-    "publicGate": {
-      "path": "output/release-fr-two-ateliers-20261127/root-postpublication-adoption.json",
-      "bytes": 4305,
-      "sha256": "24EB4B58E77CE9C19DF7F6683C92CDEBA15D5DB48B7EA0FA2CD98B7B32C882CE"
+      "path": "output/release-geo-thuringian-cities-20261127/candidate-build-manifest-final-v4.json",
+      "bytes": 50767,
+      "sha256": "D02C060981A5120BECE13F6CCCA0254F93CE5C47FA373FCE854BDD95F1A72171"
     }
+  },
+  "scope": "One existing fictional monthly interest/principal/balance case; five manual tasks25points. Separate local0point reflection is not integrated. No new live contract or financial recommendation.",
+  "change": {
+    "newTopics": [
+      "ma-zinsen-restschuld-raten"
+    ],
+    "newTasks": 5,
+    "oldTopicsUnchanged": 240,
+    "oldTasksUnchanged": 1077,
+    "rendererChanged": false,
+    "cssChanged": true,
+    "stateSchemaChanged": false,
+    "newAssets": [],
+    "cssScope": "Print only, body adult prefix, ma-zins-2 keep-together. No child/screen/global/renderer/text/font/state change."
   },
   "evidence": [
     {
-      "path": "output/release-geo-thuringian-cities-20261127/root-remaining-runtime-v3-adoption.json",
-      "bytes": 3698,
-      "sha256": "952B8EF1EBE10249ABFD00C1D0945632E2F9E139ED2AF541F9BD22D39B25A58C"
+      "path": "output/leitung-20261128/website-ma-restschuld-app-draft/root-draft-transfer-adoption.json",
+      "bytes": 9375,
+      "sha256": "FC9DA616F9F0EA80B7425003588D8DEFF1B2149D34A11BFE8953EFD71B2C3C33"
     },
     {
-      "path": "output/release-geo-thuringian-cities-20261127/root-v3-final-paper-adoption.json",
-      "bytes": 1520,
-      "sha256": "C1499CE0C397D839AE2DCBC57022FBF00E98A27702DF7DD885F89C1762E2CF20"
+      "path": "output/release-ma-restschuld-20261128/root-static-candidate-adoption.json",
+      "bytes": 1634,
+      "sha256": "723BA776E7344C67BA325CCC47DCD94327A6DFA73F413A5558606FB33ED2BD7C"
     },
     {
-      "path": "output/release-geo-thuringian-cities-20261127/root-v3-child-reuse-adoption.json",
-      "bytes": 2496,
-      "sha256": "1451D526E0B6267347B188A3F82C417AB035423293CBC89629313A8E66848CD0"
+      "path": "output/release-ma-restschuld-20261128/root-small-dom-probe-adoption.json",
+      "bytes": 3739,
+      "sha256": "77578A8AA91DDC1BED5B18FD1AA2B6168EC33BBC74B97D52220C97529989166E"
+    },
+    {
+      "path": "output/release-ma-restschuld-20261128/root-v1-paper-adoption.json",
+      "bytes": 2880,
+      "sha256": "467E8AE4F182ADB30C8DE5C98AB3B1350F2E8844E706F43FB5F4B07EAFEFA4DE"
+    },
+    {
+      "path": "output/release-ma-restschuld-20261128/root-v2-print-delta-reuse-adoption.json",
+      "bytes": 2317,
+      "sha256": "D377CEFC35052C03A2B4788BB9F11E081DF84003CB7B552659600E4130F9F391"
+    },
+    {
+      "path": "output/release-ma-restschuld-20261128/root-v2-adult-a4-adoption.json",
+      "bytes": 1226,
+      "sha256": "849C1E6D97777F07B8D7B3498973BE2A8D4F6F5E4488DCE5A3938AF13D90039B"
+    },
+    {
+      "path": "output/release-ma-restschuld-20261128/root-remaining-runtime-adoption.json",
+      "bytes": 1841,
+      "sha256": "75446AB18CC53DC9C7F75D19401544E09960B87977470BD03B9B83A4A70C0B95"
     }
   ],
-  "scope": "One guided Geography M05 city-analysis topic,21 original values,two attributed TLS sources,six tasks20+6. All239 public predecessor topics and1071tasks preserved. Renderer/assets/state unchanged. CSS exceptions scoped to this topic in print: Child source heading with first card, Adult source heading with first card and complete task6 keep-together. No content or font reduction.",
   "validation": {
-    "sourceTextRole": "INDEPENDENT_ROOT_ACCEPTED",
-    "runtimeMobileRolesSourceBackupImport": "ACTUAL_V3_MAIN_172_GROUPS_SEPARATE11_GROUP_PROBE_INDEPENDENT_ACCEPTED",
-    "childA4": "ACTUAL3PAGES_V2_ACCEPTED_REUSED_BY_EXACT_V3_PARITY",
-    "adultA4": "ACTUAL3PAGES_V3_ACCEPTED",
-    "finalPackage": "PENDING_INDEPENDENT_REVIEW",
-    "publication": "NOT_YET_AUTHORIZED"
+    "static": "V1 independent static and V2 exact scoped CSS/parity accepted. Existing240 topics/1077task objects preserved, one new topic5manualtasks25points.",
+    "actualDOM": "Separate V1 first probe2observations/Exit1 and continuation5groups/Exit0 retained; no single summed pass.",
+    "actualChildAdultA4": "Historical actual V1 Child3 independently accepted and reused by exact V2 child path parity; new actual V2 Adult2 independently accepted. Entire B prompt/model/rubric now together onpage2. No new final-package PDF capture.",
+    "runtime": "Single actual V2 remaining local run99groups/Node+CMD0 independently reviewed: 320/390 text rectangles with top/mid/bottom hits; five manual checks and roles; exact opened source/date; three new+one old synthetic answers through reload/actual backup download/confirmed fresh import/reload/cleanup.",
+    "visibleProfileInventory": "239 actually observed visible unique Grade7 profile topic IDs locally; public count pending actual public UI."
   },
-  "historicalProcessLimits": [
-    "V1 Child source heading alone page1; Adult not generated. V1 audit also mistakenly required two UI-only hidden source labels. Full bibliographies/notes/URLs remain required.",
-    "V2 actual Child3 passed; first Adult3 failed real heading orphan and task6 sentence split across2/3. Full text exists; original AuditExit1 and separate exact-header diagnosis retained.",
-    "V3 Adult3 has heading with cardA on2 and complete task6/model/criteria on3. V2 Child3 is historical reuse, not a new V3 Child capture.",
-    "Initial V2 builder guard expected child instead of actual child-release and stopped before writes; corrected builder and incidental unused empty noncandidate file documented.",
-    "No sum of separate check groups is presented as a unique combined series."
-  ],
   "openGates": [
-    "Fresh public parent lease, Git/Pages, all140 canonical HTTPS files plus landing and bounded public UI/actual offer count.",
-    "Formal Grade7 Geography plan applicability, school sequence, physical devices/printer, observed learners, whole subject and full annual acceptance remain open."
-  ]
+    "Independent final-package metadata/reuse review and concrete Root publication approval.",
+    "Fresh expected public parent lease, exact Git tree/commit and matching successful Pages.",
+    "All140 canonical HTTPS files plus landing, bounded actual public UI/profile count/roles/mobile/source and cleanup, independent delivery adoption.",
+    "Concrete V9 activation configuration and controlled pin/one new local output association with independent after-state review.",
+    "Real learner performance, concrete Grade7 school sequence, actual devices/printer and whole subject/year acceptance remain open."
+  ],
+  "previousCandidate": {
+    "candidate": "app/output/release-candidate-ma-restschuld-20261128-v2",
+    "manifest": {
+      "path": "output/release-ma-restschuld-20261128/candidate-build-manifest-v2.json",
+      "bytes": 51259,
+      "sha256": "8CE9B121380C70EB55B34429A8DA405D513A1CE054CD2CA21AFEE0295085DC56"
+    }
+  },
+  "historicalFailures": [
+    "V1 source-card DOM assertion stopped on existing empty optional sourceNote paragraph; continuation comparison only filters empty paragraphs, raw DOM retained.",
+    "V1 Adult B prompt split is real historical layout failure; fixed by V2 adult-only task-specific keep-together and actual new Adult2.",
+    "Root scaled image concern about D lines disproved by actual PDF six rectangles and original PNG six grey lines; no child product fix.",
+    "Initial global Python audit lacked existing dependencies; existing bundled runtime used, no installation.",
+    "The first V2 inline generator e0412a exited 0 but produced malformed arrow/ref syntax and CMD redirection residue. The generated script stopped at parsing (17dc89, Node/CMD Exit 1) before browser start. The full-file retry and its successful capture/audit remain separate."
+  ],
+  "publicDeliveryVerified": false,
+  "annualAcceptance": false
 }

@@ -1,5 +1,5 @@
 window.LOTTE_CATALOG = {
-  "version": "2026.11.27-thueringen-staedte.1",
+  "version": "2026.11.28-restschuld.1",
   "status": "familienversion",
   "subjects": [
     {
@@ -26047,6 +26047,118 @@ window.LOTTE_CATALOG = {
         "checkedAt": "2026-11-27",
         "reviewNote": "Angeleiteter Städtevergleich aus getrennten Rollen mit 21 übernommenen TLS-Werten und zwei zugeordneten Quellen. Fünf Grundaufgaben mit 20 manuell besprochenen Kriterienpunkten, freiwilliger Zusatz getrennt bis 6. Quellen-/Text-/Handlungs-/Rollenüberleitung und lokaler Kandidat unabhängig geprüft. Tatsächlich 238 sichtbare Angebote im Klasse-7-Profil bei 240 Katalogthemen; dies ist keine Jahresquote. Textrechtecke bei 320/390, manuelle Kinder-Rückmeldungen, getrennte Erwachsenenmodelle, geöffnete Themenquellenzeile und sechs synthetische Antworten über echten Sicherungsdownload, bestätigten Frischimport und Reload geprüft. Tatsächliche Kinder-A4 mit drei Seiten aus V2 und korrigierte Erwachsenen-A4 mit drei Seiten aus V3 getrennt angenommen; frühere Umbruch- und Auditfehler bleiben erhalten. Eigene Dichte nutzt die Gesamtfläche 2024, veröffentlichte Jahrbuchdichten mit Flächenstand 2023 sind getrennt. Angeleiteter Ende-8-Teilfall, Klasse-7-Kontinuitätsinferenz und konkrete Schulfolge offen. Keine beobachtete Lernendenleistung, physische Geräte-/Drucker-, Fach- oder Jahresabnahme."
       }
+    },
+    {
+      "id": "ma-zinsen-restschuld-raten",
+      "subjectId": "ma",
+      "title": "Zinsen auf die Restschuld: Was steckt in der Rate?",
+      "released": true,
+      "levelStatus": "grade8-outlook",
+      "levelLabel": "Freiwilliger Klasse-8-Ausblick · gültiger 7/8-Rahmen",
+      "scope": "Freiwilliger Klasse-8-Ausblick im 7/8-Rahmen bis Ende Klasse 8. Zinsen als Prozentbetrag berechnen, den Zinssatz zurückrechnen und Restschuld, Tilgung und Rate unterscheiden. Die konkrete Unterrichtsfolge in Klasse 7 ist offen.",
+      "prerequisite": "Prozentgrundwert und 1 % = 1/100 mit Hilfe klären. Taschenrechner erlaubt; Grundwert, Rechenweg und Einheit angeben. Alle Beträge und Regeln sind erfunden. Keine echten Käufe, Verträge oder persönlichen Finanzangaben nötig.",
+      "introduction": "Bearbeite die fünf Aufgaben im eigenen Tempo. Für die Rückmeldung gibt es 4 + 11 + 4 + 4 + 2 = 25 Kriterienpunkte. Besprich deinen Rechenweg mit einer erwachsenen Person. Die App bewertet die offenen Antworten nicht automatisch.",
+      "passage": "Ein erfundener Verein möchte einen Projektor für 600,00 € kaufen. Im Modell kann er ihn sofort für 600,00 € bezahlen oder die 600,00 € Kaufpreis in drei gleichen Tilgungsbeträgen zu je 200,00 € am Ende der nächsten drei Monate zurückzahlen. Für die Ratenvariante verlangt die fiktive Stelle 1 % Zinsen pro Monat auf die Restschuld zu Beginn des jeweiligen Monats. Die Monatszinsen werden zusätzlich zur Tilgung am Ende jedes Monats bezahlt. Sie bleiben also nicht als neue Schuld stehen. Sonstige Gebühren gibt es in dieser Übung nicht.\n\nWichtig: Die Tilgung ist jeden Monat 200,00 €. Die gesamte Monatsrate besteht aus Tilgung plus dem jeweiligen Monatszins und kann deshalb von Monat zu Monat verschieden sein. Kein Zinssatz für ein Jahr und kein realer Vertragszins wird hier behauptet.",
+      "sourceCards": [
+        {
+          "title": "Einstieg und Arbeitswörter",
+          "text": "1 % = 1/100. Der Zinsbetrag einer Periode ist Kapital am Periodenanfang × Zinssatz / 100. In diesem Blatt bedeutet Kapital die jeweilige offene Restschuld vor der Monatsrate, nicht automatisch den ursprünglichen Kaufpreis. Tilgung senkt die Restschuld; Zinsen sind ein zusätzlicher Betrag. Die vier Begriffe und die Prozentrechnung dürfen vorher mit einem kleinen Beispiel geklärt werden. Ein Taschenrechner ist erlaubt, sofern Grundwert, Rechenweg und Einheit sichtbar bleiben. Hilfen dürfen genutzt werden.",
+          "sourceLabel": "Eigene Modellhilfe · keine realen Vertragsregeln",
+          "sourceNote": "Grundwert = das Ganze für den Prozentanteil; Restschuld = noch nicht getilgter Kaufpreis; Tilgung = Rückzahlung eines Teils der Schuld; Monatsrate = Tilgung plus Monatszins."
+        },
+        {
+          "title": "Tipps zu den Aufgaben A bis E",
+          "text": "Aufgabe A – Unterscheide offenen Betrag, Monatssatz und Zahlung. Eine Formel oder ein Dreisatz sind möglich. Aufgabe B – Berechne den Zins auf den offenen Betrag am Monatsanfang. Die Tilgung senkt die Schuld; Zinsen werden sofort bezahlt. Aufgabe C – Halte Rückzahlung des Kaufpreises und zusätzliche Zinsen in getrennten Summen fest. Aufgabe D – Prüfe, für welchen Monat der verwendete Grundwert noch passt. Unterscheide Sams Rechenweg von den vereinbarten Modellregeln. Aufgabe E – Welcher Betrag ist der Grundwert, und für welchen Zeitraum gilt das Ergebnis?"
+        }
+      ],
+      "tasks": [
+        {
+          "id": "ma-zins-1",
+          "kind": "reflection",
+          "prompt": "A · Begriffe · 1. Nenne das Anfangskapital und den Zinssatz samt Zeitraum.\n2. Zeige mit einer Formel oder einem Dreisatz, wie du den Zins im Monat m aus der Restschuld am Monatsanfang berechnest.\n3. Erkläre in einem Satz, warum „200,00 € Tilgung“ nicht automatisch „200,00 € gesamte Monatsrate“ bedeutet.",
+          "points": 4,
+          "sample": "Das Anfangskapital beträgt 600,00 €. Der Zinssatz beträgt 1 % pro Monat. Für den Monat m gilt Zₘ = Kₘ × 1/100, wobei Kₘ die Restschuld am Monatsanfang bezeichnet. Die Monatsrate beträgt 200,00 € + Zₘ. Die Tilgung von 200,00 € senkt die Restschuld. Ein gleichwertiger Dreisatz ist richtig.",
+          "criteria": [
+            "Je 1 Punkt für das Anfangskapital, 1 % mit Monatsbezug, eine richtige Zinsformel oder gleichwertige Rechnung und die Erklärung der Monatsrate als Tilgung plus Zins."
+          ],
+          "adultOnlySolution": true,
+          "inputRows": 5,
+          "writingLines": 6,
+          "hint": "Unterscheide offenen Betrag, Monatssatz und Zahlung. Eine Formel oder ein Dreisatz sind möglich."
+        },
+        {
+          "id": "ma-zins-2",
+          "kind": "reflection",
+          "prompt": "B · Drei Monate · Notiere für jeden der drei Monate diese fünf Angaben in derselben Reihenfolge: Restschuld am Anfang; Zins; Tilgung; gesamte Monatsrate; Restschuld nach Tilgung. Es sind fünf Beträge je Monat. Die Tilgung ist jeweils 200,00 €. Monat 1 beginnt mit 600,00 €. Schreibe alle Eurobeträge mit zwei Nachkommastellen. Zeige mindestens eine Zinsrechnung als Prozentrechnung.",
+          "points": 11,
+          "sample": "Im Monat 1 beträgt die Anfangsrestschuld 600,00 €. Dazu kommen 6,00 € Zinsen. Bei 200,00 € Tilgung beträgt die Rate 206,00 €, danach bleiben 400,00 € offen. Im Monat 2 sind es 400,00 € Anfangsrestschuld, 4,00 € Zinsen, 200,00 € Tilgung und 204,00 € Rate. Danach bleiben 200,00 € offen. Im Monat 3 sind es 200,00 € Anfangsrestschuld, 2,00 € Zinsen, 200,00 € Tilgung und 202,00 € Rate. Danach bleiben 0,00 € offen. Beispiel für den Prozentrechenweg: 600,00 € × 1/100 = 6,00 €. Die Zinsen werden jeweils bezahlt.",
+          "criteria": [
+            "Je 1 Punkt für jeden der drei Zinsbeträge, jede der drei gesamten Monatsraten und jede der drei Schlussrestschulden aus der Tilgungsrechnung. Das sind 3 + 3 + 3 Punkte.",
+            "Je 1 Punkt für die korrekte Übertragung der vorherigen Schlussrestschuld als Anfangsrestschuld in Monat 2 und 3. Der Übergang und die Tilgungsrechnung sind getrennte Kriterien. Vorgegebenes Anfangskapital in Monat 1 und vorgegebene Tilgungen erhalten keine eigenen Punkte.",
+            "Wenn in keinem der drei Monate eine Prozentrechnung sichtbar ist, höchstens 10 von 11 Punkten. Bei einem frühen Rechenfehler folgerichtige Rechnungen mit dem übernommenen Betrag gesondert würdigen und denselben Ausgangsfehler nur einmal abziehen.",
+            "Unbepunktete Starthilfe nach einem eigenen Versuch: Die erste Zinszelle mit 600,00 € × 0,01 = 6,00 € vorgeben. Für Monat 2 fragen, welcher Kaufpreisanteil noch offen ist. Die vorgegebene Zinszelle zählt nicht als selbst gelöst."
+          ],
+          "adultOnlySolution": true,
+          "inputRows": 8,
+          "writingLines": 10,
+          "hint": "Berechne den Zins auf den offenen Betrag am Monatsanfang. Die Tilgung senkt die Schuld; Zinsen werden sofort bezahlt."
+        },
+        {
+          "id": "ma-zins-3",
+          "kind": "reflection",
+          "prompt": "C · Gesamtkosten · Addiere alle drei Tilgungen, alle drei Zinsbeträge und alle drei Monatsraten getrennt. Wie viel mehr Euro werden bei der Ratenvariante insgesamt bezahlt als beim sofortigen Preis von 600,00 €? Prüfe dein Ergebnis mit einer zweiten Rechnung.",
+          "points": 4,
+          "sample": "Die Tilgungssumme beträgt 600,00 €, die Zinssumme 12,00 € und die Summe aller Monatsraten 612,00 €. Mehrkosten gegenüber der Sofortzahlung: 612,00 € − 600,00 € = 12,00 €. Gegenprobe: 600,00 € + 12,00 € = 612,00 €.",
+          "criteria": [
+            "Je 1 Punkt für 600,00 € Tilgung, 12,00 € Zinsen und 612,00 € als Summe der Raten. 1 Punkt für die richtigen Mehrkosten mit zweiter Rechnung. Euro-Einheiten beibehalten."
+          ],
+          "adultOnlySolution": true,
+          "inputRows": 5,
+          "writingLines": 6,
+          "hint": "Halte Rückzahlung des Kaufpreises und zusätzliche Zinsen in getrennten Summen fest."
+        },
+        {
+          "id": "ma-zins-4",
+          "kind": "reflection",
+          "prompt": "D · Falscher Grundwert · Sam rechnet: „Drei Monate mit 1 % von 600,00 € kosten 3 × 6,00 € = 18,00 € Zinsen. Insgesamt sind das 618,00 €. Der Grundwert bleibt doch immer der Kaufpreis.“ Erkläre, welcher Teil von Sams Rechnung zu welchem Monat passt und warum der Rest nicht zu den vereinbarten Regeln passt. Bestimme die Abweichung von der richtigen Gesamtsumme.",
+          "points": 4,
+          "sample": "6,00 € als 1 % von 600,00 € passen zum ersten Monat. Nach den Tilgungen sinkt die Zinsbasis auf 400,00 € und dann auf 200,00 €. Sams 18,00 € Zinsen und 618,00 € Gesamtzahlung ergeben sich mit seiner konstanten Zinsbasis. Vereinbart war die jeweilige Anfangsrestschuld. Im vereinbarten Modell sind es 12,00 € Zinsen und 612,00 € Gesamtzahlung. Sams Summe liegt um 6,00 € zu hoch.",
+          "criteria": [
+            "Je 1 Punkt für die Zuordnung zu Monat 1, die Begründung mit der sinkenden Restschuld, die Unterscheidung von Sams konstanter Zinsbasis und die richtige Vergleichssumme samt Abweichung von 6,00 €. Einen bereits in B berücksichtigten Folgefehler nicht ein zweites Mal automatisch abziehen."
+          ],
+          "adultOnlySolution": true,
+          "inputRows": 5,
+          "writingLines": 6,
+          "hint": "Prüfe, für welchen Monat der verwendete Grundwert noch passt. Unterscheide Sams Rechenweg von den vereinbarten Modellregeln."
+        },
+        {
+          "id": "ma-zins-5",
+          "kind": "reflection",
+          "prompt": "E · Zinssatz zurückrechnen · Eine zweite Person sieht für Monat 2 4,00 € Zinsen bei 400,00 € Restschuld am Monatsanfang. Berechne den Zinssatz für diesen Monat. Warum darf man diesen Wert nicht ohne weitere Vertragsangaben als Gesamtzins eines Jahres ausgeben?",
+          "points": 2,
+          "sample": "Der Zinssatz in Monat 2 beträgt 4,00 € ÷ 400,00 € × 100 % = 1 %. Für Jahresgesamtzinsen oder einen vertraglich bestätigten Jahres- oder Effektivzinssatz fehlen Dauer, Restschuldverlauf und weitere Vertragsregeln. Der Fall bleibt eine Modellrechnung. Freiwillige Viermonatsvertiefung für Erwachsene ausserhalb der 25 Punkte: Das Anfangskapital bleibt 600,00 €, der Monatszinssatz 1 %. Die feste Tilgung beträgt 150,00 € am Ende jedes der vier Monate. Anfangsrestschulden in Monatsreihenfolge: 600,00 € / 450,00 € / 300,00 € / 150,00 €. Zinsen: 6,00 € / 4,50 € / 3,00 € / 1,50 €. Raten: 156,00 € / 154,50 € / 153,00 € / 151,50 €. Schlussrestschulden: 450,00 € / 300,00 € / 150,00 € / 0,00 €. Das ergibt 15,00 € Zinsen und 615,00 € Gesamtzahlung. Die Zinsen liegen in diesem Modell um 3,00 € über dem Dreimonatsfall.",
+          "criteria": [
+            "1 Punkt für 1 % mit Monatsbezug und Rechenweg. 1 Punkt für die begründete Grenze der Jahresübertragung. Die freiwillige Viermonatsvertiefung gibt keine zusätzlichen Punkte."
+          ],
+          "adultOnlySolution": true,
+          "inputRows": 5,
+          "writingLines": 6,
+          "hint": "Welcher Betrag ist der Grundwert, und für welchen Zeitraum gilt das Ergebnis?"
+        }
+      ],
+      "sourceBindings": {
+        "wissen/recherche/mathematik-m4-zins-raten-kinderblatt-2026-11-17.md": "B07450CE0A60CA6B8FB0DCBB800BA3DAB0B5A999AC92BFF8D4AA630D8F217161",
+        "wissen/recherche/mathematik-m4-zins-raten-erwachsenenloesung-2026-11-17.md": "0D283EECEE075EC4C29B6E0AF0C608810B5179CE07EA267A0D0EDDE9394B41BA",
+        "wissen/recherche/80-mathematik-zins-raten-aufgabenpaket.md": "32B274CC2193DDA356CB9BF9E06990CEF6D25FAEFA9EAEB8353E0711B17701DF"
+      },
+      "releaseEvidence": {
+        "primaryLocalPdf": "pdf/LP_Mathematik_GY_Erprobung_2026-08-25.pdf",
+        "primarySha256": "91838D21BB7035A3E30890E837A47425B3766F3A38066AF6559F167AFC399D26",
+        "competencyRef": "Mathematik Gymnasium, Erprobungsfassung 2026, PDF-S. 2 und § 2.2.4, PDF-S. 26–27. Inkrafttreten für Klasse 7 ab 2026/27 und für Klasse 8 ab 2027/28. Die Einzelziele zur Zinsrechnung als Prozentrechnung sowie zu Kapital, Zinssatz, Zinsen und Ratenzahlung sind für Klasse 8 ausgewiesen. Freiwilliger Vorgriff im 7/8-Rahmen bis Ende Klasse 8. Die konkrete Schulfolge in Klasse 7 ist offen.",
+        "checkedAt": "2026-11-28",
+        "reviewNote": "Die fachliche Basis sind die gebundenen Rollenmanuskripte und Prüfungen vom 17.11.2026. Am 28.11.2026 wurden die Überleitung der fünf bestehenden Aufgaben mit 25 manuellen Kriterienpunkten, sichtbare neutrale Hilfen, lesbare Erwachsenenmodelle und der Datenvertrag unabhängig text- und rollenbezogen geprüft. Das neue Datum bezeichnet diese Überleitungsprüfung; kein neuer Originalabruf, kein beobachteter Lernerfolg und keine technische oder Jahresgesamtannahme. Kandidaten-, Sicherungs- und tatsächliche A4-Belege werden separat geführt. Freiwilliger Vorgriff im 7/8-Rahmen auf den Zielstand Ende Klasse 8, konkrete Schulfolge offen."
+      },
+      "draftOnly": false
     }
   ]
 };

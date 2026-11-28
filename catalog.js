@@ -1,5 +1,5 @@
 window.LOTTE_CATALOG = {
-  "version": "2026.11.28-restschuld.1",
+  "version": "2026.11.28-datenspur.1",
   "status": "familienversion",
   "subjects": [
     {
@@ -26159,6 +26159,139 @@ window.LOTTE_CATALOG = {
         "reviewNote": "Die fachliche Basis sind die gebundenen Rollenmanuskripte und Prüfungen vom 17.11.2026. Am 28.11.2026 wurden die Überleitung der fünf bestehenden Aufgaben mit 25 manuellen Kriterienpunkten, sichtbare neutrale Hilfen, lesbare Erwachsenenmodelle und der Datenvertrag unabhängig text- und rollenbezogen geprüft. Das neue Datum bezeichnet diese Überleitungsprüfung; kein neuer Originalabruf, kein beobachteter Lernerfolg und keine technische oder Jahresgesamtannahme. Kandidaten-, Sicherungs- und tatsächliche A4-Belege werden separat geführt. Freiwilliger Vorgriff im 7/8-Rahmen auf den Zielstand Ende Klasse 8, konkrete Schulfolge offen."
       },
       "draftOnly": false
+    },
+    {
+      "id": "mbi-i6-eigene-datenspur",
+      "subjectId": "mbi",
+      "title": "Eine eigene Spur im Browser",
+      "released": true,
+      "draftOnly": false,
+      "schoolModes": [
+        "gymnasium"
+      ],
+      "materialOnly": true,
+      "levelStatus": "grade8-outlook",
+      "scope": "Eigene Datenspur im Browserverlauf. Freiwilliger Vorgriff für Klasse 7 im MBI-Rahmen 7/8. Zielstand Ende Klasse 8. Wann das Thema im Unterricht vorkommt, ist offen.",
+      "prerequisite": "Zum Nachdenken brauchst du kein Gerät. Den Browserweg kannst du bei passender Gelegenheit im bereits erlaubten eigenen Chrome-Profil am Computer ausprobieren.",
+      "tasks": [],
+      "releaseEvidence": {
+        "competencyRef": "Thüringer Lehrplan Medienbildung und Informatik, Gymnasium, Erprobungsfassung 2026, § 2.2.6, PDF-S. 28, Selbst- und Sozialkompetenz I6-SS03, eigene Datenspuren, Missbrauchsmöglichkeiten und geeignete Privatsphäre-Einstellungen. Inkrafttreten Klasse 7 ab 2026/27 und Klasse 8 ab 2027/28 (PDF-S. 2). Chrome-Desktop-Hilfen vom 22.11.2026 dokumentieren den begrenzten lokalen Vergleich. Konkrete schulische Reihenfolge, Geräteverfügbarkeit, Durchführung und lokale Wirkung sind offen.",
+        "checkedAt": "2026-11-28",
+        "reviewNote": "Die Rollenbasis und die dokumentierten Chrome-Desktop-Hilfen stammen vom 22.11.2026. Am 28.11.2026 wurden die vollständige Überleitung der Kinder- und Begleittexte, der Anzeigevertrag und der isolierte Renderer statisch unabhängig geprüft. Das Datum bezeichnet diese Überleitungsprüfung, keinen neuen Original- oder Herstellerabruf, keinen tatsächlichen Browserversuch und keinen Schutzwirkungs-, Geräte-, Laufzeit-, Druck- oder Jahrespass. Die offenen technischen Ausgabegates werden getrennt im RELEASE-CHECK geführt. Freiwilliger Vorgriff auf Ende Klasse 8 im Rahmen 7/8; konkrete Schulfolge offen."
+      },
+      "materialGuide": {
+        "child": [
+          {
+            "type": "paragraph",
+            "text": "Freiwillig und ohne Punkte. Du brauchst kein Konto. Deine besuchten Seiten, Adressen, Titel, Uhrzeiten und dein Verlauf bleiben bei dir. Zeige sie niemandem und gib nichts davon ab."
+          },
+          {
+            "type": "heading",
+            "text": "1. Erst überlegen"
+          },
+          {
+            "type": "paragraph",
+            "text": "Denke an einen harmlosen Seitenbesuch, den du selbst gemacht hast und von dem du einen Eintrag in deinem eigenen Browserverlauf kennst. Was kann ein solcher Eintrag über dich verraten? Stell dir vor, jemand liest ohne deine Erlaubnis deinen Verlauf. Was könnte diese Person aus mehreren Einträgen über deine Interessen oder Gewohnheiten ableiten oder für einen unerwünschten Zweck nutzen? Ein einzelner Eintrag beweist noch keine Gewohnheit."
+          },
+          {
+            "type": "paragraph",
+            "text": "Was möchtest du bei einem nächsten vergleichbaren Besuch schützen? Wenn du einen schon gespeicherten Eintrag schützen möchtest, hilft das folgende private Fenster dafür nicht. Du kannst auch nur über das Beispiel nachdenken und hier aufhören."
+          },
+          {
+            "type": "heading",
+            "text": "2. Nur wenn der Weg erlaubt und möglich ist"
+          },
+          {
+            "type": "paragraph",
+            "text": "Das folgende Beispiel gilt für Chrome am Computer. Es geht nur in deinem eigenen erlaubten Browserprofil und nur wenn du deinen Verlauf ungestört prüfen darfst, ohne fremde Einträge zu betrachten. Der private Modus muss bereits verfügbar und für diese Übung ausdrücklich erlaubt sein. Wenn das nicht zutrifft, wenn schon andere private Fenster geöffnet sind oder wenn du dir nicht sicher bist, lass die Übung aus. Wechsle dafür nicht das Profil oder Gerät und ändere keine Einstellungen."
+          },
+          {
+            "type": "orderedList",
+            "items": [
+              "Suche im normalen Fenster über das Dreipunkt-Menü Verlauf → Verlauf. Benutze dort das Suchfeld, nicht eine Internetsuche. Prüfe für dich, ob dein bekannter eigener Eintrag vorhanden ist. Wähle eine zweite erlaubte harmlose öffentliche Seite, deren Adresse du kennst, ohne sie jetzt zu öffnen. Prüfe im Suchfeld, ob sie bisher nicht in deinem Verlauf steht. Wenn du beide Einträge nicht eindeutig unterscheiden kannst oder die Prüfung nicht diskret möglich ist, höre auf.",
+              "Entscheide, ob du für den nächsten Besuch vermeiden möchtest, dass diese zweite Seite in deinem normalen Verlauf gespeichert wird. Sage voraus, was du danach im Verlauf zu finden erwartest. Wenn der private Modus zu diesem Ziel passt und erlaubt ist, wähle im selben Profil im Dreipunkt-Menü Neues Inkognitofenster. Achte darauf, dass tatsächlich das private Fenster geöffnet ist. Besuche darin nur die zweite Seite über ihre bekannte Adresse. Kein Anmelden, keine Eingaben auf der Seite, keine Downloads oder Lesezeichen. Wenn die Seite nicht eindeutig geladen wird oder du auf einer anderen Seite landest, schliesse dein privates Fenster und lass das Ergebnis offen.",
+              "Schliesse dein Inkognitofenster vollständig. Suche anschliessend wieder im normalen Fenster in deinem Verlauf nach den beiden Einträgen, ohne die Seiten erneut aufzurufen. Ist der erste noch da? Ist die zweite Seite neu im Verlauf erschienen? Prüfe das nur für dich. Wenn du es nicht eindeutig feststellen kannst, lass das Ergebnis offen."
+            ]
+          },
+          {
+            "type": "heading",
+            "text": "3. Was kannst du daraus schliessen?"
+          },
+          {
+            "type": "paragraph",
+            "text": "Beschreibe nur allgemein, welche Spur du künftig begrenzen wolltest, welches mögliche Risiko du gesehen hast und warum der gewählte Modus dafür passt oder nicht passt. Erkläre, was du bei der Prüfung herausgefunden hast, ohne eine Seite oder einen Eintrag zu nennen. Es ist auch in Ordnung, wenn das Ergebnis anders ausfällt als erwartet oder du die Übung nicht durchgeführt hast."
+          },
+          {
+            "type": "paragraph",
+            "text": "Ein privates Fenster schützt nicht die alten Verlaufseinträge. Websites und Personen oder Stellen, die das Netzwerk betreiben, können Besuche weiterhin erfassen. Heruntergeladene Dateien und gespeicherte Lesezeichen können bleiben. Der Modus macht dich nicht unsichtbar."
+          },
+          {
+            "type": "paragraph",
+            "text": "Wenn du möchtest, kannst du allgemein davon erzählen oder dir ausserhalb des Lernatlas eine kurze allgemeine Notiz für dich machen. Wenn du nichts davon mitteilen möchtest, brauchst du das nicht zu tun. Eine nicht durchgeführte oder nicht eindeutige Prüfung bleibt so stehen."
+          }
+        ],
+        "adult": [
+          {
+            "type": "paragraph",
+            "text": "Freiwilliger Weg ohne Punkte. Eine Bewertung oder Note ist dafür nicht vorgesehen. Das Angebot ist bedingt; ein echter Lernendenlauf ist nicht belegt."
+          },
+          {
+            "type": "heading",
+            "text": "Vor der Handlung"
+          },
+          {
+            "type": "paragraph",
+            "text": "Die Denkfrage ist auch ohne Gerät nutzbar. Nur wenn ohnehin ein erlaubter, geeigneter Zugriff besteht, kann das Kind anschliessend selbst handeln. Vorausgesetzt werden Chrome am Computer, ein bereits erlaubtes eigenes Profil, eine ungestörte Einzelprüfung nur der selbst bekannten harmlosen Einträge und die ausdrücklich erlaubte Nutzung des bereits verfügbaren Inkognitomodus. Kein Profil-/Gerätewechsel zum Erschliessen eines gesperrten Modus, keine Einrichtung oder Änderung der Browser- oder Kontoeinstellungen, kein Konto. Bei bereits geöffneten privaten Fenstern nicht beginnen; keine fremden Fenster schliessen lassen."
+          },
+          {
+            "type": "paragraph",
+            "text": "Den Schritt nur nutzen, wenn der eigene alte Eintrag eindeutig auffindbar ist und die zweite erlaubte Seite vorher eindeutig nicht im gewöhnlichen Verlauf gefunden wird. Die zweite Seite muss direkt über eine bekannte Adresse erreichbar sein, ohne sie vorher normal zu besuchen; bei unklaren Zuordnungen, Umleitungen, nicht sicher geladenem Ziel oder nicht eindeutigem Suchergebnis keine Wirkungsbeobachtung behaupten. Die Verlaufssuche erfolgt im lokalen Chrome-Verlaufsfenster, nicht per Websuche. Wenn die alte Spur selbst vor Zugriff geschützt werden soll, ist dieser Modus allein ungeeignet. Schutz fremder Daten und bestehende Regeln haben Vorrang."
+          },
+          {
+            "type": "heading",
+            "text": "Rückmeldung nach dem eigenen Versuch"
+          },
+          {
+            "type": "bulletList",
+            "items": [
+              "Eigener Bezug: Das Kind denkt über einen tatsächlich selbst erzeugten Eintrag nach, ohne dessen Inhalt offenzulegen, und unterscheidet die Aussagekraft eines einzelnen Besuchs von Rückschlüssen aus mehreren Besuchen. Ein reiner Gedankenfall bleibt als solcher gekennzeichnet.",
+              "Risiko: Eine Person mit Zugriff auf denselben gewöhnlichen Browserkontext könnte z. B. besuchte Themen zusammenführen oder für unerwünschte Kontaktaufnahme/Profilbildung nutzen. Andere passende, vorsichtig begründete Risiken gelten. Keine Identität, Gewohnheit oder tatsächlich erfolgten Missbrauch aus einem Eintrag folgern.",
+              "Schutzwahl und Handlung: Für die künftige lokale Verlaufsspur wählt das Kind bewusst den erlaubten privaten Modus, sagt eine Wirkung voraus, besucht die zweite Seite tatsächlich und beendet die eigene private Sitzung vollständig. Dieser Modus ist eine sitzungsbezogene Datenschutzwahl, keine dauerhafte Einstellungsänderung. Die Anwendung wird nicht aus der Denkantwort oder einem vorgelesenen Modell abgeleitet.",
+              "Eigene Prüfung: Erwartbares Ergebnis im dokumentierten Chrome-Weg: erster Eintrag bleibt, zweite Seite war vor dem Besuch nicht im normalen Verlauf und ist nach Ende der privaten Sitzung dort nicht eingetragen. Das ist eine begrenzte Beobachtung zum lokalen Verlauf, kein Beweis, dass der Besuch nirgends gespeichert wurde. Ein anderer oder unklarer Ausgang ist ehrlich zulässig; nicht einfach die erwartete Wirkung verbuchen."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Die ursprüngliche Spur bleibt gespeichert. Externe Erfassung durch Websites und Netzbetreiber bleibt möglich; Downloads und Lesezeichen können erhalten bleiben. Keine Anonymitäts- oder vollständige Schutzwirkung zusagen. Keine zusätzlichen Daten löschen, nichts an einem Konto einstellen und keine weitere Untersuchung privater Inhalte."
+          },
+          {
+            "type": "paragraph",
+            "text": "Das Kind kann freiwillig allgemein sagen, ob es den Denkweg, die erlaubte Anwendung und den eigenen Vergleich durchgeführt hat und welche Grenze es erkannt hat. Biete ergebnisfreie Hilfe an (z. B. Nachfrage, welcher Teil des Ablaufs gemeint ist), ohne das Ergebnis als eigene Beobachtung vorzusagen. Unterscheide im freiwilligen Gespräch, ob das Kind die Anwendung nach eigener Aussage durchgeführt hat, was es als Ergebnis berichtet und ob die Wirkung für das Kind unklar blieb. Keine URLs, Titel, Zeiten, Verlaufsauszüge, Bildschirmaufnahmen, Beweise oder tatsächliche Profil-/Gerätedaten anfordern. Ohne geeigneten Zugriff oder freiwillige Rückmeldung nicht erhoben; blosse Vorbereitung ist keine Anwendung, Selbstbericht keine unabhängige Geräte- oder Beobachtungsabnahme."
+          },
+          {
+            "type": "heading",
+            "text": "Fachliche Herkunft und Grenze"
+          },
+          {
+            "type": "paragraph",
+            "text": "Der Originalwortlaut erlaubt neben sozialen Netzen weitere Spurkontexte. Die Beurteilung eines privaten Browserfensters als geeignete sitzungsbezogene Privatsphäre-Wahl für die künftige lokale Verlaufsspur ist die fachliche Autorenlesart dieses kleinen Teilangebots. Sie ersetzt keine fachliche Gegenprüfung und keine Schutzhandlung an einer bereits gespeicherten Spur."
+          },
+          {
+            "type": "sourceParagraph",
+            "text": "Dokumentationsgrundlage: Chrome-Hilfe zum privaten Modus am Computer, Chrome-Hilfe zum Auffinden eines Verlaufseintrags am Computer, beide gezielt gelesen am 22.11.2026. Die Menüs sind der dokumentierte Desktopweg, keine Garantie für jede lokale Version oder verwaltete Umgebung. Weder eine Geräteprüfung noch ein echter Seitenbesuch durch das Projekt erfolgte.",
+            "links": [
+              {
+                "label": "Chrome-Hilfe zum privaten Modus am Computer",
+                "url": "https://support.google.com/chrome/answer/95464?co=GENIE.Platform%3DDesktop&hl=de"
+              },
+              {
+                "label": "Chrome-Hilfe zum Auffinden eines Verlaufseintrags am Computer",
+                "url": "https://support.google.com/chrome/answer/95589?co=GENIE.Platform%3DDesktop&hl=de"
+              }
+            ]
+          }
+        ]
+      }
     }
   ]
 };

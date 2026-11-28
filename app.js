@@ -12,9 +12,68 @@
   let activeSchoolType = supportedSchoolTypes.has(params.get('school')) ? params.get('school') : params.get('profile') === 'lea' ? 'regelschule' : 'gymnasium';
   let activeProfile = activeSchoolType === 'gymnasium' || activeSchoolType === 'gymnasium-6' ? 'lotte' : 'lea';
   let activeGymMode = activeSchoolType === 'gymnasium-6' ? 'gymnasium-6' : 'gymnasium';
+  const hasMaterialGuide = topic => topic != null && Object.hasOwn(topic, 'materialGuide');
+  const materialGuideIds = new Set(catalog.topics.filter(hasMaterialGuide).map(topic => topic.id));
+  const guideTopicFields = new Set([
+    'id', 'subjectId', 'title', 'released', 'draftOnly', 'schoolModes', 'materialOnly',
+    'levelStatus', 'levelLabel', 'scope', 'prerequisite', 'tasks', 'releaseEvidence', 'materialGuide'
+  ]);
+  const nonemptyGuideText = value => typeof value === 'string' && value.trim().length > 0;
+  const guideShape = (value, keys) => value !== null && typeof value === 'object' && !Array.isArray(value)
+    && Object.keys(value).length === keys.length && keys.every(key => Object.hasOwn(value, key));
+
+  function guideSourceUrl(value) {
+    if (typeof value !== 'string' || !value.startsWith('https://')) return null;
+    try {
+      const url = new URL(value);
+      return url.protocol === 'https:' && !url.username && !url.password ? url : null;
+    } catch { return null; }
+  }
+
+  function validGuideBlock(block, role) {
+    switch (block?.type) {
+      case 'heading':
+      case 'paragraph':
+        return guideShape(block, ['type', 'text']) && nonemptyGuideText(block.text);
+      case 'orderedList':
+      case 'bulletList':
+        return guideShape(block, ['type', 'items']) && Array.isArray(block.items)
+          && block.items.length > 0 && [...block.items].every(nonemptyGuideText);
+      case 'sourceParagraph':
+        if (role !== 'adult' || !guideShape(block, ['type', 'text', 'links']) || !nonemptyGuideText(block.text)
+          || !Array.isArray(block.links) || !block.links.length) return false;
+        return [...block.links].every(link => guideShape(link, ['label', 'url']) && nonemptyGuideText(link.label)
+          && block.text.includes(link.label) && guideSourceUrl(link.url))
+          && new Set(block.links.map(link => link.label)).size === block.links.length;
+      default:
+        return false;
+    }
+  }
+
+  function validMaterialGuide(topic) {
+    // An opted-in topic may only carry navigation metadata and static role content.
+    if (!Object.keys(topic).every(key => guideTopicFields.has(key)) || topic.materialOnly !== true
+      || !Array.isArray(topic.tasks) || topic.tasks.length !== 0
+      || !guideShape(topic.materialGuide, ['child', 'adult'])) return false;
+    if (![topic.id, topic.title, topic.scope, topic.levelStatus].every(nonemptyGuideText)
+      || !catalog.subjects.some(subject => subject.id === topic.subjectId)
+      || typeof topic.released !== 'boolean') return false;
+    if (['levelLabel', 'prerequisite'].some(field => Object.hasOwn(topic, field)
+      && !nonemptyGuideText(topic[field]))) return false;
+    if (Object.hasOwn(topic, 'schoolModes') && (!Array.isArray(topic.schoolModes)
+      || !topic.schoolModes.length || ![...topic.schoolModes].every(nonemptyGuideText))) return false;
+    if (topic.released && (!nonemptyGuideText(topic.releaseEvidence?.competencyRef)
+      || !nonemptyGuideText(topic.releaseEvidence?.checkedAt))) return false;
+    return ['child', 'adult'].every(role => {
+      const blocks = topic.materialGuide[role];
+      return Array.isArray(blocks) && blocks.length > 0 && [...blocks].every(block => validGuideBlock(block, role));
+    });
+  }
+
   // Legacy topics belong to Klasse 7. A Klasse-6 topic needs an explicit, reviewed schoolModes entry.
   const topicsForMode = mode => catalog.topics.filter(topic => (topic.released || preview)
-    && (Array.isArray(topic.schoolModes) ? topic.schoolModes.includes(mode) : mode === 'gymnasium'));
+    && (Array.isArray(topic.schoolModes) ? topic.schoolModes.includes(mode) : mode === 'gymnasium')
+    && (!hasMaterialGuide(topic) || validMaterialGuide(topic)));
   let availableTopics = topicsForMode(activeGymMode);
   let topicById = new Map(availableTopics.map(topic => [topic.id, topic]));
   const subjectById = new Map(catalog.subjects.map(subject => [subject.id, subject]));
@@ -144,6 +203,33 @@
     }
     parent.append(group);
   }
+
+  function appendMaterialGuide(parent, topic, role, forPrint = false) {
+    const guide = create('div', 'material-guide-content');
+    for (const block of topic.materialGuide[role]) {
+      if (block.type === 'heading') {
+        appendText(guide, 'h3', '', block.text);
+      } else if (block.type === 'orderedList' || block.type === 'bulletList') {
+        const list = create(block.type === 'orderedList' ? 'ol' : 'ul');
+        for (const text of block.items) appendText(list, 'li', '', text);
+        guide.append(list);
+      } else {
+        appendText(guide, 'p', '', block.text);
+        if (block.type === 'sourceParagraph') for (const source of block.links) {
+          if (forPrint) {
+            appendText(guide, 'p', 'print-source-url', source.url);
+          } else {
+            const link = create('a', 'source-link', source.label);
+            link.href = guideSourceUrl(source.url).href;
+            link.target = '_blank';
+            link.rel = 'noopener noreferrer';
+            guide.append(link);
+          }
+        }
+      }
+    }
+    parent.append(guide);
+  }
   const initial = { selected: [], active: null, answers: {} };
   let state = load();
   $('#release-status').textContent = preview
@@ -187,6 +273,7 @@
     return isMaterialOnly(topic) && topic.materialFormat === 'interactive-map';
   }
   function materialRouteLabel(topic) {
+    if (hasMaterialGuide(topic)) return 'Freiwillige Anleitung';
     return isMapMaterial(topic) ? 'Kartenarbeit' : 'Papier-/Praxisweg';
   }
   function refreshProgressIndicators() {
@@ -367,6 +454,7 @@
     if (view === 'choose') renderChoose();
     if (view === 'work') renderWork();
     if (view === 'adult') renderAdult();
+    if (view === 'feedback') clearGuideFeedbackReference();
     window.scrollTo({ top: 0, behavior: 'instant' });
     const heading = $(`#${view}-view h1`);
     if (heading) { heading.tabIndex = -1; heading.focus({ preventScroll: true }); }
@@ -432,7 +520,10 @@
 
   function renderHome() {
     const selectedTopics = state.selected.map(id => topicById.get(id)).filter(Boolean);
-    $('#print-home-child span').textContent = state.active
+    const guideActive = hasMaterialGuide(topicById.get(state.active));
+    $('#feedback-from-home').hidden = guideActive;
+    $('#print-home-child strong').textContent = guideActive ? 'Meine Anleitung' : 'Mein Arbeitsblatt';
+    $('#print-home-child span').textContent = guideActive ? 'Aktuelle Anleitung drucken →' : state.active
       ? 'Aktuelles Thema ohne Lösungen drucken →'
       : 'Thema wählen, dann Arbeitsblatt drucken →';
     const host = $('#home-topic-cards'); host.replaceChildren();
@@ -471,22 +562,25 @@
       }
       appendText(card, 'h3', '', topic.title);
       appendText(card, 'p', 'home-topic-level', levelLabel(topic));
-      appendText(card, 'p', 'home-topic-teaser', `${isMaterialOnly(topic) ? (isMapMaterial(topic) ? 'Kartenarbeit · keine automatische Leistungsmessung' : 'Papiermaterial · keine automatische Leistungsmessung') : topic.practiceBeforeLastTask ? `${topic.tasks.length} Notizfelder und getrennte Praxis` : `${topic.tasks.length} Aufgabe${topic.tasks.length === 1 ? '' : 'n'}`} · ${topic.scope}`);
+      appendText(card, 'p', 'home-topic-teaser', `${hasMaterialGuide(topic) ? materialRouteLabel(topic) : isMaterialOnly(topic) ? (isMapMaterial(topic) ? 'Kartenarbeit · keine automatische Leistungsmessung' : 'Papiermaterial · keine automatische Leistungsmessung') : topic.practiceBeforeLastTask ? `${topic.tasks.length} Notizfelder und getrennte Praxis` : `${topic.tasks.length} Aufgabe${topic.tasks.length === 1 ? '' : 'n'}`} · ${topic.scope}`);
       card.append(button(answered ? 'Weiterlernen →' : 'Thema öffnen →', () => { state.active = topic.id; save(); show('work'); }, 'home-topic-open'));
       host.append(card);
     }
-    const hasPaperMaterial = selectedTopics.some(isMaterialOnly);
+    const hasGuide = selectedTopics.some(hasMaterialGuide);
+    const hasPaperMaterial = selectedTopics.some(topic => isMaterialOnly(topic) && !hasMaterialGuide(topic));
     const total = selectedTopics.reduce((sum, topic) => sum + topic.tasks.length, 0);
     const answeredTotal = selectedTopics.reduce((sum, topic) => sum + topic.tasks.filter(task => String(state.answers[task.id] || '').trim()).length, 0);
     $('#home-progress-count').textContent = total ? `${answeredTotal}/${total}` : '–';
-    $('#home-progress-ring').querySelector('span').textContent = total ? 'Aufgaben beantwortet' : hasPaperMaterial ? (selectedTopics.some(isMapMaterial) ? 'Material auswählen' : 'Papiermaterial') : 'Thema wählen';
+    $('#home-progress-ring').querySelector('span').textContent = total ? 'Aufgaben beantwortet' : hasGuide ? 'Material ausgewählt' : hasPaperMaterial ? (selectedTopics.some(isMapMaterial) ? 'Material auswählen' : 'Papiermaterial') : 'Thema wählen';
     $('#home-progress-ring').style.setProperty('--progress', total ? `${Math.round(answeredTotal / total * 100)}%` : '0%');
     $('#home-progress-text').textContent = total
       ? `${total - answeredTotal} Aufgabe${total - answeredTotal === 1 ? '' : 'n'} in deiner Auswahl noch offen. Die Zahl zählt nur Textfelder; offene Texte prüfst du mit den Kriterien.${selectedTopics.some(topic => topic.practiceBeforeLastTask) ? ' Eine getrennte Praxisleistung wird hier nicht als erledigt gezählt oder automatisch bewertet.' : ''}${hasPaperMaterial ? (selectedTopics.some(isMapMaterial) ? ' Zusätzlich ist Material ohne Antwortfelder gewählt. Seine Nutzung wird nicht automatisch als Leistung gemessen.' : ' Zusätzlich ist Papiermaterial gewählt. Dessen Nutzung und Praxis werden nicht automatisch als Leistung gemessen.') : ''}`
+      : hasGuide ? 'Material ist ausgewählt. Öffne das gewünschte Thema.'
       : hasPaperMaterial ? (selectedTopics.some(isMapMaterial) ? 'Material ohne Antwortfelder ist ausgewählt. Öffne das Thema. Keine automatische Leistungsmessung; die Auswahl belegt keine Durchführung.' : 'Papiermaterial ist ausgewählt. Öffne den Papier-/Praxisweg. Keine automatische Leistungsmessung; die Auswahl belegt keine Durchführung.')
       : activeGymMode === 'gymnasium-6' && availableTopics.length === 0
         ? 'Sobald ein Klasse-6-Thema freigegeben ist, erscheint hier dein Lernstand.'
         : 'Wähle zuerst ein Thema. Danach siehst du hier deine beantworteten Aufgaben.';
+    if (hasGuide) $('#home-progress-text').textContent += ' Die Auswahl der Anleitung erfasst keine Durchführung.';
     const nextTopic = selectedTopics.find(topic => topic.tasks.some(task => !String(state.answers[task.id] || '').trim())) || selectedTopics[0];
     const nextTask = nextTopic?.tasks.find(task => !String(state.answers[task.id] || '').trim());
     let gatedPreview = null;
@@ -521,6 +615,7 @@
       ? activeGymMode === 'gymnasium-6' && availableTopics.length === 0
         ? 'Noch kein Klasse-6-Thema freigegeben.'
         : 'Nach deiner Themenwahl erscheint hier eine Aufgabe aus deiner eigenen Auswahl.'
+      : hasMaterialGuide(nextTopic) ? `${nextTopic.title}: Anleitung öffnen.`
       : isMaterialOnly(nextTopic) ? (isMapMaterial(nextTopic) ? `${nextTopic.title}: Karten öffnen. Deine Kartenarbeit wird hier nicht als erledigt erfasst.` : `${nextTopic.title}: Papiermaterial öffnen. Vorlesen und Praxis werden hier nicht als erledigt erfasst.`)
       : nextTask
         ? `${subjectById.get(nextTopic.subjectId).name} · ${nextTopic.title}: ${nextTask.prompt}`
@@ -698,7 +793,15 @@
     stopLanguageAudio();
     const empty = state.selected.length === 0;
     $('#work-empty').hidden = !empty; $('#work-layout').hidden = empty;
-    if (empty) return;
+    const guideActive = hasMaterialGuide(topicById.get(state.active || state.selected[0]));
+    const storageIntro = $('#work-view .section-heading p:not(.eyebrow)');
+    $('#feedback-from-work').hidden = guideActive;
+    $('.work-tools-jump').textContent = guideActive ? 'Werkzeuge und Druck ↓' : 'Arbeitsblatt & Rückmeldung ↓';
+    if (empty) {
+      if (storageIntro?.firstChild?.textContent === 'Die App speichert nur deine Themenauswahl. ')
+        storageIntro.firstChild.textContent = 'Antworten werden in diesem Browser gespeichert. ';
+      return;
+    }
     state.active ||= state.selected[0];
     const tabs = $('#topic-tabs'); tabs.replaceChildren();
     const route = $('.work-route');
@@ -721,20 +824,28 @@
     $('#switch-topic').textContent = `Thema wechseln · ${state.selected.length} Themen ausgewählt ▾`;
     tabs.classList.remove('open');
     const topic = topicById.get(state.active); const host = $('#work-content'); host.replaceChildren();
+    const intro = create('div', 'work-intro');
+    appendText(intro, 'p', 'eyebrow', subjectById.get(topic.subjectId).name);
+    appendText(intro, 'h2', '', topic.title);
+    appendText(intro, 'p', 'level-tag', levelLabel(topic));
+    if (guideActive) {
+      $('#print-current-child').textContent = 'Anleitung drucken';
+      $('#work-actions > p').textContent = 'Du kannst die Anleitung auch auf Papier lesen.';
+      if (storageIntro?.firstChild) storageIntro.firstChild.textContent = 'Die App speichert nur deine Themenauswahl. ';
+      appendText(intro, 'p', 'muted', topic.scope);
+      appendMaterialGuide(intro, topic, 'child');
+      host.append(intro);
+      return;
+    }
     $('#print-current-child').textContent = isMaterialOnly(topic) ? 'Materialübersicht drucken' : "Dieses Arbeitsblatt drucken";
     const materialPrintNote = isMaterialOnly(topic) && typeof topic.practice?.childHandoutsPrintNote === 'string'
       ? topic.practice.childHandoutsPrintNote.trim() : '';
     $('#work-actions > p').textContent = isMaterialOnly(topic)
       ? (materialPrintNote || 'Diese Übersicht ersetzt nicht die getrennten Papierkarten. Öffne diese im Erwachsenenbereich und drucke sie separat; verdeckte und spätere Blätter bleiben unter Kontrolle einer erwachsenen Person.')
       : "Das Arbeitsblatt enthält keine Lösungen. Schreibe deine Rückmeldung selbst im Lernatlas. Antworten aus diesem Arbeitsblatt werden nicht automatisch zu deiner Rückmeldung hinzugefügt.";
-    const storageIntro = $('#work-view .section-heading p:not(.eyebrow)');
     if (storageIntro?.firstChild) storageIntro.firstChild.textContent = isMaterialOnly(topic)
       ? (isMapMaterial(topic) ? 'Diese Kartenarbeit speichert keine Antworten oder Durchführung. ' : 'Dieser Papier-/Praxisweg speichert keine Antworten oder Durchführung. ')
       : 'Antworten werden in diesem Browser gespeichert. ';
-    const intro = create('div', 'work-intro');
-    appendText(intro, 'p', 'eyebrow', subjectById.get(topic.subjectId).name);
-    appendText(intro, 'h2', '', topic.title);
-    appendText(intro, 'p', 'level-tag', levelLabel(topic));
     if (mbiYearNote(topic)) appendText(intro, 'p', 'muted', mbiYearNote(topic));
     if (!isMaterialOnly(topic) && topic.introduction.length + (topic.passage?.length || 0) > 550) {
       intro.append(button('Zu Aufgabe 1 ↓', () => {
@@ -1265,16 +1376,27 @@
 
   function renderAdult() {
     const paperSelectionOnly = state.selected.length > 0 && state.selected.every(id => isMaterialOnly(topicById.get(id)));
-    $('#print-adult').textContent = paperSelectionOnly ? 'Materialübersicht für Erwachsene drucken' : 'Lösungsblatt drucken';
-    $('#print-children').textContent = paperSelectionOnly ? 'Materialübersicht für Kinder drucken' : 'Kinder-Arbeitsblatt drucken';
+    const guideInSelection = state.selected.some(id => hasMaterialGuide(topicById.get(id)));
+    const onlyGuides = guideInSelection && state.selected.every(id => hasMaterialGuide(topicById.get(id)));
+    const guideContext = onlyGuides || hasMaterialGuide(topicById.get(state.active));
+    $('#print-adult').textContent = onlyGuides ? 'Begleitung drucken' : guideInSelection ? 'Erwachsenenmaterial drucken' : paperSelectionOnly ? 'Materialübersicht für Erwachsene drucken' : 'Lösungsblatt drucken';
+    $('#print-children').textContent = onlyGuides ? 'Kinderanleitung drucken' : guideInSelection ? 'Kindermaterial drucken' : paperSelectionOnly ? 'Materialübersicht für Kinder drucken' : 'Kinder-Arbeitsblatt drucken';
+    $('#adult-view .adult-actions [data-nav="feedback"]').hidden = guideContext;
+    $('#adult-view .adult-jumps [data-nav="feedback"]').textContent = guideContext ? 'App-Kontakt' : 'Rückmeldung';
     renderSources();
     const host = $('#adult-content'); host.replaceChildren();
     if (state.selected.length === 0) { appendText(host, 'p', 'empty-state', 'Noch keine Themen gewählt.'); return; }
     for (const id of state.selected) {
       const topic = topicById.get(id); const section = create('section', 'adult-topic');
-      appendText(section, 'p', 'eyebrow', subjectById.get(topic.subjectId).name);
+      appendText(section, 'p', 'eyebrow', hasMaterialGuide(topic) ? 'Begleitung' : subjectById.get(topic.subjectId).name);
       appendText(section, 'h2', '', topic.title);
       appendText(section, 'p', 'level-tag', levelLabel(topic));
+      if (hasMaterialGuide(topic)) {
+        appendText(section, 'p', 'muted', topic.scope);
+        appendMaterialGuide(section, topic, 'adult');
+        host.append(section);
+        continue;
+      }
       appendAdultLanguageSupport(section, topic);
       if (topic.diagram) {
         const figure = create('figure', 'learning-diagram');
@@ -1386,8 +1508,10 @@
         schoolLink.target = '_blank'; schoolLink.rel = 'noopener noreferrer';
         card.append(schoolLink);
       }
-      const topics = availableTopics.filter(topic => topic.subjectId === subject.id && topic.released);
-      appendText(card, 'p', 'source-status', `Themenableitung: ${topics.length ? topics.map(topic => topic.title).join('; ') : 'Noch kein nutzbares Themenpaket aus diesem Fach.'}`);
+      const published = availableTopics.filter(topic => topic.subjectId === subject.id && topic.released);
+      const topics = published.filter(topic => !hasMaterialGuide(topic));
+      const guides = published.filter(hasMaterialGuide);
+      if (topics.length || !guides.length) appendText(card, 'p', 'source-status', `Themenableitung: ${topics.length ? topics.map(topic => topic.title).join('; ') : 'Noch kein nutzbares Themenpaket aus diesem Fach.'}`);
       appendText(card, 'p', 'source-status', `Aufgabenprüfung: ${topics.length ? `${topics.length} intern geprüft${topics.length === 1 ? 'es Paket' : 'e Pakete'} mit Musterlösung` : 'Keine Aufgabe freigegeben'}. Keine Aussage über den aktuellen Schulstoff.`);
       if (topics.length) {
         const detail = create('details', 'source-detail');
@@ -1396,26 +1520,64 @@
         for (const topic of topics) appendText(list, 'li', '', `${topic.title} · ${levelLabel(topic)}. Eigene Aufgabenableitung: ${topic.releaseEvidence.competencyRef} Intern geprüft am ${topic.releaseEvidence.checkedAt}.`);
         detail.append(list); card.append(detail);
       }
+      if (guides.length) {
+        const detail = create('details', 'source-detail');
+        appendText(detail, 'summary', '', 'Belegstellen der freiwilligen Anleitungen');
+        const list = create('ul');
+        for (const topic of guides) appendText(list, 'li', '', `${topic.title} · ${levelLabel(topic)}. ${topic.releaseEvidence.competencyRef} Quellen- und Materialstand geprüft am ${topic.releaseEvidence.checkedAt}.`);
+        detail.append(list); card.append(detail);
+      }
       host.append(card);
     }
   }
 
+  function legacyPrintFormat(topics) {
+    const hasPaperMaterial = topics.some(isMaterialOnly);
+    return {
+      materialOnly: topics.every(isMaterialOnly),
+      hasMapMaterial: topics.some(isMapMaterial),
+      manualBookOnly: !hasPaperMaterial && topics.every(topic => topic.tasks.every(task => task.manualBookReview)),
+      unscoredNotesOnly: !hasPaperMaterial && topics.every(topic => topic.tasks.every(task => task.unscoredNote))
+    };
+  }
+
+  function appendLegacyPrintHeader(parent, mode, format, heading = 'h1') {
+    const {materialOnly, hasMapMaterial, manualBookOnly, unscoredNotesOnly} = format;
+    appendText(parent, heading, '', materialOnly ? (mode === 'child' ? 'Materialübersicht' : 'Materialübersicht für Erwachsene') : mode === 'child' ? 'Arbeitsblatt' : unscoredNotesOnly ? 'Hinweisblatt für Erwachsene' : manualBookOnly ? 'Prüfblatt für Erwachsene' : 'Lösungsblatt für Erwachsene');
+    appendText(parent, 'p', '', materialOnly ? (hasMapMaterial ? 'Diese Ausgabe ist eine Materialübersicht. Öffne die Karten am Bildschirm; Hinweise zu weiteren gewählten Materialien stehen beim jeweiligen Thema. Die Übersicht ersetzt keine tatsächliche Bearbeitung oder Beobachtung.' : 'Diese Ausgabe ist nur eine Materialübersicht. Die verlinkten PDF-Blätter separat öffnen und drucken. Die Übersicht ersetzt keine tatsächliche Bearbeitung oder Beobachtung.') : mode === 'child' ? 'Name: ____________________   Datum: __________' : unscoredNotesOnly ? 'Die Notizen und der getrennte Praxisbogen sind unbewertet. Nur eine tatsächlich beobachtete Handlung kann fachlich beurteilt werden.' : manualBookOnly ? 'Die Heidi-Beispiele zeigen die Methode. Inhaltliche Antworten nur mit dem tatsächlich gewählten Buch und derselben Ausgabe prüfen.' : 'Diese Musterlösungen erklären die Schritte. Offene Antworten brauchen eine persönliche Prüfung.');
+    if (mode === 'child' && (heading === 'h1' || !materialOnly)) appendText(parent, 'p', 'print-feedback-note', 'Wenn du der App etwas rückmelden möchtest, schreibe die Rückmeldung selbst im Lernatlas. Antworten aus diesem Arbeitsblatt werden nicht automatisch zu deiner Rückmeldung hinzugefügt.');
+  }
+
   function preparePrint(mode, ids = state.selected) {
     if (activeProfile !== 'lotte') return;
-    ids = ids.filter(id => topicById.has(id));
-    if (ids.length === 0) { show('choose'); return; }
+    const topics = ids.map(id => topicById.get(id)).filter(Boolean);
+    if (topics.length === 0) { show('choose'); return; }
     const page = $('#print-surface'); page.replaceChildren();
-    const materialOnly = ids.every(id => isMaterialOnly(topicById.get(id)));
-    const hasMapMaterial = ids.some(id => isMapMaterial(topicById.get(id)));
-    const hasPaperMaterial = ids.some(id => isMaterialOnly(topicById.get(id)));
-    const manualBookOnly = !hasPaperMaterial && ids.every(id => topicById.get(id)?.tasks.every(task => task.manualBookReview));
-    const unscoredNotesOnly = !hasPaperMaterial && ids.every(id => topicById.get(id)?.tasks.every(task => task.unscoredNote));
-    appendText(page, 'p', 'print-kicker', preview ? 'Lotte & Lea · Prüfmodus: kann ungeprüfte Aufgaben enthalten' : 'Lotte & Lea · Lernmaterial mit Quellenstand im Themenkatalog');
-    appendText(page, 'h1', '', materialOnly ? (mode === 'child' ? 'Materialübersicht' : 'Materialübersicht für Erwachsene') : mode === 'child' ? 'Arbeitsblatt' : unscoredNotesOnly ? 'Hinweisblatt für Erwachsene' : manualBookOnly ? 'Prüfblatt für Erwachsene' : 'Lösungsblatt für Erwachsene');
-    appendText(page, 'p', '', materialOnly ? (hasMapMaterial ? 'Diese Ausgabe ist eine Materialübersicht. Öffne die Karten am Bildschirm; Hinweise zu weiteren gewählten Materialien stehen beim jeweiligen Thema. Die Übersicht ersetzt keine tatsächliche Bearbeitung oder Beobachtung.' : 'Diese Ausgabe ist nur eine Materialübersicht. Die verlinkten PDF-Blätter separat öffnen und drucken. Die Übersicht ersetzt keine tatsächliche Bearbeitung oder Beobachtung.') : mode === 'child' ? 'Name: ____________________   Datum: __________' : unscoredNotesOnly ? 'Die Notizen und der getrennte Praxisbogen sind unbewertet. Nur eine tatsächlich beobachtete Handlung kann fachlich beurteilt werden.' : manualBookOnly ? 'Die Heidi-Beispiele zeigen die Methode. Inhaltliche Antworten nur mit dem tatsächlich gewählten Buch und derselben Ausgabe prüfen.' : 'Diese Musterlösungen erklären die Schritte. Offene Antworten brauchen eine persönliche Prüfung.');
-    if (mode === 'child') appendText(page, 'p', 'print-feedback-note', 'Wenn du der App etwas rückmelden möchtest, schreibe die Rückmeldung selbst im Lernatlas. Antworten aus diesem Arbeitsblatt werden nicht automatisch zu deiner Rückmeldung hinzugefügt.');
-    for (const id of ids) {
-      const topic = topicById.get(id); const section = create('section', 'print-topic');
+    const legacyTopics = topics.filter(topic => !hasMaterialGuide(topic));
+    const hasGuide = legacyTopics.length !== topics.length;
+    const format = legacyTopics.length ? legacyPrintFormat(legacyTopics) : {materialOnly: true};
+    const kicker = preview ? 'Lotte & Lea · Prüfmodus: kann ungeprüfte Aufgaben enthalten' : 'Lotte & Lea · Lernmaterial mit Quellenstand im Themenkatalog';
+    if (!hasGuide) {
+      appendText(page, 'p', 'print-kicker', kicker);
+      appendLegacyPrintHeader(page, mode, format);
+    }
+    for (const topic of topics) {
+      const section = create('section', 'print-topic');
+      if (hasGuide && topic === topics[0]) {
+        appendText(section, 'p', 'print-kicker', kicker);
+        appendText(section, 'h1', '', legacyTopics.length ? (mode === 'child' ? 'Lernmaterial für Kinder' : 'Lernmaterial für Erwachsene') : (mode === 'child' ? 'Anleitung' : 'Begleitung'));
+      }
+      if (hasMaterialGuide(topic)) {
+        section.classList.add('print-material-guide');
+        if (mode === 'child' && topic.id === 'mbi-i6-eigene-datenspur') section.classList.add('print-own-trace-child');
+        if (mode === 'adult' && topic.id === 'mbi-i6-eigene-datenspur') section.classList.add('print-own-trace-adult');
+        appendText(section, 'h2', '', `${subjectById.get(topic.subjectId).name} · ${topic.title}`);
+        appendText(section, 'p', 'print-level', levelLabel(topic));
+        appendText(section, 'p', 'print-context', topic.scope);
+        appendMaterialGuide(section, topic, mode, true);
+        page.append(section);
+        continue;
+      }
       if (mode === 'adult' && topic.id === 'go-ohra-datenkarte-papier' && isMaterialOnly(topic)) section.classList.add('print-ohra-material-overview');
       if (isMapMaterial(topic)) section.classList.add(mode === 'adult' ? 'print-map-material-adult' : 'print-map-material-child');
       if (mode === 'adult' && topic.id === 'de-appellrede-papier' && isMaterialOnly(topic)) section.classList.add('print-appell-overview-adult');
@@ -1434,6 +1596,7 @@
         && state.answers[`${topic.tasks[1].id}-fortsetzung-gezeigt`] !== 'ja';
       appendText(section, 'h2', '', `${subjectById.get(topic.subjectId).name} · ${topic.title}`);
       appendText(section, 'p', 'print-level', levelLabel(topic));
+      if (hasGuide) appendLegacyPrintHeader(section, mode, isMaterialOnly(topic) ? legacyPrintFormat([topic]) : format, 'h3');
       if (isMaterialOnly(topic)) {
         const childPrintContext = typeof topic.practice?.childHandoutsPrintNote === 'string'
           ? topic.practice.childHandoutsPrintNote.trim() : '';
@@ -1682,7 +1845,7 @@
       }
       page.append(section);
     }
-    document.body.dataset.printMode = materialOnly ? `material-${preview ? 'preview' : 'release'}` : `${mode === 'adult' && unscoredNotesOnly ? 'adult-note' : mode}-${preview ? 'preview' : 'release'}`;
+    document.body.dataset.printMode = format.materialOnly ? `material-${preview ? 'preview' : 'release'}` : `${mode === 'adult' && format.unscoredNotesOnly ? 'adult-note' : mode}-${preview ? 'preview' : 'release'}`;
     window.print();
   }
   $('#print-children').addEventListener('click', () => preparePrint('child'));
@@ -1767,10 +1930,27 @@
   const recipient = window.LOTTE_CONTACT_EMAIL || '';
   $('#contact-setup-status').textContent = recipient ? 'Der Entwurf ist an Robert adressiert. Prüfe ihn vor dem Senden im E-Mail-Programm.' : 'Der E-Mail-Kontakt ist noch nicht eingerichtet.';
   const feedbackTopic = $('#feedback-topic');
+  function allowedFeedbackTopic(id) {
+    if (materialGuideIds.has(id)) return undefined;
+    return topicById.get(id);
+  }
+
+  function clearGuideFeedbackReference() {
+    if (!materialGuideIds.has(feedbackTopic.value)) return;
+    feedbackTopic.value = '';
+    if ($('#feedback-area').value === 'Lernen und Antwortprüfung') $('#feedback-area').value = '';
+    const draft = $('#feedback-preview');
+    draft.hidden = true;
+    draft.querySelector('pre').textContent = '';
+    $('#feedback-open-mail').setAttribute('href', '#');
+  }
+
   function updateFeedbackTopics() {
+    clearGuideFeedbackReference();
     feedbackTopic.replaceChildren();
     const empty = create('option', '', 'Optional wählen'); empty.value = ''; feedbackTopic.append(empty);
     for (const topic of availableTopics) {
+      if (!allowedFeedbackTopic(topic.id)) continue;
       const option = create('option', '', `${subjectById.get(topic.subjectId).name} · ${topic.title} (${levelLabel(topic)})`);
       option.value = topic.id;
       feedbackTopic.append(option);
@@ -1794,12 +1974,12 @@
     heading.scrollIntoView({ block: 'start', behavior: 'smooth' });
   }));
   function openLotteFeedback() {
-    if (activeProfile !== 'lotte') return;
+    if (activeProfile !== 'lotte' || materialGuideIds.has(state.active)) return;
     show('feedback');
     $('[data-contact-choice="feedback"]').click();
     $('#feedback-profile').value = 'Gymnasium';
     $('#feedback-profile').dispatchEvent(new Event('change'));
-    $('#feedback-topic').value = state.active || '';
+    $('#feedback-topic').value = allowedFeedbackTopic(state.active)?.id || '';
     $('#feedback-area').value = 'Lernen und Antwortprüfung';
   }
   $('#feedback-from-work').addEventListener('click', openLotteFeedback);
@@ -1820,16 +2000,18 @@
     });
   }
   $('#feedback-profile').addEventListener('change', () => {
+    clearGuideFeedbackReference();
     const gymnasium = $('#feedback-profile').value === 'Gymnasium';
     feedbackTopic.disabled = !gymnasium;
     if (!gymnasium) feedbackTopic.value = '';
   });
   $('#feedback-form').addEventListener('submit', event => {
     event.preventDefault();
+    clearGuideFeedbackReference();
     const conclusion = $('#feedback-conclusion').value.trim();
     const error = $('#feedback-error').value.trim();
     const wish = $('#feedback-wish').value.trim();
-    const selectedTopic = $('#feedback-profile').value === 'Gymnasium' ? topicById.get(feedbackTopic.value) : null;
+    const selectedTopic = $('#feedback-profile').value === 'Gymnasium' ? allowedFeedbackTopic(feedbackTopic.value) : null;
     const reference = selectedTopic ? `${subjectById.get(selectedTopic.subjectId).name} · ${selectedTopic.title} (${levelLabel(selectedTopic)})` : 'Kein Thema gewählt';
     if (![conclusion, error, wish].some(Boolean)) { $('#feedback-status').textContent = 'Bitte mindestens ein Textfeld ausfüllen.'; return; }
     const subject = `Lotte & Lea: ${$('#feedback-type').value}`;

@@ -496,3 +496,19 @@ body[data-print-mode^="child"] #print-surface .print-topic:has(.print-task[data-
 
 /* Restschuld: Aufgabe B im Erwachsenen-Druck zusammenhalten. */
 @media print{body[data-print-mode^="adult"] .print-task[data-task-id="ma-zins-2"]{break-inside:avoid;page-break-inside:avoid}}
+
+@media print {
+  body[data-print-mode$="-preview"] #print-surface .print-material-guide { page: material-preview-sheet; }
+  body[data-print-mode$="-release"] #print-surface .print-material-guide { page: material-release-sheet; }
+}
+
+/* Paginate this child guide at its final reflection step. */
+@media print {
+  #print-surface .print-own-trace-child .material-guide-content > h3:last-of-type { break-before: page; page-break-before: always; break-after: avoid; page-break-after: avoid; }
+  #print-surface .print-own-trace-child .material-guide-content > h3:last-of-type ~ p { break-inside: avoid; page-break-inside: avoid; }
+}
+
+/* Keep this adult guide source heading with its explanation. */
+@media print {
+  #print-surface .print-own-trace-adult .material-guide-content > h3:last-of-type { break-after: avoid; page-break-after: avoid; }
+}

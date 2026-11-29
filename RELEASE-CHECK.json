@@ -1,77 +1,41 @@
 {
-  "version": "2026.11.29-dendur.2",
-  "status": "DENDUR_SPACING_FIX_LOCAL_GATES_ACCEPTED_FINAL_PUBLICATION_PENDING",
-  "baselineCommit": "178c2b4dcccb084e8de6a364f58582a96510d447",
-  "rollbackCommit": "178c2b4dcccb084e8de6a364f58582a96510d447",
-  "sourceDraft": {
-    "path": "output/leitung-20261129/website-ma-dendur-app-draft/delta-v2/topic-draft-v2.json",
-    "bytes": 6871,
-    "sha256": "CF555FE02F3598772A64685A089715A82677EC9B2C827938FAF2B11C1E77F527"
+  "date": "2026-11-29T11:50:56.146Z",
+  "version": "2026.11.29-lindental.1",
+  "status": "SCOPED_LOCAL_RELEASE_ACCEPTED_PUBLIC_DELIVERY_PENDING",
+  "topicId": "go-lindental-nutzungsskizze",
+  "baselineCommit": "8fa26b33f523cc1a826d9eeabb127203b0a7d15a",
+  "rollbackCommit": "8fa26b33f523cc1a826d9eeabb127203b0a7d15a",
+  "parent": {
+    "path": "output/release-geo-m03-lindental-20261129/candidate-build-manifest-final-v1.json",
+    "bytes": 26632,
+    "sha256": "B45E62D94FB80EE3EE234496EE9CACD9A0D70D90D7A99C8737D6B24D40F4DF80"
   },
-  "transferApproval": {
-    "path": "output/leitung-20261129/website-ma-dendur-app-draft/root-draft-transfer-adoption.json",
-    "bytes": 1957,
-    "sha256": "CD68425356ED0EE16A114DD9355B76A7FA08244A3197FF95F6856106C042B256"
-  },
-  "codeApproval": {
-    "path": "output/leitung-20261129/website-ma-dendur-app-draft/renderer-draft-v1/root-static-code-adoption.json",
-    "bytes": 1162,
-    "sha256": "182738248177F2957E1EB4975DD1BFA5806C42BB7716AEBE92CC297991A78FE6"
+  "localReleaseAdoption": {
+    "path": "output/release-geo-m03-lindental-20261129/root-local-release-gates-adoption.json",
+    "bytes": 1798,
+    "sha256": "86216264DF09C341FD6850485EDF3B66F796A38F4C4626E64E314A6CDB4A8552"
   },
   "inventory": {
-    "topics": 244,
-    "tasks": 1082,
-    "oldTopicsPreserved": 243
+    "catalogTopics": 245,
+    "taskObjects": 1083,
+    "actualPublicProfileOffers": null
   },
-  "acceptedScope": "Existing three-step Dendur role transfer and exact child-link validator only. Current direct image sight separately accepted; no copied or embedded museum image.",
-  "pending": [
-    "Independent final package review",
-    "Corrective publication with actual immediate parent0c and accepted base178",
-    "Scoped public correction delivery and central activation",
-    "Device zoom/smaller museum views, actual child work, school sequence, physical printer and year"
+  "localChecks": [
+    "Own input SVG with16originalcells, screen sizing320390 and complete text alternative.",
+    "Child and adult roles, actual Child2A4 and corrected Adult2A4 with whole task/model/rubric.",
+    "Full task/help text reachability320390, precise opened source and date with uncertain formal geography scope.",
+    "Filled synthetic note reload, actual export, confirmed fresh import/reload and cleanup."
   ],
-  "publicationApproved": false,
+  "reuse": "Existing actual scopes are hash-bound in Root local-release adoption. No invented single-series pass. reviewNote is internal metadata; source panel consumes unchanged competencyRef and checkedAt.",
+  "historicalFailuresRetained": true,
+  "publicationApproved": true,
+  "published": false,
   "annualAcceptance": false,
-  "localGate": {
-    "path": "output/release-ma-dendur-20261129/root-local-gates-adoption.json",
-    "bytes": 1968,
-    "sha256": "8A265A5EC1F24E4296D97DA041B93B39A3D1AEB62F6DBA665BE3913DD6E492F5"
-  },
-  "runtimeEvidence": {
-    "path": "output/release-ma-dendur-20261129/independent-runtime-evidence/final-manifest.json",
-    "bytes": 49400,
-    "sha256": "6FF537C8CF7CC6FA8EBDD216CB2DF57BF998C64E37090A43DE73754C8DDAB62C"
-  },
-  "articleEvidence": {
-    "path": "output/release-ma-dendur-20261129/independent-runtime-evidence/article-continuation-review/manifest.json",
-    "bytes": 35962,
-    "sha256": "ADA34F8ABDEA89EA1FBDC5790EB9360F129FFAF5B610DFB8326EC5ED4EA5D037"
-  },
-  "acceptedLocalScope": [
-    "Actual child/adult DOM and one separate A4page per role, both independently opened and seen",
-    "320/390 twelve actual text targets per viewport, full rectangles and hit probes",
-    "Exact opened topic source with historical23Nov and scoped29Nov dates",
-    "Filled synthetic existing answer, actual downloaded backup, confirmed fresh import/reload and cleanup",
-    "Actual child Met-link click, exact known307locale redirect,200HTML and visible usable inline floorplan in1280x1050desktop"
-  ],
-  "processBoundaries": "Separate probe/A4/local exits0, original external e47191 Exit1 retained; new narrow article97b0b3 Exit0. No combined single-series total/pass.",
-  "actualPureA4Pages": {
-    "child": 1,
-    "adult": 1
-  },
-  "observedProfileHeader": 242,
-  "fullVisibleOfferEnumeration": null,
-  "predecessorPublicCommit": "0c7515ab5a1e4e7fb5543e4e9582e5892f6cebf4",
-  "acceptedBaseCommit": "178c2b4dcccb084e8de6a364f58582a96510d447",
-  "spacingScope": {
-    "path": "output/release-ma-dendur-20261129/screen-link-spacing-fix/root-fix-scope.json",
-    "bytes": 2298,
-    "sha256": "68157669E15118E2CBC87CA1A57ADCD754CC7C520C9BB717C0D9CB3659DE2D8F"
-  },
-  "spacingGate": {
-    "path": "output/release-ma-dendur-20261129/screen-link-spacing-fix/root-runtime-adoption-v4.json",
-    "bytes": 1452,
-    "sha256": "AE708F1240AF96E7710FA36ECE19F9D99C41FB0C17732BD34745291D21027BD9"
-  },
-  "spacingF1": "Resolved only in this corrected candidate, not retroactively in the first public release."
+  "wholeSubjectAcceptance": false,
+  "limits": [
+    "Ende8 target, voluntary grade7 anticipation. Formal2026/27 validity and actual school order unresolved.",
+    "Eight manual criteria points within original20, not a new20+6 package. Optional app note does not demonstrate a drawing.",
+    "Actual child drawing, physical device/printer, full subject/year acceptance remain open.",
+    "Git/Pages, actual HTTPS and public UI must be independently documented after upload."
+  ]
 }

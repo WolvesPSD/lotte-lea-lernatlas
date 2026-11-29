@@ -1,5 +1,5 @@
 window.LOTTE_CATALOG = {
-  "version": "2026.11.29-dendur.2",
+  "version": "2026.11.29-lindental.1",
   "status": "familienversion",
   "subjects": [
     {
@@ -26485,6 +26485,44 @@ window.LOTTE_CATALOG = {
             ]
           }
         ]
+      }
+    },
+    {
+      "id": "go-lindental-nutzungsskizze",
+      "subjectId": "go",
+      "draftOnly": false,
+      "released": true,
+      "title": "Lindental – eine eigene Nutzungsskizze",
+      "introduction": "Zeichne auf Papier oder verwende ein eigenes Raster. Das Textfeld kannst du leer lassen. Eine gespeicherte Notiz zeigt nur, dass du etwas eingetragen hast. Deine Skizze könnt ihr danach gemeinsam ansehen. Auch eine fertige Papierskizze oder ein ausserhalb der App ausgefülltes Raster bleibt ohne Texteingabe in der App als unbeantwortet gezählt.",
+      "passage": "Karte N · Nutzung im erfundenen Lindental\nNorden oben, Osten rechts. Spalten A–D von West nach Ost, Zeilen 1–4 von Nord nach Süd.\nJedes Zeichen steht für die überwiegende Nutzung eines Modellfeldes.\nLegende: W Wald · S Siedlung · A Acker · G Grünland · R Flusslauf.\nDer Fluss liegt in der östlichen Spalte. Es gibt keinen Entfernungsmaßstab. Ein Feld steht für keine bestimmte Länge. Höhen und begehbare Wege lassen sich hier nicht ablesen.",
+      "tasks": [
+        {
+          "id": "go-lindental-nutzungsskizze-3",
+          "kind": "reflection",
+          "adultOnlySolution": true,
+          "prompt": "Eigene thematische Kartenskizze · bis zu 8 Kriterienpunkte (von 20 im ursprünglichen Grundteil). Hier bearbeitest du nur die Skizze. Die Punkte prüft ihr gemeinsam anhand deiner eigenen Skizze oder deines eigenen Rasters, nicht durch die App. Ohne eigenes räumliches Produkt bleibt die Bewertung offen. Das ist keine Schulnote. Für eine Ausstellungstafel soll eine vereinfachte Skizze nur Wald, beide Siedlungen, Acker und Fluss aus Karte N zeigen. Zeichne auf Papier oder setze eigene Zeichen in ein selbst angelegtes Raster A–D/1–4. Grasland darf entfallen. Gib der Skizze einen Titel, einen Nordpfeil und eine Legende für deine Zeichen. Erhalte die Lage der beiden Siedlungen, die Waldgruppe im Nordwesten, die Ackergruppe im Südwesten und den Fluss am Ostrand. Wald und Acker dürfen als zusammenhängende, ungefähr richtig gelegene Flächen erscheinen; du musst nicht jedes einzelne Gruppenfeld genau übertragen. Es muss keine schöne Zeichnung sein; die Beziehungen müssen lesbar sein. Wenn du die Rasteralternative nutzt, trage die Zeichen selbst ein; eine Liste von Feldnamen allein ist noch keine Skizze.",
+          "sample": "Eine Skizze mit Titel (z. B. „Lindental: Nutzung“), Nordpfeil nach oben, erkennbarer Waldgruppe um A1/B1/A2, Siedlungssymbolen B2/C3, Ackergruppe um B3/A4/B4, Flusslinie oder Flusssymbolen am Ostrand D1–D4 und einer Legende mit unterscheidbaren Zeichen für Wald, Siedlung, Acker, Fluss. Grünland darf ausgelassen werden.",
+          "criteria": [
+            "Titel 1, Nordpfeil 1, beide Siedlungen an den richtigen Rasterstellen/entsprechenden relativen Lagen 2 (je 1), Waldgruppe im Nordwesten 1, Ackergruppe im Südwesten 1, Fluss am Ostrand 1, verständliche Vier-Zeichen-Legende 1 = 8. Für jeden Gruppenpunkt genügt eine zusammenhängende, grob richtig gelegene Fläche; nicht alle drei Einzelzellen müssen exakt übertragen sein. Bei einem Text-/Tabellenraster zeigen mindestens zwei benachbarte richtige Gruppenzellen die Fläche; eine einzelne Zelle oder eine Gruppe am falschen Kartenrand genügt nicht. Sowohl eine gezeichnete Skizze als auch ein selbst ausgefülltes Text-/Tabellenraster gelten, wenn die Lagebeziehungen sichtbar sind. Eine blosse Ortsliste erfüllt die Darstellung nicht. Farben sind nicht erforderlich."
+          ],
+          "writingLines": 0
+        }
+      ],
+      "scope": "Freiwilliger Klasse-7-Vorgriff auf den Zielstand Ende Klasse 8: eine themenbezogene Kartenskizze am fiktiven Modellort Lindental selbst anfertigen. Die amtliche Geltung des älteren Thüringer Fachplans für 2026/27 und die konkrete Unterrichtsfolge sind ungeklärt. Dieser einzelne Skizzenauftrag deckt weder den gesamten ursprünglichen 20-Punkte-Grundteil noch das ganze Fach ab.",
+      "levelStatus": "additional-unclear",
+      "prerequisite": "Du brauchst Papier und einen Stift oder ein selbst angelegtes Raster. Die Karte zeigt einen erfundenen Ort. Verwende ihre Lageangaben als Hilfe für deine eigene vereinfachte Darstellung. Eine Notiz in der App ersetzt die Skizze nicht. Die Skizze ist ein freiwilliger Vorgriff in Klasse 7 auf den Zielstand Ende Klasse 8. Ob der Fachplan 2026/27 formal gilt und wann deine Schule das Thema behandelt, ist ungeklärt.",
+      "releaseEvidence": {
+        "validFor": "Älterer Geografie-Fachplan; formale Geltung 2026/27 ungeklärt, vorbereiteter Modellweg unter Kontinuitätsannahme.",
+        "gradeBand": "Ende Klasse 8; freiwilliger Vorgriff für Klasse 7",
+        "competencyRef": "Thüringer Lehrplan Geografie für das Gymnasium (Titeljahr 2012), § 2.2, PDF-Seite 16 / Druckseite 18, Zielstand Ende Klasse 8: „themenbezogene Kartenskizzen anfertigen“ (M03). Formale Geltung 2026/27 und Schulfolge ungeklärt. Hier nur die eigene Nutzungsskizze mit Karte N und manueller Rubrik.",
+        "checkedAt": "2026-11-29",
+        "reviewNote": "Der Kartenauftrag stammt aus dem am 23.11.2026 bedingt angenommenen Materialpaar. Die Eingabekarte und die getrennten Arbeits- und Lösungsblätter wurden geprüft. Die optionale Textnotiz ist keine Skizzenleistung. Die tatsächliche eigene Zeichnung oder Rasterarbeit sowie die formale Geltung 2026/27 und die Schulfolge bleiben offen."
+      },
+      "diagram": {
+        "path": "assets/lindental-karte-n.svg",
+        "alt": "Karte N. Raster der überwiegenden Nutzung im erfundenen Lindental, Norden oben. Alle 16 Felder stehen auch im Textzugang.",
+        "caption": "Karte N · Überwiegende Nutzung je Modellfeld im erfundenen Lindental.",
+        "textAlternative": "Karte N · Überwiegende Nutzung je Modellfeld im erfundenen Lindental. Legende: W Wald, S Siedlung, A Acker, G Grünland, R Flusslauf. Spalten A bis D von West nach Ost, Zeilen 1 bis 4 von Nord nach Süd. Zeile 1: A1=W, B1=W, C1=G, D1=R. Zeile 2: A2=W, B2=S, C2=G, D2=R. Zeile 3: A3=G, B3=A, C3=S, D3=R. Zeile 4: A4=A, B4=A, C4=G, D4=R. Kein Entfernungsmaßstab, keine Höhen- oder Wegeangaben."
       }
     }
   ]

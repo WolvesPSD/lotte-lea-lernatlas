@@ -525,3 +525,20 @@ body[data-print-mode^="child"] #print-surface .print-topic:has(.print-task[data-
     margin-inline-start: 1rem;
   }
 }
+
+/* Lindental input grid only: keep its full four columns visible on screen. */
+@media screen {
+  .learning-diagram img[src="assets/lindental-karte-n.svg"] {
+    min-width: 0;
+    width: 240px;
+    max-width: 100%;
+  }
+}
+
+/* Lindental adult print only: keep the complete sketch task with its model and rubric. */
+@media print {
+  body[data-print-mode^="adult"] .print-task[data-task-id="go-lindental-nutzungsskizze-3"] {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+}

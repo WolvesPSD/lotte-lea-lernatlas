@@ -1,98 +1,272 @@
 {
-  "date": "2026-11-29T13:32:55.994Z",
-  "version": "2026.11.29-patcham.1",
-  "topicId": "en-patcham-source-conversation",
+  "date": "2026-11-29T15:14:16.702Z",
   "status": "LOCAL_GATES_ACCEPTED_FINAL_PACKAGE_REVIEW_PENDING",
+  "version": "2026.11.29-fr-aushang.1",
+  "topicId": "fr-cartes-postales-aushang",
+  "feedbackTaskId": "fr-cartes-3",
+  "adultPrintTaskId": "fr-cartes-5",
   "parent": {
-    "path": "output/release-en-patcham-20261129/candidate-build-manifest-v3-print-sources.json",
-    "bytes": 27552,
-    "sha256": "4041E6C1C9443766A5C2354726F112CA2B52F38394990995B0ECB41D0282BFB1"
+    "path": "output/release-fr-aushang-feedback-20261129/v2-adult-c-print/candidate-build-manifest-v2.json",
+    "bytes": 28027,
+    "sha256": "33FBAD88DB019C01B68389C266C4FD4FB60F4F76A0AD410AE152B2740F5A7C28"
   },
-  "localReleaseAdoption": {
-    "path": "output/release-en-patcham-20261129/root-local-release-gates-adoption.json",
-    "bytes": 28018,
-    "sha256": "8E9AE18BE12C619E3190E8FEC0A7482C2C3EB4D3F3F24CC638F8E610DE9FB275"
-  },
-  "baselineCommit": "dc59250dd903c311bc18e80236e60d81a302fb57",
-  "rollbackCommit": "dc59250dd903c311bc18e80236e60d81a302fb57",
+  "baselineCommit": "dbff5abd253d62acb538cf16c7103eec2bae7645",
+  "rollbackCommit": "dbff5abd253d62acb538cf16c7103eec2bae7645",
   "expectedInventory": {
     "topics": 246,
     "tasks": 1083
   },
-  "localProfileCounts": {
-    "standard": 111,
-    "all": 244
+  "inheritedFeedbackEvidence": {
+    "fieldAcceptance": {
+      "path": "output/leitung-20261129/fr-l-next-material-rest-selection/root-a2-feedback-fields-adoption.json",
+      "bytes": 1470,
+      "sha256": "4FBACA678F348A009F5BE49CEE6CE075C78F47295707849077AB9547F0D0CB15"
+    },
+    "fieldDeltaEvidence": {
+      "path": "output/leitung-20261129/fr-l-next-material-rest-selection/independent-task-feedback-review/field-delta-verification.json",
+      "bytes": 9160,
+      "sha256": "36A5D6D4BCB6949C2C2A0EF7394605EEBA29CC107E34678AFFCBC6388D1F1A07"
+    },
+    "releaseEvidenceChanged": false
   },
-  "evidence": {
-    "reuseAdoption": {
-      "path": "output/release-en-patcham-20261129/root-v3-source-print-static-and-reuse-adoption.json",
-      "bytes": 2649,
-      "sha256": "9E5C0DA77CC253E60DC94388E0FFD5D90F519E4A24E8D598E3A11C0D2DC2ADDA"
+  "historicalV1": {
+    "staticAdoption": {
+      "path": "output/release-fr-aushang-feedback-20261129/root-candidate-v1-static-adoption.json",
+      "bytes": 1380,
+      "sha256": "A4A772D3E8E5C206727E3DAC59D222E5B6DD1202F90071BAEE8045B5A67EC359"
     },
-    "reusedChildren": [
-      {
-        "path": "output/release-en-patcham-20261129/runtime-v2-guide-print/i6-child/output.pdf",
-        "bytes": 86375,
-        "sha256": "39920F896B8D305B5F8843B3B0CC2A453E4C49F65B9B13136F89637DC97B963A"
+    "probeAdoption": {
+      "path": "output/release-fr-aushang-feedback-20261129/root-runtime-v1-probe-adoption.json",
+      "bytes": 1880,
+      "sha256": "DFAB3C95AABDA3488D0E4B4D1FBB2A456556CD79C6893234B740799A8180BA61"
+    },
+    "adultLayoutFinding": {
+      "path": "output/release-fr-aushang-feedback-20261129/root-v1-adult-c-layout-finding.json",
+      "bytes": 2397,
+      "sha256": "EE00D9C0973D0BA0546B90780FC706AF53159B946C1752DBE379F2B2CDEEDDCA"
+    },
+    "adultManifest": {
+      "path": "output/release-fr-aushang-feedback-20261129/runtime-v1-adult-a4/manifest.json",
+      "bytes": 40949,
+      "sha256": "DE08ACBABAF44884DB2C42312D7956F1B8D0D9343EAA62744CD669F098430E03"
+    },
+    "adultProcess": {
+      "path": "output/release-fr-aushang-feedback-20261129/runtime-v1-adult-a4/process.json",
+      "bytes": 2022,
+      "sha256": "25ED3AC9480ABC4DA56413E656D3BE981C3125DE365EF23656F3876B1A06D354"
+    },
+    "observed": "A2 complete on page 2. C prompt and model on page 2; both criteria on page 3.",
+    "captureExit": 0,
+    "pythonStartupExit": 1,
+    "pdfAuditExit": 1,
+    "popplerExit": 0
+  },
+  "scope": "RC-only final package over V2. Catalog, HTML, renderer, CSS, assets and state are byte-identical to V2.",
+  "pending": [
+    "Independent final-package review",
+    "Separate publication authorization and public verification"
+  ],
+  "v2AdultPrintVerified": true,
+  "wholeSubjectAcceptance": false,
+  "annualAcceptance": false,
+  "actualReadingObserved": false,
+  "published": false,
+  "publicationApproved": false,
+  "localEvidence": {
+    "rootLocalGate": {
+      "path": "output/release-fr-aushang-feedback-20261129/root-local-release-gates-adoption.json",
+      "bytes": 5355,
+      "sha256": "DFEDBA80DFE15C02DB3181B64820AE93BE4AF587DF31E1326C54BF312957B7E9"
+    },
+    "rootAdoptions": {
+      "feedbackFields": {
+        "path": "output/leitung-20261129/fr-l-next-material-rest-selection/root-a2-feedback-fields-adoption.json",
+        "bytes": 1470,
+        "sha256": "4FBACA678F348A009F5BE49CEE6CE075C78F47295707849077AB9547F0D0CB15"
       },
-      {
-        "path": "output/release-en-patcham-20261129/runtime-v2-guide-print/patcham-child/output.pdf",
-        "bytes": 83541,
-        "sha256": "CE6E3F6B9BA91B4F7ED11F680A179E90CF15CE736E69EEE23679EB2DCC64876D"
+      "initialStatic": {
+        "path": "output/release-fr-aushang-feedback-20261129/root-candidate-v1-static-adoption.json",
+        "bytes": 1380,
+        "sha256": "A4A772D3E8E5C206727E3DAC59D222E5B6DD1202F90071BAEE8045B5A67EC359"
+      },
+      "initialDomProbe": {
+        "path": "output/release-fr-aushang-feedback-20261129/root-runtime-v1-probe-adoption.json",
+        "bytes": 1880,
+        "sha256": "DFAB3C95AABDA3488D0E4B4D1FBB2A456556CD79C6893234B740799A8180BA61"
+      },
+      "v2Static": {
+        "path": "output/release-fr-aushang-feedback-20261129/root-v2-css-parity-adoption.json",
+        "bytes": 1448,
+        "sha256": "BDF19AC0BF2C0462BA0B9728C7115FE84AF77C2BF82BC4E764D562CD862BDE61"
+      },
+      "adultOutput": {
+        "path": "output/release-fr-aushang-feedback-20261129/root-v2-independent-adult-a4-adoption.json",
+        "bytes": 1506,
+        "sha256": "368D86584B143CFF62B50986B98D67CFA59872934F6EA3FAD1F651FBE6A49827"
+      },
+      "remaining": {
+        "path": "output/release-fr-aushang-feedback-20261129/root-v2-independent-remaining-adoption.json",
+        "bytes": 2157,
+        "sha256": "CB1FECB388E6B00E7560923F21119D2E765901A058B814627E5C4144DB9BD09E"
       }
+    },
+    "independentReviews": {
+      "feedbackFields": {
+        "review": {
+          "path": "output/leitung-20261129/fr-l-next-material-rest-selection/independent-task-feedback-review/review.json",
+          "bytes": 2598,
+          "sha256": "C4285ACA6FF9CF37CDF313B26FECEB733C000EF96D06F44F1ED2EA0C946357BF"
+        },
+        "exactStatus": "PASS_SCOPED_FR_L_S2_A2_TWO_ADULT_FEEDBACK_FIELDS"
+      },
+      "v2Static": {
+        "review": {
+          "path": "output/release-fr-aushang-feedback-20261129/independent-v2-css-parity-review/manifest.json",
+          "bytes": 84022,
+          "sha256": "C8065F540CBE33FA2075AE8BBF5C8BA8A4285C08E75825C8BFA5845AEB7CBAE1"
+        },
+        "exactStatus": "PASS_SCOPED_FR_A2_V2_ADULT_C_CSS_PARITY_ONLY"
+      },
+      "adultOutput": {
+        "review": {
+          "path": "output/release-fr-aushang-feedback-20261129/independent-v2-actual-adult-a4-review/manifest.json",
+          "bytes": 62826,
+          "sha256": "5A70D85629D231862D7968430409BDB60108CCB277D46DD982068E3B3D2ECE20"
+        },
+        "exactStatus": "PASS_INDEPENDENT_SCOPED_FR_A2_V2_ACTUAL_ADULT_A4_EVIDENCE"
+      },
+      "remaining": {
+        "review": {
+          "path": "output/release-fr-aushang-feedback-20261129/independent-v2-remaining-evidence-review/manifest.json",
+          "bytes": 66960,
+          "sha256": "D59D02292BF7DE68F816937FC1103F9DD7107D38F33CD3AFCA27054DF9F4941D"
+        },
+        "exactStatus": "PASS_INDEPENDENT_SCOPED_FR_A2_V2_REMAINING_MOBILE_BACKUP_AND_OPEN_CHILD_A4"
+      }
+    },
+    "remainingIndependent": {
+      "adoption": {
+        "path": "output/release-fr-aushang-feedback-20261129/root-v2-independent-remaining-adoption.json",
+        "bytes": 2157,
+        "sha256": "CB1FECB388E6B00E7560923F21119D2E765901A058B814627E5C4144DB9BD09E"
+      },
+      "manifest": {
+        "path": "output/release-fr-aushang-feedback-20261129/independent-v2-remaining-evidence-review/manifest.json",
+        "bytes": 66960,
+        "sha256": "D59D02292BF7DE68F816937FC1103F9DD7107D38F33CD3AFCA27054DF9F4941D"
+      },
+      "review": {
+        "path": "output/release-fr-aushang-feedback-20261129/independent-v2-remaining-evidence-review/review.json",
+        "bytes": 65227,
+        "sha256": "78FBC2514431CF4A1FCA7D2C80475DD0ECA9DC0B1D6BE803407351878608894C"
+      },
+      "status": "ROOT_ACCEPTED_INDEPENDENT_SCOPED_FR_A2_V2_REMAINING_EVIDENCE",
+      "exactIndependentStatus": "PASS_INDEPENDENT_SCOPED_FR_A2_V2_REMAINING_MOBILE_BACKUP_AND_OPEN_CHILD_A4"
+    },
+    "rootReuse": "Accepted V1 DOM probe through exact unchanged screen/read/state paths; initial/late child only measured print DOM, no extra PDFs.",
+    "rootLimits": [
+      "Targeted emulated320/390 reachability, no physical device/printer or blanket all-card guarantee",
+      "Actual learner/lesson order, French whole component/subject and all eleven year gates remain open",
+      "No public delivery or upload approved by this local gate"
     ],
-    "mixedChild": {
-      "path": "output/release-en-patcham-20261129/runtime-v2-mixed-a4/child/output.pdf",
-      "bytes": 99890,
-      "sha256": "A4674406B7093AA5BBA4094F1A1436B2ADDC8217F198165274DCDEE64F90B7ED"
+    "producerRun": {
+      "path": "output/release-fr-aushang-feedback-20261129/runtime-v2-remaining/manifest.json",
+      "bytes": 31397,
+      "sha256": "E9033EBD9C24BFEDDCFB7FB976144D5C8996E995A94A457F42E47D3719A37CB4"
     },
-    "runtimeAdoption": {
-      "path": "output/release-en-patcham-20261129/root-v2-remaining-runtime-adoption.json",
-      "bytes": 1876,
-      "sha256": "9E1195CF867E2C69670C9D82EA6049D85BE7717C356E4568D8D3FB917BB185F2"
-    },
-    "runtimeManifest": {
-      "path": "output/release-en-patcham-20261129/runtime-v2-remaining/manifest.json",
-      "bytes": 27675,
-      "sha256": "ED82CE386A45B662CDB09F1BD4B48B13B7198DF9CC27C010BB08DA45136251B8"
-    },
-    "runtimeReview": {
-      "accepted": true,
-      "manifest": {
-        "path": "output/release-en-patcham-20261129/independent-v2-remaining-runtime-review/manifest.json",
-        "bytes": 70690,
-        "sha256": "6CB3FB421D099E0815D9E19E62EBF875AC41A3DC78B0E97257201B35A4C9CE4A"
-      }
-    },
-    "printManifest": {
-      "path": "output/release-en-patcham-20261129/runtime-v3-guide-print/manifest.json",
-      "bytes": 81096,
-      "sha256": "07BDAD255CA571FA9461BC1AE65AF7FB23ACECEF23C23432C98E6430B902D196"
-    },
-    "printReview": {
-      "accepted": true,
-      "manifest": {
-        "path": "output/release-en-patcham-20261129/independent-v3-actual-print-review/manifest.json",
-        "bytes": 60636,
-        "sha256": "EA74F9B921F01A2E62051D70B31C9C9F9C2953CA7935D704ADED4CF27346EDBA"
+    "adult": {
+      "pdf": {
+        "path": "output/release-fr-aushang-feedback-20261129/runtime-v2-adult-a4/adult.pdf",
+        "bytes": 108736,
+        "sha256": "2F203DA2A9B6E26F4B6119EA64458DFE53AD0EFF3EB77D04CC757C90837DD007"
       },
-      "positiveStatus": "PASS_SCOPED_SEVEN_V3_ACTUAL_A4_OUTPUTS_AND_V2_NONMATCH_REUSE"
+      "pages": 3,
+      "A2Page": 2,
+      "CPage": 3
     },
-    "shellHistory": {
-      "mixed-adult": 0,
-      "i6-adult": 1,
-      "cestius-child": 0,
-      "cestius-adult": 0,
-      "dendur-child": 1,
-      "dendur-adult": 0,
-      "patcham-adult": 0
+    "child": {
+      "pdf": {
+        "path": "output/release-fr-aushang-feedback-20261129/runtime-v2-remaining/child-a4/child.pdf",
+        "bytes": 95350,
+        "sha256": "6BAE6FC4D5CFC44979979AF3B1DDC9EB8A666210C1CEAB968C4AC136F1829AF0"
+      },
+      "pages": 3,
+      "pdfPhase": "open-aushang",
+      "initialAndLatePhases": "Print DOM only"
+    },
+    "mobile": "Seven specific text targets and plan reachability at each of 320 and 390 px in the tested contexts.",
+    "backup": {
+      "actualFile": {
+        "path": "output/release-fr-aushang-feedback-20261129/runtime-v2-remaining/main/actual-synthetic-backup.json",
+        "bytes": 917,
+        "sha256": "224A3EBC09D05C6F5FD68C6FC79921564DA97328D5E11EE15F01AA2BB64E3AE4"
+      },
+      "scope": "Synthetic filled export, confirmed fresh import, reload and cleanup."
+    },
+    "processes": {
+      "v1Build": {
+        "path": "output/release-fr-aushang-feedback-20261129/root-candidate-v1-build-process.json",
+        "bytes": 868,
+        "sha256": "6063049C8528031DF14333551D318C6B8F36861712FBF08716815A29C1CB180A"
+      },
+      "v2Build": {
+        "path": "output/release-fr-aushang-feedback-20261129/v2-adult-c-print/process-receipt.json",
+        "bytes": 1295,
+        "sha256": "46B1550CE0908F37796824F6EFCDF3A653918359E55772CB352D46F3A9ACEE25"
+      },
+      "v2BuildStops": [
+        {
+          "path": "output/release-fr-aushang-feedback-20261129/v2-adult-c-print/prewrite-stop.json",
+          "bytes": 1873,
+          "sha256": "AE02F17F8758F4F764BC4B3D0B251B50619C92E60DE63A71A7C8D2F343C0A0EF"
+        },
+        {
+          "path": "output/release-fr-aushang-feedback-20261129/v2-adult-c-print/empty-target-stop.json",
+          "bytes": 1599,
+          "sha256": "EE5450562AB115591F06384A071165DAE97D78636BC3F44CADAA64D63A7EA797"
+        }
+      ],
+      "v1Adult": {
+        "path": "output/release-fr-aushang-feedback-20261129/runtime-v1-adult-a4/process.json",
+        "bytes": 2022,
+        "sha256": "25ED3AC9480ABC4DA56413E656D3BE981C3125DE365EF23656F3876B1A06D354"
+      },
+      "v2Adult": {
+        "path": "output/release-fr-aushang-feedback-20261129/runtime-v2-adult-a4/process.json",
+        "bytes": 1477,
+        "sha256": "399326FFC64D447AD19D0BAF32E519B2665378DA6AA22632B2E34441F9656C4E"
+      },
+      "v2RestProbe": {
+        "path": "output/release-fr-aushang-feedback-20261129/runtime-v2-remaining/probe/process.json",
+        "bytes": 2870,
+        "sha256": "CEE195355A7488752D072415056D62ECE1D7A1F9AF1CB5469600DF7796A16B17"
+      },
+      "v2RestMain": {
+        "path": "output/release-fr-aushang-feedback-20261129/runtime-v2-remaining/main/process.json",
+        "bytes": 1103,
+        "sha256": "78536CCBEDE1345E716CB3F1C330F55F361435A2EB11B14582971C1926527426"
+      },
+      "v2ChildCapture": {
+        "path": "output/release-fr-aushang-feedback-20261129/runtime-v2-remaining/child-a4/process.json",
+        "bytes": 1159,
+        "sha256": "A79C951EA7C9ABB7F5C9B9859CA9CFFDC3981001CA5F73A883374C8DCBEF832A"
+      },
+      "v2ChildPoppler": {
+        "path": "output/release-fr-aushang-feedback-20261129/runtime-v2-remaining/child-a4/poppler-process.json",
+        "bytes": 385,
+        "sha256": "6FDBD61C50193CCCA2161F19B854CC3E68C9917B53AC233116D92DBB91B4A036"
+      },
+      "v2ChildPython": {
+        "path": "output/release-fr-aushang-feedback-20261129/runtime-v2-remaining/child-a4/python-audit-process.json",
+        "bytes": 773,
+        "sha256": "C59EDBF52E2EE19E883C45B4396054D02D6245C9BB8622BDA8466892BDA5C09F"
+      }
     }
   },
-  "scope": "Voluntary supported grade78-flex English conversation, zero points and no answer field. A/B, roles and open source row; measured 320/390 reachability. Filled backup uses a legacy synthetic note; confirmed fresh import, reload and cleanup.",
-  "history": "V1 child heading orphan retained. V2 Dendur adult wrapper exit 1 with Node/audit 0; V2 mixed adult source-label split retained. V3 seven PDFs: I6 adult and Dendur child shell exits 1, five shell exits 0; all seven Node, Python audit and Poppler exits 0. Reused V2 child outputs and screen/state evidence are separate.",
-  "limits": "Ende Klasse 8; actual school sequence, observed speech, device/printer and whole subject/year remain open.",
-  "published": false,
-  "publicDeliveryVerified": false,
-  "publicationApproved": false,
-  "annualAcceptance": false
+  "correctionHistory": {
+    "a2": "The two adopted V1 feedback fields repair the A2 model and source-line criterion; the child prompt and points are unchanged.",
+    "adultC": "The actual V1 C criteria were orphaned on page 3. V2 changes the one Adult CSS rule and RELEASE-CHECK only.",
+    "failures": "Separate V2 build stops, V1 Python startup failure and V1 PDF layout finding remain in their original process receipts."
+  },
+  "scopedLocalEvidenceAccepted": true
 }

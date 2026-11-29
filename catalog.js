@@ -1,5 +1,5 @@
 window.LOTTE_CATALOG = {
-  "version": "2026.11.29-patcham.1",
+  "version": "2026.11.29-fr-aushang.1",
   "status": "familienversion",
   "subjects": [
     {
@@ -7924,10 +7924,10 @@ window.LOTTE_CATALOG = {
           "inputRows": 5,
           "adultOnlySolution": true,
           "prompt": "A2 · 2 Punkte: Worum geht es im Aushang hauptsächlich? Wähle (a) Teilnahme an einem Postkartenatelier, (b) nur einen Stift mitbringen oder (c) genau eine Stunde Dauer. Begründe deine Wahl mit einer P-Zeile.",
-          "sample": "(a). P4 nennt die Anmeldung am Empfang und ihre Frist; P5 erklärt die Anmeldung je Person. P1 nennt das Atelier, P2/P3 weitere Angaben. Stift P3 und Dauer P2 sind echte Nebendetails.",
+          "sample": "(a). P1 nennt das Postkartenatelier als Hauptaussage. P4 ergänzt die Anmeldefrist; P5 erklärt die Anmeldung je Person. Stift P3 und Dauer P2 sind echte Nebendetails.",
           "criteria": [
             "1 Punkt: (a) als Hauptaussage.",
-            "1 Punkt: passender Zeilenbeleg zu einer konkreten Teilnahmebedingung aus P4 oder P5; P1 allein genügt nicht."
+            "1 Punkt: passender Zeilenbeleg für die Hauptaussage, zum Beispiel P1 für das Postkartenatelier. P4 oder P5 zählt ebenfalls, wenn die Teilnahme damit konkret begründet wird. P2 oder P3 allein nennen nur Nebendetails."
           ]
         },
         {

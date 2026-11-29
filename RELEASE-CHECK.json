@@ -1,112 +1,64 @@
 {
-  "version": "2026.11.28-cestius.1",
-  "builtAt": "2026-11-28T21:28:10.753Z",
-  "status": "LOCAL_SCOPED_CESTIUS_GATES_ACCEPTED_FINAL_PACKAGE_AND_PUBLICATION_PENDING",
-  "baseline": {
-    "candidate": "app/output/release-candidate-mbi-datenspur-20261128-final-v5",
-    "version": "2026.11.28-datenspur.1",
-    "commit": "4b7a699806f8440a74b96e78f3a70efebc69313e",
-    "pin": {
-      "path": "app/current-public-baseline.json",
-      "bytes": 5441,
-      "sha256": "14ACC4D75A76F463A20E32C83931AB6D9B930156917655987B085396A6CE54AB"
-    },
-    "manifest": {
-      "path": "output/release-mbi-datenspur-20261128/candidate-build-manifest-final-v5.json",
-      "bytes": 53781,
-      "sha256": "33F2471298024C2095AE85EB5902DF2761EA3A3D13F9A44FF86AE91BB0A212A1"
-    }
+  "version": "2026.11.29-dendur.1",
+  "status": "LOCAL_SCOPED_DENDUR_GATES_ACCEPTED_FINAL_PACKAGE_AND_PUBLICATION_PENDING",
+  "baselineCommit": "178c2b4dcccb084e8de6a364f58582a96510d447",
+  "rollbackCommit": "178c2b4dcccb084e8de6a364f58582a96510d447",
+  "sourceDraft": {
+    "path": "output/leitung-20261129/website-ma-dendur-app-draft/delta-v2/topic-draft-v2.json",
+    "bytes": 6871,
+    "sha256": "CF555FE02F3598772A64685A089715A82677EC9B2C827938FAF2B11C1E77F527"
   },
-  "scope": "One additional directly selectable source-linked voluntary existing role guide. Own photo observation and optional sketch/explanation remain complete. No task objects, points, answer/observation collection or image asset.",
-  "change": {
-    "newTopics": [
-      "ma-cestiuspyramide-flaechen-kanten"
-    ],
-    "newTasks": 0,
-    "oldTopicsUnchanged": 242,
-    "oldTasksUnchanged": 1082,
-    "rendererChanged": true,
-    "cssChanged": true,
-    "stateSchemaChanged": false,
-    "newAssets": [],
-    "cssScope": "319-byte screen-only append: exact consecutive Cestius photo/object links in work/adult content, margin-inline-start 1rem; print CSS unchanged."
+  "transferApproval": {
+    "path": "output/leitung-20261129/website-ma-dendur-app-draft/root-draft-transfer-adoption.json",
+    "bytes": 1957,
+    "sha256": "CD68425356ED0EE16A114DD9355B76A7FA08244A3197FF95F6856106C042B256"
   },
-  "evidence": [
-    {
-      "path": "output/leitung-20261128/website-ma-cestius-app-draft/root-isolated-candidate-scope-adoption.json",
-      "bytes": 4928,
-      "sha256": "243039036BA6A7ADBBCC9FB17C82289D58574242853A55C07A98673ABCD90B13"
-    },
-    {
-      "path": "output/release-ma-cestius-20261128/root-local-runtime-finalization-gate.json",
-      "bytes": 5172,
-      "sha256": "C85C7F7F51381EE1AB20B7C654CBF3ACC470CC1E2AC4B4FD1D2EE0A50F1F9F5E"
-    },
-    {
-      "path": "output/release-ma-cestius-20261128/runtime-v2-pure-a4/manifest.json",
-      "bytes": 41638,
-      "sha256": "01E89221CDB1D84E78EF088D16C8140C7E1F933D2E8183ED2CBCFC4D337B9C8A"
-    },
-    {
-      "path": "output/release-ma-cestius-20261128/root-first-rest-partial-evidence-adoption.json",
-      "bytes": 1349,
-      "sha256": "071B8B70C8CEDAF76D9222BC2BFF4482E4444E46D882E3BB601C0A2A4025F494"
-    },
-    {
-      "path": "output/release-ma-cestius-20261128/runtime-v2-remaining-source-continuation/manifest.json",
-      "bytes": 66574,
-      "sha256": "FF102143D2555C9EEF7C8A796A21372C371E76418DF4F1A92449C7A0974292C3"
-    },
-    {
-      "path": "output/release-ma-cestius-20261128/independent-v2-source-continuation-evidence-review/manifest.json",
-      "bytes": 56854,
-      "sha256": "97E4EC4BEB73F8D6E6599DD4559A9A3644F6A8072EFBA0D26509325A0F8D5E03"
-    },
-    {
-      "path": "output/release-ma-cestius-20261128/root-v2-pure-a4-css-and-next-runtime-gate.json",
-      "bytes": 3303,
-      "sha256": "B724E9C23033BAA88A26AD95E2AD961A1CC9716A6A65B3CA5B8AB85417DEFF66"
-    },
-    {
-      "path": "output/release-ma-cestius-20261128/runtime-v2-remaining/profile.json",
-      "bytes": 18074,
-      "sha256": "7C31404591744F8B48A240E1ABFC5CD025FD18F6C72625DF67C01595435791E8"
-    }
+  "codeApproval": {
+    "path": "output/leitung-20261129/website-ma-dendur-app-draft/renderer-draft-v1/root-static-code-adoption.json",
+    "bytes": 1162,
+    "sha256": "182738248177F2957E1EB4975DD1BFA5806C42BB7716AEBE92CC297991A78FE6"
+  },
+  "inventory": {
+    "topics": 244,
+    "tasks": 1082,
+    "oldTopicsPreserved": 243
+  },
+  "acceptedScope": "Existing three-step Dendur role transfer and exact child-link validator only. Current direct image sight separately accepted; no copied or embedded museum image.",
+  "pending": [
+    "Independent final metadata/package parity",
+    "Publication and matching Git/Pages/HTTPS/public UI delivery",
+    "Device zoom and smaller museum views",
+    "Actual child work, school sequence, universal family device, physical printer and annual acceptance"
   ],
-  "validation": {
-    "sourceAccess": "SCOPED_ROOT_ACCEPTED_NATIVE_DESKTOP_AND390_ZOOM_ONLY",
-    "textRoles": "SCOPED_INDEPENDENT_ROOT_ACCEPTED",
-    "validatorContract": "V1_44_OF47_EXIT1_PLUS_V2_SEVEN_TARGETED_GROUPS_EXIT0_F1_CLOSED_NOT_SINGLE_SERIES",
-    "actualDOM": "SCOPED_V1_PARTIAL_PLUS_V2_PARITY",
-    "actualRoleAndMixedA4": "TWO_PURE_AND_FOUR_MIXED_ACTUAL_PDFS_INDEPENDENT_SCOPED_EVIDENCE_ACCEPTED",
-    "mobileSourcesLinksStateFreshImport": "SEPARATE_FIRST_REST_28_CHECKS_EXIT1_AND_CONTINUATION_14_CHECKS_EXIT0_NO_SINGLE_SERIES_PASS",
-    "independentPackage": "FINAL_V3_METADATA_AND_PACKAGE_REVIEW_PENDING",
-    "publicDelivery": "PENDING"
+  "publicationApproved": false,
+  "annualAcceptance": false,
+  "localGate": {
+    "path": "output/release-ma-dendur-20261129/root-local-gates-adoption.json",
+    "bytes": 1968,
+    "sha256": "8A265A5EC1F24E4296D97DA041B93B39A3D1AEB62F6DBA665BE3913DD6E492F5"
   },
-  "openGates": [
-    "Independent final metadata/package review and explicit Root publication approval.",
-    "Fresh expected main lease, matching Git/Pages, all canonical HTTPS files, and actual public UI.",
-    "Actual child photo investigation, physical device/printer, accessibility, school sequence and all eleven whole subject/year acceptances remain open."
+  "runtimeEvidence": {
+    "path": "output/release-ma-dendur-20261129/independent-runtime-evidence/final-manifest.json",
+    "bytes": 49400,
+    "sha256": "6FF537C8CF7CC6FA8EBDD216CB2DF57BF998C64E37090A43DE73754C8DDAB62C"
+  },
+  "articleEvidence": {
+    "path": "output/release-ma-dendur-20261129/independent-runtime-evidence/article-continuation-review/manifest.json",
+    "bytes": 35962,
+    "sha256": "ADA34F8ABDEA89EA1FBDC5790EB9360F129FFAF5B610DFB8326EC5ED4EA5D037"
+  },
+  "acceptedLocalScope": [
+    "Actual child/adult DOM and one separate A4page per role, both independently opened and seen",
+    "320/390 twelve actual text targets per viewport, full rectangles and hit probes",
+    "Exact opened topic source with historical23Nov and scoped29Nov dates",
+    "Filled synthetic existing answer, actual downloaded backup, confirmed fresh import/reload and cleanup",
+    "Actual child Met-link click, exact known307locale redirect,200HTML and visible usable inline floorplan in1280x1050desktop"
   ],
-  "historicalContractFailure": {
-    "v1": "Actual47groups:44passed/3failed,Exit1.Whole source block absent/plain replacement/duplication wrongly accepted.",
-    "v2": "Exactly one required child source block added for this topic only;seven targeted groups Exit0, other44 reused under byteinverse."
+  "processBoundaries": "Separate probe/A4/local exits0, original external e47191 Exit1 retained; new narrow article97b0b3 Exit0. No combined single-series total/pass.",
+  "actualPureA4Pages": {
+    "child": 1,
+    "adult": 1
   },
-  "finalizedAt": "2026-11-28T22:14:52.691Z",
-  "historicalRuntimeFailures": {
-    "firstRest": {
-      "chunk": "1a9f90",
-      "nodeExit": 1,
-      "shellExit": 1,
-      "passedChecks": 28,
-      "notRecreated": true
-    },
-    "continuation": {
-      "chunk": "4e35d4",
-      "checks": 14,
-      "nodeExit": 0,
-      "shellExit": 0
-    },
-    "noSingleSeriesPass": true
-  }
+  "observedProfileHeader": 242,
+  "fullVisibleOfferEnumeration": null
 }

@@ -1,5 +1,5 @@
 window.LOTTE_CATALOG = {
-  "version": "2026.11.28-cestius.1",
+  "version": "2026.11.29-dendur.1",
   "status": "familienversion",
   "subjects": [
     {
@@ -26375,6 +26375,114 @@ window.LOTTE_CATALOG = {
           {
             "type": "paragraph",
             "text": "Rückmeldung. Lassen sich die zwei gewählten Nachbarflächen und ihre gemeinsame Kante an der gezeigten oder skizzierten Stelle nachvollziehen? Erklärt das Kind den Unterschied zur ausgewählten Fuge anhand dessen, was beiderseits der Linie liegt? Passt seine Sichtgrenze zur Blickrichtung oder zu einer erkennbaren Verdeckung? Andere passende Bildstellen und eigene Wörter gelten ebenso. Halten Sie bei Bedarf kurz fest, was das Kind selbst gezeigt hat und welche Hilfe es genutzt hat."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ma-dendur-tempelgrundriss",
+      "subjectId": "ma",
+      "title": "Eine Form im Tempel von Dendur",
+      "released": true,
+      "draftOnly": false,
+      "schoolModes": [
+        "gymnasium"
+      ],
+      "materialOnly": true,
+      "levelStatus": "grade8-outlook",
+      "scope": "Die Wandkanten einer Kammer im Grundriss untersuchen, die Form mit zwei sichtbaren Merkmalen begründen und am Durchgang eine gedachte Linie ergänzen. Zielhorizont Ende Klasse 8, freiwilliger Vorgriff im Rahmen 7/8. Die konkrete schulische Reihenfolge ist offen.",
+      "prerequisite": "Für die Untersuchung brauchst du einen gut erkennbaren Grundriss in der verlinkten Museumsansicht.",
+      "tasks": [],
+      "releaseEvidence": {
+        "competencyRef": "Thüringer Lehrplan Mathematik, Gymnasium, Erprobungsfassung 2026, § 2.2.7, PDF-S. 28–29, Querschnitt KB. Die Fassung gilt für Klasse 7 ab 2026/27. Der Bauwerksfall dient dem Zielhorizont Ende Klasse 8 als freiwilliger Vorgriff im Rahmen 7/8. Die konkrete Schulfolge ist offen. Lokale Quellen- und Materialannahme am 23.11.2026.",
+        "checkedAt": "2026-11-29",
+        "reviewNote": "Die lokale Quellen- und Materialprüfung des Dendur-Rollenpaars wurde am 23.11.2026 angenommen. Der enge App-Transfer und die Quellenmetadaten wurden am 29.11.2026 geprüft. Tatsächliche lokale Rollen-, A4-, mobile Text-, Quellen- und synthetische Sicherungs-/Frischimportbelege sind unabhängig im beauftragten Umfang bestätigt. Der Kinderlink führt über den belegten 307-Redirect auf denselben /de/-Artikel; die Zeichnung ist in der normalen Desktopansicht lesbar. Im geprüften Abbildungsblock wurde keine Zoomsteuerung angeboten. Gerätezoom, kleinere Museumsansichten und eine tatsächlich ausgeführte Kinderbeobachtung bleiben offen."
+      },
+      "materialGuide": {
+        "child": [
+          {
+            "type": "paragraph",
+            "text": "Der Tempel von Dendur wurde in der römischen Epoche gebaut. Das Metropolitan Museum of Art zeigt eine heutige Zeichnung des Tempels. Für diese Untersuchung brauchst du den Grundriss. Er zeigt, wie die Wände und Räume von oben angeordnet sind."
+          },
+          {
+            "type": "sourceParagraph",
+            "text": "Museumsbeitrag",
+            "links": [
+              {
+                "label": "Museumsbeitrag",
+                "url": "https://www.metmuseum.org/essays/temple-of-dendur-architecture-and-ritual"
+              }
+            ]
+          },
+          {
+            "type": "orderedList",
+            "items": [
+              "Öffne den Museumsbeitrag. Suche im Abschnitt «Architecture» die Zeichnung «Plan and section of the Temple of Dendur» von Sara Chen. Schau auf den grossen Grundriss unten. Rechts neben «Offering hall» findest du «Sanctuary», die innerste Kammer.",
+              "Zeige die Wandkanten dieser Kammer am Bild, fahre sie mit dem Finger nach oder skizziere sie auf Papier. Welche Form erkennst du ungefähr? Begründe deine Idee mit zwei Merkmalen, die du am Umriss zeigen kannst.",
+              "Suche die Öffnung zur Nachbarkammer. Zeige, wo du für einen geschlossenen Umriss eine Linie hinzudenken würdest. Wenn du skizzierst, zeichne diese gedachte Linie gestrichelt."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Wenn du Hilfe brauchst, vergrössere die Zeichnung. Fahre eine Wandkante nach der anderen entlang und achte darauf, wie die Kanten an den Ecken zusammentreffen. Du kannst zeigen und erklären oder deine Gedanken neben die Skizze schreiben. Wenn du den Plan nicht öffnen oder die Kammer nicht erkennen kannst, bleibt die Untersuchung offen."
+          },
+          {
+            "type": "paragraph",
+            "text": "Freiwilliger Zusatz ohne Punkte."
+          }
+        ],
+        "adult": [
+          {
+            "type": "heading",
+            "text": "Tempel von Dendur · Hinweise für die Begleitung"
+          },
+          {
+            "type": "sourceParagraph",
+            "text": "Öffnen Sie zuerst die Kinderansicht für das Kind. Der Tempel stammt aus Dendur in Nordnubien und gehört in die römische Epoche. Die von Sara Chen erstellte Zeichnung ist eine heutige Darstellung des antiken Bauwerks. Der Museumsbeitrag ist der vorgesehene Zugang zur Zeichnung. Fachbeitrag des Metropolitan Museum of Art · Objekteintrag 68.154",
+            "links": [
+              {
+                "label": "Fachbeitrag des Metropolitan Museum of Art",
+                "url": "https://www.metmuseum.org/essays/temple-of-dendur-architecture-and-ritual"
+              },
+              {
+                "label": "Objekteintrag 68.154",
+                "url": "https://www.metmuseum.org/de/art/collection/search/547802"
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "text": "Beobachten und rückmelden"
+          },
+          {
+            "type": "paragraph",
+            "text": "Lassen Sie das Kind zuerst selbst zeigen, nachfahren oder skizzieren und seine Vermutung erklären. Bei Bedarf helfen Sie beim Vergrössern oder übersetzen «Offering hall» als «Opferkammer» und «Sanctuary» als «innerste Kammer». Im unteren grossen Grundriss liegt das «Sanctuary» unmittelbar rechts der Opferkammer. Die separat beschriftete Felskammer weiter rechts gehört nicht zur Untersuchung."
+          },
+          {
+            "type": "paragraph",
+            "text": "Eine begründete Deutung ist «annähernd rechteckig». Das Kind kann zum Beispiel die langen geraden Innenkanten oben und unten zeigen und erklären, dass die rechte Innenkante dazu annähernd rechtwinklig verläuft. Lassen Sie auch andere nachvollziehbare Beobachtungen gelten, wenn das Kind sie an zwei konkreten Merkmalen des Umrisses begründet. Nach dem eigenen Versuch können Sie fragen: «Welche Kante siehst du im Plan? Welches Stück hast du für deine Form ergänzt?»"
+          },
+          {
+            "type": "paragraph",
+            "text": "Die linke Wandlinie ist durch den Durchgang zur Opferkammer unterbrochen. Eine gedachte oder gestrichelte Linie überbrückt ihn im vereinfachten Umriss. Sie steht für die Ergänzung in der Skizze, nicht für eine durchgehende Wand. Aus dem dargestellten Umriss lassen sich weder exakte Winkel oder Längen ablesen noch die Prismenform des Raums oder des ganzen Tempels bestätigen."
+          },
+          {
+            "type": "paragraph",
+            "text": "Zeigen und mündliches Begründen zählen ebenso wie eine Skizze mit Erläuterung. Bei fehlender oder unleserlicher Ansicht bleibt die Untersuchung offen. Eine vorgelesene Beschreibung kann die Sichtbeobachtung nicht ersetzen. Der Zusatz ist freiwillig und gibt keine Punkte."
+          },
+          {
+            "type": "heading",
+            "text": "Quelle und Bildzugang"
+          },
+          {
+            "type": "sourceParagraph",
+            "text": "Verwenden Sie den normalen Link zur Museumsseite. In der Quellenprüfung vom 23.11.2026 war Sara Chens Zeichnung dort nicht erkennbar als Open Access gekennzeichnet. Die verlinkte Ansicht wird für diese Anleitung weder kopiert, eingebettet noch abgedruckt. Nutzungsbedingungen des Met",
+            "links": [
+              {
+                "label": "Nutzungsbedingungen des Met",
+                "url": "https://www.metmuseum.org/policies/terms-and-conditions"
+              }
+            ]
           }
         ]
       }

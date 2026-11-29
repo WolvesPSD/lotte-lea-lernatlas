@@ -43,10 +43,12 @@
         if (!guideShape(block, ['type', 'text', 'links']) || !nonemptyGuideText(block.text)
           || !Array.isArray(block.links) || !block.links.length) return false;
         if (role !== 'adult') {
-          // Only this reviewed image case may carry its exact two child-view source links.
+          // Only these reviewed image cases may carry their exact child-view source links.
           const approved = topicId === 'ma-cestiuspyramide-flaechen-kanten' ? new Set([
             "https://www.turismoroma.it/sites/default/files/Piramide%20Cestia%20Ph.%20Fabio%20Caricchia.jpg",
             "https://www.turismoroma.it/en/places/pyramid-caius-cestius"
+          ]) : topicId === 'ma-dendur-tempelgrundriss' ? new Set([
+            "https://www.metmuseum.org/essays/temple-of-dendur-architecture-and-ritual"
           ]) : null;
           if (role !== 'child' || !approved || block.links.length !== approved.size
             || new Set(block.links.map(link => link?.url)).size !== approved.size
@@ -77,7 +79,7 @@
     return ['child', 'adult'].every(role => {
       const blocks = topic.materialGuide[role];
       return Array.isArray(blocks) && blocks.length > 0
-        && (topic.id !== 'ma-cestiuspyramide-flaechen-kanten' || role !== 'child'
+        && (!['ma-cestiuspyramide-flaechen-kanten', 'ma-dendur-tempelgrundriss'].includes(topic.id) || role !== 'child'
           || blocks.filter(block => block?.type === 'sourceParagraph').length === 1)
         && [...blocks].every(block => validGuideBlock(block, role, topic.id));
     });

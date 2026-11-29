@@ -518,3 +518,10 @@ body[data-print-mode^="child"] #print-surface .print-topic:has(.print-task[data-
     margin-inline-start: 1rem;
   }
 }
+
+/* Separate the two exact Dendur adult source links on screen. */
+@media screen {
+  #adult-content .material-guide-content > a.source-link[href="https://www.metmuseum.org/essays/temple-of-dendur-architecture-and-ritual"] + a.source-link[href="https://www.metmuseum.org/de/art/collection/search/547802"] {
+    margin-inline-start: 1rem;
+  }
+}

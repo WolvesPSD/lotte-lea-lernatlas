@@ -1,6 +1,6 @@
 {
-  "version": "2026.11.29-dendur.1",
-  "status": "LOCAL_SCOPED_DENDUR_GATES_ACCEPTED_FINAL_PACKAGE_AND_PUBLICATION_PENDING",
+  "version": "2026.11.29-dendur.2",
+  "status": "DENDUR_SPACING_FIX_LOCAL_GATES_ACCEPTED_FINAL_PUBLICATION_PENDING",
   "baselineCommit": "178c2b4dcccb084e8de6a364f58582a96510d447",
   "rollbackCommit": "178c2b4dcccb084e8de6a364f58582a96510d447",
   "sourceDraft": {
@@ -25,10 +25,10 @@
   },
   "acceptedScope": "Existing three-step Dendur role transfer and exact child-link validator only. Current direct image sight separately accepted; no copied or embedded museum image.",
   "pending": [
-    "Independent final metadata/package parity",
-    "Publication and matching Git/Pages/HTTPS/public UI delivery",
-    "Device zoom and smaller museum views",
-    "Actual child work, school sequence, universal family device, physical printer and annual acceptance"
+    "Independent final package review",
+    "Corrective publication with actual immediate parent0c and accepted base178",
+    "Scoped public correction delivery and central activation",
+    "Device zoom/smaller museum views, actual child work, school sequence, physical printer and year"
   ],
   "publicationApproved": false,
   "annualAcceptance": false,
@@ -60,5 +60,18 @@
     "adult": 1
   },
   "observedProfileHeader": 242,
-  "fullVisibleOfferEnumeration": null
+  "fullVisibleOfferEnumeration": null,
+  "predecessorPublicCommit": "0c7515ab5a1e4e7fb5543e4e9582e5892f6cebf4",
+  "acceptedBaseCommit": "178c2b4dcccb084e8de6a364f58582a96510d447",
+  "spacingScope": {
+    "path": "output/release-ma-dendur-20261129/screen-link-spacing-fix/root-fix-scope.json",
+    "bytes": 2298,
+    "sha256": "68157669E15118E2CBC87CA1A57ADCD754CC7C520C9BB717C0D9CB3659DE2D8F"
+  },
+  "spacingGate": {
+    "path": "output/release-ma-dendur-20261129/screen-link-spacing-fix/root-runtime-adoption-v4.json",
+    "bytes": 1452,
+    "sha256": "AE708F1240AF96E7710FA36ECE19F9D99C41FB0C17732BD34745291D21027BD9"
+  },
+  "spacingF1": "Resolved only in this corrected candidate, not retroactively in the first public release."
 }

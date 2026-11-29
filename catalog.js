@@ -1,5 +1,5 @@
 window.LOTTE_CATALOG = {
-  "version": "2026.11.29-dendur.1",
+  "version": "2026.11.29-dendur.2",
   "status": "familienversion",
   "subjects": [
     {
@@ -26396,7 +26396,7 @@ window.LOTTE_CATALOG = {
       "releaseEvidence": {
         "competencyRef": "Thüringer Lehrplan Mathematik, Gymnasium, Erprobungsfassung 2026, § 2.2.7, PDF-S. 28–29, Querschnitt KB. Die Fassung gilt für Klasse 7 ab 2026/27. Der Bauwerksfall dient dem Zielhorizont Ende Klasse 8 als freiwilliger Vorgriff im Rahmen 7/8. Die konkrete Schulfolge ist offen. Lokale Quellen- und Materialannahme am 23.11.2026.",
         "checkedAt": "2026-11-29",
-        "reviewNote": "Die lokale Quellen- und Materialprüfung des Dendur-Rollenpaars wurde am 23.11.2026 angenommen. Der enge App-Transfer und die Quellenmetadaten wurden am 29.11.2026 geprüft. Tatsächliche lokale Rollen-, A4-, mobile Text-, Quellen- und synthetische Sicherungs-/Frischimportbelege sind unabhängig im beauftragten Umfang bestätigt. Der Kinderlink führt über den belegten 307-Redirect auf denselben /de/-Artikel; die Zeichnung ist in der normalen Desktopansicht lesbar. Im geprüften Abbildungsblock wurde keine Zoomsteuerung angeboten. Gerätezoom, kleinere Museumsansichten und eine tatsächlich ausgeführte Kinderbeobachtung bleiben offen."
+        "reviewNote": "Die lokale Quellen- und Materialprüfung des Dendur-Rollenpaars wurde am 23.11.2026 angenommen. Der enge App-Transfer und die Quellenmetadaten wurden am 29.11.2026 geprüft. Tatsächliche lokale Rollen-, A4-, mobile Text-, Quellen- und synthetische Sicherungs-/Frischimportbelege sind unabhängig im beauftragten Umfang bestätigt. Der Kinderlink führt über den belegten 307-Redirect auf denselben /de/-Artikel; die Zeichnung ist in der normalen Desktopansicht lesbar. Im geprüften Abbildungsblock wurde keine Zoomsteuerung angeboten. Gerätezoom, kleinere Museumsansichten und eine tatsächlich ausgeführte Kinderbeobachtung bleiben offen. Die Bildschirmtrennung der beiden Erwachsenen-Quellenlinks wurde bei 1280, 320 und 390 Pixeln gezielt geprüft. Der reine Kinder- und Erwachsenendruck ist nach tatsächlichem DOM-, Inhalts- und Geometrievergleich unverändert; die bereits geprüften A4s werden im belegten Umfang weiterverwendet."
       },
       "materialGuide": {
         "child": [

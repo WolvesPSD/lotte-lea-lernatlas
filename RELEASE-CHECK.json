@@ -1,41 +1,98 @@
 {
-  "date": "2026-11-29T11:50:56.146Z",
-  "version": "2026.11.29-lindental.1",
-  "status": "SCOPED_LOCAL_RELEASE_ACCEPTED_PUBLIC_DELIVERY_PENDING",
-  "topicId": "go-lindental-nutzungsskizze",
-  "baselineCommit": "8fa26b33f523cc1a826d9eeabb127203b0a7d15a",
-  "rollbackCommit": "8fa26b33f523cc1a826d9eeabb127203b0a7d15a",
+  "date": "2026-11-29T13:32:55.994Z",
+  "version": "2026.11.29-patcham.1",
+  "topicId": "en-patcham-source-conversation",
+  "status": "LOCAL_GATES_ACCEPTED_FINAL_PACKAGE_REVIEW_PENDING",
   "parent": {
-    "path": "output/release-geo-m03-lindental-20261129/candidate-build-manifest-final-v1.json",
-    "bytes": 26632,
-    "sha256": "B45E62D94FB80EE3EE234496EE9CACD9A0D70D90D7A99C8737D6B24D40F4DF80"
+    "path": "output/release-en-patcham-20261129/candidate-build-manifest-v3-print-sources.json",
+    "bytes": 27552,
+    "sha256": "4041E6C1C9443766A5C2354726F112CA2B52F38394990995B0ECB41D0282BFB1"
   },
   "localReleaseAdoption": {
-    "path": "output/release-geo-m03-lindental-20261129/root-local-release-gates-adoption.json",
-    "bytes": 1798,
-    "sha256": "86216264DF09C341FD6850485EDF3B66F796A38F4C4626E64E314A6CDB4A8552"
+    "path": "output/release-en-patcham-20261129/root-local-release-gates-adoption.json",
+    "bytes": 28018,
+    "sha256": "8E9AE18BE12C619E3190E8FEC0A7482C2C3EB4D3F3F24CC638F8E610DE9FB275"
   },
-  "inventory": {
-    "catalogTopics": 245,
-    "taskObjects": 1083,
-    "actualPublicProfileOffers": null
+  "baselineCommit": "dc59250dd903c311bc18e80236e60d81a302fb57",
+  "rollbackCommit": "dc59250dd903c311bc18e80236e60d81a302fb57",
+  "expectedInventory": {
+    "topics": 246,
+    "tasks": 1083
   },
-  "localChecks": [
-    "Own input SVG with16originalcells, screen sizing320390 and complete text alternative.",
-    "Child and adult roles, actual Child2A4 and corrected Adult2A4 with whole task/model/rubric.",
-    "Full task/help text reachability320390, precise opened source and date with uncertain formal geography scope.",
-    "Filled synthetic note reload, actual export, confirmed fresh import/reload and cleanup."
-  ],
-  "reuse": "Existing actual scopes are hash-bound in Root local-release adoption. No invented single-series pass. reviewNote is internal metadata; source panel consumes unchanged competencyRef and checkedAt.",
-  "historicalFailuresRetained": true,
-  "publicationApproved": true,
+  "localProfileCounts": {
+    "standard": 111,
+    "all": 244
+  },
+  "evidence": {
+    "reuseAdoption": {
+      "path": "output/release-en-patcham-20261129/root-v3-source-print-static-and-reuse-adoption.json",
+      "bytes": 2649,
+      "sha256": "9E5C0DA77CC253E60DC94388E0FFD5D90F519E4A24E8D598E3A11C0D2DC2ADDA"
+    },
+    "reusedChildren": [
+      {
+        "path": "output/release-en-patcham-20261129/runtime-v2-guide-print/i6-child/output.pdf",
+        "bytes": 86375,
+        "sha256": "39920F896B8D305B5F8843B3B0CC2A453E4C49F65B9B13136F89637DC97B963A"
+      },
+      {
+        "path": "output/release-en-patcham-20261129/runtime-v2-guide-print/patcham-child/output.pdf",
+        "bytes": 83541,
+        "sha256": "CE6E3F6B9BA91B4F7ED11F680A179E90CF15CE736E69EEE23679EB2DCC64876D"
+      }
+    ],
+    "mixedChild": {
+      "path": "output/release-en-patcham-20261129/runtime-v2-mixed-a4/child/output.pdf",
+      "bytes": 99890,
+      "sha256": "A4674406B7093AA5BBA4094F1A1436B2ADDC8217F198165274DCDEE64F90B7ED"
+    },
+    "runtimeAdoption": {
+      "path": "output/release-en-patcham-20261129/root-v2-remaining-runtime-adoption.json",
+      "bytes": 1876,
+      "sha256": "9E1195CF867E2C69670C9D82EA6049D85BE7717C356E4568D8D3FB917BB185F2"
+    },
+    "runtimeManifest": {
+      "path": "output/release-en-patcham-20261129/runtime-v2-remaining/manifest.json",
+      "bytes": 27675,
+      "sha256": "ED82CE386A45B662CDB09F1BD4B48B13B7198DF9CC27C010BB08DA45136251B8"
+    },
+    "runtimeReview": {
+      "accepted": true,
+      "manifest": {
+        "path": "output/release-en-patcham-20261129/independent-v2-remaining-runtime-review/manifest.json",
+        "bytes": 70690,
+        "sha256": "6CB3FB421D099E0815D9E19E62EBF875AC41A3DC78B0E97257201B35A4C9CE4A"
+      }
+    },
+    "printManifest": {
+      "path": "output/release-en-patcham-20261129/runtime-v3-guide-print/manifest.json",
+      "bytes": 81096,
+      "sha256": "07BDAD255CA571FA9461BC1AE65AF7FB23ACECEF23C23432C98E6430B902D196"
+    },
+    "printReview": {
+      "accepted": true,
+      "manifest": {
+        "path": "output/release-en-patcham-20261129/independent-v3-actual-print-review/manifest.json",
+        "bytes": 60636,
+        "sha256": "EA74F9B921F01A2E62051D70B31C9C9F9C2953CA7935D704ADED4CF27346EDBA"
+      },
+      "positiveStatus": "PASS_SCOPED_SEVEN_V3_ACTUAL_A4_OUTPUTS_AND_V2_NONMATCH_REUSE"
+    },
+    "shellHistory": {
+      "mixed-adult": 0,
+      "i6-adult": 1,
+      "cestius-child": 0,
+      "cestius-adult": 0,
+      "dendur-child": 1,
+      "dendur-adult": 0,
+      "patcham-adult": 0
+    }
+  },
+  "scope": "Voluntary supported grade78-flex English conversation, zero points and no answer field. A/B, roles and open source row; measured 320/390 reachability. Filled backup uses a legacy synthetic note; confirmed fresh import, reload and cleanup.",
+  "history": "V1 child heading orphan retained. V2 Dendur adult wrapper exit 1 with Node/audit 0; V2 mixed adult source-label split retained. V3 seven PDFs: I6 adult and Dendur child shell exits 1, five shell exits 0; all seven Node, Python audit and Poppler exits 0. Reused V2 child outputs and screen/state evidence are separate.",
+  "limits": "Ende Klasse 8; actual school sequence, observed speech, device/printer and whole subject/year remain open.",
   "published": false,
-  "annualAcceptance": false,
-  "wholeSubjectAcceptance": false,
-  "limits": [
-    "Ende8 target, voluntary grade7 anticipation. Formal2026/27 validity and actual school order unresolved.",
-    "Eight manual criteria points within original20, not a new20+6 package. Optional app note does not demonstrate a drawing.",
-    "Actual child drawing, physical device/printer, full subject/year acceptance remain open.",
-    "Git/Pages, actual HTTPS and public UI must be independently documented after upload."
-  ]
+  "publicDeliveryVerified": false,
+  "publicationApproved": false,
+  "annualAcceptance": false
 }

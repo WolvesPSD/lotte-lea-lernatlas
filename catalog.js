@@ -1,5 +1,5 @@
 window.LOTTE_CATALOG = {
-  "version": "2026.11.29-lindental.1",
+  "version": "2026.11.29-patcham.1",
   "status": "familienversion",
   "subjects": [
     {
@@ -26523,6 +26523,189 @@ window.LOTTE_CATALOG = {
         "alt": "Karte N. Raster der überwiegenden Nutzung im erfundenen Lindental, Norden oben. Alle 16 Felder stehen auch im Textzugang.",
         "caption": "Karte N · Überwiegende Nutzung je Modellfeld im erfundenen Lindental.",
         "textAlternative": "Karte N · Überwiegende Nutzung je Modellfeld im erfundenen Lindental. Legende: W Wald, S Siedlung, A Acker, G Grünland, R Flusslauf. Spalten A bis D von West nach Ost, Zeilen 1 bis 4 von Nord nach Süd. Zeile 1: A1=W, B1=W, C1=G, D1=R. Zeile 2: A2=W, B2=S, C2=G, D2=R. Zeile 3: A3=G, B3=A, C3=S, D3=R. Zeile 4: A4=A, B4=A, C4=G, D4=R. Kein Entfernungsmaßstab, keine Höhen- oder Wegeangaben."
+      }
+    },
+    {
+      "id": "en-patcham-source-conversation",
+      "subjectId": "en",
+      "title": "What can we find out about Patcham in 1086?",
+      "released": true,
+      "draftOnly": false,
+      "schoolModes": [
+        "gymnasium"
+      ],
+      "materialOnly": true,
+      "levelStatus": "grade78-flex",
+      "scope": "Englisch als erste Fremdsprache · freiwilliger gestützter Einstieg im Doppeljahrgang 7/8. Zielstand Ende Klasse 8; wann das Thema im Unterricht vorkommt, ist offen.",
+      "tasks": [],
+      "releaseEvidence": {
+        "competencyRef": "Thüringer Englisch-Lehrplan für das Gymnasium, Erprobungsfassung 2026, erste Fremdsprache. Klasse 7 ab 2026/27 (PDF-S. 2). § 2.2 ab S. 25: Ziel bis Ende Klasse 8. § 2.2.3, PDF-S. 27, dialogisches Sprechen über Aspekte der Kultur, Geschichte und Geografie. Hier ein einzelnes gestütztes Gespräch über einen Hinweis zu Patcham 1086; Unterrichtsfolge offen.",
+        "reviewNote": "Die bestehende Rollenkarte und der gestützte 7/8-Einstieg sind im begrenzten Umfang angenommen. Die App-Texte und die tatsächlich gelesenen Bildschirm-/Druckfelder wurden unabhängig geprüft. Dieser isolierte Kandidat wartet auf tatsächliche Rollen-, Quellen-, Zustands- und A4-Prüfung. Eine wirkliche Wechselrede und eine konkrete Schulfolge sind nicht nachgewiesen.",
+        "checkedAt": "2026-11-29"
+      },
+      "materialGuide": {
+        "child": [
+          {
+            "type": "paragraph",
+            "text": "Freiwillig, 0 Punkte. Für das Gespräch brauchst du eine Person, die dich auf Englisch versteht und dir verständlich antwortet. Die Karten A und B stehen hier. Du brauchst keine deutschen Geschichtsaufgaben zu bearbeiten."
+          },
+          {
+            "type": "paragraph",
+            "text": "Karte A gibt den damaligen Eintrag zu Patcham in einer kurzen deutschen Inhaltsangabe wieder. Sie beruht auf der modernen englischen Übersetzung des lateinischen Eintrags bei den National Archives (Domesday Book, PDF-Seite 4). Karte B ist eine heutige Erklärung des Archivs. Du musst keinen Link öffnen. Es geht um diesen einen Ort in England im Jahr 1086, nicht um das Leben aller Menschen damals."
+          },
+          {
+            "type": "heading",
+            "text": "Karte A · historische Quelle in eigener deutscher Inhaltsangabe"
+          },
+          {
+            "type": "paragraph",
+            "text": "Im Domesday Book steht zu Patcham im Verwaltungsbezirk Preston Hundred, Sussex, England, nach der Erhebung von 1086:"
+          },
+          {
+            "type": "bulletList",
+            "items": [
+              "Vor 1066 hielt Earl Harold das Land; später hielt es ein im übersetzten Eintrag „William“ genannter Landhalter.",
+              "Genannt werden 163 „villagers“ (Dorfleute), 45 „smallholders“ (Leute mit kleinen Hofstellen), 6 Menschen, in der englischen Übersetzung „slaves“ genannt, und 10 Schäfer. Dies sind übersetzte Bezeichnungen für im Eintrag genannte Gruppen.",
+              "Der Eintrag nennt eine Kirche, Wiesenland und Wald sowie Pflüge.",
+              "Die Bewertung des Landes lautet £100 vor 1066, £50 später und £80 zum Zeitpunkt der Erhebung 1086. Das genaue Jahr der mittleren Angabe steht nicht im übersetzten Ausschnitt."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Quellenstufe A: Die National Archives zeigen auf PDF-S. 4 einen Teil des lateinischen Eintrags und eine moderne englische Übersetzung (Great Domesday Book, E 31/2/1, f. 26b). Karte A ist eine gekürzte, selbst verfasste deutsche Inhaltsangabe dieser Übersetzung, kein wörtlicher Originaltext. Einige Landmaße, Unterpächter und weitere Ortsangaben fehlen hier."
+          },
+          {
+            "type": "heading",
+            "text": "Karte B · heutige Erklärung, keine mittelalterliche Stimme"
+          },
+          {
+            "type": "paragraph",
+            "text": "Die National Archives erklären auf PDF-S. 2–3: König Wilhelm I. ließ 1086 Fragen nach Landbesitz, Nutzung und Wert stellen, auch um mögliche Abgaben zu kennen. Das zweite Archiv-Unterrichtspaket, PDF-S. 5, weist darauf hin, dass nur Angaben erfasst wurden, die für diesen Zweck wichtig waren. Frauen, Kinder und manche Dinge des Alltags erscheinen nicht als vollständige Liste. Karte B erklärt die Erhebung heute; sie ist kein Bericht einer Person aus Patcham. Ob der in A „William“ genannte Landhalter und der hier genannte König dieselbe Person waren, ist in den Karten nicht nachgewiesen."
+          },
+          {
+            "type": "paragraph",
+            "text": "Wörterhilfe: Eine Erhebung sammelt Angaben nach bestimmten Fragen. Eine historische Quelle ist eine Überlieferung aus der untersuchten Zeit; Karte A gibt einen damaligen Eintrag in einer heutigen deutschen Kurzfassung wieder. Eine Darstellung erklärt die Vergangenheit aus späterer Sicht. Pfund (£) bezeichnet hier eine damalige Geldeinheit zur Bewertung von Land, nicht das Geld einer einzelnen Familie. Die englische Übersetzung verwendet für eine Gruppe das Wort „slaves“; was das für den Rechtsstatus oder Alltag der einzelnen Menschen bedeutete, lässt sich aus dieser Karte allein nicht bestimmen."
+          },
+          {
+            "type": "heading",
+            "text": "Sprich über einen Hinweis"
+          },
+          {
+            "type": "orderedList",
+            "items": [
+              "Wähle selbst einen Hinweis aus Karte A zu Arbeit, Land oder Zusammenleben. Erkläre in eigenen englischen Worten kurz, was du für Patcham aus diesem Hinweis erfährst. Karte B hilft dir, wenn du den Zweck der Erhebung oder eine Grenze erklären möchtest.",
+              "Bitte deine Gesprächsperson, dir dazu auf Englisch eine eigene Frage zu stellen oder etwas dazu zu sagen. Hör zu und bitte um Wiederholung, wenn du etwas nicht verstehst.",
+              "Antworte auf Englisch auf das, was du wirklich gehört hast. Wenn die Karten eine Antwort stützen, erkläre sie mit einer passenden Stelle. Wenn die Karten die Frage oder Anmerkung nicht klären, sage, was offenbleibt und weshalb. Du musst nichts erraten."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Hilfe bei Bedarf: an entry – ein Eintrag · a clue – ein Hinweis · land use – Landnutzung · The entry mentions … · This tells us something about … · Could you say that again, please? · The card does not tell us …"
+          },
+          {
+            "type": "paragraph",
+            "text": "Ohne jemanden, der mit dir auf Englisch spricht, kannst du deine Erklärung vorbereiten. Die Wechselrede ist dann noch nicht durchgeführt. Du musst nichts Persönliches erzählen, aufschreiben, aufnehmen oder verschicken."
+          }
+        ],
+        "adult": [
+          {
+            "type": "paragraph",
+            "text": "Freiwilliges Gespräch, 0 Zusatzpunkte. Geben Sie dem Kind die Kinderansicht mit den beiden Karten und den Sprachstützen. Die vier deutschen Geschichtsaufgaben, ihre Wertung und ihre Variante gehören nicht zum Gespräch."
+          },
+          {
+            "type": "heading",
+            "text": "Karte A · historische Quelle in eigener deutscher Inhaltsangabe"
+          },
+          {
+            "type": "paragraph",
+            "text": "Im Domesday Book steht zu Patcham im Verwaltungsbezirk Preston Hundred, Sussex, England, nach der Erhebung von 1086:"
+          },
+          {
+            "type": "bulletList",
+            "items": [
+              "Vor 1066 hielt Earl Harold das Land; später hielt es ein im übersetzten Eintrag „William“ genannter Landhalter.",
+              "Genannt werden 163 „villagers“ (Dorfleute), 45 „smallholders“ (Leute mit kleinen Hofstellen), 6 Menschen, in der englischen Übersetzung „slaves“ genannt, und 10 Schäfer. Dies sind übersetzte Bezeichnungen für im Eintrag genannte Gruppen.",
+              "Der Eintrag nennt eine Kirche, Wiesenland und Wald sowie Pflüge.",
+              "Die Bewertung des Landes lautet £100 vor 1066, £50 später und £80 zum Zeitpunkt der Erhebung 1086. Das genaue Jahr der mittleren Angabe steht nicht im übersetzten Ausschnitt."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Quellenstufe A: Die National Archives zeigen auf PDF-S. 4 einen Teil des lateinischen Eintrags und eine moderne englische Übersetzung (Great Domesday Book, E 31/2/1, f. 26b). Karte A ist eine gekürzte, selbst verfasste deutsche Inhaltsangabe dieser Übersetzung, kein wörtlicher Originaltext. Einige Landmaße, Unterpächter und weitere Ortsangaben fehlen hier."
+          },
+          {
+            "type": "heading",
+            "text": "Karte B · heutige Erklärung, keine mittelalterliche Stimme"
+          },
+          {
+            "type": "paragraph",
+            "text": "Die National Archives erklären auf PDF-S. 2–3: König Wilhelm I. ließ 1086 Fragen nach Landbesitz, Nutzung und Wert stellen, auch um mögliche Abgaben zu kennen. Das zweite Archiv-Unterrichtspaket, PDF-S. 5, weist darauf hin, dass nur Angaben erfasst wurden, die für diesen Zweck wichtig waren. Frauen, Kinder und manche Dinge des Alltags erscheinen nicht als vollständige Liste. Karte B erklärt die Erhebung heute; sie ist kein Bericht einer Person aus Patcham. Ob der in A „William“ genannte Landhalter und der hier genannte König dieselbe Person waren, ist in den Karten nicht nachgewiesen."
+          },
+          {
+            "type": "paragraph",
+            "text": "Wörterhilfe: Eine Erhebung sammelt Angaben nach bestimmten Fragen. Eine historische Quelle ist eine Überlieferung aus der untersuchten Zeit; Karte A gibt einen damaligen Eintrag in einer heutigen deutschen Kurzfassung wieder. Eine Darstellung erklärt die Vergangenheit aus späterer Sicht. Pfund (£) bezeichnet hier eine damalige Geldeinheit zur Bewertung von Land, nicht das Geld einer einzelnen Familie. Die englische Übersetzung verwendet für eine Gruppe das Wort „slaves“; was das für den Rechtsstatus oder Alltag der einzelnen Menschen bedeutete, lässt sich aus dieser Karte allein nicht bestimmen."
+          },
+          {
+            "type": "heading",
+            "text": "Quellen und ihre Grenzen"
+          },
+          {
+            "type": "paragraph",
+            "text": "Karte B nutzt auch ein zweites Unterrichtspaket. Es erläutert allgemeine Grenzen der Erhebung an einem anderen Ort und liefert keine weiteren Angaben zu Patcham."
+          },
+          {
+            "type": "paragraph",
+            "text": "Bleiben Sie bei den Aussagen der vorhandenen Karten. Pflüge, Kirche, Wiesenland oder Wald lassen sich etwa als Hinweise auf die damalige Lebenswelt benennen. Sie belegen keinen vollständigen Tagesablauf, keine sichere Gesamtzahl der Bewohner und keine allgemeinen Lebensweisen aller Menschen in Europa. Setzen Sie den im Eintrag genannten Landhalter William nicht mit König Wilhelm I. gleich, wenn die Karten dies nicht nachweisen. Die Pfundwerte bezeichnen Landbewertung, nicht Familieneinkommen; die übersetzten Gruppenbezeichnungen erlauben keinen sicheren Schluss auf Alltag oder Rechtsstatus jeder Person."
+          },
+          {
+            "type": "sourceParagraph",
+            "text": "The National Archives · Domesday Book, PDF-S. 2–4",
+            "links": [
+              {
+                "label": "The National Archives · Domesday Book, PDF-S. 2–4",
+                "url": "https://cdn.nationalarchives.gov.uk/documents/education/domesday.pdf"
+              }
+            ]
+          },
+          {
+            "type": "sourceParagraph",
+            "text": "The National Archives · zweites Unterrichtspaket, PDF-S. 5",
+            "links": [
+              {
+                "label": "The National Archives · zweites Unterrichtspaket, PDF-S. 5",
+                "url": "https://cdn.nationalarchives.gov.uk/documents/education/domesday-pack.pdf"
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "text": "Wirkliche Wechselrede"
+          },
+          {
+            "type": "paragraph",
+            "text": "Eine geeignete englischkundige Person hört die eigene kurze englische Erklärung des Kindes zu einem selbst gewählten Hinweis. Stellen Sie danach eine eigene kurze englische Frage oder äussern Sie eine eigene Anmerkung zu genau diesem Inhalt. Lassen Sie die Antwort offen. Fragen Sie bei Bedarf nach dem gewählten Kartendetail oder seiner Reichweite. Eine Wiederholung, einfache Umformulierung oder offene Wörterhilfe ist möglich. Geben Sie weder den zu wählenden Hinweis noch die Kinderantwort vor."
+          },
+          {
+            "type": "paragraph",
+            "text": "Mögliche Beispiele erst nach dem eigenen Versuch: Wenn das Kind selbst die Pflüge gewählt hat, könnte ein eigener Beitrag lauten: «The 1086 entry mentions ploughs. This is a clue about work on the land in Patcham.» Wenn die Gesprächsperson tatsächlich nach weiteren genannten Dingen fragt, kann das Kind beispielsweise antworten: «The entry also mentions meadow and woodland.» Fragt die Person tatsächlich nach dem vollständigen Tagesablauf der Bewohner, kann das Kind stattdessen begrenzen: «The record tells us about land and its value, not everything about daily life.» Beide Reaktionen sind je nach wirklich gehörter Frage gleichwertig. Die Beispieläusserungen sind keine Quellenübersetzung und kein Pflichtwortlaut."
+          },
+          {
+            "type": "heading",
+            "text": "Rückmeldung nach dem Gespräch"
+          },
+          {
+            "type": "bulletList",
+            "items": [
+              "Welchen tatsächlich bereitgestellten Quellenhinweis hat das Kind selbst ausgewählt und in eigenem verständlichem Englisch erklärt?",
+              "Auf welche tatsächlich gehörte Frage oder Anmerkung bezog sich seine eigene englische Reaktion? Hat es eine belegbare Antwort oder eine anhand A/B begründete Aussagegrenze gegeben?",
+              "Was wurde selbst gesagt, was erst nach Wiederholung, Wortstütze oder inhaltlicher Hilfe? Nur tatsächlich Gehörtes rückmelden; Schrift, eine vorgedruckte Musterantwort oder späterer Selbstbericht sind keine Beobachtung der Wechselrede."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Ohne geeignetes Gegenüber oder faire hörbare Gelegenheit bleibt der Gesprächsteil nicht erhoben; allein ist Vorbereitung möglich. Es braucht weder eine Aufnahme noch persönliche Angaben oder eine schriftliche Antwort."
+          }
+        ]
       }
     }
   ]

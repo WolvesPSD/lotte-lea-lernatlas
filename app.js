@@ -212,7 +212,7 @@
         item.append(extra);
       }
       appendText(item, 'p', 'muted', card.sourceNote);
-      if (forPrint && card.sourceUrl) appendText(item, 'p', 'print-source-url', card.sourceUrl);
+      if (forPrint && card.sourceUrl) appendText(item, 'p', 'print-source-url', card.publicUrl || card.sourceUrl);
       if (forPrint && card.additionalSourceUrl) appendText(item, 'p', 'print-source-url', card.additionalSourceUrl);
       group.append(item);
     }
@@ -1419,6 +1419,9 @@
         figure.append(img); appendText(figure, 'figcaption', '', topic.diagram.caption);
         section.append(figure);
         if (topic.diagram.textAlternative) appendText(section, 'p', 'muted', `Textzugang zu Bild A: ${topic.diagram.textAlternative}`);
+      }
+      if (topic.showSourceCardsInAdult === true && Array.isArray(topic.sourceCards) && topic.sourceCards.length > 0) {
+        appendSourceCards(section, topic.sourceCards, false, topic.cardsHeading);
       }
       if (topic.stagedUpdate?.image) {
         const image = topic.stagedUpdate.image;

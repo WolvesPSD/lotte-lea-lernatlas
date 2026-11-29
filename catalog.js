@@ -1,5 +1,5 @@
 window.LOTTE_CATALOG = {
-  "version": "2026.11.29-fr-aushang.1",
+  "version": "2026.11.29-geo-m06.2",
   "status": "familienversion",
   "subjects": [
     {
@@ -26707,6 +26707,126 @@ window.LOTTE_CATALOG = {
           }
         ]
       }
+    },
+    {
+      "id": "go-m06-phoenix-seattle-klimavergleich",
+      "subjectId": "go",
+      "title": "Zwei Klimabilder lesen: Phoenix und Seattle",
+      "released": true,
+      "draftOnly": false,
+      "levelStatus": "grade8-outlook",
+      "levelLabel": "Zielstand Ende Klasse 8 · freiwilliger Vorgriff in Klasse 7",
+      "scope": "Zwei Flughafenstationen anhand ihrer Klimanormalwerte auswerten und vergleichen. Freiwilliger Vorgriff auf Ende Klasse 8. Die formale Geltung für Klasse 7 im Schuljahr 2026/27 und die konkrete Unterrichtsfolge sind offen.",
+      "prerequisite": "Es sind keine eigenen Wetterdaten, Reisen, Konten oder Fotos nötig.",
+      "introduction": "Die vier Felder zeigen Temperatur und Niederschlag an zwei Flughafen-Messstationen als NOAA-Normalwerte für 1991–2020. Das ist kein Wetterbericht für 2026 oder eine Vorhersage. Nutze die Grafik und die Zahlentabelle. Schreibe bei Vergleichen stets Monat und Einheit dazu. Ein Ortsvergleich an zwei Stationen ist kein Vergleich aller Stadtteile. Wenn du nur die Texttabelle nutzt, kannst du die Zahlenaufgaben bearbeiten. Aus deiner Zahlenantwort allein lässt sich nicht erkennen, ob du die Grafik gelesen hast. A–E ergeben 20 Punkte. Der freiwillige Transfer hat getrennt bis zu 6 Punkte und kann leer bleiben. Die Anzeige zählt alle sechs Felder, auch das freiwillige Transferfeld. Ohne Transfer bleiben nach A–E fünf von sechs Feldern ausgefüllt. Besprecht offene Antworten nach der eigenen Bearbeitung gemeinsam.",
+      "passage": "Texttabelle der Stationsnormalen\nAus den NOAA-NCEI-Originalwerten der Stationsnormalen 1991–2020 (Abruf 25.10.2026) in °F/inch auf eine Nachkommastelle in °C/mm umgerechnet; kleine Rundungsdifferenzen sind möglich.\nPhoenix steht für Phoenix Sky Harbor Intl AP (USW00023183), Seattle für Seattle Tacoma Intl AP (USW00024233). °C bezeichnet das Monatsmittel der Temperatur, mm die mittlere Monatssumme des Niederschlags.\n\nJan · Phoenix 13,8 °C / 22,1 mm · Seattle 6,0 °C / 146,8 mm\nFeb · Phoenix 15,5 °C / 22,1 mm · Seattle 6,7 °C / 95,5 mm\nMär · Phoenix 19,1 °C / 21,1 mm · Seattle 8,4 °C / 105,9 mm\nApr · Phoenix 22,9 °C / 5,6 mm · Seattle 10,7 °C / 80,8 mm\nMai · Phoenix 27,8 °C / 3,3 mm · Seattle 14,2 °C / 47,8 mm\nJun · Phoenix 33,0 °C / 0,5 mm · Seattle 16,7 °C / 36,8 mm\nJul · Phoenix 35,3 °C / 23,1 mm · Seattle 19,5 °C / 15,2 mm\nAug · Phoenix 34,7 °C / 23,6 mm · Seattle 19,7 °C / 24,6 mm\nSep · Phoenix 31,8 °C / 14,5 mm · Seattle 17,0 °C / 40,9 mm\nOkt · Phoenix 25,2 °C / 14,2 mm · Seattle 12,1 °C / 99,3 mm\nNov · Phoenix 18,4 °C / 14,5 mm · Seattle 8,1 °C / 160,3 mm\nDez · Phoenix 13,2 °C / 18,8 mm · Seattle 5,6 °C / 145,3 mm",
+      "diagram": {
+        "path": "assets/gm06-klimavergleich-phoenix-seattle.png",
+        "alt": "Vierfeldervergleich Phoenix und Seattle: oben Monatsmittel der Temperatur in °C auf gleicher Skala 0–40, unten mittlere Monatssumme des Niederschlags in mm auf gleicher Skala 0–170.",
+        "caption": "Klimanormalen 1991–2020 für die Flughafenstationen Phoenix Sky Harbor und Seattle Tacoma. Vergleiche die beiden Kurven oben und die beiden Säulendiagramme unten jeweils auf derselben Skala. NOAA/NCEI, Klimanormalwerte 1991–2020. Eigene Umrechnung von °F in °C und von Zoll in mm, eigene grafische Darstellung."
+      },
+      "tasks": [
+        {
+          "id": "go-m06-phoenix-seattle-a",
+          "kind": "reflection",
+          "adultOnlySolution": true,
+          "prompt": "A · Grafik lesen (4 Punkte). Nenne die Bezugsperiode, die beiden Stationen und für jede der zwei Datenarten die richtige Einheit. Erkläre in einem Satz, warum die Kurven und Säulen nicht dieselbe Grösse zeigen.",
+          "sample": "1991–2020; Phoenix Sky Harbor und Seattle Tacoma; Temperatur als Monatsmittel °C, Niederschlag als mittlere Monatssumme mm. Linien und Säulen haben verschiedene Grössen und Skalen. Fehlerfeedback: „Seattle ist überall so“ → Stationsstandort und räumliche Übertragbarkeit begrenzen. Ein Kind kann Zahlen korrekt aus der Tabelle gewinnen, ohne die grafische Darstellung verstanden zu haben; das in der Rückmeldung trennen.",
+          "criteria": [
+            "1 Punkt für die Periode, 1 für beide Stationen, 1 für beide Einheiten und 1 für den Grössen-/Darstellungsunterschied. „Flughafenstationen“ ist präziser als nur Stadtnamen."
+          ]
+        },
+        {
+          "id": "go-m06-phoenix-seattle-b",
+          "kind": "reflection",
+          "adultOnlySolution": true,
+          "prompt": "B · Temperatur vergleichen (4 Punkte). Finde den wärmsten Monatsmittelwert jeder Station mit Monat und Wert. Berechne den Unterschied zwischen diesen beiden Spitzenwerten. Sage, was dieser Unterschied nicht über einen bestimmten Sommertag beweist.",
+          "sample": "Phoenix Juli 35,3 °C, Seattle August 19,7 °C; 35,3 − 19,7 = 15,6 °C Unterschied dieser beiden Monatsmittelspitzen. Kein Nachweis für Höchsttemperaturen oder das Wetter eines einzelnen Tages. Fehlerfeedback: „35,3 °C ist der heisseste Tag“ → Monatsmittel versus Tagesmaximum klären.",
+          "criteria": [
+            "1+1 für Monat/Wert je Station, 1 Rechnung, 1 Aussagegrenze. Eine Rechnung aus ungerundeten °F-Werten ergibt wegen Rundung eine leicht andere letzte Zehntelstelle; bis 0,2 °C Abweichung bei sauberer Methode akzeptieren."
+          ]
+        },
+        {
+          "id": "go-m06-phoenix-seattle-c",
+          "kind": "reflection",
+          "adultOnlySolution": true,
+          "prompt": "C · Niederschlag vergleichen (4 Punkte). Nenne für jede Station den Monat mit der kleinsten mittleren Monatssumme samt Wert. Schreibe beide Novemberwerte auf, nenne die Station mit dem höheren Normalwert und zeige die Rechnung für den Unterschied in Millimetern. Rechne mit den gerundeten Tabellenzahlen.",
+          "sample": "Phoenix Minimum Juni 0,5 mm, Seattle Minimum Juli 15,2 mm. November Seattle 160,3 mm, Phoenix 14,5 mm, Differenz 160,3 − 14,5 = 145,8 mm. Fehlerfeedback: „0,5 mm ist null“ → Einheit und Rundung lesen; auch ein kleiner positiver Mittelwert beweist keine Regentagehäufigkeit.",
+          "criteria": [
+            "1+1 je Minimum, 1 richtige November-Station und Werte, 1 Differenz mit Einheit. Bildablesungen mit begründeter Rundung akzeptieren; die Texttabelle erlaubt die genaue Rechnung."
+          ]
+        },
+        {
+          "id": "go-m06-phoenix-seattle-d",
+          "kind": "reflection",
+          "adultOnlySolution": true,
+          "prompt": "D · Jahresgang begründen (4 Punkte). Beschreibe zwei verschiedene Niederschlagsmuster: eines für Phoenix vom Frühling bis Spätsommer und eines für Seattle vom Sommer zum Spätherbst. Stütze jedes Muster mit mindestens zwei Monaten und ihren Werten. Behaupte keine Ursache, die diese Grafik nicht zeigt.",
+          "sample": "Phoenix April 5,6 → Mai 3,3 → Juni 0,5 mm, danach Juli 23,1/August 23,6 mm: starker Rückgang bis Juni und Wiederanstieg. Seattle Juli 15,2/August 24,6 mm, danach Oktober 99,3/November 160,3 mm: Minimum im Juli und Anstieg zum Spätherbst. Die Grafik allein liefert keine Ursache. Fehlerfeedback: „Die Grafik beweist die Ursache“ → Beobachtungsmuster und kausale Erklärung auseinanderhalten. Keine Punkte für unbelegte Erklärungen wie eine allein aus den Diagrammen „bewiesene“ Meeres-, Wüsten- oder Stadtursache. Solche Erklärungen wären eine neue geographische Frage mit Lage-, Wind- und Oberflächenquellen.",
+          "criteria": [
+            "2 je Station: 1 korrekte Entwicklung + 1 mindestens zwei konkrete Monatswerte. Gleichwertige Monatsauswahl zählt; Ursache nur als Hypothese mit zusätzlicher Quelle, nicht als gesicherte Erklärung."
+          ]
+        },
+        {
+          "id": "go-m06-phoenix-seattle-e",
+          "kind": "reflection",
+          "adultOnlySolution": true,
+          "prompt": "E · Aussagen prüfen (4 Punkte). Ein fiktiver Blog schreibt: „In Phoenix regnet es im Juni nie. In Seattle fallen jeden November genau 160,3 mm.“ Formuliere zu jeder Aussage eine genauere Version. Wende den Unterschied zwischen einem 30-Jahres-Normalwert und einem einzelnen Jahr auf beide Aussagen an; eine gemeinsame Erklärung genügt, wenn sie sich klar auf beide bezieht.",
+          "sample": "Phoenix Juni hat im Normal 0,5 mm, also nicht „nie Regen“; ein Normalmittel ist kein Tages-/Jahres-Nullbeleg. Seattle November hat im Normal 160,3 mm, aber einzelne November können darüber/darunter liegen; „jeden November genau“ ist falsch. Fehlerfeedback: „Die 160,3 mm gelten für jeden November“ → 30-Jahres-Normal und Streuung trennen.",
+          "criteria": [
+            "Je Aussage 2: 1 passende Zahl/Korrektur, 1 Einzeljahr-gegen-Normalwert-Grenze. Die Grenze darf bei beiden Aussagen gemeinsam klar formuliert werden, wenn die Anwendung auf beide erkennbar ist."
+          ]
+        },
+        {
+          "id": "go-m06-phoenix-seattle-transfer",
+          "kind": "reflection",
+          "adultOnlySolution": true,
+          "prompt": "Freiwilliger Transfer (6 getrennte Zusatzpunkte). Eine fiktive Reiseseite schreibt: „Phoenix ist den ganzen Sommer völlig trocken, Seattle hat jeden Monat gleich viel Niederschlag. Mit den Diagrammen wissen wir auch schon, wie das Wetter nächsten August wird.“ Widerlege oder begrenze alle drei Teilaussagen mit Zahlen bzw. mit der passenden Aussagegrenze der Normalwerte. Wähle eigene Belegmonate; die Reiseseite ist erfunden.",
+          "sample": "1. Phoenix ist im Sommer nicht völlig trocken: Juni-Normal 0,5 mm, aber Juli 23,1 und August 23,6 mm. 2. Seattle ist nicht jeden Monat gleich nass: Juli 15,2 mm gegen November 160,3 mm (oder ein anderer deutlicher Gegensatz). 3. Die 1991–2020-Normalen sind keine Vorhersage für nächsten August und erlauben keine sichere Angabe eines einzelnen Monatswetters.",
+          "criteria": [
+            "2 P für Gegenbeleg mit mindestens einem Juli-/Augustwert und korrekte Einschränkung „nicht den ganzen Sommer“.",
+            "2 P für zwei Monate mit Zahlen und die Schlussfolgerung.",
+            "2 P für die Zeit-/Aussagegrenze und einen passenden Unterschied zwischen Normalwert und tatsächlichem Jahr."
+          ]
+        }
+      ],
+      "releaseEvidence": {
+        "competencyRef": "Thüringer Lehrplan Geografie für das Gymnasium (Titeljahr 2012), § 2.2, PDF-Seite 16 / Druckseite 18, Zielstand Ende Klasse 8: komplexe Klimadarstellungen auswerten und vergleichen (M06). Hier nur zwei Flughafen-Stationsnormalen 1991–2020, NOAA NCEI, Abruf 25.10.2026. Die ältere Planfassung ist als Arbeitsgrundlage für 2026/27 gestützt. Die formale Klasse-7-Geltung und die konkrete Unterrichtsfolge sind offen.",
+        "checkedAt": "2026-11-29"
+      },
+      "cardsHeading": "Grafik und Stationsquellen",
+      "sourceCards": [
+        {
+          "title": "Grafik vergrössern",
+          "text": "Öffne die Vierfeldgrafik separat. Vergrössere sie, bis du die Monatsnamen und Achsenwerte gut lesen kannst.",
+          "sourceLabel": "Vierfeldgrafik öffnen (PNG)",
+          "sourceUrl": "assets/gm06-klimavergleich-phoenix-seattle.png",
+          "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/gm06-klimavergleich-phoenix-seattle.png",
+          "sourceNote": "Beide Flughafenstationen sind auf demselben Bild dargestellt."
+        },
+        {
+          "title": "Grafik auf Papier vergleichen",
+          "text": "Lege die beiden Stationsseiten nebeneinander. Temperatur und Niederschlag haben auf beiden Seiten jeweils dieselbe Skala.",
+          "sourceLabel": "Stationsgrafiken für A4 öffnen (PDF, zwei Seiten)",
+          "sourceUrl": "assets/gm06-stationsgrafiken.pdf",
+          "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/gm06-stationsgrafiken.pdf",
+          "sourceNote": "Grafikbeilage zur eigenen Darstellung der NOAA/NCEI-Stationsnormalen 1991–2020."
+        },
+        {
+          "title": "Datenquelle Phoenix",
+          "text": "NOAA/NCEI · Phoenix Sky Harbor Intl AP (USW00023183). Die Tabellen enthalten die Klimanormalwerte dieser Flughafenstation für 1991–2020.",
+          "sourceLabel": "Amtliche Monatsübersicht Phoenix öffnen",
+          "sourceUrl": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&endDate=9996-12-31&format=pdf&startDate=0001-01-01&stations=USW00023183",
+          "sourceNote": "Seite 1: mittlere Temperatur in °F. Seite 2: mittlere monatliche Niederschlagssumme in Zoll. Datenabruf für die Grafik am 25.10.2026, Werte am 29.11.2026 erneut abgeglichen."
+        },
+        {
+          "title": "Datenquelle Seattle",
+          "text": "NOAA/NCEI · Seattle Tacoma Intl AP (USW00024233). Die Tabellen enthalten die Klimanormalwerte dieser Flughafenstation für 1991–2020.",
+          "sourceLabel": "Amtliche Monatsübersicht Seattle öffnen",
+          "sourceUrl": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=normals-monthly-1991-2020&endDate=9996-12-31&format=pdf&startDate=0001-01-01&stations=USW00024233",
+          "sourceNote": "Seite 1: mittlere Temperatur in °F. Seite 2: mittlere monatliche Niederschlagssumme in Zoll. Datenabruf für die Grafik am 25.10.2026, Werte am 29.11.2026 erneut abgeglichen."
+        }
+      ],
+      "showSourceCardsInAdult": true
     }
   ]
 };

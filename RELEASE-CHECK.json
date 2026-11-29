@@ -1,272 +1,245 @@
 {
-  "date": "2026-11-29T15:14:16.702Z",
-  "status": "LOCAL_GATES_ACCEPTED_FINAL_PACKAGE_REVIEW_PENDING",
-  "version": "2026.11.29-fr-aushang.1",
-  "topicId": "fr-cartes-postales-aushang",
-  "feedbackTaskId": "fr-cartes-3",
-  "adultPrintTaskId": "fr-cartes-5",
-  "parent": {
-    "path": "output/release-fr-aushang-feedback-20261129/v2-adult-c-print/candidate-build-manifest-v2.json",
-    "bytes": 28027,
-    "sha256": "33FBAD88DB019C01B68389C266C4FD4FB60F4F76A0AD410AE152B2740F5A7C28"
-  },
-  "baselineCommit": "dbff5abd253d62acb538cf16c7103eec2bae7645",
-  "rollbackCommit": "dbff5abd253d62acb538cf16c7103eec2bae7645",
+  "status": "SCOPED_LOCAL_APPLICATION_GATES_ACCEPTED_DELIVERY_AND_PRACTICAL_GATES_OPEN",
+  "version": "2026.11.29-geo-m06.2",
+  "topicId": "go-m06-phoenix-seattle-klimavergleich",
+  "baselineCommit": "bf3ed37876225cd8c01420997cd6ba9e1d56ff95",
+  "rollbackCommit": "bf3ed37876225cd8c01420997cd6ba9e1d56ff95",
   "expectedInventory": {
-    "topics": 246,
-    "tasks": 1083
+    "topics": 247,
+    "tasks": 1089
   },
-  "inheritedFeedbackEvidence": {
-    "fieldAcceptance": {
-      "path": "output/leitung-20261129/fr-l-next-material-rest-selection/root-a2-feedback-fields-adoption.json",
-      "bytes": 1470,
-      "sha256": "4FBACA678F348A009F5BE49CEE6CE075C78F47295707849077AB9547F0D0CB15"
+  "history": {
+    "originalDataRetrieved": "2026-10-25",
+    "rawData": {
+      "path": "wissen/recherche/materialien/gm06-noaa-klimanormalen-1991-2020.json",
+      "bytes": 1290,
+      "sha256": "8CB13B517D6D9D5C21AEC626A5FB625D7F4D5AB3F62222223F01100920A608E4"
     },
-    "fieldDeltaEvidence": {
-      "path": "output/leitung-20261129/fr-l-next-material-rest-selection/independent-task-feedback-review/field-delta-verification.json",
-      "bytes": 9160,
-      "sha256": "36A5D6D4BCB6949C2C2A0EF7394605EEBA29CC107E34678AFFCBC6388D1F1A07"
+    "localMaterialAcceptanceDate": "2026-11-23",
+    "localPair": {
+      "path": "output/leitung-20261123/geografie-m06-climate-prepared-material-decision/child-output-v2/root-material-adoption.json",
+      "bytes": 8256,
+      "sha256": "21C845C3B737A4E5ACD1375AAD325D04639278AB96444325632366B6DCE1A500"
     },
-    "releaseEvidenceChanged": false
-  },
-  "historicalV1": {
-    "staticAdoption": {
-      "path": "output/release-fr-aushang-feedback-20261129/root-candidate-v1-static-adoption.json",
-      "bytes": 1380,
-      "sha256": "A4A772D3E8E5C206727E3DAC59D222E5B6DD1202F90071BAEE8045B5A67EC359"
+    "isolatedTextReviewDate": "2026-11-29",
+    "sourceGate": {
+      "path": "output/leitung-20261129/website-geo-m06-source-revalidation/root-source-adoption.json",
+      "bytes": 2050,
+      "sha256": "CEB1479415F0ACE6AF2C4FB98DDEA97DA0FF05690DBCD135D2CD26335C2B7BDE"
     },
-    "probeAdoption": {
-      "path": "output/release-fr-aushang-feedback-20261129/root-runtime-v1-probe-adoption.json",
-      "bytes": 1880,
-      "sha256": "DFAB3C95AABDA3488D0E4B4D1FBB2A456556CD79C6893234B740799A8180BA61"
+    "textGate": {
+      "path": "output/leitung-20261129/website-geo-m06-climate-app-draft/root-v2-text-role-adoption.json",
+      "bytes": 2576,
+      "sha256": "39DAE83A1D0E3F9C4482433131B1519AB35FBD9D48B9B8F82E7E7799B8FD2003"
     },
-    "adultLayoutFinding": {
-      "path": "output/release-fr-aushang-feedback-20261129/root-v1-adult-c-layout-finding.json",
-      "bytes": 2397,
-      "sha256": "EE00D9C0973D0BA0546B90780FC706AF53159B946C1752DBE379F2B2CDEEDDCA"
+    "priorMechanicalPilot": {
+      "path": "output/release-geo-m06-climate-20261129/root-independent-graph-pilot-adoption.json",
+      "bytes": 1485,
+      "sha256": "7B9969A09541B1136FD9AC6E7029D5B58A43036130F984FDC456E99021CF775A"
     },
-    "adultManifest": {
-      "path": "output/release-fr-aushang-feedback-20261129/runtime-v1-adult-a4/manifest.json",
-      "bytes": 40949,
-      "sha256": "DE08ACBABAF44884DB2C42312D7956F1B8D0D9343EAA62744CD669F098430E03"
+    "priorMobileGraphReadabilityAccepted": false,
+    "remedy": {
+      "path": "output/release-geo-m06-climate-20261129/graph-readability-remedy-decision/root-remedy-selection.json",
+      "bytes": 1889,
+      "sha256": "70C20F75B46CAD650674A0CE82FD864C6A3C79042BE7BAD9182D12F89334685F"
     },
-    "adultProcess": {
-      "path": "output/release-fr-aushang-feedback-20261129/runtime-v1-adult-a4/process.json",
-      "bytes": 2022,
-      "sha256": "25ED3AC9480ABC4DA56413E656D3BE981C3125DE365EF23656F3876B1A06D354"
+    "publicationCriteria": {
+      "path": "output/leitung-20261129/geo-m06-publication-fachgate-scope-review/root-scoped-publication-criteria-v2.json",
+      "bytes": 4620,
+      "sha256": "3E1123126AF801E4440CAD3687CA67B13753F75927DB7B6E0F1E86BFAA8539E2"
     },
-    "observed": "A2 complete on page 2. C prompt and model on page 2; both criteria on page 3.",
-    "captureExit": 0,
-    "pythonStartupExit": 1,
-    "pdfAuditExit": 1,
-    "popplerExit": 0
-  },
-  "scope": "RC-only final package over V2. Catalog, HTML, renderer, CSS, assets and state are byte-identical to V2.",
-  "pending": [
-    "Independent final-package review",
-    "Separate publication authorization and public verification"
-  ],
-  "v2AdultPrintVerified": true,
-  "wholeSubjectAcceptance": false,
-  "annualAcceptance": false,
-  "actualReadingObserved": false,
-  "published": false,
-  "publicationApproved": false,
-  "localEvidence": {
-    "rootLocalGate": {
-      "path": "output/release-fr-aushang-feedback-20261129/root-local-release-gates-adoption.json",
-      "bytes": 5355,
-      "sha256": "DFEDBA80DFE15C02DB3181B64820AE93BE4AF587DF31E1326C54BF312957B7E9"
-    },
-    "rootAdoptions": {
-      "feedbackFields": {
-        "path": "output/leitung-20261129/fr-l-next-material-rest-selection/root-a2-feedback-fields-adoption.json",
-        "bytes": 1470,
-        "sha256": "4FBACA678F348A009F5BE49CEE6CE075C78F47295707849077AB9547F0D0CB15"
-      },
-      "initialStatic": {
-        "path": "output/release-fr-aushang-feedback-20261129/root-candidate-v1-static-adoption.json",
-        "bytes": 1380,
-        "sha256": "A4A772D3E8E5C206727E3DAC59D222E5B6DD1202F90071BAEE8045B5A67EC359"
-      },
-      "initialDomProbe": {
-        "path": "output/release-fr-aushang-feedback-20261129/root-runtime-v1-probe-adoption.json",
-        "bytes": 1880,
-        "sha256": "DFAB3C95AABDA3488D0E4B4D1FBB2A456556CD79C6893234B740799A8180BA61"
-      },
-      "v2Static": {
-        "path": "output/release-fr-aushang-feedback-20261129/root-v2-css-parity-adoption.json",
-        "bytes": 1448,
-        "sha256": "BDF19AC0BF2C0462BA0B9728C7115FE84AF77C2BF82BC4E764D562CD862BDE61"
-      },
-      "adultOutput": {
-        "path": "output/release-fr-aushang-feedback-20261129/root-v2-independent-adult-a4-adoption.json",
-        "bytes": 1506,
-        "sha256": "368D86584B143CFF62B50986B98D67CFA59872934F6EA3FAD1F651FBE6A49827"
-      },
-      "remaining": {
-        "path": "output/release-fr-aushang-feedback-20261129/root-v2-independent-remaining-adoption.json",
-        "bytes": 2157,
-        "sha256": "CB1FECB388E6B00E7560923F21119D2E765901A058B814627E5C4144DB9BD09E"
-      }
-    },
-    "independentReviews": {
-      "feedbackFields": {
-        "review": {
-          "path": "output/leitung-20261129/fr-l-next-material-rest-selection/independent-task-feedback-review/review.json",
-          "bytes": 2598,
-          "sha256": "C4285ACA6FF9CF37CDF313B26FECEB733C000EF96D06F44F1ED2EA0C946357BF"
-        },
-        "exactStatus": "PASS_SCOPED_FR_L_S2_A2_TWO_ADULT_FEEDBACK_FIELDS"
-      },
-      "v2Static": {
-        "review": {
-          "path": "output/release-fr-aushang-feedback-20261129/independent-v2-css-parity-review/manifest.json",
-          "bytes": 84022,
-          "sha256": "C8065F540CBE33FA2075AE8BBF5C8BA8A4285C08E75825C8BFA5845AEB7CBAE1"
-        },
-        "exactStatus": "PASS_SCOPED_FR_A2_V2_ADULT_C_CSS_PARITY_ONLY"
-      },
-      "adultOutput": {
-        "review": {
-          "path": "output/release-fr-aushang-feedback-20261129/independent-v2-actual-adult-a4-review/manifest.json",
-          "bytes": 62826,
-          "sha256": "5A70D85629D231862D7968430409BDB60108CCB277D46DD982068E3B3D2ECE20"
-        },
-        "exactStatus": "PASS_INDEPENDENT_SCOPED_FR_A2_V2_ACTUAL_ADULT_A4_EVIDENCE"
-      },
-      "remaining": {
-        "review": {
-          "path": "output/release-fr-aushang-feedback-20261129/independent-v2-remaining-evidence-review/manifest.json",
-          "bytes": 66960,
-          "sha256": "D59D02292BF7DE68F816937FC1103F9DD7107D38F33CD3AFCA27054DF9F4941D"
-        },
-        "exactStatus": "PASS_INDEPENDENT_SCOPED_FR_A2_V2_REMAINING_MOBILE_BACKUP_AND_OPEN_CHILD_A4"
-      }
-    },
-    "remainingIndependent": {
+    "remedyCodeGate": {
       "adoption": {
-        "path": "output/release-fr-aushang-feedback-20261129/root-v2-independent-remaining-adoption.json",
-        "bytes": 2157,
-        "sha256": "CB1FECB388E6B00E7560923F21119D2E765901A058B814627E5C4144DB9BD09E"
-      },
-      "manifest": {
-        "path": "output/release-fr-aushang-feedback-20261129/independent-v2-remaining-evidence-review/manifest.json",
-        "bytes": 66960,
-        "sha256": "D59D02292BF7DE68F816937FC1103F9DD7107D38F33CD3AFCA27054DF9F4941D"
+        "path": "output/release-geo-m06-climate-20261129/root-remedy-text-code-adoption.json",
+        "bytes": 2341,
+        "sha256": "CDC0EE144484A2D6B176042F3C119C151D43D30DD45E646E5AAE0F90CB610CD4"
       },
       "review": {
-        "path": "output/release-fr-aushang-feedback-20261129/independent-v2-remaining-evidence-review/review.json",
-        "bytes": 65227,
-        "sha256": "78FBC2514431CF4A1FCA7D2C80475DD0ECA9DC0B1D6BE803407351878608894C"
+        "path": "output/release-geo-m06-climate-20261129/graph-readability-remedy-draft/delta-v2/independent-delta-review/review.json",
+        "bytes": 815,
+        "sha256": "C0CF692894D9461970E558440901E6B41DBDB85AB5AB65EBE73D83F8C109AA19"
       },
-      "status": "ROOT_ACCEPTED_INDEPENDENT_SCOPED_FR_A2_V2_REMAINING_EVIDENCE",
-      "exactIndependentStatus": "PASS_INDEPENDENT_SCOPED_FR_A2_V2_REMAINING_MOBILE_BACKUP_AND_OPEN_CHILD_A4"
+      "manifest": {
+        "path": "output/release-geo-m06-climate-20261129/graph-readability-remedy-draft/delta-v2/independent-delta-review/manifest.json",
+        "bytes": 2939,
+        "sha256": "0131AEB32775217F987133A5A8D63A8CD69035C35C21EABC2789ACD0E5375200"
+      },
+      "rootStatus": "ROOT_ACCEPTED_SCOPED_GEO_M06_REMEDY_TEXT_CODE_WITH_F1_GUARD",
+      "reviewStatus": "PASS_SCOPED_M06_F1_ADULT_ARRAY_GUARD_EXACT_DELTA",
+      "acceptedForIsolatedBuild": true
     },
-    "rootReuse": "Accepted V1 DOM probe through exact unchanged screen/read/state paths; initial/late child only measured print DOM, no extra PDFs.",
-    "rootLimits": [
-      "Targeted emulated320/390 reachability, no physical device/printer or blanket all-card guarantee",
-      "Actual learner/lesson order, French whole component/subject and all eleven year gates remain open",
-      "No public delivery or upload approved by this local gate"
-    ],
-    "producerRun": {
-      "path": "output/release-fr-aushang-feedback-20261129/runtime-v2-remaining/manifest.json",
-      "bytes": 31397,
-      "sha256": "E9033EBD9C24BFEDDCFB7FB976144D5C8996E995A94A457F42E47D3719A37CB4"
-    },
-    "adult": {
-      "pdf": {
-        "path": "output/release-fr-aushang-feedback-20261129/runtime-v2-adult-a4/adult.pdf",
-        "bytes": 108736,
-        "sha256": "2F203DA2A9B6E26F4B6119EA64458DFE53AD0EFF3EB77D04CC757C90837DD007"
+    "standalonePaperGate": {
+      "adoption": {
+        "path": "output/release-geo-m06-climate-20261129/root-two-station-paper-adoption.json",
+        "bytes": 2032,
+        "sha256": "FEFF6AF7A55759A18634AA387931A3E039DE6FC39E674C9ACF69EB6B30FF2014"
       },
-      "pages": 3,
-      "A2Page": 2,
-      "CPage": 3
-    },
-    "child": {
-      "pdf": {
-        "path": "output/release-fr-aushang-feedback-20261129/runtime-v2-remaining/child-a4/child.pdf",
-        "bytes": 95350,
-        "sha256": "6BAE6FC4D5CFC44979979AF3B1DDC9EB8A666210C1CEAB968C4AC136F1829AF0"
+      "review": {
+        "path": "output/pdf/geo-m06-station-graphs-20261129-v1/independent-paper-review/report.md",
+        "bytes": 4574,
+        "sha256": "A04B2F210FF86383D2EB040D4F0164C0707A30FE95FCF9AFA0FAB54B55F05D77"
       },
-      "pages": 3,
-      "pdfPhase": "open-aushang",
-      "initialAndLatePhases": "Print DOM only"
-    },
-    "mobile": "Seven specific text targets and plan reachability at each of 320 and 390 px in the tested contexts.",
-    "backup": {
-      "actualFile": {
-        "path": "output/release-fr-aushang-feedback-20261129/runtime-v2-remaining/main/actual-synthetic-backup.json",
-        "bytes": 917,
-        "sha256": "224A3EBC09D05C6F5FD68C6FC79921564DA97328D5E11EE15F01AA2BB64E3AE4"
+      "manifest": {
+        "path": "output/pdf/geo-m06-station-graphs-20261129-v1/independent-paper-review/manifest.json",
+        "bytes": 6983,
+        "sha256": "812410A023C7D26D70A6A7326C1EF7A663E6CC87A19B20BCE3FCC058A76C1F39"
       },
-      "scope": "Synthetic filled export, confirmed fresh import, reload and cleanup."
-    },
-    "processes": {
-      "v1Build": {
-        "path": "output/release-fr-aushang-feedback-20261129/root-candidate-v1-build-process.json",
-        "bytes": 868,
-        "sha256": "6063049C8528031DF14333551D318C6B8F36861712FBF08716815A29C1CB180A"
-      },
-      "v2Build": {
-        "path": "output/release-fr-aushang-feedback-20261129/v2-adult-c-print/process-receipt.json",
-        "bytes": 1295,
-        "sha256": "46B1550CE0908F37796824F6EFCDF3A653918359E55772CB352D46F3A9ACEE25"
-      },
-      "v2BuildStops": [
-        {
-          "path": "output/release-fr-aushang-feedback-20261129/v2-adult-c-print/prewrite-stop.json",
-          "bytes": 1873,
-          "sha256": "AE02F17F8758F4F764BC4B3D0B251B50619C92E60DE63A71A7C8D2F343C0A0EF"
-        },
-        {
-          "path": "output/release-fr-aushang-feedback-20261129/v2-adult-c-print/empty-target-stop.json",
-          "bytes": 1599,
-          "sha256": "EE5450562AB115591F06384A071165DAE97D78636BC3F44CADAA64D63A7EA797"
-        }
-      ],
-      "v1Adult": {
-        "path": "output/release-fr-aushang-feedback-20261129/runtime-v1-adult-a4/process.json",
-        "bytes": 2022,
-        "sha256": "25ED3AC9480ABC4DA56413E656D3BE981C3125DE365EF23656F3876B1A06D354"
-      },
-      "v2Adult": {
-        "path": "output/release-fr-aushang-feedback-20261129/runtime-v2-adult-a4/process.json",
-        "bytes": 1477,
-        "sha256": "399326FFC64D447AD19D0BAF32E519B2665378DA6AA22632B2E34441F9656C4E"
-      },
-      "v2RestProbe": {
-        "path": "output/release-fr-aushang-feedback-20261129/runtime-v2-remaining/probe/process.json",
-        "bytes": 2870,
-        "sha256": "CEE195355A7488752D072415056D62ECE1D7A1F9AF1CB5469600DF7796A16B17"
-      },
-      "v2RestMain": {
-        "path": "output/release-fr-aushang-feedback-20261129/runtime-v2-remaining/main/process.json",
-        "bytes": 1103,
-        "sha256": "78536CCBEDE1345E716CB3F1C330F55F361435A2EB11B14582971C1926527426"
-      },
-      "v2ChildCapture": {
-        "path": "output/release-fr-aushang-feedback-20261129/runtime-v2-remaining/child-a4/process.json",
-        "bytes": 1159,
-        "sha256": "A79C951EA7C9ABB7F5C9B9859CA9CFFDC3981001CA5F73A883374C8DCBEF832A"
-      },
-      "v2ChildPoppler": {
-        "path": "output/release-fr-aushang-feedback-20261129/runtime-v2-remaining/child-a4/poppler-process.json",
-        "bytes": 385,
-        "sha256": "6FDBD61C50193CCCA2161F19B854CC3E68C9917B53AC233116D92DBB91B4A036"
-      },
-      "v2ChildPython": {
-        "path": "output/release-fr-aushang-feedback-20261129/runtime-v2-remaining/child-a4/python-audit-process.json",
-        "bytes": 773,
-        "sha256": "C59EDBF52E2EE19E883C45B4396054D02D6245C9BB8622BDA8466892BDA5C09F"
-      }
+      "rootStatus": "ROOT_ACCEPTED_SCOPED_GEO_M06_TWO_STATION_A4_PAPER_ARTIFACT",
+      "reviewStatus": "PASS_SCOPED_GEO_M06_TWO_STATION_A4_PAPER_ARTIFACT",
+      "acceptedForIsolatedBuild": true
     }
   },
-  "correctionHistory": {
-    "a2": "The two adopted V1 feedback fields repair the A2 model and source-line criterion; the child prompt and points are unchanged.",
-    "adultC": "The actual V1 C criteria were orphaned on page 3. V2 changes the one Adult CSS rule and RELEASE-CHECK only.",
-    "failures": "Separate V2 build stops, V1 Python startup failure and V1 PDF layout finding remain in their original process receipts."
+  "pending": [
+    "Independent final package review",
+    "Separate Root upload decision",
+    "Git/Pages, HTTPS and public UI",
+    "Native PDF viewer painting, physical devices and printers, child performance, school sequence, whole subject and year"
+  ],
+  "published": false,
+  "publicationApproved": false,
+  "wholeSubjectAcceptance": false,
+  "annualAcceptance": false,
+  "parent": {
+    "path": "output/release-geo-m06-climate-20261129/candidate-build-manifest-v2.json",
+    "bytes": 38103,
+    "sha256": "4DD0D5FB37180086B37B7C6C896D21CC991D41D4689266B1BD9BE9E1F2FC7388"
   },
-  "scopedLocalEvidenceAccepted": true
+  "localEvidence": {
+    "parent": {
+      "path": "output/release-geo-m06-climate-20261129/candidate-build-manifest-v2.json",
+      "bytes": 38103,
+      "sha256": "4DD0D5FB37180086B37B7C6C896D21CC991D41D4689266B1BD9BE9E1F2FC7388"
+    },
+    "gates": {
+      "source": {
+        "path": "output/leitung-20261129/website-geo-m06-source-revalidation/root-source-adoption.json",
+        "bytes": 2050,
+        "sha256": "CEB1479415F0ACE6AF2C4FB98DDEA97DA0FF05690DBCD135D2CD26335C2B7BDE"
+      },
+      "text": {
+        "path": "output/leitung-20261129/website-geo-m06-climate-app-draft/root-v2-text-role-adoption.json",
+        "bytes": 2576,
+        "sha256": "39DAE83A1D0E3F9C4482433131B1519AB35FBD9D48B9B8F82E7E7799B8FD2003"
+      },
+      "criteria": {
+        "path": "output/leitung-20261129/geo-m06-publication-fachgate-scope-review/root-scoped-publication-criteria-v2.json",
+        "bytes": 4620,
+        "sha256": "3E1123126AF801E4440CAD3687CA67B13753F75927DB7B6E0F1E86BFAA8539E2"
+      },
+      "code": {
+        "path": "output/release-geo-m06-climate-20261129/root-remedy-text-code-adoption.json",
+        "bytes": 2341,
+        "sha256": "CDC0EE144484A2D6B176042F3C119C151D43D30DD45E646E5AAE0F90CB610CD4"
+      },
+      "paper": {
+        "path": "output/release-geo-m06-climate-20261129/root-two-station-paper-adoption.json",
+        "bytes": 2032,
+        "sha256": "FEFF6AF7A55759A18634AA387931A3E039DE6FC39E674C9ACF69EB6B30FF2014"
+      },
+      "static": {
+        "path": "output/release-geo-m06-climate-20261129/root-runtime-v2-static-parity-adoption.json",
+        "bytes": 1742,
+        "sha256": "5D78890FCB505222783927D0ECDE8B433C72506354625366CDBD8C2413FA264D"
+      },
+      "zoom": {
+        "path": "output/release-geo-m06-climate-20261129/root-v2-zoom-evidence-adoption.json",
+        "bytes": 2425,
+        "sha256": "ADC665E65D8C5D8CC9F4E735CA8F74C227DF5A37777C8D1CAA32E611C4513D54"
+      },
+      "screen": {
+        "path": "output/release-geo-m06-climate-20261129/root-v2-screen-qualified-reuse-adoption.json",
+        "bytes": 4593,
+        "sha256": "A2F08E026484829F5D2A719C326BAB3AE2295FC446F35926F0853D292B6F323E"
+      }
+    },
+    "printManifest": {
+      "path": "output/release-geo-m06-climate-20261129/runtime-v2-remaining/qualified-print-terminal-manifest.json",
+      "bytes": 17154,
+      "sha256": "5C3BF8E20D258210350DF66EE4C4BB4275549BC088D62BCFB759E787D183731D"
+    },
+    "print": {
+      "child": {
+        "pdf": {
+          "path": "output/release-geo-m06-climate-20261129/runtime-v2-remaining/child-a4/child.pdf",
+          "bytes": 166685,
+          "sha256": "1C6D490EEEBBBF96AE2C3C92B6E6456A24F445CB073F1119252D1E59EF9D3866"
+        },
+        "process": {
+          "path": "output/release-geo-m06-climate-20261129/runtime-v2-remaining/child-a4/process.json",
+          "bytes": 1203,
+          "sha256": "44E28E6A4D520223FEDEF7B8A40740532FF67E6D9DD552CE7BCC21F6D527644A"
+        },
+        "audit": {
+          "path": "output/release-geo-m06-climate-20261129/runtime-v2-remaining/child-a4/pdf-audit.json",
+          "bytes": 361150,
+          "sha256": "648FF4C236AB3B223E15D896A157758335CA7D42CB5D0E6ADC61F80BA8C457F9"
+        },
+        "personalSight": {
+          "path": "output/release-geo-m06-climate-20261129/runtime-v2-remaining/child-a4/personal-sight.json",
+          "bytes": 2682,
+          "sha256": "CC3AB6A35BE9B54EDFE9042C4625D86FCD8524F3E0F37170FFBB4BBEA3CECF4A"
+        }
+      },
+      "adult": {
+        "pdf": {
+          "path": "output/release-geo-m06-climate-20261129/runtime-v2-remaining/adult-a4/adult.pdf",
+          "bytes": 184925,
+          "sha256": "4B997F6BA6517C7304333A171A5F4C5047680C6800BC2FC986FF106DE079A501"
+        },
+        "process": {
+          "path": "output/release-geo-m06-climate-20261129/runtime-v2-remaining/adult-a4/process.json",
+          "bytes": 1203,
+          "sha256": "BAA0766405C960B732117DCFED276B54194054A0F427BA5AF948AA6C3238822E"
+        },
+        "audit": {
+          "path": "output/release-geo-m06-climate-20261129/runtime-v2-remaining/adult-a4/pdf-audit.json",
+          "bytes": 546368,
+          "sha256": "B2B8F80FB2E4A8EE66BB424DD67FC9BD640F53E62EFCF64BCDF9DFDB16AFAB44"
+        },
+        "personalSight": {
+          "path": "output/release-geo-m06-climate-20261129/runtime-v2-remaining/adult-a4/personal-sight.json",
+          "bytes": 2244,
+          "sha256": "B4BD9918CF19A11001447414B9ABA496FF087E4222EA067D2B76793ACBE39ABF"
+        }
+      }
+    },
+    "appPrintAdoption": {
+      "path": "output/release-geo-m06-climate-20261129/root-v2-final-app-print-adoption.json",
+      "bytes": 3179,
+      "sha256": "953242DE1D37DB5509927C7F7D9B16AFD52CA1A8C79AA3AD867421FD7DCB80BD"
+    },
+    "independentPrintReview": {
+      "path": "output/release-geo-m06-climate-20261129/independent-v2-final-app-print-review/review.json",
+      "bytes": 5467,
+      "sha256": "F4B821FDDD34E87512D56F28E8AD58D3C224BD125A57DB6494EC3CA57E6ACC5E"
+    },
+    "independentPrintManifest": {
+      "path": "output/release-geo-m06-climate-20261129/independent-v2-final-app-print-review/manifest.json",
+      "bytes": 47535,
+      "sha256": "4A60F1907909658F6E42845838735CA21E6D23DA26444152004DB4310424C221"
+    },
+    "rootPrintSight": {
+      "path": "output/release-geo-m06-climate-20261129/root-v2-app-print-personal-sight.json",
+      "bytes": 4494,
+      "sha256": "96E93103F5633E98EBEEA5BF1C21C4DC672E484F66CE14287C812CD59D30C855"
+    },
+    "screenScope": [
+      "six real manual responses before abort, exact per-task state and no child models/rubrics",
+      "39 child text targets and 17 companion source-card targets at each 320/390 with full line and nine-hit geometry; exact source row 390 opened",
+      "actual local child/companion PDF URL navigation 200 application/pdf only; adult PNG exact local URL/200 image/png and decoded natural size",
+      "six synthetic answers including multiline text before/after reload, actual 653-byte blob download, confirmed clean-context import/reload, UI clearing and removed isolated keys",
+      "143 candidate byte identities before/after"
+    ],
+    "screenNodeExit": 1,
+    "screenShellExit": 1,
+    "wholeBrowserRunPassed": false,
+    "pdfViewerPaintingAccepted": false,
+    "zoomScope": "Local desktop Chrome158.0.8127.37,320/390x900,DPR1,actualmouseclick/wheel. Sixselectedscreens: Jun/Julbothstationsandplotrows atbothwidths; axessight320only,geometry390. No fullgraphsimultaneous/all12monthuniversality.",
+    "appA4Pages": {
+      "child": 4,
+      "adult": 3
+    },
+    "compactOverview": "Small labels in the App print overview; the separate accepted two-page station handout supports comparison."
+  },
+  "finalPackageReviewAccepted": false
 }

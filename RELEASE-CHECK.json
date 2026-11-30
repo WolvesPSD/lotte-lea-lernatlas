@@ -1,59 +1,37 @@
 {
-  "status": "LOCAL_MU02_RELEASE_GATES_ACCEPTED_PUBLICATION_PENDING",
-  "version": "2026.11.30-mu02-rhythmus.1",
-  "topicId": "mu02-zwei-instrumente",
-  "baselineCommit": "c8047c85dca449453a50c9731f26c4f13a814634",
+  "status": "LOCAL_H02B_GATES_ACCEPTED_FINAL_PACKAGE_AND_PUBLIC_DELIVERY_PENDING",
+  "version": "2026.11.30-ge-h02b-versorgung.1",
+  "topicId": "ge-h02b-tenochtitlan-1521-versorgung",
+  "baselineCommit": "ab225a4a48f7466080a2bdf2fc1549f7addf402c",
   "expectedInventory": {
-    "topics": 248,
+    "topics": 249,
     "tasks": 1094
   },
-  "textGate": {
-    "path": "output/leitung-20261129/website-mu02-rhythm-existing-topic-readiness/root-app-draft-v2-adoption.json",
-    "bytes": 1734,
-    "sha256": "6D765B0F2D603E8A49ECC199923EB60377C33ED63C533D9241ECC2FC72EC6AEA"
-  },
-  "pending": [
-    "independentFinalPackageParity",
-    "publicGitPagesHttpsAndUiDelivery"
-  ],
-  "actualPlayingObserved": false,
-  "wholeMu02ParentAccepted": false,
-  "annualAccepted": false,
-  "published": false,
-  "publicationApproved": false,
-  "paperGate": {
-    "path": "output/release-mu02-rhythmus-20261129/root-playing-card-paper-adoption.json",
-    "bytes": 1654,
-    "sha256": "21BB7A59378B9B9137D373F69B1309C57D7EABD1C45FA69B9B6346DC1FA015E7"
-  },
-  "handoutFieldsGate": {
-    "path": "output/release-mu02-rhythmus-20261129/root-handout-fields-adoption.json",
-    "bytes": 1375,
-    "sha256": "C4C06ABE4F48DA238BBD3945C0CA14E760209A144ABE40D516D8A77FEE97DFDA"
-  },
-  "acceptedPriorScope": "V1 independent static and four-stage DOM/phase/grid pilot; reuse subject to V2 parity. Separate playing-card PDF accepted, not app-link/runtime acceptance.",
   "acceptedLocalGates": [
     {
-      "path": "output/release-mu02-rhythmus-20261129/root-static-candidate-v2-adoption.json",
-      "bytes": 2091,
-      "sha256": "0287B9CC778D8C1C58EC3F035C8B782D0EE7023B48419AAF493DDE0019AA494C"
+      "path": "output/release-ge-h02b-versorgung-20261130/root-static-adoption.json",
+      "bytes": 1085,
+      "sha256": "59EB3D06719CB9C757A0474200480A328196FD1B3E75E98ED005BCDEAC426696"
     },
     {
-      "path": "output/release-mu02-rhythmus-20261129/root-playing-card-paper-adoption.json",
-      "bytes": 1654,
-      "sha256": "21BB7A59378B9B9137D373F69B1309C57D7EABD1C45FA69B9B6346DC1FA015E7"
+      "path": "output/release-ge-h02b-versorgung-20261130/root-runtime-partial-adoption.json",
+      "bytes": 1208,
+      "sha256": "FB557672E83BE40F1B5B002A2AB5FFC2F54977B64084937863FF9C9D33328441"
     },
     {
-      "path": "output/release-mu02-rhythmus-20261129/root-runtime-v2-independent-adoption.json",
-      "bytes": 2148,
-      "sha256": "C68C6E66D9788923AFA7172581E9A48FA69E6BA497716977DE1BE8E7A04B91E4"
-    },
-    {
-      "path": "output/release-mu02-rhythmus-20261129/root-mobile-v2-independent-adoption.json",
-      "bytes": 2564,
-      "sha256": "C1B010627289D32837A10BD266B69DB2DC2BF8FB7F801D05D60C331FD783B1B2"
+      "path": "output/release-ge-h02b-versorgung-20261130/root-runtime-rest-adoption.json",
+      "bytes": 1359,
+      "sha256": "5406780BB38FC0A1B9368CD20EDF5FA42EEE826A975482D054F4A43D34D5D866"
     }
   ],
-  "runtimeReviewedAt": "2026-11-30",
-  "scope": "Originale Probe e283f2 Exit1 bewahrt; getrennter Quellenrest und qualifizierter Rest je Exit0, mobile Nachprobe gesondert Exit0. Kein Einserien-Gesamtpass. Lokale Papier-/Appdrucke, Rollen, gefuellter echter Backup/FreshImport/Reload und konkrete mobile Erreichbarkeit angenommen. V1-Raster bei320px bleibt klein; vorhandener Textzugang und grosse Papiergrafik. Keine technischen Zugriffssperren oder nativePDFPainting-Abnahme."
+  "qualifiedReuse": "Four initial V2 groups from actual Exit1 plus direct recorded guide source; separate V3 source/cleanup/mobile/state and two actual A4 gates with actual Exit0. No single-series aggregate pass.",
+  "pending": [
+    "independentFinalPackageParity",
+    "GitPagesHttpsPublicUIDelivery"
+  ],
+  "actualChildPerformanceObserved": false,
+  "wholeOriginalParentAccepted": false,
+  "annualAccepted": false,
+  "published": false,
+  "publicationApproved": false
 }

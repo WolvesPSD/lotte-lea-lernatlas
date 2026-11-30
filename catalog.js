@@ -1,5 +1,5 @@
 window.LOTTE_CATALOG = {
-  "version": "2026.11.30-mu02-rhythmus.1",
+  "version": "2026.11.30-ge-h02b-versorgung.1",
   "status": "familienversion",
   "subjects": [
     {
@@ -26960,6 +26960,106 @@ window.LOTTE_CATALOG = {
         "alt": "A/B-Rhythmusraster. Die vollständigen Spalten und vier Instrumentenzeilen stehen in der Textalternative.",
         "caption": "Eigenes Rhythmusraster: T = Trommel, R = Rassel, · = kein neuer Einsatz. Die Spalten sind Achtelpositionen, keine acht Viertel.",
         "textAlternative": "Die Spaltenfolge ist 1, 1&, 2, 2&, 3, 3&, 4, 4&. In dieser Reihenfolge stehen in A für die Trommel T · T · T · T · und für die Rassel · R · R · R · R. In B stehen für die Trommel T · T · T · T · und für die Rassel · R · R · R R ·. Die Zeichen bedeuten genau das, was der Zeichenschlüssel erklärt."
+      }
+    },
+    {
+      "id": "ge-h02b-tenochtitlan-1521-versorgung",
+      "subjectId": "ge",
+      "title": "Wie erreichten Wasser und Nahrung die Stadt?",
+      "released": true,
+      "schoolModes": [
+        "gymnasium"
+      ],
+      "materialOnly": true,
+      "levelStatus": "grade78-flex",
+      "scope": "Geschichte · freiwillige Vertiefung im Doppeljahrgang 7/8. Ziel bis Ende Klasse 8. Wann das Thema im Unterricht vorkommt, ist offen.",
+      "tasks": [],
+      "releaseEvidence": {
+        "competencyRef": "Thüringer Geschichte-Lehrplan für das Gymnasium 2021, Klasse 7 im Schuljahr 2026/27. § 2.2.2, PDF-S. 21 / Druck-S. 23: Entdeckung und Europäisierung der „neuen“ Welt, Zielhorizont Ende Klasse 8. Hier eine quellengebundene Erklärung der unmittelbaren Versorgungsfolge für die belagerten Mexica in Tenochtitlan 1521. Schulfolge offen.",
+        "reviewNote": "Am 30.11.2026 unabhängig gegen die angenommenen Kinder- und Begleitmanuskripte geprüft. Dokumentierte lokale Rollen-, Quellen-, mobile Text-, Sicherungs-/Import- und getrennte A4-Ausgabenachweise sind im begrenzten Umfang angenommen; ursprüngliche Prüferabbrüche und gezielte Nachläufe bleiben erhalten. Kein Nachweis tatsächlicher Kinderleistung, physischer Geräte- oder Druckernutzung, ganzer Originalzeile oder Jahresabdeckung.",
+        "checkedAt": "2026-11-30"
+      },
+      "materialGuide": {
+        "child": [
+          {
+            "type": "paragraph",
+            "text": "1519 trafen Moctezuma und Cortés in Tenochtitlan aufeinander. Diese Karte handelt von einem späteren Ereignis: der Belagerung der Stadt 1521."
+          },
+          {
+            "type": "heading",
+            "text": "Kurze Quellenkarte"
+          },
+          {
+            "type": "paragraph",
+            "text": "Die Historikerin Nancy Fitch beschreibt, dass während der Belagerung Wasserleitungen zur Stadt unterbrochen wurden. Auch Lieferungen über den See wurden behindert. So erreichten Nahrung und Wasser die belagerten Mexica nicht mehr wie zuvor. Fitchs Zeitleiste ordnet die Unterbrechung der Wasserzufuhr dem Mai 1521 zu."
+          },
+          {
+            "type": "heading",
+            "text": "Deine Erklärung"
+          },
+          {
+            "type": "paragraph",
+            "text": "Wähle eine Angabe aus der Quellenkarte. Erkläre in eigenen Worten: Auf welchem Weg kam etwas zu den Menschen, was änderte sich an diesem Weg und was bedeutete das für ihre Versorgung? Nenne auch etwas, das du aus deiner gewählten Angabe über die Menschen nicht sicher erfahren kannst."
+          },
+          {
+            "type": "paragraph",
+            "text": "Falls du einen Anfang suchst: Zeige auf die Wörter, die dir bei der Frage „Wie kam es zu ihnen?“ helfen. Du kannst deine Erklärung erzählen oder auf Papier schreiben. Beides zählt gleich. Du brauchst nur die Quellenkarte."
+          },
+          {
+            "type": "paragraph",
+            "text": "Freiwillige Vertiefung, 0 Zusatzpunkte. Du kannst sie unabhängig vom Grundweg wählen. Die Aufgaben zum Treffen von 1519 brauchst du dafür nicht zu bearbeiten."
+          },
+          {
+            "type": "paragraph",
+            "text": "Die Quellenkarte fasst zwei englische Texte von Nancy Fitch für die American Historical Association (2004) auf Deutsch zusammen. Beide stammen von derselben Autorin. The Reconquest of Mexico · The Conquest of Mexico: Timeline"
+          }
+        ],
+        "adult": [
+          {
+            "type": "paragraph",
+            "text": "Geben Sie nur die Kinderansicht aus. Sie steht für sich oder schliesst an ein eigenes Vertiefungsinteresse an. Das Treffen von 1519 und Cortés’ berichteter Entschluss, Moctezuma in seine Gewalt zu bringen, gehören in einen anderen Zusammenhang als die Belagerung von 1521. Aus dem Entschluss wird hier keine spätere Versorgungsfolge abgeleitet."
+          },
+          {
+            "type": "heading",
+            "text": "Erst nach dem eigenen Versuch"
+          },
+          {
+            "type": "paragraph",
+            "text": "Eine mögliche mündliche oder schriftliche Erklärung lautet: „Ich stütze mich auf die Lieferungen über den See. Über den See kamen Lieferungen in die Stadt. Als auch diese Lieferungen während der Belagerung behindert wurden, gelangten lebenswichtige Güter nicht mehr wie zuvor zu den belagerten Mexica. Was eine bestimmte Familie noch bekam, erfahre ich daraus nicht.“"
+          },
+          {
+            "type": "paragraph",
+            "text": "Auch eine Erklärung über die Wasserleitung ist gleichwertig. Achten Sie darauf, ob das Kind seine gewählte Angabe tatsächlich mit einer Veränderung für Menschen verbindet. Nennt es nur das Ereignis, fragen Sie: „Was änderte sich dadurch für die Menschen, die auf diesen Weg angewiesen waren?“ Würdigen Sie eine andere belegbare Formulierung oder Aussagegrenze. Unterscheiden Sie die eigene Erklärung von einem gegebenen Hinweis oder Ihrem Modell. Ohne eigenen Versuch bleibt die Erklärung nicht erhoben."
+          },
+          {
+            "type": "heading",
+            "text": "Quellenrahmen"
+          },
+          {
+            "type": "sourceParagraph",
+            "text": "Eigene deutsche Sachparaphrase nach Nancy Fitch, American Historical Association, 2004. Die Darstellung The Reconquest of Mexico beschreibt die Versorgung der belagerten Mexica.",
+            "links": [
+              {
+                "label": "The Reconquest of Mexico",
+                "url": "https://www.historians.org/resource/the-reconquest-of-mexico/"
+              }
+            ]
+          },
+          {
+            "type": "sourceParagraph",
+            "text": "The Conquest of Mexico: Timeline stützt die Monatsangabe ausschliesslich für die Wasserunterbrechung. Die Zeitleiste stammt von derselben Autorin und ist keine unabhängige zweite Bestätigung. Die Texte begründen weder Mengen und Dauer noch eine gleichartige Versorgung aller Haushalte, Sterbezahlen oder langfristige Kolonialfolgen.",
+            "links": [
+              {
+                "label": "The Conquest of Mexico: Timeline",
+                "url": "https://www.historians.org/resource/the-conquest-of-mexico-timeline/"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Die freiwillige Vertiefung hat 0 Punkte. Der bestehende lokale 20-Punkte-Grundweg und seine getrennte 6-Punkte-Variante bleiben eigenständig. Weder weitere Recherche noch Rollenspiel, Nachbildung oder persönliche Schilderungen sind nötig. Das Beispiel ergänzt den dokumentierten H-02b-Teilrest; es begründet keine Ortsvorgabe und keine Gesamtannahme."
+          }
+        ]
       }
     }
   ]

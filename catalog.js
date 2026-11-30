@@ -1,5 +1,5 @@
 window.LOTTE_CATALOG = {
-  "version": "2026.11.30-mu02-weckerlin.1",
+  "version": "2026.11.30-go-m04-profil.1",
   "status": "familienversion",
   "subjects": [
     {
@@ -27192,6 +27192,62 @@ window.LOTTE_CATALOG = {
           {
             "type": "paragraph",
             "text": "Die gebundene historische Reproduktion ist laut Dateieintrag mit Public Domain Mark 1.0 gekennzeichnet. Daraus werden keine Rechte an Tonaufnahmen abgeleitet."
+          }
+        ]
+      }
+    },
+    {
+      "id": "go-m04-hoehenprofil-skizzieren",
+      "subjectId": "go",
+      "title": "Skizziere ein Höhenprofil",
+      "released": true,
+      "schoolModes": [
+        "gymnasium"
+      ],
+      "materialOnly": true,
+      "levelStatus": "grade8-outlook",
+      "scope": "Geografie · Freiwilliger Ausblick im Doppeljahrgang 7/8. Ziel bis Ende Klasse 8. Die Zuordnung zu Klasse 7 und die konkrete Unterrichtsfolge sind offen.",
+      "tasks": [],
+      "releaseEvidence": {
+        "competencyRef": "Thüringer Lehrplan Geografie 2012, § 2.2, PDF-S. 16 / Druck-S. 18, M04 (Methodenkompetenz): Profilskizzen selbstständig und Profilzeichnungen angeleitet erstellen. Hier eine eigene ungefähre Modellprofilskizze. Ende Klasse 8, freiwilliger Vorgriff 7/8. Arbeitsbasis 2026/27 aus dokumentierter Kontinuitätsinferenz; formale Zuordnung zu Klasse 7 und konkrete Schulfolge offen.",
+        "reviewNote": "Am 30.11.2026 unabhängig gegen das angenommene Kinder-/Begleitpaar und zwei genaue Klarstellungen geprüft. Dokumentierte getrennte Desktoprollen, konkrete Quellenzeile, vollständige Kindertext- und Druckhinweisreichweite bei 320/390, synthetische Sicherung mit bestätigtem Frischimport und Reload sowie tatsächliche reine Kinder-/Begleit-A4 sind im jeweiligen lokalen Umfang angenommen. Öffentliche Auslieferung separat. Eigene Skizze, Selbstständigkeit und Realraumanwendung sind nicht beobachtet; ganze Fach- und Jahresabnahme bleiben offen.",
+        "checkedAt": "2026-11-30"
+      },
+      "materialGuide": {
+        "child": [
+          {
+            "type": "paragraph",
+            "text": "Das ist eine freiwillige Zusatzaufgabe ohne Punkte. Die Höhen gehören zu einer erfundenen Karte. Deine Linie führt in Zeile 2 von West nach Ost durch die Feldmitten A2, B2, C2 und D2."
+          },
+          {
+            "type": "paragraph",
+            "text": "Modellhöhen der Feldmitten: A2 140 m, B2 110 m, C2 80 m, D2 30 m. Zwischen diesen Feldmitten sind keine weiteren Höhen bekannt. Reale Abstände, Hangneigungen und die Sicherheit eines Wegs lassen sich daraus nicht bestimmen."
+          },
+          {
+            "type": "paragraph",
+            "text": "Skizziere auf einem leeren Blatt, wie der Höhenverlauf von der Seite ungefähr aussieht. Entscheide selbst, wie du ihn zeigst. Man soll erkennen können, wo die vier Feldmitten der Reihe nach liegen und wie hoch sie ungefähr im Vergleich zueinander sind. Eine Zahlenliste allein zeigt den Verlauf noch nicht."
+          },
+          {
+            "type": "paragraph",
+            "text": "Du kannst eine Zeichenweise nutzen, die du schon kennst. Wenn dir beim Auftrag etwas unklar ist, kannst du nachfragen."
+          }
+        ],
+        "adult": [
+          {
+            "type": "paragraph",
+            "text": "Für den ersten Versuch genügen die Kinderkarte mit den Quellenwerten aus Zeile 2 und ein freies Blatt. Lassen Sie das Kind die Darstellung selbst wählen. Eine bekannte Zeichenweise darf es eigenständig einsetzen. Wenn es nachfragt, klären Sie zum Beispiel, was mit «von der Seite» gemeint ist. Zeigen Sie vor dem Versuch weder das Zeichenraster der Grundaufgabe noch eine Musterlösung. Geben Sie die Punktlagen und den Verlauf nicht vor."
+          },
+          {
+            "type": "paragraph",
+            "text": "Sehen Sie sich danach die Skizze gemeinsam an. Ist die Reihenfolge A2, B2, C2, D2 zu erkennen? Passt die sichtbare Höhenfolge ungefähr zu 140, 110, 80 und 30 m? A2 liegt von den vier Modellpunkten am höchsten, D2 am tiefsten. Der Verlauf sinkt von Punkt zu Punkt. Fragen Sie bei unklarem Bezug: «Wo siehst du in deiner Skizze B2 und C2? Wie kann ich ihre Höhen vergleichen?» Jede nachvollziehbare Seitenansicht genügt. Titel, festes Raster und exakte Skalierung sind hier keine Kriterien. Wenn Sie geholfen haben, unterscheiden Sie in der Rückmeldung, welche Entscheidung das Kind selbst getroffen hat und wobei es Unterstützung brauchte."
+          },
+          {
+            "type": "paragraph",
+            "text": "Zwischen den Feldmitten sind keine weiteren Höhen bekannt. Eine Verbindung in der Skizze zeigt den ungefähren Modellverlauf. Reale Abstände und Hangneigungen lassen sich daraus nicht bestimmen. Ob ein Weg im Gelände sicher ist, lässt sich aus der Skizze nicht beurteilen. Der Zusatz ist freiwillig und unbepunktet. Die getrennte lokale angeleitete Grundzeichnung und ihre Variante behalten ihre 20 + 6 Kriterienpunkte. Sie sind nicht Teil dieses Angebots und keine Voraussetzung dafür."
+          },
+          {
+            "type": "paragraph",
+            "text": "Quellenbezug ist der Methodenpunkt in § 2.2, PDF-S. 16, Druck-S. 18. Der Zielhorizont ist Ende Klasse 8, die Skizze ein freiwilliger Vorgriff im 7/8-Rahmen. Die Arbeitsbasis 2026/27 beruht auf der dokumentierten Kontinuitätsinferenz. Die konkrete Schulfolge ist unbekannt."
           }
         ]
       }

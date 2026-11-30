@@ -1,5 +1,5 @@
 window.LOTTE_CATALOG = {
-  "version": "2026.11.30-mnt-s07-hilfe.1",
+  "version": "2026.11.30-ge-m2-recherche.1",
   "status": "familienversion",
   "subjects": [
     {
@@ -27330,6 +27330,101 @@ window.LOTTE_CATALOG = {
           {
             "type": "paragraph",
             "text": "Eine mündliche Erklärung oder eine kurze private Notiz genügt. Keine Pflichtangaben zur Person oder Einrichtung, keine Fotos, Aufnahmen oder Übermittlung. Die Übung verlangt keinen Termin, keine Anmeldung und keine Ausleihe. 0 Zusatzpunkte. Die digitalen Wege bleiben eigenständig. Der Auftrag trägt zur analogen Bibliotheksnutzung bei. Analoge Archivnutzung und die Gesamtannahme von M23 bleiben offen."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ge-m2-generaldirektorium-recherche",
+      "subjectId": "ge",
+      "title": "Das Generaldirektorium · Wo würdest du suchen?",
+      "released": true,
+      "draftOnly": false,
+      "schoolModes": [
+        "gymnasium"
+      ],
+      "materialOnly": true,
+      "levelStatus": "grade78-flex",
+      "scope": "Geschichte · Freiwilliger Rechercheauftrag für Klasse 7/8. Zielhorizont Ende Klasse 8. Die konkrete Unterrichtsfolge ist offen.",
+      "tasks": [],
+      "releaseEvidence": {
+        "competencyRef": "Thüringer Geschichte-Lehrplan für das Gymnasium 2021, § 2.2.1 Methodenkompetenz, PDF-S. 20 / Druck-S. 22, zweiter Hauptstrich (M2): erkenntnisorientiert recherchieren, einschlägige Informationen auswählen und die Gattungsspezifik beachten. Hier ein begrenzter Recherchefall zum Generaldirektorium. Zielhorizont Ende Klasse 8, konkrete Schulfolge offen.",
+        "reviewNote": "Freiwilliger eigenständiger Rechercheguide, 0 Zusatzpunkte. Rollenüberleitung und zwei exakt begrenzte Kinderlinks unabhängig geprüft. Beide tatsächlichen Quellenklicks und sichtbarer Transkriptionsbeginn auf Desktop sowie getrennte Kinder-/Erwachsenen-A4 angenommen. Mobiltexte 320/390, genaue Quellenzeile, echte Sicherung und bestätigter Import mit bestehender Aufgabenantwort sowie gemischter Druck-DOM geprüft. Quellenfehlerereignisse bleiben dokumentiert. Keine tatsächliche Kindersuche, Selbstständigkeits-, Geräte-/Drucker-, gesamte M2- oder Jahresabnahme; Unterrichtsfolge offen.",
+        "checkedAt": "2026-11-30"
+      },
+      "materialGuide": {
+        "child": [
+          {
+            "type": "heading",
+            "text": "Was lässt sich über die geplanten Aufgaben oder die tatsächliche Gründung der Behörde herausfinden?"
+          },
+          {
+            "type": "paragraph",
+            "text": "Wähle, welcher Teil dieser Frage dich interessiert. Für diesen freiwilligen Versuch brauchst du nur eine passende Stelle."
+          },
+          {
+            "type": "sourceParagraph",
+            "text": "Dir stehen zwei Einstiege offen: Historische Kommission zu Berlin und Geheimes Staatsarchiv Preußischer Kulturbesitz.",
+            "links": [
+              {
+                "label": "Historische Kommission zu Berlin",
+                "url": "https://www.hiko-berlin.de/generaldirektorium-1722"
+              },
+              {
+                "label": "Geheimes Staatsarchiv Preußischer Kulturbesitz",
+                "url": "https://gsta.preussischer-kulturbesitz.de/recherche/thematischer-wegweiser/generaldirektorium.html"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Entscheide selbst, wo du anfangen möchtest. Was erhoffst du dir dort für deine Frage? Geh deinem Gedanken nach. Wenn du eine passende Stelle findest, zeige sie oder nenne die Seite und eine Überschrift, mit der jemand sie wiederfinden kann."
+          },
+          {
+            "type": "paragraph",
+            "text": "Erkläre mit eigenen Worten: Warum passt gerade diese Stelle? Liest du dort den Wortlaut eines damaligen Plans in einer Abschrift oder eine spätere Erklärung? Was kannst du damit antworten, und was bleibt offen?"
+          },
+          {
+            "type": "heading",
+            "text": "Wenn du Hilfe möchtest:"
+          },
+          {
+            "type": "paragraph",
+            "text": "Schau dir die Überschriften an oder suche auf der Seite nach einem Wort aus deiner Frage. Du darfst nach der Bedeutung eines alten Ausdrucks fragen. Kennst du eine Stelle schon, kannst du sie als bekannt nutzen. Wenn dir jemand die Stelle zeigt, kannst du immer noch selbst erklären, wofür sie taugt. Ist kein passender Text lesbar, lass die Antwort offen."
+          },
+          {
+            "type": "paragraph",
+            "text": "Du kannst mündlich antworten oder dir etwas notieren. Dieser Versuch gibt 0 Zusatzpunkte und steht für sich. Du brauchst kein Konto, keine persönlichen Angaben und musst niemanden anschreiben oder etwas im Archiv bestellen."
+          }
+        ],
+        "adult": [
+          {
+            "type": "paragraph",
+            "text": "Zeigen Sie zunächst nur die Kinderansicht. Dieser freiwillige Rechercheauftrag steht für sich und bringt keine Zusatzpunkte. Der Zielhorizont ist Ende Klasse 8, die konkrete Unterrichtsfolge bleibt offen."
+          },
+          {
+            "type": "heading",
+            "text": "Während der Suche."
+          },
+          {
+            "type": "paragraph",
+            "text": "Lassen Sie das Kind den Teil der Frage und den Einstieg wählen, bevor Sie einen Abschnitt nennen. Beide institutionellen Seiten sind mögliche Ausgangspunkte. Ein begründeter Einstieg und eine brauchbare Fundstelle reichen. Fragen Sie bei Bedarf: „Was möchtest du an dieser Stelle herausfinden?“ Hilfe bei Navigation oder alter Sprache ist möglich. War der Absatz bereits bekannt oder wurde er gezeigt, würdigen Sie die eigene Belegwahl innerhalb des Absatzes und die Erklärung getrennt. Eine selbst gewählte Suche ist nur dort beobachtbar, wo eine Wahl tatsächlich offenstand."
+          },
+          {
+            "type": "heading",
+            "text": "Mögliche Rückmeldung nach dem Versuch."
+          },
+          {
+            "type": "paragraph",
+            "text": "Hat das Kind zur geplanten Verwaltung beispielsweise selbst einen einschlägigen Listenpunkt gefunden, kann es daran erklären, welche Aufgabe vorgesehen war. Eine passende Rückfrage wäre: „Du hast gezeigt, welche Aufgabe im Entwurf steht. Würde deine Stelle auch zeigen, dass die Behörde sie später ausgeführt hat?“ Bei einer späteren historischen Einordnung kann das Kind stattdessen zeigen, welche Aussage zur Behördenbildung dort begründet wird. Eine einzige zur gewählten Teilfrage passende, begrenzte Antwort genügt. Die ursprüngliche Schreibung oder eine ausführliche Wiedergabe wird nicht verlangt."
+          },
+          {
+            "type": "paragraph",
+            "text": "Die Transkription gibt den zeitgenössischen Wortlaut des Entwurfs in redaktionell erschlossener Form wieder. Zusammenfassung und historische Einordnung stammen aus späterer Bearbeitung. Beachten Sie bei der Rückmeldung, ob der Suchentscheid nachvollziehbar, der Treffer wiederauffindbar und die Schlussfolgerung durch genau diese Textart gedeckt ist. Ein anderer tragfähiger Einstieg ist gleichwertig. Bei fehlendem Zugang oder unlesbarer Stelle bleibt die Recherche offen. Es gibt keine Zusatzwertung."
+          },
+          {
+            "type": "paragraph",
+            "text": "Die institutionellen Einstiege führen zu den Quellen. Der Guide übernimmt weder deren Texte noch eine Abbildung der Handschrift."
           }
         ]
       }

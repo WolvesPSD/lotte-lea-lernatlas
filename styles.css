@@ -575,3 +575,11 @@ body[data-print-mode^="child"] #print-surface .print-topic:has(.print-task[data-
 
 /* Keep each Gemisch adult task with its model and criteria, and D with its report. */
 @media print{body[data-print-mode^="adult"] #print-surface .print-topic:has(> .print-task[data-task-id="mnt-gemisch-3"]) > .print-task{break-inside:avoid;page-break-inside:avoid}body[data-print-mode^="adult"] #print-surface .print-topic:has(> .print-task[data-task-id="mnt-gemisch-3"]) > .print-passage:has(+ .print-task[data-task-id="mnt-gemisch-4"]){break-after:avoid;page-break-after:avoid}}
+
+/* Keep the two reviewed Generaldirektorium source entries visibly separate on screen. */
+@media screen {
+  :is(#work-content, #adult-content) .material-guide-content > a.source-link[href="https://www.hiko-berlin.de/generaldirektorium-1722"] + a.source-link[href="https://gsta.preussischer-kulturbesitz.de/recherche/thematischer-wegweiser/generaldirektorium.html"] {
+    display: flex;
+    margin-block-start: 1rem;
+  }
+}

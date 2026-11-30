@@ -43,12 +43,15 @@
         if (!guideShape(block, ['type', 'text', 'links']) || !nonemptyGuideText(block.text)
           || !Array.isArray(block.links) || !block.links.length) return false;
         if (role !== 'adult') {
-          // Only these reviewed image cases may carry their exact child-view source links.
+          // Only these reviewed cases may carry their exact child-view source links.
           const approved = topicId === 'ma-cestiuspyramide-flaechen-kanten' ? new Set([
             "https://www.turismoroma.it/sites/default/files/Piramide%20Cestia%20Ph.%20Fabio%20Caricchia.jpg",
             "https://www.turismoroma.it/en/places/pyramid-caius-cestius"
           ]) : topicId === 'ma-dendur-tempelgrundriss' ? new Set([
             "https://www.metmuseum.org/essays/temple-of-dendur-architecture-and-ritual"
+          ]) : topicId === 'ge-m2-generaldirektorium-recherche' ? new Set([
+            "https://www.hiko-berlin.de/generaldirektorium-1722",
+            "https://gsta.preussischer-kulturbesitz.de/recherche/thematischer-wegweiser/generaldirektorium.html"
           ]) : null;
           if (role !== 'child' || !approved || block.links.length !== approved.size
             || new Set(block.links.map(link => link?.url)).size !== approved.size
@@ -79,7 +82,7 @@
     return ['child', 'adult'].every(role => {
       const blocks = topic.materialGuide[role];
       return Array.isArray(blocks) && blocks.length > 0
-        && (!['ma-cestiuspyramide-flaechen-kanten', 'ma-dendur-tempelgrundriss'].includes(topic.id) || role !== 'child'
+        && (!['ma-cestiuspyramide-flaechen-kanten', 'ma-dendur-tempelgrundriss', 'ge-m2-generaldirektorium-recherche'].includes(topic.id) || role !== 'child'
           || blocks.filter(block => block?.type === 'sourceParagraph').length === 1)
         && [...blocks].every(block => validGuideBlock(block, role, topic.id));
     });

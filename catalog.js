@@ -1,5 +1,5 @@
 window.LOTTE_CATALOG = {
-  "version": "2026.11.30-ge-m2-recherche.1",
+  "version": "2026.11.30-en-d05-poster.1",
   "status": "familienversion",
   "subjects": [
     {
@@ -9711,11 +9711,18 @@ window.LOTTE_CATALOG = {
           "Bitte die andere Person, die Erwachsenenkarte B selbst und nur für sich zu öffnen. Schaue nur auf deine Karte A und kurze Stichwörter.",
           "Beginne auf Englisch mit einem Vorschlag und einer Frage. Höre zu und frage nach, wenn etwas unklar ist.",
           "Reagiere auf die neue Termin- und Materialinformation. Vereinbart einen tatsächlich möglichen ersten Schritt; versprecht keinen fertigen Druck.",
+          "Freiwilliger Zusatz · 0 Punkte. Wenn ihr euch auf einen machbaren ersten Entwurf geeinigt habt und digital beginnen wollt, bleib beim selben Gespräch: Sag auf Englisch, womit du als A anfangen möchtest. Lass B eine eigene Idee für denselben Anfang sagen und hör zu. Stimme der Idee dann auf Englisch zu oder lehne sie ab. Sag so, dass klar ist, auf welche Idee du antwortest. Ihr dürft dieselbe Idee haben. Du darfst bei deiner Idee bleiben oder wechseln. Einen Grund kannst du nennen, wenn du möchtest. Wenn du Hilfe brauchst: I’d like to start with … · Could you say that again? · Yes, let’s start with … · I’d rather start with … . Ohne geeignetes Gegenüber kannst du deine Idee vorbereiten. Die Wechselrede bleibt dann offen. Für den Zusatz musst du nichts aufschreiben, aufnehmen, herstellen oder Persönliches erzählen.",
           "Schließe mit Tag, Uhrzeit, Ort und erstem Schritt. Notiere danach in Aufgabe B die vereinbarten Fakten."
         ],
         "observationMax": 12,
         "observationLabel": "Gespräch",
         "adultNote": "Verdeckte Partnerkarte B: Du kannst Mittwoch wegen einer Musikstunde nicht. Donnerstag von 4:00 bis 4:45 pm bist du frei. Der Laptop in der Library funktioniert, der Drucker ist kaputt. Verrate diese Angaben erst im Gespräch. Antworte in einfachem Englisch, etwa „I have a music lesson on Wednesday. I can meet on Thursday at four.“ Sobald Donnerstag erwogen wird, erwähne auf Englisch den kaputten Drucker auch ohne Nachfrage, damit das Kind fair reagieren kann. Akzeptiere einen digitalen Erstentwurf und lasse Drucken offen. Wiederhole bei Bedarf. Nur ein wirklich gehörtes Gespräch beobachten: 2 = selbstständig und verständlich, 1 = teilweise oder mit Stütze, 0 = trotz fairer Gelegenheit nicht gezeigt, — = keine faire Gelegenheit. Ohne Gespräch alles „nicht erhoben“ lassen; keine Summe oder Schulnote ableiten. Keine Aufnahme nötig.",
+        "adultGuide": [
+          "Freiwilliger Anschluss im selben Poster-Gespräch · 0 Zusatzpunkte. Geben Sie A nur die Kinderansicht. Die verdeckte B-Karte und diese Begleitung bleiben getrennt. Die B-Angaben zu Verfügbarkeit und Ausstattung werden wie bisher erst im Gespräch bekannt. Die beiden schriftlichen Aufgaben behalten je 4 Punkte. Das bestehende Gesprächsraster bis 12 Punkte gilt weiter. Die folgende Rückmeldung zum Zusatz erfolgt ausserhalb dieses Rasters.",
+          "Im selben Gespräch vor der bisherigen Zusammenfassung: Sobald der digitale Erstentwurf am Donnerstag von 16:00 bis 16:45 Uhr in der Bibliothek vereinbart ist, kann A eine eigene Startidee auf Englisch sagen. B wählt selbst eine machbare Idee für denselben Anfang und sagt sie in einfachem Englisch. B könnte etwa mit der Anordnung oder mit Überschriften beginnen. Andere machbare Ideen sind ebenso möglich. B lässt Drucken wie bisher offen, gibt As Antwort nicht vor und erzwingt keine andere Idee. A darf erkennbar zustimmen oder ablehnen. Gleiche Ideen, Beibehalten und Wechsel sind möglich. Eine Begründung, Wiederholung und offene Satzanfänge bleiben freiwillig.",
+          "Rückmeldung nach dem Austausch: Eine geeignete englischkundige Person bezieht sich auf das, was sie tatsächlich gehört hat. Unterscheiden Sie As eigene Startidee, Bs wirklich geäusserten Vorschlag, As darauf bezogene Zustimmung oder Ablehnung und verwendete Hilfe. Beispielsweise können Sie nach tatsächlich gehörter Zustimmung sagen: «Deine Idee war verständlich. Man konnte hören, welchem Vorschlag du zugestimmt hast.» Bei unklarem Bezug können Sie genau diese Stelle aufgreifen.",
+          "Ohne geeignetes Gegenüber oder faire hörbare Gelegenheit bleibt die Wechselrede nicht erhoben. Schriftliche Vorbereitung und spätere Schilderung belegen kein gehörtes Gespräch. Für den Zusatz sind ein zweites Gespräch, eine Aufnahme, persönliche Angaben, Namen und ein fertiges Poster entbehrlich. Es bleibt eine freiwillige Sprechübung auf dem Weg zum Ziel Ende Klasse 8. Wann sie in Klasse 7 zum Unterricht passt, ist offen."
+        ],
         "adultCriteria": [
           "Gespräch eröffnen und verständlichen Vorschlag machen: 0/1/2 oder — ohne faire Gelegenheit.",
           "Eine echte Frage stellen, statt nur vorbereitete Sätze abzulesen: 0/1/2 oder —.",

@@ -1,72 +1,227 @@
 {
-  "status": "LOCAL_SCOPED_GATES_ACCEPTED_FINAL_PACKAGE_REVIEW_AND_PUBLICATION_PENDING",
-  "version": "2026.11.30-ge-m2-recherche.1",
+  "status": "SCOPED_LOCAL_EN_D05_TEXT_AND_GUIDANCE_GATES_ACCEPTED_PUBLIC_DELIVERY_OPEN",
+  "version": "2026.11.30-en-d05-poster.1",
   "date": "2026-11-30",
-  "parentCommit": "18bb0bde9c15cd96fda18bc517e0efcc7a2b1299",
-  "rollbackCommit": "18bb0bde9c15cd96fda18bc517e0efcc7a2b1299",
-  "topicId": "ge-m2-generaldirektorium-recherche",
-  "evidence": [
-    {
-      "path": "output/release-ge-m2-research-20261130/root-static-adoption.json",
-      "bytes": 829,
-      "sha256": "4D8D89C8912D3B0056A11E1E3EF10F820742287D9B407E44DA2B3187ACAD4BE5"
+  "parentCommit": "4d9209df49e47de55842f8f9c7031f8ef118993e",
+  "rollbackCommit": "4d9209df49e47de55842f8f9c7031f8ef118993e",
+  "topicId": "en-garden-poster-dialogue",
+  "evidence": {
+    "textTransferAdoption": {
+      "path": "output/leitung-20261130/website-next-growth-selection-after-ge-m2/root-app-text-adoption.json",
+      "bytes": 2136,
+      "sha256": "93A1441538BA9600CFDC247A010DD7C09F67B8293941A651F9A0B5190A7ECECA"
     },
-    {
-      "path": "output/release-ge-m2-research-20261130/root-v2-css-adoption.json",
-      "bytes": 872,
-      "sha256": "8A3E3D11D1784CEB3306FF305C6825EADAEABE479CDAD2F8668FF2A62054544F"
+    "independentTextRoleReview": {
+      "path": "output/leitung-20261130/website-next-growth-selection-after-ge-m2/app-text-draft/independent-text-role-review/review.json",
+      "bytes": 1739,
+      "sha256": "4A31D33F161226FF1FA915EDFE22332DEE276A4582CA74AC3D5CE54B3B3926A9"
     },
-    {
-      "path": "output/release-ge-m2-research-20261130/root-source-print-pilot-adoption.json",
-      "bytes": 1465,
-      "sha256": "4299797C6A7C03AA8C20304CE63D2A3B8FCDEC4C0E9F14290C92428B0611D2D6"
+    "acceptedTopicDraft": {
+      "path": "output/leitung-20261130/website-next-growth-selection-after-ge-m2/app-text-draft/topic.draft.json",
+      "bytes": 10411,
+      "sha256": "787F2497CF639067CCF224202E087D82DB55F89127CBC2C5CBF4B564FD49749B"
     },
-    {
-      "path": "output/release-ge-m2-research-20261130/root-remaining-runtime-adoption.json",
-      "bytes": 1325,
-      "sha256": "431621E679DADBCD86E5DB4B443DA9ABECE23381DEF775F71D1DCA0A368F1D64"
+    "v1CandidateManifest": {
+      "path": "output/release-en-d05-poster-20261130/candidate-build-manifest-v1.json",
+      "bytes": 71556,
+      "sha256": "0F590660F78976C91380CDD1522DBF23E2FBB82C1D354A982A19923D5EFDB7E2"
+    },
+    "v1StaticAdoption": {
+      "path": "output/release-en-d05-poster-20261130/root-static-candidate-adoption.json",
+      "bytes": 1318,
+      "sha256": "D7DB5D488DF34E70544336FDB5B322579E15C48FD29FCC6DC6DB202DF807C220"
+    },
+    "glossAdoption": {
+      "path": "output/release-en-d05-poster-20261130/root-glosses-language-entry-adoption.json",
+      "bytes": 2370,
+      "sha256": "51D1E2A6C45BA0739A0F6EDD985C2BD673C3638EEEE95C084FF9878C293CAE11"
+    },
+    "glossScope": {
+      "path": "output/release-en-d05-poster-20261130/root-language-support-scope-adoption.json",
+      "bytes": 1425,
+      "sha256": "79CCFB3D1F49129B4F20C90830609978EB4C0E7A7D36F3156BB496D97764EB03"
+    },
+    "glossDelta": {
+      "path": "output/leitung-20261130/website-next-growth-selection-after-ge-m2/translation-language-support-draft/insertion-delta.json",
+      "bytes": 2820,
+      "sha256": "8C69CC4ACEA68C786B2461DA715E8759E6EFF063E8957E0663D86921191AD9A7"
+    },
+    "staticV2": {
+      "path": "output/release-en-d05-poster-20261130/root-static-v2-glosses-adoption.json",
+      "bytes": 2413,
+      "sha256": "1DBA4080E631C664D5679E5E67396DF9143650C83171B780D260D1632079FBC3"
+    },
+    "languageRequirementsReview": {
+      "path": "output/release-en-d05-poster-20261130/language-support-acceptance-scope-review/review.json",
+      "bytes": 5259,
+      "sha256": "13ECA5DA89A06D6CC4507FA64380BA5C36BC7076D38C74DB86B226571337450A"
     }
-  ],
+  },
   "inventory": {
     "catalogTopics": 253,
     "taskObjects": 1094,
     "standardVisibleOffers": 116,
     "allVisibleOffers": 251
   },
-  "scope": "One new unscored standalone research guide. Prior252topics/1094tasks preserved. Two exact source links, separate adult assistance. S07 remains current public predecessor until delivery acceptance.",
-  "accepted": {
-    "roleText": true,
-    "rendererExactAllowlist": true,
-    "screenLinkSpacing": true,
-    "twoActualSourceClicks": true,
-    "visibleTranscriptionBeginning": true,
-    "childPureA4Pages": 1,
-    "adultPureA4Pages": 1,
-    "mobileWidths": [
-      320,
-      390
+  "inventoryScope": "Catalog quantities and inherited GE-M2 profile counts; no new browser count in this build.",
+  "delta": {
+    "filesFromV1": [
+      "RELEASE-CHECK.json",
+      "language-support.js"
     ],
-    "sourceRow": true,
-    "filledSyntheticBackupImport": true,
-    "mixedRolePrintDom": true
+    "filesFromPublic": [
+      "RELEASE-CHECK.json",
+      "catalog.js",
+      "index.html",
+      "language-support.js"
+    ],
+    "languageEntry": "en-garden-poster-dialogue.translations.adultSolutionDe[3]",
+    "insertedUtf8Bytes": 388,
+    "otherLanguageEntriesUnchanged": true,
+    "catalogChangedFromV1": false,
+    "releaseEvidenceChanged": false,
+    "adultGuideParagraphsUnchanged": 4
   },
+  "verifiedByThisBuild": {
+    "files": 146,
+    "unchangedFromV2": 145,
+    "unchangedFromPublic": 142,
+    "changedFromV2": [
+      "RELEASE-CHECK.json"
+    ]
+  },
+  "scoring": {
+    "written": [
+      4,
+      4
+    ],
+    "existingOralRubricMax": 12,
+    "additional": 0
+  },
+  "possibleReuse": "V1 child, desktop and print evidence may be reused for unchanged surfaces after a separate bounded equivalence and role decision.",
   "open": {
-    "mixedPdfLayoutNotNewlyTested": true,
+    "independentFinalPackageReview": true,
+    "rootUploadDecision": true,
+    "publicGit": true,
+    "pages": true,
+    "https": true,
+    "publicUi": true,
+    "audio": true,
     "physicalDevice": true,
-    "physicalPrinter": true,
-    "actualChildSearch": true,
-    "actualIndependence": true,
-    "wholeM2": true,
-    "wholeSubject": true,
-    "annual": true,
-    "finalPackageIndependentReview": true,
-    "publicDelivery": true
+    "actualDialogue": true,
+    "wholeD05": true,
+    "annual": true
+  },
+  "audioPending": true,
+  "clips": [],
+  "audioAccepted": false,
+  "audioWaiverEstablished": false,
+  "generalFamilyReleaseEstablished": false,
+  "laterTextStage": "A separate scoped release decision requires all applicable gates and a suitable English-speaking partner.",
+  "published": false,
+  "publicationApproved": false,
+  "localReleaseEvidence": {
+    "reusedV1Child": {
+      "desktopAdoption": {
+        "path": "output/release-en-d05-poster-20261130/root-desktop-dom-adoption.json",
+        "bytes": 2041,
+        "sha256": "36AA0B1DC8DA54666EE1CB4D23F89AC1DC56C3393F469AF2C09D5EAB2EB84174"
+      },
+      "pureA4Adoption": {
+        "path": "output/release-en-d05-poster-20261130/root-pure-a4-adoption.json",
+        "bytes": 4825,
+        "sha256": "E776F207A7EA6777D37754B327A2CAB56894BF162030BD9C73671E9A953FABCA"
+      },
+      "actualChildA4Pdf": {
+        "path": "output/release-en-d05-poster-20261130/runtime-v1-pure-a4/child/output.pdf",
+        "bytes": 81468,
+        "sha256": "AAF1E27226239276989C18128B1730F3E531CBA49A69F4F087803E7B7F3EFBB5"
+      },
+      "pages": 2,
+      "scope": "Unchanged child desktop and two-page pure child output only"
+    },
+    "v2AdultGlosses": {
+      "adoption": {
+        "path": "output/release-en-d05-poster-20261130/root-gloss-output-adoption.json",
+        "bytes": 1928,
+        "sha256": "8216CABBB47912E27FCEFE9BF2F8976C1E4EB2F295E56EE51057C65F52B4C4F7"
+      },
+      "result": {
+        "path": "output/release-en-d05-poster-20261130/gloss-output-pilot/result.json",
+        "bytes": 3726,
+        "sha256": "88B03F9B841CFDF8D16CC2DC1D7C07C841C7CD40AE4F50F0D7667A8474AC80BB"
+      },
+      "process": {
+        "path": "output/release-en-d05-poster-20261130/gloss-output-pilot/root-process-and-sight.json",
+        "bytes": 1687,
+        "sha256": "37DC361EDC613F3CCD423F0561D651946194063BFFA8C66DDA6AB41464B66A26"
+      },
+      "actualAdultA4Pdf": {
+        "path": "output/release-en-d05-poster-20261130/gloss-output-pilot/output.pdf",
+        "bytes": 106923,
+        "sha256": "038A78194B9EBA7A8E06F8999983713C43B052030D500533E7E362634DCDDF08"
+      },
+      "desktopGlossPanel": true,
+      "pages": 3
+    },
+    "v2Remaining": {
+      "adoption": {
+        "path": "output/release-en-d05-poster-20261130/root-remaining-v2-adoption.json",
+        "bytes": 2476,
+        "sha256": "7168905A25BF32938651592F7F36C639FABE4714CB9F8739FBAA0DA585129133"
+      },
+      "review": {
+        "path": "output/release-en-d05-poster-20261130/remaining-gates-v2/independent-runtime-review/review.json",
+        "bytes": 2108,
+        "sha256": "7043B5B4DCAB410314DBDECB26788E5312343E6F8C72F99C6AAB1B6BA20008C6"
+      },
+      "manifest": {
+        "path": "output/release-en-d05-poster-20261130/remaining-gates-v2/independent-runtime-review/manifest.json",
+        "bytes": 52162,
+        "sha256": "2D714BBE7574945AD8994996B7C572BECAC6BF4615AD7A342087E20FBCEBA565"
+      },
+      "exactIndependentReviewStatus": "PASS_SCOPED_EN_D05_V2_REMAINING_MOBILE_MANUAL_SOURCE_BACKUP_RUNTIME",
+      "historicalSourceDate": "2026-10-21",
+      "runManifest": {
+        "path": "output/release-en-d05-poster-20261130/remaining-gates-v2/manifest.json",
+        "bytes": 12762,
+        "sha256": "46822CA06ADA52554ACA1E04B445CFEC1A86BB66BFD87AECDE8AB600DA72AED8"
+      },
+      "result": {
+        "path": "output/release-en-d05-poster-20261130/remaining-gates-v2/result.json",
+        "bytes": 4165,
+        "sha256": "2656C7A7526CBC9E58403F9C3B21CFF2FAE94AA3F0B303722C96BDF97BF632E9"
+      },
+      "process": {
+        "path": "output/release-en-d05-poster-20261130/remaining-gates-v2/root-process-and-sight.json",
+        "bytes": 1989,
+        "sha256": "FC4DC9DAACFAB250376BE08D08DF50E7BE91A6A4A0F6336CFF288EDC7E29BEDB"
+      },
+      "groups": [
+        "child-complete-target-text-rectangles-320",
+        "child-complete-target-text-rectangles-390",
+        "two-manual-child-checks-original-A-feedback-B-and-new-adult-guide-separated",
+        "adult-complete-target-text-rectangles-320",
+        "adult-complete-target-text-rectangles-390",
+        "exact-existing-topic-source-open-both-levels",
+        "two-filled-synthetic-answers-export-confirm-fresh-import-reload-and-two-cleanups"
+      ],
+      "scope": "Mobile text reachability, role/manual checks, topic source, and filled synthetic backup with confirmed fresh import, reload and cleanup"
+    }
   },
   "history": {
-    "v1Exit": 1,
-    "v2PilotSeparateStages": 4,
-    "v2RemainingMeasuredGroups": 8,
-    "thirdPartyErrorsRetained": true,
-    "noSingleRunAggregateClaim": true
-  }
+    "v1PurePrintAdoption": {
+      "path": "output/release-en-d05-poster-20261130/root-pure-a4-adoption.json",
+      "bytes": 4825,
+      "sha256": "E776F207A7EA6777D37754B327A2CAB56894BF162030BD9C73671E9A953FABCA"
+    },
+    "purePrintHandoff": {
+      "path": "output/release-en-d05-poster-20261130/pure-a4-v2-handoff.json",
+      "bytes": 13530,
+      "sha256": "9FB00925399BAF731F53EC6E91F9B062903F6798ECDE3185120A615139CB5DE6"
+    },
+    "processHistory": "Child76c61c/0 reused; adult f61a65/1 argument and9357e0/1 expectation stops preserved; adultV2 actual2fbf02/0. Separate genuine outputs, no one-series claim.",
+    "scope": "Historical adult stops and V1 adult follow-up are retained separately. V2 adult gloss print and the seven-group rest run are separate actual runs."
+  },
+  "scopedTextStageLabelAfterSeparateReleaseDecision": "Begrenzt freigegebener D05-Text- und Begleitanschluss für eine geeignete englischkundige Partnerperson. Deutsche Erwachsenenhilfe geprüft. Audiohilfe offen."
 }

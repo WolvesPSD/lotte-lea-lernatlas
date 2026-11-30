@@ -1,5 +1,5 @@
 window.LOTTE_CATALOG = {
-  "version": "2026.11.30-de-m23-bibliothek.1",
+  "version": "2026.11.30-mnt-s07-hilfe.1",
   "status": "familienversion",
   "subjects": [
     {
@@ -1500,6 +1500,28 @@ window.LOTTE_CATALOG = {
         "gradeBand": "MNT-Ende-6, 7-Brücke",
         "competencyRef": "PDF-S. 2: 2026/27 nur Klasse 5, 2027/28 Klasse 6. § 2 PDF-S. 15: Ziel bis Abschluss Klasse 6. § 2.2 PDF-S. 16–18: Methoden mit Fachthema verbinden, Gemisch aus Eisenspänen/Sand/Kies mit Magnet/Sieb trennen, Stoffeigenschaften nutzen. Kein amtlicher Klasse-7-Plan.",
         "checkedAt": "2026-10-22"
+      },
+      "practice": {
+        "title": "Einen passenden Hinweis geben",
+        "childNote": "Freiwilliger Zusatz zu C2, der zweiten Teilfrage in Aufgabe C. Ihr arbeitet mit demselben erfundenen Bericht auf Papier. Der Zusatz gibt keine Punkte. Wenn du beim Einstieg Unterstützung möchtest, frage deine Begleitung. Wenn sich keine Gelegenheit zum Helfen ergibt, kannst du mit der Gemischaufgabe wie gewohnt weiterarbeiten. Für den Zusatz musst du nichts abgeben.",
+        "childSteps": [
+          "Versuche C2 zuerst selbst. Wenn jemand C2 ebenfalls versucht hat, freiwillig mitmacht und dich um Hilfe bittet, frag nach, an welcher Stelle die Person gerade festhängt.",
+          "Wähle einen Hinweis, der zu dieser Stelle passt. Du kannst einen Denkanstoss sagen, eine Frage stellen oder etwas im Bericht zeigen.",
+          "Gib den Hinweis und lass die andere Person selbst entscheiden, wie sie weiterarbeitet. Die Lösung bleibt bei ihr."
+        ],
+        "adultNote": "Freiwilliger Zusatz zu C2 im erfundenen Gemischfall, 0 Zusatzpunkte. Der Grundfall behält 20 Punkte, die getrennte spätere Variante 6. Alles bleibt beim fiktiven Papierfall. Die bisherigen Bedingungen für beaufsichtigte Schul- oder Gerätearbeit gelten unverändert.",
+        "adultGuide": [
+          "Beide Personen haben C2 zuerst selbst versucht. Der Zusatz kommt infrage, wenn die andere Person freiwillig mitmacht und tatsächlich um Hilfe bittet. Lassen Sie das Kind den Bedarf klären und einen eigenen passenden Hinweis sagen oder zeigen. Das Gegenüber entscheidet über seinen nächsten Schritt. Bei Bedarf können Sie offen fragen, woran die andere Person gerade arbeitet. Die Wahl des Hinweises bleibt beim Kind. Es genügt eine Gelegenheit, die sich von selbst ergibt.",
+          "Rückmeldung nach dem Hilfeversuch. Greifen Sie den tatsächlich gegebenen Hinweis auf und besprechen Sie, was daran zum geäusserten Bedarf passte. Konnte die Person den nächsten Schritt selbst bestimmen? Eine richtige Lösung, sichtbarer Fortschritt und Dank sind entbehrlich. Ohne freiwillige Gelegenheit und tatsächlich gegebenen Hinweis bleibt das Geben von Hilfe «nicht erhoben». Eine Aufzeichnung, Notizen und private Angaben sind entbehrlich.",
+          "Mögliches Beispiel für die Rückmeldung nach dem eigenen Versuch. Wenn die andere Person beim fairen Vergleich festhing und das Kind auf die Ausgangsangaben im erfundenen Bericht zeigte, können Sie sagen: «Du hast auf die Ausgangsangaben gezeigt, als die Frage war, wie der Vergleich fair werden kann. So konnte die andere Person selbst überlegen, welche Angabe sie gleich lassen würde.» Andere passende Hinweise gelten ebenso. Verwenden Sie das Beispiel erst nach dem eigenen Versuch.",
+          "Diese freiwillige Übung zum Hilfegeben knüpft an das MNT-Ziel bis Ende Klasse 6 an. Wann sie in Klasse 7 zum Unterricht passt, ist offen. Rückmeldung bezieht sich auf den tatsächlich beobachteten eigenen Hinweis."
+        ],
+        "adultCriteria": [
+          "Bei tatsächlicher Hilfebitte klärte das Kind den Bedarf und gab selbst einen passenden Hinweis. Das Gegenüber behielt die Entscheidung über seinen nächsten Schritt.",
+          "Der beobachtete eigene Hinweis ist von einem Impuls der Begleitung, einer späteren Selbstauskunft und bloss geplanter Hilfe getrennt."
+        ],
+        "unscored": true,
+        "printObservationFooter": "Die Auswahlfelder, namenlosen Notizzeilen und die Zeile zur Übungsgrundlage sind freiwillig. Sie dürfen leer bleiben. Falls Sie etwas festhalten, verwenden Sie keine Namen oder privaten Angaben. Ohne Gelegenheit bleibt die Handlung «nicht erhoben»."
       }
     },
     {

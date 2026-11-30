@@ -1152,7 +1152,7 @@
       const updateShown = state.answers[marker] === 'ja';
       if (updateShown) mainInputs.forEach(input => { input.readOnly = true; });
       host.append(mainTasks);
-      if (topic.practiceBeforeLastTask && topic.practice) host.append(renderPractice(topic, false));
+      if ((topic.practiceBeforeLastTask || placeMntHelpBeforeVariant(topic)) && topic.practice) host.append(renderPractice(topic, false));
       const mainComplete = () => topic.tasks.slice(0, mainTaskCount).every(task => String(state.answers[task.id] || '').trim());
       const feedbackGate = topic.stagedUpdate.feedbackBeforeUnlock ? create('label', 'feedback-before-update') : null;
       const feedbackCheck = feedbackGate ? create('input') : null;
@@ -1217,7 +1217,7 @@
         host.append(renderTask(topic, task, index));
       }
     }
-    if (topic.practice && !topic.practiceBeforeLastTask) host.append(renderPractice(topic, false));
+    if (topic.practice && !topic.practiceBeforeLastTask && !placeMntHelpBeforeVariant(topic)) host.append(renderPractice(topic, false));
     if (topic.autoCheck) host.append(renderAutoCheck(topic));
     const storage = appendText(host, 'p', 'privacy-note', isMaterialOnly(topic) ? (isMapMaterial(topic) ? 'Hier wird nur deine Themenauswahl gespeichert. Deine Kartenwahl, Vergleiche und Erklärungen werden nicht gespeichert oder automatisch als erledigt markiert. Öffne beide Karten im Kartenbetrachter.' : 'Hier wird nur deine Themenauswahl gespeichert. Papierantworten, Vorlesen und Gespräche werden nicht gespeichert oder automatisch als erledigt markiert. Die verlinkten PDFs öffnest und druckst du getrennt.') : 'Deine Antworten werden in diesem Browser gespeichert. Eine private Sicherungsdatei kannst du selbst herunterladen.'); storage.id = 'storage-status';
   }
@@ -1327,6 +1327,8 @@
     }, 'check-button'));
     card.append(result); return card;
   }
+
+  const placeMntHelpBeforeVariant = topic => topic.id === 'mnt-gemisch-forschungsweg' && Boolean(topic.practice);
 
   function renderPractice(topic, adult) {
     const practice = topic.practice;
@@ -1455,7 +1457,7 @@
       }
       if (topic.reading) appendText(section, 'p', 'muted', topic.reading.adultNote);
       for (const [index, task] of topic.tasks.entries()) {
-        if (topic.practiceBeforeLastTask && index === topic.tasks.length - 1) section.append(renderPractice(topic, true));
+        if ((topic.practiceBeforeLastTask || placeMntHelpBeforeVariant(topic)) && index === topic.tasks.length - 1) section.append(renderPractice(topic, true));
         const item = create('article', 'adult-task'); item.dataset.taskId = task.id;
         appendText(item, 'h3', '', topic.practiceBeforeLastTask ? task.prompt : `${index + 1}. ${task.prompt}`);
         const answer = state.answers[task.id];
@@ -1467,7 +1469,7 @@
         if (task.kind === 'reflection') appendText(item, 'p', 'muted', 'Offene Antwort: Kriterien gemeinsam prüfen; keine sichere automatische Note.');
         section.append(item);
       }
-      if (topic.practice && !topic.practiceBeforeLastTask) section.append(renderPractice(topic, true));
+      if (topic.practice && !topic.practiceBeforeLastTask && !placeMntHelpBeforeVariant(topic)) section.append(renderPractice(topic, true));
       host.append(section);
     }
   }
@@ -1857,7 +1859,7 @@
             }
           }
         }
-        if (topic.practiceBeforeLastTask && stagedUpdatePrint) section.insertBefore(practiceSection, stagedUpdatePrint);
+        if ((topic.practiceBeforeLastTask || placeMntHelpBeforeVariant(topic)) && stagedUpdatePrint) section.insertBefore(practiceSection, stagedUpdatePrint);
         else if (topic.practiceBeforeLastTask && finalPrintedTask) section.insertBefore(practiceSection, finalPrintedTask);
         else section.append(practiceSection);
       }

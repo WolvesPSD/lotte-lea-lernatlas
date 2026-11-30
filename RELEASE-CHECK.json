@@ -1,40 +1,94 @@
 {
   "status": "SCOPED_LOCAL_GATES_ACCEPTED_PUBLICATION_AND_DELIVERY_PENDING",
-  "version": "2026.11.30-de-m23-bibliothek.1",
-  "topicId": "de-m23-buch-am-regal-finden",
+  "version": "2026.11.30-mnt-s07-hilfe.1",
+  "topicId": "mnt-gemisch-forschungsweg",
   "baseline": {
     "path": "app/current-public-baseline.json",
-    "bytes": 5904,
-    "sha256": "53E842E5A003F69204141A2EB4B80A1239BF258D7A07248DB3ECAD853A68E0B5"
+    "bytes": 6175,
+    "sha256": "BFD08CD10436CE9B4738A330D3EB94F9ED1E79ED7053C206FFA2018F77C208FC"
   },
-  "rollbackCommit": "89b72a5964867bf23369d8230e84059585b62da6",
+  "rollbackCommit": "c2d66f8ba25ae1e0686853f825afac90f65f5fa8",
   "inventory": {
     "topics": 252,
-    "tasks": 1094,
-    "lotteStandard": 115,
-    "lotteAll": 250
+    "tasks": 1094
   },
-  "localAdoption": {
-    "path": "output/release-de-m23-library-20261130/root-local-output-adoption.json",
-    "bytes": 2226,
-    "sha256": "462FCA999451D46FFB52A0970E524872ED6996899EBB585181BE5B0338888DE6"
+  "existingTaskPoints": [
+    8,
+    8,
+    4,
+    6
+  ],
+  "practiceAdditionalPoints": 0,
+  "sourceReview": "Existing historical curriculum evidence retained; new practice transfer separately reviewed. No fresh whole-source or annual review claimed.",
+  "placementCodeAdoption": {
+    "path": "output/leitung-20261130/website-mnt-s07-help-output-decision/renderer-draft/root-code-adoption.json",
+    "bytes": 502,
+    "sha256": "8DA7E5760E13679365405697727B41343D651DBDA78FF190B619A2A9A47CC72F"
   },
-  "localScope": {
-    "childAdultDom": true,
-    "specificSourceLine": true,
-    "childGuideText320390": true,
-    "printActionAndHint320390": true,
-    "syntheticFilledLegacyBackupFreshConfirmedImportReload": true,
-    "actualPureA4Pages": {
-      "child": 1,
-      "adult": 1
+  "practiceTextAdoption": {
+    "path": "output/leitung-20261130/website-mnt-s07-help-output-decision/app-text-draft-v2/root-text-adoption.json",
+    "bytes": 504,
+    "sha256": "2DF96C4D463A404B17F640A9915B2BD902DDC629D9FD2850AF2E09BA9B9712B1"
+  },
+  "actualRuntimeAccepted": true,
+  "actualA4Accepted": true,
+  "published": false,
+  "actualHelpObserved": false,
+  "formalGrade7Validity": "UNRESOLVED",
+  "actualSchoolSequence": "UNRESOLVED",
+  "wholeS07Accepted": false,
+  "annualAccepted": false,
+  "childPrintLayoutFix": {
+    "finding": {
+      "path": "output/release-mnt-s07-help-20261130/root-child-print-f1.json",
+      "bytes": 1593,
+      "sha256": "64EC9168CE09D612BB7AEE113010B85992FA8CAB8609196BF860524629963953"
+    },
+    "scope": "Only child-print keep-together at actual Gemisch task anchor mnt-gemisch-3.",
+    "actualV2OutputAccepted": true,
+    "acceptanceScope": "Independent actual four-page child A4 accepted; F1 closed.",
+    "freeze": {
+      "path": "output/release-mnt-s07-help-20261130/v2-print-delta/print-child/manifest.json",
+      "bytes": 5343,
+      "sha256": "385EA758A96971B597557273A81242ABA08D7920A61E6A428220F06FE93ECCDD"
+    },
+    "independentAdoption": {
+      "path": "output/release-mnt-s07-help-20261130/root-v2-child-a4-adoption.json",
+      "bytes": 1103,
+      "sha256": "6C4253369A7EF492FB8F0CC2993E0CB17B27A9C134FBF92F36C987AEA562ACAD"
     }
   },
-  "history": "Desktop5d5273/restb979ff and separate child/adult capture/audits retained. First print72d3a9 Exit1 before browser; V2 list-aware harness, no product change. UI clears values/selection, harness then removes isolated keys. No invented single-run/unique-total claim.",
+  "adultPrintLayoutFix": {
+    "finding": {
+      "path": "output/release-mnt-s07-help-20261130/root-adult-print-f2.json",
+      "bytes": 1445,
+      "sha256": "22E1C6F9347D76DB28496E95C357EE9B4C143D702996C6E71E7942ABC987B2CE"
+    },
+    "scope": "Only adult-print Gemisch task/report grouping; no text, font, child or screen change.",
+    "actualV3OutputAccepted": true,
+    "independentAdoption": {
+      "path": "output/release-mnt-s07-help-20261130/root-v3-adult-a4-adoption.json",
+      "bytes": 937,
+      "sha256": "4957E2A3C50ECBEDAE7E0680CF6D657205A0E81B96F7BA976EF8DA269714E1BB"
+    }
+  },
+  "localAdoption": {
+    "path": "output/release-mnt-s07-help-20261130/root-local-output-adoption.json",
+    "bytes": 3190,
+    "sha256": "99A6F21280AEDA7DEE33E13BC9046C7ED68635E13517830E74E9C6FE0F527F1E"
+  },
+  "localScope": {
+    "desktopPhase": true,
+    "mobile320390TextTargets": true,
+    "manualChildCheckC": true,
+    "openedExactHistoricalSource": true,
+    "syntheticFilledExportFreshConfirmedImportReload": true,
+    "actualChildA4Pages": 4,
+    "actualAdultA4Pages": 4,
+    "anonymousObservationOptional": true
+  },
   "publicEvidencePending": true,
+  "history": "Unstarted pilot expectation fixed before browser. Root placeholder argument12846a rejected before browser. Child V1 and adult V2 measured Exit0 but visual failures retained; F1 closed by actual V2 child, F2 by actual V3 adult. No invented single-run or unique-total pass.",
   "physicalDeviceAccepted": false,
-  "physicalPrinterAccepted": false,
-  "actualLibraryUseObserved": false,
-  "wholeSubjectAccepted": false,
-  "annualAccepted": false
+  "physicalPrinterAccepted": false
 }

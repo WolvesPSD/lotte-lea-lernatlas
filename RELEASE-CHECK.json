@@ -1,37 +1,64 @@
 {
-  "status": "LOCAL_H02B_GATES_ACCEPTED_FINAL_PACKAGE_AND_PUBLIC_DELIVERY_PENDING",
-  "version": "2026.11.30-ge-h02b-versorgung.1",
-  "topicId": "ge-h02b-tenochtitlan-1521-versorgung",
-  "baselineCommit": "ab225a4a48f7466080a2bdf2fc1549f7addf402c",
-  "expectedInventory": {
-    "topics": 249,
+  "status": "SCOPED_LOCAL_GATES_ACCEPTED_PUBLICATION_AND_DELIVERY_PENDING",
+  "version": "2026.11.30-mu02-weckerlin.1",
+  "topicId": "mu02-weckerlin-zwei-takte-begleiten",
+  "baseline": {
+    "path": "app/current-public-baseline.json",
+    "bytes": 5186,
+    "sha256": "EAD4C815D13F506BB1696BA54F887C841BC8207C655E4E7154C4DAB73DB27621"
+  },
+  "rollbackCommit": "ca1e87aac20409d4038709bf6f9c2246dcc3f497",
+  "inventory": {
+    "topics": 250,
     "tasks": 1094
   },
-  "acceptedLocalGates": [
+  "localEvidence": [
     {
-      "path": "output/release-ge-h02b-versorgung-20261130/root-static-adoption.json",
-      "bytes": 1085,
-      "sha256": "59EB3D06719CB9C757A0474200480A328196FD1B3E75E98ED005BCDEAC426696"
+      "path": "output/release-mu02-weckerlin-20261130/root-static-adoption.json",
+      "bytes": 767,
+      "sha256": "6A0E9A87FCFEEFA0AE41A9580C27262791FA527B319230805607C925981DCB3F"
     },
     {
-      "path": "output/release-ge-h02b-versorgung-20261130/root-runtime-partial-adoption.json",
-      "bytes": 1208,
-      "sha256": "FB557672E83BE40F1B5B002A2AB5FFC2F54977B64084937863FF9C9D33328441"
+      "path": "output/release-mu02-weckerlin-20261130/root-desktop-probe-adoption.json",
+      "bytes": 989,
+      "sha256": "E7283D4D6692CA7471C9F8DDA633E396D00413FA077FF3941572A8E1C34F6C4B"
     },
     {
-      "path": "output/release-ge-h02b-versorgung-20261130/root-runtime-rest-adoption.json",
-      "bytes": 1359,
-      "sha256": "5406780BB38FC0A1B9368CD20EDF5FA42EEE826A975482D054F4A43D34D5D866"
+      "path": "output/release-mu02-weckerlin-20261130/root-two-a4-adoption.json",
+      "bytes": 1142,
+      "sha256": "E398762EB54DBE5907AA0F9E0C5A4A7EF12A5858AFA4B224D44C17614F1C71CF"
+    },
+    {
+      "path": "output/release-mu02-weckerlin-20261130/root-remaining-runtime-adoption.json",
+      "bytes": 1103,
+      "sha256": "D8CD428562597989F2086B73E8BD0CE84E9C5FACD550E7AA58E5828182716A73"
+    },
+    {
+      "path": "output/release-mu02-weckerlin-20261130/root-print-hint-adoption.json",
+      "bytes": 861,
+      "sha256": "A6E962D533E4210F4A7081FA5A35EB1E25AC2BE1055A6A9F78EA3AE0B18923AE"
     }
   ],
-  "qualifiedReuse": "Four initial V2 groups from actual Exit1 plus direct recorded guide source; separate V3 source/cleanup/mobile/state and two actual A4 gates with actual Exit0. No single-series aggregate pass.",
-  "pending": [
-    "independentFinalPackageParity",
-    "GitPagesHttpsPublicUIDelivery"
-  ],
-  "actualChildPerformanceObserved": false,
-  "wholeOriginalParentAccepted": false,
-  "annualAccepted": false,
-  "published": false,
-  "publicationApproved": false
+  "localScope": {
+    "childAdultDom": true,
+    "specificSourceLine": true,
+    "localMappedJpgClickAndDisplay": true,
+    "childGuideText320390": true,
+    "printButtonAndHint320390": true,
+    "syntheticLegacyFilledBackupFreshImportCleanup": true,
+    "actualPureA4Pages": {
+      "child": 1,
+      "adult": 2
+    }
+  },
+  "history": "Original prewrite, schema and audit failures remain; bounded successful stages are independently accepted, no fabricated unique-check sum or one-run overall pass.",
+  "publicEvidencePending": true,
+  "physicalDeviceAccepted": false,
+  "physicalPrinterAccepted": false,
+  "actualQualifiedSoundingModelObserved": false,
+  "individualSuitabilityObserved": false,
+  "actualChildPlayingObserved": false,
+  "fullHarmonyFacetAccepted": false,
+  "wholeSubjectAccepted": false,
+  "annualAccepted": false
 }

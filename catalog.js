@@ -1,5 +1,5 @@
 window.LOTTE_CATALOG = {
-  "version": "2026.11.30-ge-h02b-versorgung.1",
+  "version": "2026.11.30-mu02-weckerlin.1",
   "status": "familienversion",
   "subjects": [
     {
@@ -27058,6 +27058,140 @@ window.LOTTE_CATALOG = {
           {
             "type": "paragraph",
             "text": "Die freiwillige Vertiefung hat 0 Punkte. Der bestehende lokale 20-Punkte-Grundweg und seine getrennte 6-Punkte-Variante bleiben eigenständig. Weder weitere Recherche noch Rollenspiel, Nachbildung oder persönliche Schilderungen sind nötig. Das Beispiel ergänzt den dokumentierten H-02b-Teilrest; es begründet keine Ortsvorgabe und keine Gesamtannahme."
+          }
+        ]
+      }
+    },
+    {
+      "id": "mu02-weckerlin-zwei-takte-begleiten",
+      "subjectId": "mu",
+      "title": "Zwei Takte zu «Frère Jacques» begleiten",
+      "released": true,
+      "schoolModes": [
+        "gymnasium"
+      ],
+      "materialOnly": true,
+      "levelStatus": "grade78-flex",
+      "scope": "Musik · Freiwilliger Begleitausschnitt für den Doppeljahrgang 7/8. Zielhorizont Ende Klasse 8. Die Unterrichtsfolge für Klasse 7 ist offen.",
+      "tasks": [],
+      "releaseEvidence": {
+        "competencyRef": "Thüringer Lehrplan Musik 2012, § 2.2.1.2, PDF- und Druckseite 19, Mu-02-S01. Vorbereiteter Ausschnitt zur Begleitung der ersten Singstimme in Weckerlins «Frère Jacques», Takte 5–6. Zielhorizont Ende Klasse 8, Unterrichtsfolge für Klasse 7 offen.",
+        "reviewNote": "Am 30.11.2026 unabhängig gegen das bedingt angenommene Kinder- und Begleitpaar geprüft. Dokumentierte getrennte Desktoprollen, konkrete Quellenzeile, lokal geöffnete historische Bildreproduktion, vollständige Textreichweite bei 320/390, synthetische Sicherung und bestätigter Import sowie tatsächliche Kinder-/Begleit-A4 sind im jeweiligen begrenzten Umfang angenommen. Frühere Prüferabbrüche und gezielte Nachläufe bleiben erhalten; kein Einserien-Gesamtpass. Öffentliche Auslieferung separat. Fachkundiges klingendes Modell und individuelle Eignung bleiben vor dem Spielen erforderlich. Tatsächliches Kinderspiel, gesamte Harmoniefacette, ganze Fach- und Jahresabnahme sind nicht nachgewiesen.",
+        "checkedAt": "2026-11-30"
+      },
+      "materialGuide": {
+        "child": [
+          {
+            "type": "paragraph",
+            "text": "Du kannst diese Karte freiwillig ausprobieren. Sie gibt 0 Zusatzpunkte. Du darfst pausieren oder aufhören. Du musst nichts aufnehmen, aufschreiben oder über dich angeben."
+          },
+          {
+            "type": "heading",
+            "text": "Erst zeigen lassen"
+          },
+          {
+            "type": "paragraph",
+            "text": "Eine musikfachkundige Begleitung zeigt dir, wie die erste Stimme gesungen und gleichzeitig auf den Tasten begleitet wird. Sie zeigt dir die Tasten und prüft mit dir, ob du beide Töne bequem zusammen drücken und im gleichmässigen Puls wechseln kannst. Wenn das gemeinsame Beispiel oder ein passendes Instrument fehlt oder das Spielen für dich noch nicht gut geht, bleibt es beim Vorbereiten."
+          },
+          {
+            "type": "paragraph",
+            "text": "B♭ heisst in der deutschen Notenschrift B. Das deutsche H ist ein anderer Ton. Lass dir die Tasten in der richtigen Lage zeigen. Die Zahlen bei den Tönen helfen deiner Begleitung bei der Zuordnung."
+          },
+          {
+            "type": "heading",
+            "text": "Dein eigener Spielversuch"
+          },
+          {
+            "type": "paragraph",
+            "text": "Spiele den Tastenpart selbst, während jemand die erste Stimme singt. Beginnt gemeinsam bei «Dor-»."
+          },
+          {
+            "type": "paragraph",
+            "text": "Takt 5, Zählzeit 1 · Viertel. Erste Singstimme: «Dor-» A4. Auf den Tasten gleichzeitig: F4 und A4."
+          },
+          {
+            "type": "paragraph",
+            "text": "Takt 5, Zählzeit 2 · Viertel. Erste Singstimme: «-mez» B♭4. Auf den Tasten gleichzeitig: F4 und B♭4."
+          },
+          {
+            "type": "paragraph",
+            "text": "Takt 6, Zählzeit 1 · Halbe bis Taktende. Erste Singstimme: «vous?» C5. Auf den Tasten gleichzeitig: F4 und C5."
+          },
+          {
+            "type": "paragraph",
+            "text": "Schlage das F4 mit jedem neuen Tonpaar erneut an. Beim letzten Paar hältst du beide Tasten über «eins, zwei» bis zum Ende von Takt 6. Dort hört ihr gemeinsam auf. Wenn du eine Hilfe brauchst, lass dir zum Beispiel den Einsatz zeigen. Danach kannst du es selbst versuchen, wenn du möchtest."
+          },
+          {
+            "type": "heading",
+            "text": "Notenvorlage"
+          },
+          {
+            "type": "paragraph",
+            "text": "Vollständige Faksimileseite von «Frère Jacques», Weckerlin, Garnier 1870, Druckseite 85 / Scanblatt 103. Im ersten System stehen die zwei Takte 5–6 im 2/4-Takt. Wir verwenden die erste Singstimme und die obere Pianozeile. Die zweite Singstimme und die untere Pianozeile lassen wir weg. Die Begleitung kann dir die Faksimileseite zeigen."
+          }
+        ],
+        "adult": [
+          {
+            "type": "heading",
+            "text": "Vor dem Angebot"
+          },
+          {
+            "type": "paragraph",
+            "text": "Eine musikfachkundige Begleitung demonstriert zuerst die tatsächlich klingende Kombination in der notierten Lage. Lassen Sie die erste Melodie singen und spielen Sie gleichzeitig den Tastenpart oder lassen Sie ihn zuverlässig spielen. Zeigen Sie den gemeinsamen Einsatz, hören Sie die erste Stimme durch den ganzen Ausschnitt und halten Sie die letzte Halbe gemeinsam bis zum Taktstrich. Prüfen Sie das geeignete Tasteninstrument und mit dem Kind, ob beide Töne bequem gleichzeitig ansetzen, die Griffe im gleichmässigen 2/4-Puls wechseln und die letzte Halbe vollständig gehalten werden können. Stimmen Sie den Versuch mit dem Kind ab. Fehlt das zuverlässige gemeinsame Modell, die erklingende Melodie im Versuch, das geeignete Instrument oder die individuelle Griff- und Pulseignung, bieten Sie den Spielversuch nicht an. Die Handlung bleibt nicht erhoben."
+          },
+          {
+            "type": "heading",
+            "text": "Vorlage für Modell und eigenen Versuch"
+          },
+          {
+            "type": "paragraph",
+            "text": "B♭ heisst in der deutschen Notenschrift B. Das deutsche H ist ein anderer Ton. Zeigen Sie dem Kind die Tasten in der richtigen Lage; die Zahlen bei den Tönen helfen Ihnen bei der Zuordnung."
+          },
+          {
+            "type": "paragraph",
+            "text": "Takt 5, Zählzeit 1 · Viertel. Erste Singstimme: «Dor-» A4. Auf den Tasten gleichzeitig: F4 und A4."
+          },
+          {
+            "type": "paragraph",
+            "text": "Takt 5, Zählzeit 2 · Viertel. Erste Singstimme: «-mez» B♭4. Auf den Tasten gleichzeitig: F4 und B♭4."
+          },
+          {
+            "type": "paragraph",
+            "text": "Takt 6, Zählzeit 1 · Halbe bis Taktende. Erste Singstimme: «vous?» C5. Auf den Tasten gleichzeitig: F4 und C5."
+          },
+          {
+            "type": "paragraph",
+            "text": "F4 an allen drei Stellen neu anschlagen. In Takt 6 erklingen Melodieton und beide Pianotöne bis nach Zählzeit 2. Takt 7 bleibt draussen. Das obere Piano verdoppelt die gesungene Melodie. Das wieder angeschlagene F4 ergänzt sie als Unterton. Die Reduktion ist ein Ausschnitt. Welche harmonische Funktion der ganze Satz hat, lässt sich aus ihr allein nicht ableiten."
+          },
+          {
+            "type": "heading",
+            "text": "Hilfe und Rückmeldung"
+          },
+          {
+            "type": "paragraph",
+            "text": "Das Kind spielt den Tastenpart selbst zur tatsächlich erklingenden ersten Singstimme. Bei Bedarf können Sie vor dem eigenen Versuch die Tasten, den Einsatz oder das Zählen zeigen. Unterscheiden Sie die gegebene Hilfe, das Vormachen und den eigenen Spielversuch. Geben Sie Rückmeldung zu dem, was Sie tatsächlich hören und sehen. Welche der drei Tonpaare waren beim eigenen Spiel tatsächlich wie in der Vorlage zu hören oder zu sehen? Kamen der erste Tastenzusammenklang und «Dor-» zusammen? Blieben beide Tasten bis nach der zweiten Zählzeit von Takt 6 gehalten? Geben Sie auch zu teilweise gelungenen oder nicht sicher beobachteten Tonpaaren eine ehrliche Rückmeldung; alle drei richtig zu spielen ist keine Teilnahmevoraussetzung. Eine spätere Schilderung kann das Gespräch ergänzen. Sie bleibt Selbstauskunft. Zeigen, Griffe ohne Gesang und Papierarbeit sind Vorbereitung. Ohne eigenen klingenden Versuch bleibt die Spielhandlung nicht erhoben. Noten und Dauern liegen als Spielvorlage vor. Eine unabhängige Ersthörleistung wird hier nicht geprüft."
+          },
+          {
+            "type": "paragraph",
+            "text": "Freiwillig, mit Pausen und Stop jederzeit. 0 Zusatzpunkte. Die vorhandene Aufgabenwertung bleibt getrennt. Keine Aufnahmen, Namen oder sonstige Datenerfassung."
+          },
+          {
+            "type": "heading",
+            "text": "Notenvorlage"
+          },
+          {
+            "type": "sourceParagraph",
+            "text": "Vollständige Faksimileseite von «Frère Jacques», Weckerlin, Garnier 1870, Druckseite 85 / Scanblatt 103. Im ersten System stehen die zwei Takte 5–6 im 2/4-Takt. Wir verwenden die erste Singstimme und die obere Pianozeile. Die zweite Singstimme und die untere Pianozeile lassen wir weg.",
+            "links": [
+              {
+                "label": "Vollständige Faksimileseite",
+                "url": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/weckerlin-1870-page85-facsimile.jpg"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Die gebundene historische Reproduktion ist laut Dateieintrag mit Public Domain Mark 1.0 gekennzeichnet. Daraus werden keine Rechte an Tonaufnahmen abgeleitet."
           }
         ]
       }

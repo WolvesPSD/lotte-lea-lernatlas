@@ -566,3 +566,6 @@ body[data-print-mode^="child"] #print-surface .print-topic:has(.print-task[data-
     page-break-inside: avoid;
   }
 }
+@media screen {
+  .learning-diagram img[src="assets/mu02-rhythmusraster.svg"] { min-width: 0; }
+}

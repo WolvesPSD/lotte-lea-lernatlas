@@ -1,5 +1,5 @@
 window.LOTTE_CATALOG = {
-  "version": "2026.11.29-geo-m06.2",
+  "version": "2026.11.30-mu02-rhythmus.1",
   "status": "familienversion",
   "subjects": [
     {
@@ -26827,6 +26827,140 @@ window.LOTTE_CATALOG = {
         }
       ],
       "showSourceCardsInAdult": true
+    },
+    {
+      "id": "mu02-zwei-instrumente",
+      "subjectId": "mu",
+      "title": "Zwei Instrumente teilen sich einen Takt",
+      "released": true,
+      "levelStatus": "grade78-flex",
+      "scope": "Du liest ein Rhythmusraster und planst ein Zusammenspiel. Eine getrennte freiwillige Zweierprobe ist nur mit zwei geeigneten leisen Instrumenten, zwei spielenden Personen und fachkundiger Begleitung ein tatsächlicher Spielweg. Zielrahmen Musik2012 bis EndeKlasse8; eure Unterrichtsfolge ist unbekannt. Keine volle Instrumental-, Melodie-, Harmonie- oder Jahresabdeckung.",
+      "prerequisite": "Raster allein lesbar; kein Instrumentenkauf und keine Aufnahme. Praxis nur bei passender Gelegenheit und fachkundiger erwachsener Begleitung. Fehlen Material oder zweite Person, bleibt Zusammenspiel nicht erhoben. Der Hauptteil hat 20 Punkte. Die freiwillige Variante hat 6 getrennte Punkte. Die freiwillige Praxis gibt 0 Zusatzpunkte.",
+      "introduction": "Unterscheide neue Einsätze von nachklingenden Tönen und gemeinsames Startzeichen von gleichzeitigem ersten Anschlag. Die Textfelder speichern nur deine schriftliche Planung.",
+      "passage": "Zwei Personen planen ein kurzes, frei erfundenes Rhythmusmuster. Die Trommel (T) markiert die vier Grundschläge; die Rassel (R) kann zwischen ihnen einsetzen. Du kannst das Raster allein lesen und besprechen. Ein freiwilliger Spielversuch gehört nur in einen geeigneten Rahmen mit leisen Instrumenten und erwachsener Aufsicht. Für dieses Blatt werden weder ein eigenes Instrument noch eine Aufnahme verlangt.\n\nZeichenschlüssel: Jede Spalte dauert eine Achtel-Zählzeit. 1 und 1& ergeben zusammen eine Viertel-Zählzeit; ebenso 2/2&, 3/3&, 4/4&. T oder R bedeutet ein neuer kurzer Einsatz des genannten Instruments. · bedeutet für dieses Instrument kein neuer Einsatz in dieser Achtel-Zählzeit; ein vorheriger Klang kann nachklingen. Gleichzeitige Einsätze stehen in derselben Spalte auf beiden Zeilen. Das Raster legt weder Lautstärke noch Klangfarbe fest und ist keine übliche Notenschrift.",
+      "stagedUpdate": {
+        "kind": "variant",
+        "mainTaskCount": 4,
+        "mainLabel": "1–4",
+        "childPrintAfterUnlock": true,
+        "text": "Spätere Variante: Eine Behauptung über Takt B prüfen."
+      },
+      "tasks": [
+        {
+          "id": "mu02-ensemble-1",
+          "kind": "reflection",
+          "points": 5,
+          "prompt": "Takt und Stimmen · 5 Punkte: Wie viele Viertel-Zählzeiten und wie viele Achtel-Spalten hat ein Takt? Zähle für A die Trommel- und Rasseleinsätze getrennt und nenne ihre Positionen je Instrument. Nenne die acht Positionen in A, auf denen mindestens ein Instrument einsetzt, und erkläre, weshalb acht Einsätze nicht acht Viertel bedeuten.",
+          "sample": "Ein Takt:4 Viertel/8 Achtelspalten(1). T:4 auf1,2,3,4(1). R:4 auf1&,2&,3&,4&(1). Alle acht Positionen belegt(1); acht Anfänge sind nicht acht Viertel, zwei Achtelpositionen ergeben eine Viertelzeit(1).",
+          "criteria": [
+            "Manuell anhand der getrennten Kriterien beurteilen; schriftliche Rasterantwort ist keine Instrumental- oder Hörleistung."
+          ],
+          "adultOnlySolution": true,
+          "writingLines": 8,
+          "inputRows": 7
+        },
+        {
+          "id": "mu02-ensemble-2",
+          "kind": "reflection",
+          "points": 5,
+          "prompt": "Zusammenspiel vergleichen · 5 Punkte: Welche eine Rassel-Änderung führt von A nach B? Wo setzen in B beide gleichzeitig ein, und in welcher Spalte setzt keines neu ein? Bleiben Gesamtdauer und Zahl der Rasseleinsätze gleich? Belege jede Antwort an Spalten.",
+          "sample": "Nur R von4& nach4(1). Auf4 T und R zusammen(1); auf4& kein neuer Einsatz(1). Dauer bleibt4Viertel mit Spaltenbezug(1), R weiter4Einsätze mit Positionen(1). Nachklingen nicht mit neuem Einsatz verwechseln.",
+          "criteria": [
+            "Manuell anhand der getrennten Kriterien beurteilen; schriftliche Rasterantwort ist keine Instrumental- oder Hörleistung."
+          ],
+          "adultOnlySolution": true,
+          "writingLines": 8,
+          "inputRows": 7
+        },
+        {
+          "id": "mu02-ensemble-3",
+          "kind": "reflection",
+          "points": 5,
+          "prompt": "Eigenes Arrangement C · 5 Punkte: Erzeuge C aus A: Verschiebe genau den Rassel-Einsatz von 2& nach 2; alle anderen Felder und die Trommel bleiben gleich. Schreibe beide vollständigen Acht-Felder-Zeilen von C mit Spaltennamen. Zähle Trommel-/Rasseleinsätze, gemeinsame Einsätze und Spalten ohne neuen Einsatz. Begründe, weshalb C weiterhin vier Viertel-Zählzeiten dauert.",
+          "sample": "Spalten1,1&,2,2&,3,3&,4,4&: T · T · T · T ·; Rassel · R R · · R · R. Beide vollständigen beschrifteten Zeilen je1P. Jeweils4Einsätze(1); gemeinsam2/kein neuer Einsatz2&(1); acht Achtel bleiben4Viertel(1).",
+          "criteria": [
+            "Manuell anhand der getrennten Kriterien beurteilen; schriftliche Rasterantwort ist keine Instrumental- oder Hörleistung."
+          ],
+          "adultOnlySolution": true,
+          "writingLines": 8,
+          "inputRows": 7
+        },
+        {
+          "id": "mu02-ensemble-4",
+          "kind": "reflection",
+          "points": 5,
+          "prompt": "Vom Papier zur Probe · 5 Punkte: Für die Folge A–B–A–B: Wie viele Takte und Viertel-Zählzeiten sind geplant? Gib ein klares Startzeichen und zwei hör- oder sichtbare Prüfpunkte für einen freiwilligen leisen Versuch mit zwei Personen an. Sage ausdrücklich, was die schriftliche Lösung über das tatsächliche Zusammenspiel nicht beweist.",
+          "sample": "4Takte×4=16Viertel mit Rechnung(1). Eindeutiges gemeinsames Startzeichen(1), T startet auf1 und R erst1&. Zwei konkrete hör-/sichtbare Prüfpunkte je1: etwa Zwischenlagen inA oder Treffen auf4/kein neuer Einsatz4& inB. Schriftliche Planung beweist weder Tempo, Klang, sichere Führung noch koordiniertes Spielen(1).",
+          "criteria": [
+            "Manuell anhand der getrennten Kriterien beurteilen; schriftliche Rasterantwort ist keine Instrumental- oder Hörleistung."
+          ],
+          "adultOnlySolution": true,
+          "writingLines": 8,
+          "inputRows": 7
+        },
+        {
+          "id": "mu02-ensemble-variante",
+          "kind": "reflection",
+          "points": 6,
+          "prompt": "Jemand behauptet zum Takt B: „Auf 4 beginnt nur die Rassel. Auf 4& setzt die Trommel neu ein. Weil zwei Instrumente auf 4 spielen, hat B fünf Viertel-Zählzeiten.“ Finde die drei Fehler und schreibe einen richtigen, zusammenhängenden Erklärungssatz. Begründe die Taktlänge mit der Zahl der Achtel-Spalten und der Viertel-Zählzeiten. Diese Zusatzpunkte zählen nicht zu den 20 Punkten des Grundteils.",
+          "sample": "Auf4 beide(1), auf4& kein neuer Einsatz(1), gleichzeitig heisst keine zusätzliche Zeit(1), acht Achtelspalten(1), vier Viertel(1), richtiger zusammenhängender Erklärungssatz(1). Getrennt von20.",
+          "criteria": [
+            "Manuell anhand der getrennten Kriterien beurteilen; schriftliche Rasterantwort ist keine Instrumental- oder Hörleistung."
+          ],
+          "adultOnlySolution": true,
+          "writingLines": 8,
+          "inputRows": 7
+        }
+      ],
+      "sourceBindings": {
+        "wissen/recherche/musik-mu02-zwei-instrumente-kinderblatt-2026.md": "64de6e3c9b96d87db739d76b77be348e38e246115808b7efea6fb9547ca3d5e0",
+        "wissen/recherche/127-musik-zwei-instrumente-ensemble-aufgabenpaket.md": "1bb65cfd4d76c849b6509cc89a5b6355f9a5a83d2d17ccfb5956a3985151f2fe",
+        "wissen/recherche/musik-mu02-zweierprobe-kinderkarte-2026.md": "edf4cc93e3be363e47e8e7a1ab6b1383a0b2ebaed3ccb1f8710b58369caceda4",
+        "wissen/recherche/musik-mu02-zweierprobe-erwachsenenbogen-2026.md": "52ef45bb90e141674261af6a21ce7aaf6c8ac15a87554c621b90562a8c948cb5",
+        "wissen/recherche/musik-mu02-zweierprobe-qa-2026.md": "5e13b965f3e0b0b58bcb0a56ca90dba2ca7adcd9cd75e17a204f14bf0fb2df05"
+      },
+      "releaseEvidence": {
+        "primaryUrl": "https://www.schulportal-thueringen.de/lehrplaene/gymnasium",
+        "primaryLocalPdf": "pdf/LP_GY_Musik_Endfassung_Maerz_2013.pdf",
+        "primaryPdfSha256": "0f7847f86fdfa779173e48b0d9ffaf4494252145d125db346a7991b300e3f981",
+        "competencyRef": "Thüringer Lehrplan Musik 2012, § 2.2.1.2, PDF- und Druckseite 19, Mu-02-S01: einfache Rhythmusmuster auf Instrumenten und im Zusammenspiel. Zielhorizont Ende Klasse 8. Die Unterrichtsfolge für Klasse 7 ist offen.",
+        "checkedAt": "2026-11-29",
+        "reviewNote": "Text und Quellenableitung am 29.11.2026 geprüft. Lokale Rollen-, Phasen-, Sicherungs-/Import-, A4- und mobile Text-/Feldprüfungen am 30.11.2026 im dokumentierten Umfang unabhängig angenommen. Spielkarte nur im Erwachsenenweg zur späteren Ausgabe nach Eigenversuchen. Keine beobachtete Instrumental-/Ensembleleistung oder ganze Fach-/Jahresannahme."
+      },
+      "practice": {
+        "title": "Zweierprobe mit echten leisen Instrumenten",
+        "unscored": true,
+        "childNote": "Freiwilliger praktischer Weg, keine Punkte und keine Aufnahme. Erst mit musikfachkundiger erwachsener Begleitung geeignete leise Instrumente und zwei spielende Personen klären. Bei störender Lautstärke oder Unwohlsein stoppen. Klatschen/Sprechen oder nur ein Instrument sind Vorstufen, kein Zwei-Instrumente-Nachweis. Halte zuerst deine eigenen Rasterantworten fest; nutze dann deine Vorhersage und das unveränderte Raster für die Probe.",
+        "childSteps": [
+          "Ruhiges zählbares Tempo und gemeinsames Startzeichen vereinbaren. Bestimmt die unterschiedlichen ersten Einsatzstellen selbst am Raster. Die einzelnen Stimmen zunächst getrennt kennenlernen.",
+          "Versucht A zweimal gemeinsam. Nutzt dabei die passenden Prüfpunkte, die du in Aufgabe 4 selbst am Raster gefunden hast. Haltet fest, was ihr tatsächlich hört oder seht.",
+          "Versucht B zweimal gemeinsam. Nutzt dafür ebenfalls die passenden eigenen Prüfpunkte aus Aufgabe 4. Haltet fest, was ihr tatsächlich hört oder seht.",
+          "Freiwilliger Rollenwechsel nur wenn möglich; eine konkrete Rückmeldung geben und eine begründete Änderung oder Beibehaltung besprechen. Rollenwechsel ist keine Voraussetzung für den Grundversuch."
+        ],
+        "adultNote": "Papierwissen, Einzelspiel und echtes Zusammenspiel getrennt. Ohne zweite Person oder zweites Instrument keine Ensembleabnahme; fehlende Gelegenheit ist keine Fehlleistung. Selbst als Begleitung mitspielen schränkt unabhängige Beobachtung ein. Gib die vollständige Spielkarte mit den genauen Einsatzstellen erst nach den eigenen Rasterantworten aus. Wenn das Kind die Variante wählt, gib die Spielkarte erst nach seinem eigenen Versuch zur Variante aus.",
+        "adultCriteria": [
+          "Zwei geeignete leise Instrumente und zwei tatsächlich spielende Personen vorhanden; erlaubte Spielweise fachkundig geprüft.",
+          "Gemeinsames Startzeichen bei unterschiedlichen ersten Einsätzen T1/R1&; A zweimal mit R zwischen den T-Schlägen tatsächlich versucht.",
+          "B zweimal mit gemeinsamem Einsatz4 und keinem neuen Einsatz4& tatsächlich versucht.",
+          "Konkrete Rückmeldung und eigene begründete Reaktion; Rollenwechsel separat freiwillig. Melodie/Harmonie/Notenschrift/Klassenorchester nicht erhoben."
+        ],
+        "printObservationLabels": "☐ beobachtet ☐ teilweise ☐ trotz Gelegenheit nicht gezeigt ☐ nicht erhoben",
+        "printObservationFooter": "Nur tatsächliche hör-/sichtbare Vorgänge namenlos notieren; fehlendes Material nicht als Fehler werten. Keine zusätzliche Punktzahl. Ohne echte Instrumente kein Instrumentalnachweis, ohne zwei Personen kein Zusammenspiel.",
+        "handouts": [
+          {
+            "path": "assets/mu02-zweierprobe-spielkarte.pdf",
+            "label": "Spielkarte zur Zweierprobe (2 Seiten, erst später ausgeben)",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/mu02-zweierprobe-spielkarte.pdf"
+          }
+        ],
+        "handoutsNote": "Die Spielkarte nennt genaue Kontrollstellen. Gib sie erst nach den eigenen Rasterantworten aus. Wird die freiwillige Variante bearbeitet, warte auch den eigenen Variantenversuch ab. Die anschliessende Spielprobe ist freiwillig und erhält keine zusätzlichen Punkte. Ohne tatsächliche Beobachtung bleibt das Zusammenspiel nicht erhoben."
+      },
+      "diagram": {
+        "path": "assets/mu02-rhythmusraster.svg",
+        "alt": "A/B-Rhythmusraster. Die vollständigen Spalten und vier Instrumentenzeilen stehen in der Textalternative.",
+        "caption": "Eigenes Rhythmusraster: T = Trommel, R = Rassel, · = kein neuer Einsatz. Die Spalten sind Achtelpositionen, keine acht Viertel.",
+        "textAlternative": "Die Spaltenfolge ist 1, 1&, 2, 2&, 3, 3&, 4, 4&. In dieser Reihenfolge stehen in A für die Trommel T · T · T · T · und für die Rassel · R · R · R · R. In B stehen für die Trommel T · T · T · T · und für die Rassel · R · R · R R ·. Die Zeichen bedeuten genau das, was der Zeichenschlüssel erklärt."
+      }
     }
   ]
 };

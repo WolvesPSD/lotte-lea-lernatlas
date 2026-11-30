@@ -1,245 +1,59 @@
 {
-  "status": "SCOPED_LOCAL_APPLICATION_GATES_ACCEPTED_DELIVERY_AND_PRACTICAL_GATES_OPEN",
-  "version": "2026.11.29-geo-m06.2",
-  "topicId": "go-m06-phoenix-seattle-klimavergleich",
-  "baselineCommit": "bf3ed37876225cd8c01420997cd6ba9e1d56ff95",
-  "rollbackCommit": "bf3ed37876225cd8c01420997cd6ba9e1d56ff95",
+  "status": "LOCAL_MU02_RELEASE_GATES_ACCEPTED_PUBLICATION_PENDING",
+  "version": "2026.11.30-mu02-rhythmus.1",
+  "topicId": "mu02-zwei-instrumente",
+  "baselineCommit": "c8047c85dca449453a50c9731f26c4f13a814634",
   "expectedInventory": {
-    "topics": 247,
-    "tasks": 1089
+    "topics": 248,
+    "tasks": 1094
   },
-  "history": {
-    "originalDataRetrieved": "2026-10-25",
-    "rawData": {
-      "path": "wissen/recherche/materialien/gm06-noaa-klimanormalen-1991-2020.json",
-      "bytes": 1290,
-      "sha256": "8CB13B517D6D9D5C21AEC626A5FB625D7F4D5AB3F62222223F01100920A608E4"
-    },
-    "localMaterialAcceptanceDate": "2026-11-23",
-    "localPair": {
-      "path": "output/leitung-20261123/geografie-m06-climate-prepared-material-decision/child-output-v2/root-material-adoption.json",
-      "bytes": 8256,
-      "sha256": "21C845C3B737A4E5ACD1375AAD325D04639278AB96444325632366B6DCE1A500"
-    },
-    "isolatedTextReviewDate": "2026-11-29",
-    "sourceGate": {
-      "path": "output/leitung-20261129/website-geo-m06-source-revalidation/root-source-adoption.json",
-      "bytes": 2050,
-      "sha256": "CEB1479415F0ACE6AF2C4FB98DDEA97DA0FF05690DBCD135D2CD26335C2B7BDE"
-    },
-    "textGate": {
-      "path": "output/leitung-20261129/website-geo-m06-climate-app-draft/root-v2-text-role-adoption.json",
-      "bytes": 2576,
-      "sha256": "39DAE83A1D0E3F9C4482433131B1519AB35FBD9D48B9B8F82E7E7799B8FD2003"
-    },
-    "priorMechanicalPilot": {
-      "path": "output/release-geo-m06-climate-20261129/root-independent-graph-pilot-adoption.json",
-      "bytes": 1485,
-      "sha256": "7B9969A09541B1136FD9AC6E7029D5B58A43036130F984FDC456E99021CF775A"
-    },
-    "priorMobileGraphReadabilityAccepted": false,
-    "remedy": {
-      "path": "output/release-geo-m06-climate-20261129/graph-readability-remedy-decision/root-remedy-selection.json",
-      "bytes": 1889,
-      "sha256": "70C20F75B46CAD650674A0CE82FD864C6A3C79042BE7BAD9182D12F89334685F"
-    },
-    "publicationCriteria": {
-      "path": "output/leitung-20261129/geo-m06-publication-fachgate-scope-review/root-scoped-publication-criteria-v2.json",
-      "bytes": 4620,
-      "sha256": "3E1123126AF801E4440CAD3687CA67B13753F75927DB7B6E0F1E86BFAA8539E2"
-    },
-    "remedyCodeGate": {
-      "adoption": {
-        "path": "output/release-geo-m06-climate-20261129/root-remedy-text-code-adoption.json",
-        "bytes": 2341,
-        "sha256": "CDC0EE144484A2D6B176042F3C119C151D43D30DD45E646E5AAE0F90CB610CD4"
-      },
-      "review": {
-        "path": "output/release-geo-m06-climate-20261129/graph-readability-remedy-draft/delta-v2/independent-delta-review/review.json",
-        "bytes": 815,
-        "sha256": "C0CF692894D9461970E558440901E6B41DBDB85AB5AB65EBE73D83F8C109AA19"
-      },
-      "manifest": {
-        "path": "output/release-geo-m06-climate-20261129/graph-readability-remedy-draft/delta-v2/independent-delta-review/manifest.json",
-        "bytes": 2939,
-        "sha256": "0131AEB32775217F987133A5A8D63A8CD69035C35C21EABC2789ACD0E5375200"
-      },
-      "rootStatus": "ROOT_ACCEPTED_SCOPED_GEO_M06_REMEDY_TEXT_CODE_WITH_F1_GUARD",
-      "reviewStatus": "PASS_SCOPED_M06_F1_ADULT_ARRAY_GUARD_EXACT_DELTA",
-      "acceptedForIsolatedBuild": true
-    },
-    "standalonePaperGate": {
-      "adoption": {
-        "path": "output/release-geo-m06-climate-20261129/root-two-station-paper-adoption.json",
-        "bytes": 2032,
-        "sha256": "FEFF6AF7A55759A18634AA387931A3E039DE6FC39E674C9ACF69EB6B30FF2014"
-      },
-      "review": {
-        "path": "output/pdf/geo-m06-station-graphs-20261129-v1/independent-paper-review/report.md",
-        "bytes": 4574,
-        "sha256": "A04B2F210FF86383D2EB040D4F0164C0707A30FE95FCF9AFA0FAB54B55F05D77"
-      },
-      "manifest": {
-        "path": "output/pdf/geo-m06-station-graphs-20261129-v1/independent-paper-review/manifest.json",
-        "bytes": 6983,
-        "sha256": "812410A023C7D26D70A6A7326C1EF7A663E6CC87A19B20BCE3FCC058A76C1F39"
-      },
-      "rootStatus": "ROOT_ACCEPTED_SCOPED_GEO_M06_TWO_STATION_A4_PAPER_ARTIFACT",
-      "reviewStatus": "PASS_SCOPED_GEO_M06_TWO_STATION_A4_PAPER_ARTIFACT",
-      "acceptedForIsolatedBuild": true
-    }
+  "textGate": {
+    "path": "output/leitung-20261129/website-mu02-rhythm-existing-topic-readiness/root-app-draft-v2-adoption.json",
+    "bytes": 1734,
+    "sha256": "6D765B0F2D603E8A49ECC199923EB60377C33ED63C533D9241ECC2FC72EC6AEA"
   },
   "pending": [
-    "Independent final package review",
-    "Separate Root upload decision",
-    "Git/Pages, HTTPS and public UI",
-    "Native PDF viewer painting, physical devices and printers, child performance, school sequence, whole subject and year"
+    "independentFinalPackageParity",
+    "publicGitPagesHttpsAndUiDelivery"
   ],
+  "actualPlayingObserved": false,
+  "wholeMu02ParentAccepted": false,
+  "annualAccepted": false,
   "published": false,
   "publicationApproved": false,
-  "wholeSubjectAcceptance": false,
-  "annualAcceptance": false,
-  "parent": {
-    "path": "output/release-geo-m06-climate-20261129/candidate-build-manifest-v2.json",
-    "bytes": 38103,
-    "sha256": "4DD0D5FB37180086B37B7C6C896D21CC991D41D4689266B1BD9BE9E1F2FC7388"
+  "paperGate": {
+    "path": "output/release-mu02-rhythmus-20261129/root-playing-card-paper-adoption.json",
+    "bytes": 1654,
+    "sha256": "21BB7A59378B9B9137D373F69B1309C57D7EABD1C45FA69B9B6346DC1FA015E7"
   },
-  "localEvidence": {
-    "parent": {
-      "path": "output/release-geo-m06-climate-20261129/candidate-build-manifest-v2.json",
-      "bytes": 38103,
-      "sha256": "4DD0D5FB37180086B37B7C6C896D21CC991D41D4689266B1BD9BE9E1F2FC7388"
-    },
-    "gates": {
-      "source": {
-        "path": "output/leitung-20261129/website-geo-m06-source-revalidation/root-source-adoption.json",
-        "bytes": 2050,
-        "sha256": "CEB1479415F0ACE6AF2C4FB98DDEA97DA0FF05690DBCD135D2CD26335C2B7BDE"
-      },
-      "text": {
-        "path": "output/leitung-20261129/website-geo-m06-climate-app-draft/root-v2-text-role-adoption.json",
-        "bytes": 2576,
-        "sha256": "39DAE83A1D0E3F9C4482433131B1519AB35FBD9D48B9B8F82E7E7799B8FD2003"
-      },
-      "criteria": {
-        "path": "output/leitung-20261129/geo-m06-publication-fachgate-scope-review/root-scoped-publication-criteria-v2.json",
-        "bytes": 4620,
-        "sha256": "3E1123126AF801E4440CAD3687CA67B13753F75927DB7B6E0F1E86BFAA8539E2"
-      },
-      "code": {
-        "path": "output/release-geo-m06-climate-20261129/root-remedy-text-code-adoption.json",
-        "bytes": 2341,
-        "sha256": "CDC0EE144484A2D6B176042F3C119C151D43D30DD45E646E5AAE0F90CB610CD4"
-      },
-      "paper": {
-        "path": "output/release-geo-m06-climate-20261129/root-two-station-paper-adoption.json",
-        "bytes": 2032,
-        "sha256": "FEFF6AF7A55759A18634AA387931A3E039DE6FC39E674C9ACF69EB6B30FF2014"
-      },
-      "static": {
-        "path": "output/release-geo-m06-climate-20261129/root-runtime-v2-static-parity-adoption.json",
-        "bytes": 1742,
-        "sha256": "5D78890FCB505222783927D0ECDE8B433C72506354625366CDBD8C2413FA264D"
-      },
-      "zoom": {
-        "path": "output/release-geo-m06-climate-20261129/root-v2-zoom-evidence-adoption.json",
-        "bytes": 2425,
-        "sha256": "ADC665E65D8C5D8CC9F4E735CA8F74C227DF5A37777C8D1CAA32E611C4513D54"
-      },
-      "screen": {
-        "path": "output/release-geo-m06-climate-20261129/root-v2-screen-qualified-reuse-adoption.json",
-        "bytes": 4593,
-        "sha256": "A2F08E026484829F5D2A719C326BAB3AE2295FC446F35926F0853D292B6F323E"
-      }
-    },
-    "printManifest": {
-      "path": "output/release-geo-m06-climate-20261129/runtime-v2-remaining/qualified-print-terminal-manifest.json",
-      "bytes": 17154,
-      "sha256": "5C3BF8E20D258210350DF66EE4C4BB4275549BC088D62BCFB759E787D183731D"
-    },
-    "print": {
-      "child": {
-        "pdf": {
-          "path": "output/release-geo-m06-climate-20261129/runtime-v2-remaining/child-a4/child.pdf",
-          "bytes": 166685,
-          "sha256": "1C6D490EEEBBBF96AE2C3C92B6E6456A24F445CB073F1119252D1E59EF9D3866"
-        },
-        "process": {
-          "path": "output/release-geo-m06-climate-20261129/runtime-v2-remaining/child-a4/process.json",
-          "bytes": 1203,
-          "sha256": "44E28E6A4D520223FEDEF7B8A40740532FF67E6D9DD552CE7BCC21F6D527644A"
-        },
-        "audit": {
-          "path": "output/release-geo-m06-climate-20261129/runtime-v2-remaining/child-a4/pdf-audit.json",
-          "bytes": 361150,
-          "sha256": "648FF4C236AB3B223E15D896A157758335CA7D42CB5D0E6ADC61F80BA8C457F9"
-        },
-        "personalSight": {
-          "path": "output/release-geo-m06-climate-20261129/runtime-v2-remaining/child-a4/personal-sight.json",
-          "bytes": 2682,
-          "sha256": "CC3AB6A35BE9B54EDFE9042C4625D86FCD8524F3E0F37170FFBB4BBEA3CECF4A"
-        }
-      },
-      "adult": {
-        "pdf": {
-          "path": "output/release-geo-m06-climate-20261129/runtime-v2-remaining/adult-a4/adult.pdf",
-          "bytes": 184925,
-          "sha256": "4B997F6BA6517C7304333A171A5F4C5047680C6800BC2FC986FF106DE079A501"
-        },
-        "process": {
-          "path": "output/release-geo-m06-climate-20261129/runtime-v2-remaining/adult-a4/process.json",
-          "bytes": 1203,
-          "sha256": "BAA0766405C960B732117DCFED276B54194054A0F427BA5AF948AA6C3238822E"
-        },
-        "audit": {
-          "path": "output/release-geo-m06-climate-20261129/runtime-v2-remaining/adult-a4/pdf-audit.json",
-          "bytes": 546368,
-          "sha256": "B2B8F80FB2E4A8EE66BB424DD67FC9BD640F53E62EFCF64BCDF9DFDB16AFAB44"
-        },
-        "personalSight": {
-          "path": "output/release-geo-m06-climate-20261129/runtime-v2-remaining/adult-a4/personal-sight.json",
-          "bytes": 2244,
-          "sha256": "B4BD9918CF19A11001447414B9ABA496FF087E4222EA067D2B76793ACBE39ABF"
-        }
-      }
-    },
-    "appPrintAdoption": {
-      "path": "output/release-geo-m06-climate-20261129/root-v2-final-app-print-adoption.json",
-      "bytes": 3179,
-      "sha256": "953242DE1D37DB5509927C7F7D9B16AFD52CA1A8C79AA3AD867421FD7DCB80BD"
-    },
-    "independentPrintReview": {
-      "path": "output/release-geo-m06-climate-20261129/independent-v2-final-app-print-review/review.json",
-      "bytes": 5467,
-      "sha256": "F4B821FDDD34E87512D56F28E8AD58D3C224BD125A57DB6494EC3CA57E6ACC5E"
-    },
-    "independentPrintManifest": {
-      "path": "output/release-geo-m06-climate-20261129/independent-v2-final-app-print-review/manifest.json",
-      "bytes": 47535,
-      "sha256": "4A60F1907909658F6E42845838735CA21E6D23DA26444152004DB4310424C221"
-    },
-    "rootPrintSight": {
-      "path": "output/release-geo-m06-climate-20261129/root-v2-app-print-personal-sight.json",
-      "bytes": 4494,
-      "sha256": "96E93103F5633E98EBEEA5BF1C21C4DC672E484F66CE14287C812CD59D30C855"
-    },
-    "screenScope": [
-      "six real manual responses before abort, exact per-task state and no child models/rubrics",
-      "39 child text targets and 17 companion source-card targets at each 320/390 with full line and nine-hit geometry; exact source row 390 opened",
-      "actual local child/companion PDF URL navigation 200 application/pdf only; adult PNG exact local URL/200 image/png and decoded natural size",
-      "six synthetic answers including multiline text before/after reload, actual 653-byte blob download, confirmed clean-context import/reload, UI clearing and removed isolated keys",
-      "143 candidate byte identities before/after"
-    ],
-    "screenNodeExit": 1,
-    "screenShellExit": 1,
-    "wholeBrowserRunPassed": false,
-    "pdfViewerPaintingAccepted": false,
-    "zoomScope": "Local desktop Chrome158.0.8127.37,320/390x900,DPR1,actualmouseclick/wheel. Sixselectedscreens: Jun/Julbothstationsandplotrows atbothwidths; axessight320only,geometry390. No fullgraphsimultaneous/all12monthuniversality.",
-    "appA4Pages": {
-      "child": 4,
-      "adult": 3
-    },
-    "compactOverview": "Small labels in the App print overview; the separate accepted two-page station handout supports comparison."
+  "handoutFieldsGate": {
+    "path": "output/release-mu02-rhythmus-20261129/root-handout-fields-adoption.json",
+    "bytes": 1375,
+    "sha256": "C4C06ABE4F48DA238BBD3945C0CA14E760209A144ABE40D516D8A77FEE97DFDA"
   },
-  "finalPackageReviewAccepted": false
+  "acceptedPriorScope": "V1 independent static and four-stage DOM/phase/grid pilot; reuse subject to V2 parity. Separate playing-card PDF accepted, not app-link/runtime acceptance.",
+  "acceptedLocalGates": [
+    {
+      "path": "output/release-mu02-rhythmus-20261129/root-static-candidate-v2-adoption.json",
+      "bytes": 2091,
+      "sha256": "0287B9CC778D8C1C58EC3F035C8B782D0EE7023B48419AAF493DDE0019AA494C"
+    },
+    {
+      "path": "output/release-mu02-rhythmus-20261129/root-playing-card-paper-adoption.json",
+      "bytes": 1654,
+      "sha256": "21BB7A59378B9B9137D373F69B1309C57D7EABD1C45FA69B9B6346DC1FA015E7"
+    },
+    {
+      "path": "output/release-mu02-rhythmus-20261129/root-runtime-v2-independent-adoption.json",
+      "bytes": 2148,
+      "sha256": "C68C6E66D9788923AFA7172581E9A48FA69E6BA497716977DE1BE8E7A04B91E4"
+    },
+    {
+      "path": "output/release-mu02-rhythmus-20261129/root-mobile-v2-independent-adoption.json",
+      "bytes": 2564,
+      "sha256": "C1B010627289D32837A10BD266B69DB2DC2BF8FB7F801D05D60C331FD783B1B2"
+    }
+  ],
+  "runtimeReviewedAt": "2026-11-30",
+  "scope": "Originale Probe e283f2 Exit1 bewahrt; getrennter Quellenrest und qualifizierter Rest je Exit0, mobile Nachprobe gesondert Exit0. Kein Einserien-Gesamtpass. Lokale Papier-/Appdrucke, Rollen, gefuellter echter Backup/FreshImport/Reload und konkrete mobile Erreichbarkeit angenommen. V1-Raster bei320px bleibt klein; vorhandener Textzugang und grosse Papiergrafik. Keine technischen Zugriffssperren oder nativePDFPainting-Abnahme."
 }

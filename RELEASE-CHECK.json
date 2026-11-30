@@ -1,52 +1,40 @@
 {
   "status": "SCOPED_LOCAL_GATES_ACCEPTED_PUBLICATION_AND_DELIVERY_PENDING",
-  "version": "2026.11.30-go-m04-profil.1",
-  "topicId": "go-m04-hoehenprofil-skizzieren",
+  "version": "2026.11.30-de-m23-bibliothek.1",
+  "topicId": "de-m23-buch-am-regal-finden",
   "baseline": {
     "path": "app/current-public-baseline.json",
-    "bytes": 5794,
-    "sha256": "453EB0EE0E7939FE5D835249988B12150B78F390FEC71CE5286F7DB7166D09AD"
+    "bytes": 5904,
+    "sha256": "53E842E5A003F69204141A2EB4B80A1239BF258D7A07248DB3ECAD853A68E0B5"
   },
-  "rollbackCommit": "75934ef3fd86a22122af224dac1a79daf5a5fb75",
+  "rollbackCommit": "89b72a5964867bf23369d8230e84059585b62da6",
   "inventory": {
-    "topics": 251,
-    "tasks": 1094
+    "topics": 252,
+    "tasks": 1094,
+    "lotteStandard": 115,
+    "lotteAll": 250
   },
-  "localEvidence": [
-    {
-      "path": "output/release-geo-m04-profile-20261130/root-static-adoption.json",
-      "bytes": 1277,
-      "sha256": "DE1EB92FD35660523FCBC3756C74C60647CB689D436DF50EB82463DF514E7354"
-    },
-    {
-      "path": "output/release-geo-m04-profile-20261130/root-desktop-probe-adoption.json",
-      "bytes": 1829,
-      "sha256": "D6CA5FEEB9C911F17EA418D28F7B62C0677BF0F7B03C13B31CD8069A17B489F0"
-    },
-    {
-      "path": "output/release-geo-m04-profile-20261130/root-remaining-output-adoption.json",
-      "bytes": 1694,
-      "sha256": "94512ACDDAC7A094A32807D9B21AE3EC03FDC0C69FBEC4936E8F72C933459D4B"
-    }
-  ],
+  "localAdoption": {
+    "path": "output/release-de-m23-library-20261130/root-local-output-adoption.json",
+    "bytes": 2226,
+    "sha256": "462FCA999451D46FFB52A0970E524872ED6996899EBB585181BE5B0338888DE6"
+  },
   "localScope": {
     "childAdultDom": true,
     "specificSourceLine": true,
     "childGuideText320390": true,
     "printActionAndHint320390": true,
-    "syntheticLegacyFilledBackupFreshImportReloadCleanup": true,
+    "syntheticFilledLegacyBackupFreshConfirmedImportReload": true,
     "actualPureA4Pages": {
       "child": 1,
       "adult": 1
     }
   },
-  "history": "Separate bounded desktop, mobile/state and two pure-role print processes retained; no invented one-run or unique-total claim. UI clearing and harness key removal explicitly separated.",
+  "history": "Desktop5d5273/restb979ff and separate child/adult capture/audits retained. First print72d3a9 Exit1 before browser; V2 list-aware harness, no product change. UI clears values/selection, harness then removes isolated keys. No invented single-run/unique-total claim.",
   "publicEvidencePending": true,
   "physicalDeviceAccepted": false,
   "physicalPrinterAccepted": false,
-  "actualChildSketchObserved": false,
-  "independenceObserved": false,
-  "realTerrainAccepted": false,
+  "actualLibraryUseObserved": false,
   "wholeSubjectAccepted": false,
   "annualAccepted": false
 }

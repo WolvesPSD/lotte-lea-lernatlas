@@ -1,5 +1,5 @@
 window.LOTTE_CATALOG = {
-  "version": "2026.11.30-go-m04-profil.1",
+  "version": "2026.11.30-de-m23-bibliothek.1",
   "status": "familienversion",
   "subjects": [
     {
@@ -27248,6 +27248,66 @@ window.LOTTE_CATALOG = {
           {
             "type": "paragraph",
             "text": "Quellenbezug ist der Methodenpunkt in § 2.2, PDF-S. 16, Druck-S. 18. Der Zielhorizont ist Ende Klasse 8, die Skizze ein freiwilliger Vorgriff im 7/8-Rahmen. Die Arbeitsbasis 2026/27 beruht auf der dokumentierten Kontinuitätsinferenz. Die konkrete Schulfolge ist unbekannt."
+          }
+        ]
+      }
+    },
+    {
+      "id": "de-m23-buch-am-regal-finden",
+      "subjectId": "de",
+      "title": "Ein Buch am Regal finden",
+      "released": true,
+      "schoolModes": [
+        "gymnasium"
+      ],
+      "materialOnly": true,
+      "levelStatus": "grade78-flex",
+      "scope": "Deutsch · Freiwillige Anleitung für Klasse 7/8 bei einer ohnehin möglichen Regalsuche. Zielhorizont Ende Klasse 8. Die konkrete Unterrichtsfolge ist offen.",
+      "tasks": [],
+      "releaseEvidence": {
+        "competencyRef": "Thüringer Deutsch-Erprobungsfassung 2026, § 2.2.2 Lesen, PDF-S. 27, Methodenkompetenz M23: zunehmend selbstständig Schul- und öffentliche Bibliotheken sowie Archive analog und digital nutzen (MB, KB, BO). Hier der begrenzte analoge Bibliotheksweg. Geltung für Klasse 7 ab 2026/27, für Klasse 8 ab 2027/28 (PDF-S. 2). Ziel Ende Klasse 8; konkrete Unterrichtsfolge offen.",
+        "reviewNote": "Am 30.11.2026 unabhängig gegen das angenommene Kinder-/Begleitpaar geprüft. Getrennte lokale Rollen, genaue Quellenzeile, vollständige Kindertext- und Druckhinweisreichweite bei 320/390, synthetische gefüllte Sicherung mit bestätigtem Frischimport/Reload sowie je eine tatsächliche reine Kinder-/Begleit-A4 sind im dokumentierten Umfang unabhängig angenommen. Öffentliche Auslieferung separat. Tatsächliche Bibliotheksnutzung, eigenes Suchen, Buchwahl und Selbstständigkeit nicht beobachtet; ganze M23-, Fach- und Jahresabnahme bleiben offen.",
+        "checkedAt": "2026-11-30"
+      },
+      "materialGuide": {
+        "child": [
+          {
+            "type": "paragraph",
+            "text": "Wenn du ohnehin in einer Schulbibliothek bist und dort selbst am Regal suchen darfst, kannst du diese Übung ausprobieren. Das geht auch in einer öffentlichen Bibliothek, die du ohnehin nutzt. Du brauchst vor Ort einen Hinweis, der dir beim Finden hilft. Wenn das gerade nicht möglich ist, mach mit deinen üblichen Leseaufgaben weiter."
+          },
+          {
+            "type": "orderedList",
+            "items": [
+              "Überleg dir eine Frage zu einem Thema, über das du etwas lesen möchtest. Du kannst auch eine passende Frage aus einer Leseaufgabe mitnehmen. Persönliches brauchst du dafür nicht zu erzählen.",
+              "Nutze einen Hinweis vor Ort, zum Beispiel ein Regalschild, einen Plan oder ein Etikett am Buchrücken. Wenn du nicht weiterkommst, kannst du nach der Richtung fragen. Such am Regal selbst weiter und wähle ein gedrucktes Buch aus, das du dir genauer ansehen willst.",
+              "Schau auf den Titel, ins Inhaltsverzeichnis oder an eine passende Stelle. Sag, was dir daran bei deiner Frage hilft oder warum das Buch doch nicht passt. Wenn du kein Buch findest, beschreib kurz, wo du gesucht hast und wo du nicht weiterkamst."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Du kannst davon erzählen oder für dich ein paar Stichwörter notieren. Du brauchst keinen neuen Termin, musst dich nicht anmelden und nichts ausleihen. Mach keine Fotos oder Aufnahmen und schick deine Notizen nicht weiter. Die Übung ist freiwillig und bringt keine Zusatzpunkte."
+          }
+        ],
+        "adult": [
+          {
+            "type": "heading",
+            "text": "Begleitung zur Regalsuche"
+          },
+          {
+            "type": "paragraph",
+            "text": "Setz den Auftrag vor Ort erst ein, wenn das Kind den tatsächlichen Bestand einer ohnehin zugänglichen Bibliothek nutzen darf und dort einen brauchbaren Hinweis zur Orientierung hat. Der bevorzugte Weg ist die Schulbibliothek. Findet die Suche in einer öffentlichen Bibliothek statt, führe sie als öffentlichen Fall. Der Name der Einrichtung ist dafür nicht nötig. Fehlt die Gelegenheit, bleibt der Vor-Ort-Schritt «nicht erhoben». Eine zu Hause gelesene Anleitung ist Vorbereitung."
+          },
+          {
+            "type": "paragraph",
+            "text": "Warte die eigene Lesefrage, die Suche und die Wahl des Buchs ab. Eine Person an der Auskunft oder eine Begleitung darf in die richtige Richtung weisen. Die weiteren Suchschritte und die Buchwahl liegen beim Kind. Wurde ihm ein Buch fertig vorgelegt, kann es dessen Passung prüfen. Eine eigene Suche oder Auswahl lässt sich daraus nicht ableiten."
+          },
+          {
+            "type": "paragraph",
+            "text": "Frag danach kurz, welcher Hinweis wirklich benutzt wurde, wo das Kind gesucht hat und bei einem Fund, an welcher Stelle es die Passung des Buchs geprüft hat. Halte die Art der Einrichtung, Orientierung, Suche, Buchwahl, Passungsprüfung und geleistete Hilfe auseinander. Ohne Fund kann eine ausgeführte Suche besprochen werden. Eine passende Buchwahl bleibt dann offen. Wenn du nur eine spätere Schilderung kennst, behandle sie als Bericht des Kindes."
+          },
+          {
+            "type": "paragraph",
+            "text": "Eine mündliche Erklärung oder eine kurze private Notiz genügt. Keine Pflichtangaben zur Person oder Einrichtung, keine Fotos, Aufnahmen oder Übermittlung. Die Übung verlangt keinen Termin, keine Anmeldung und keine Ausleihe. 0 Zusatzpunkte. Die digitalen Wege bleiben eigenständig. Der Auftrag trägt zur analogen Bibliotheksnutzung bei. Analoge Archivnutzung und die Gesamtannahme von M23 bleiben offen."
           }
         ]
       }

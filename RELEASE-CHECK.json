@@ -1,178 +1,271 @@
 {
-  "status": "FINAL_ES6_METADATA_PACKAGE_PENDING_INDEPENDENT_STATIC_REVIEW",
-  "version": "2026.12.01-es6-wortliste.1",
-  "topicId": "es6-lm5-wortliste-papier",
-  "baseCommit": "79b9fba3827726bd663a6b57129b0882305f9c3f",
-  "totalFiles": 148,
+  "status": "FINAL_DE_M01_M07_METADATA_PACKAGE_PENDING_INDEPENDENT_STATIC_REVIEW",
+  "version": "2026.12.01-de-lesekarten.1",
+  "topicId": "de-lesestrategien-bibliothek",
+  "parent": "420d693a880695856a33d318928d00152320472d",
+  "parentTree": "5313fd294598455fad073f4b093fb0ecbebff759",
+  "totalFiles": 151,
   "inventory": {
     "topics": 255,
-    "tasks": 1094
-  },
-  "visibleOffers": {
-    "es6": 3,
+    "tasks": 1094,
     "grade7Standard": 117,
-    "grade7All": 252
+    "grade7All": 252,
+    "es6Offers": 3
   },
-  "released": true,
-  "draftOnly": false,
-  "localEvidence": {
-    "scope": "Exact V2 local Testpaket. Metadatenparität allein ist keine neue Ausführung.",
-    "review": {
-      "path": "output/release-es6-word-list-20261201/runtime-v2/independent-final-evidence-review/review.json",
-      "bytes": 73614,
-      "sha256": "12C2E5AFC181AA86D184D92BFBDC6364774DBDACEAC0FB859C60C76EAFDD73F1"
+  "sourceManifest": {
+    "path": "output/release-de-m01-m07-20261201/candidate-build-preparation/manifest.json",
+    "bytes": 85437,
+    "sha256": "BDAA190F22B0AECCC0E897247B5682C3271A6A084A8964997E694C84E532F059"
+  },
+  "sourceReceipt": {
+    "path": "output/release-de-m01-m07-20261201/candidate-build-preparation/preflight-receipt.json",
+    "bytes": 38092,
+    "sha256": "E29A19FD3C9FAFE402B1300047F151D8315827573C1F9314749826D207255FD7"
+  },
+  "evidence": {
+    "localAdoption": {
+      "path": "output/release-de-m01-m07-20261201/root-local-output-adoption.json",
+      "bytes": 1781,
+      "sha256": "FFE96A953E586C5233B5C9BCC447DFAC059471E6B0F321728D0F89835E2C8C63"
     },
-    "report": {
-      "path": "output/release-es6-word-list-20261201/runtime-v2/independent-final-evidence-review/report.md",
-      "bytes": 5227,
-      "sha256": "7FD5FE8489881BD2B48306F47638DEF601F9BC85126C734662EDBB5B6A1D9943"
+    "localReview": {
+      "path": "output/release-de-m01-m07-20261201/remaining-gates-v1/independent-review/review.json",
+      "bytes": 59321,
+      "sha256": "02750EB41FE28A116D3400734F68F1C2A241AE49FA38EA533C3AAEE58A03A8EC"
     },
-    "manifest": {
-      "path": "output/release-es6-word-list-20261201/runtime-v2/independent-final-evidence-review/manifest.json",
-      "bytes": 69245,
-      "sha256": "67FE25D0958CFE37B52E448D4CB0644DCB609C394A2354230C2FC896DDDF4CD4"
+    "localManifest": {
+      "path": "output/release-de-m01-m07-20261201/remaining-gates-v1/independent-review/manifest.json",
+      "bytes": 57366,
+      "sha256": "7F4879B018B44C7F2647D7AD99346EF74C2A5DB47338A8656D6929D0FAED82E4"
+    },
+    "localReport": {
+      "path": "output/release-de-m01-m07-20261201/remaining-gates-v1/independent-review/report.md",
+      "bytes": 4549,
+      "sha256": "8D17C68E8F64E5870007C2C0AEA92FA215CCBE17B96F451CD825DB409D755957"
     },
     "stages": [
       {
-        "name": "preview",
-        "chunk": "fd4d20",
-        "exit": 0,
-        "result": {
-          "path": "output/release-es6-word-list-20261201/runtime-v2/preview/result.json",
-          "bytes": 3876,
-          "sha256": "BE08B2D39FE31D883B380230BAF06C9E920A464C64EC055E8D29A80F3577A665"
-        },
+        "name": "screen-links",
+        "chunk": "4fef55",
+        "shellExit": 0,
+        "nodeExit": 0,
         "adoption": {
-          "path": "output/release-es6-word-list-20261201/runtime-v2/preview/root-stage-adoption.json",
-          "bytes": 1164,
-          "sha256": "435D6AEDC77181169BF6E944C1F3A2E3408FAAC9177B84D486E8586795D803B4"
-        }
+          "path": "output/release-de-m01-m07-20261201/remaining-gates-v1/screen-links/root-stage-adoption.json",
+          "bytes": 767,
+          "sha256": "F11A3BA390E62C4E3DFCB5AA72B9CC98E9FC6273CDC8F9E335C029BF42F1282F"
+        },
+        "result": {
+          "path": "output/release-de-m01-m07-20261201/remaining-gates-v1/screen-links/result.json",
+          "bytes": 8378,
+          "sha256": "1028663C9E0C7E243FD26A16BB1AF17F7B6B669AA490871C6A89AFA1DD6A7B1A"
+        },
+        "checks": [
+          "exact-opened-de-topic-source-row-2026-12-01",
+          "five-target-adult-mobile-text-geometry-320-and-390",
+          "three-real-local-adult-pdf-links-with-mime-and-original-source-bytes"
+        ]
       },
       {
-        "name": "normal",
-        "chunk": "73612a",
-        "exit": 0,
-        "result": {
-          "path": "output/release-es6-word-list-20261201/runtime-v2/normal/result.json",
-          "bytes": 9098,
-          "sha256": "F64519EF9B9AA04773825B172D4EDF076577CB7230D712AEE38C249E1A84D687"
-        },
+        "name": "backup",
+        "chunk": "dd1196",
+        "shellExit": 0,
+        "nodeExit": 0,
         "adoption": {
-          "path": "output/release-es6-word-list-20261201/runtime-v2/normal/root-stage-adoption.json",
-          "bytes": 2127,
-          "sha256": "A35BF3BA0D86281AEB2DB705F6F5BBD6409D8F55004599AFD02D244E66C425F1"
-        }
+          "path": "output/release-de-m01-m07-20261201/remaining-gates-v1/backup/root-stage-adoption.json",
+          "bytes": 612,
+          "sha256": "EEE6A22E66236EED29D9A28216D8BAD484617D686FC192E22E346CA98D2632CA"
+        },
+        "result": {
+          "path": "output/release-de-m01-m07-20261201/remaining-gates-v1/backup/result.json",
+          "bytes": 2880,
+          "sha256": "AD416EC5E71D2AF653580028517E5060769D662DC69A309D07E182E52F532FB3"
+        },
+        "checks": [
+          "existing-manual-task-with-five-prompts-25-points-ss04-and-adult-only-cards",
+          "filled-reload-real-adult-export-confirmed-fresh-import-reload"
+        ]
       },
       {
-        "name": "pure-child",
-        "chunk": "17d433",
-        "exit": 0,
-        "result": {
-          "path": "output/release-es6-word-list-20261201/runtime-v2/pure-child/result.json",
-          "bytes": 2408,
-          "sha256": "5497418680E100D27917C60E90AB7E241CA6681C28E8E68DC43D6328926F9CA4"
-        },
+        "name": "child-a4",
+        "chunk": "5bc714",
+        "shellExit": 0,
+        "nodeExit": 0,
         "adoption": {
-          "path": "output/release-es6-word-list-20261201/runtime-v2/pure-child/root-stage-adoption.json",
-          "bytes": 1546,
-          "sha256": "2EF29FFBAE23F837153058E6525B19201742403305BA8EF9BE0E8DC95ABFB02D"
-        }
-      },
-      {
-        "name": "pure-adult",
-        "chunk": "9b230b",
-        "exit": 0,
+          "path": "output/release-de-m01-m07-20261201/remaining-gates-v1/child-a4/root-stage-adoption.json",
+          "bytes": 1879,
+          "sha256": "ED72E19B09DE331BC46E3784340A86ACE79E14A259701A7ADD544E1AE70363D0"
+        },
         "result": {
-          "path": "output/release-es6-word-list-20261201/runtime-v2/pure-adult/result.json",
-          "bytes": 2412,
-          "sha256": "C886FE3D2CA2C905B32D26FC1CBD7D7B63D54217BA82CE47051482DD32FC906E"
+          "path": "output/release-de-m01-m07-20261201/remaining-gates-v1/child-a4/result.json",
+          "bytes": 3173,
+          "sha256": "BC87C69924E457334AEA42668ABAF8FC2919738B070A4EFE6F665246EE66A994"
         },
-        "adoption": {
-          "path": "output/release-es6-word-list-20261201/runtime-v2/pure-adult/root-stage-adoption.json",
-          "bytes": 1546,
-          "sha256": "1813F31D3E8E16E47095CD04E38E750EB9E346664639D1141BBA387AF24A9525"
-        }
-      },
-      {
-        "name": "mixed-child",
-        "chunk": "d4de41",
-        "exit": 1,
-        "result": {
-          "path": "output/release-es6-word-list-20261201/runtime-v2/mixed-child/result.json",
-          "bytes": 3862,
-          "sha256": "576C0E62E3572EEF73FED1E00CF78F87BAF3E0A589DE73F55480836A05D52C86"
+        "checks": [
+          "actual-print-medium-handler-and-complete-role-dom",
+          "actual-a4-glyphs-task-context-complete-text-and-role-links"
+        ],
+        "pdf": {
+          "path": "output/release-de-m01-m07-20261201/remaining-gates-v1/child-a4/output.pdf",
+          "bytes": 92436,
+          "sha256": "430822173CCE9146921BFB8054DE9DCC4E3779FBB56066709C6186F256BA0659"
         },
-        "qualification": {
-          "path": "output/release-es6-word-list-20261201/runtime-v2/mixed-child/root-qualified-offline-adoption.json",
-          "bytes": 3664,
-          "sha256": "D95885C0BBAEFDF3EEF1CE1C6D57AEEC816AEE4FDA3A7C863D7B013A336D697B"
-        },
-        "offline": {
-          "chunk": "1df752",
-          "exit": 0,
-          "process": {
-            "path": "output/release-es6-word-list-20261201/runtime-v2/mixed-child/offline-audit-correction/process.json",
-            "bytes": 473,
-            "sha256": "36A6645196DE05F69D1754C014561A44E8B15405967F1D3405428732E0811936"
+        "screens": [
+          {
+            "path": "output/release-de-m01-m07-20261201/remaining-gates-v1/child-a4/page-1.png",
+            "bytes": 408176,
+            "sha256": "468AE4D1C128312D8D062A710D113CD51EC4C46C72F3C9A6930F4189A33A4D1C"
           },
-          "result": {
-            "path": "output/release-es6-word-list-20261201/runtime-v2/mixed-child/offline-audit-correction/result.json",
-            "bytes": 19544,
-            "sha256": "B66EA2C37A07D21B406D81206FF6CF230CE1EDC64BB97FB3DD971609A0F9C443"
+          {
+            "path": "output/release-de-m01-m07-20261201/remaining-gates-v1/child-a4/page-2.png",
+            "bytes": 191505,
+            "sha256": "D21D1F6DF911CAB8CDAFE9AF071E5F2AFCB6A06E9A3F2B278A580855F56B4506"
+          },
+          {
+            "path": "output/release-de-m01-m07-20261201/remaining-gates-v1/child-a4/page-3.png",
+            "bytes": 213069,
+            "sha256": "31AB4D3BBF5BEEE23629BD69B12E94AE786BA7E7A9E01AE948F9E29EE708BD73"
+          },
+          {
+            "path": "output/release-de-m01-m07-20261201/remaining-gates-v1/child-a4/page-4.png",
+            "bytes": 102130,
+            "sha256": "28CA0C84AFE312FAAC9DE97DC4D18BD832A7B359AA714ED4ABCCC5AB901840BE"
           }
-        }
+        ],
+        "pages": 4
       },
       {
-        "name": "mixed-adult-qualified",
-        "chunk": "95d510",
-        "exit": 0,
-        "result": {
-          "path": "output/release-es6-word-list-20261201/runtime-v2/mixed-adult-qualified/result.json",
-          "bytes": 3220,
-          "sha256": "453EC15302D4B3ADDF5F5D01DD5DF38B0834FD957BAE585F14EEB57A6D7074F0"
-        },
+        "name": "adult-a4",
+        "chunk": "443cdd",
+        "shellExit": 0,
+        "nodeExit": 0,
         "adoption": {
-          "path": "output/release-es6-word-list-20261201/runtime-v2/mixed-adult-qualified/root-stage-adoption.json",
-          "bytes": 2781,
-          "sha256": "5D45691E75558C0583CCA8CCB8814B84B1EB0FC3259591FE6869C6F7CB84C3FB"
-        }
+          "path": "output/release-de-m01-m07-20261201/remaining-gates-v1/adult-a4/root-stage-adoption.json",
+          "bytes": 1950,
+          "sha256": "18B1B33AEAA569E98CFF0DE26F0EC6323B903B557401277AD8394734C5A2E1BC"
+        },
+        "result": {
+          "path": "output/release-de-m01-m07-20261201/remaining-gates-v1/adult-a4/result.json",
+          "bytes": 3177,
+          "sha256": "77E0B7E8256C06E4755B2405AC98E8420E87674AD07A3F034948CF772E3F9CFB"
+        },
+        "checks": [
+          "actual-print-medium-handler-and-complete-role-dom",
+          "actual-a4-glyphs-task-context-complete-text-and-role-links"
+        ],
+        "pdf": {
+          "path": "output/release-de-m01-m07-20261201/remaining-gates-v1/adult-a4/output.pdf",
+          "bytes": 108085,
+          "sha256": "7FF59E02F58EEA1FAA47F4DB791EDE809A9074B82BDB0680C11F6982857FA67E"
+        },
+        "screens": [
+          {
+            "path": "output/release-de-m01-m07-20261201/remaining-gates-v1/adult-a4/page-1.png",
+            "bytes": 454640,
+            "sha256": "83A5E6857DE8B1D63E905917C318417336019E83743575E581FF5177C76C4117"
+          },
+          {
+            "path": "output/release-de-m01-m07-20261201/remaining-gates-v1/adult-a4/page-2.png",
+            "bytes": 477465,
+            "sha256": "D45EF4D4EEDAD0D4E3B5184835CCB4EEB2B3C9274D7FE8B40FAC7969CF7767F4"
+          },
+          {
+            "path": "output/release-de-m01-m07-20261201/remaining-gates-v1/adult-a4/page-3.png",
+            "bytes": 346398,
+            "sha256": "85E187B330B06C7A4F561724423430C3C4F2C34A66211D32B58CD0B82B81B533"
+          },
+          {
+            "path": "output/release-de-m01-m07-20261201/remaining-gates-v1/adult-a4/page-4.png",
+            "bytes": 379184,
+            "sha256": "E194572E459444033745AA0D9B605005933ACD0920F3D4061460FD09CE82FAAD"
+          }
+        ],
+        "pages": 4
       }
     ],
-    "inventoryEvidence": {
-      "es6": {
-        "path": "output/release-es6-word-list-20261201/runtime-v2/normal/es6-offers.json",
-        "bytes": 233,
-        "sha256": "AC742D24D9B1699BAA84D25AEE985D5BD23DF542CFDC3425EBAD4FADE036FCCE"
+    "sourceRow": {
+      "path": "output/release-de-m01-m07-20261201/remaining-gates-v1/screen-links/source-row.json",
+      "bytes": 1073,
+      "sha256": "C601C2080B3086F16C47C2BED077B139FC32F20551749D43F444F29CEA7530F6"
+    },
+    "mobile": {
+      "widths": [
+        320,
+        390
+      ],
+      "textsPerWidth": 5,
+      "rectangles": 88,
+      "hits": 792,
+      "details": [
+        {
+          "width": 320,
+          "counts": [
+            32,
+            12,
+            2,
+            2,
+            3
+          ],
+          "rectangles": 51,
+          "hits": 459
+        },
+        {
+          "width": 390,
+          "counts": [
+            22,
+            9,
+            2,
+            2,
+            2
+          ],
+          "rectangles": 37,
+          "hits": 333
+        }
+      ],
+      "wholeCardAccepted": false
+    },
+    "localPdfLinks": {
+      "count": 3,
+      "status": 200,
+      "mime": "application/pdf",
+      "originalAssetsUnchanged": true,
+      "responseBodyCompared": false,
+      "viewerPaintingAccepted": false
+    },
+    "filledBackup": {
+      "answers": 1,
+      "bytes": 334,
+      "export": {
+        "path": "output/release-de-m01-m07-20261201/remaining-gates-v1/backup/synthetic-backup.json",
+        "bytes": 334,
+        "sha256": "CDC1BC7634BC33CA413E5F85F780066132019598D55C84FEB8104E143DF62DB7"
       },
-      "grade7Standard": {
-        "path": "output/release-es6-word-list-20261201/runtime-v2/normal/grade7-grade7-and-flex.json",
-        "bytes": 7791,
-        "sha256": "3C93AF41040A7B09853FC53AE8169B4EC1248524458E009433D2A434B372A27F"
+      "importConfirmed": true,
+      "reloadObserved": true
+    },
+    "actualAppA4": {
+      "childPages": 4,
+      "adultPages": 4
+    },
+    "cosmeticFindings": [
+      {
+        "id": "P3-adult-links-touch",
+        "scope": "Adult link buttons touch visually. The three labels are distinct, readable and reachable."
       },
-      "grade7All": {
-        "path": "output/release-es6-word-list-20261201/runtime-v2/normal/grade7-all.json",
-        "bytes": 16857,
-        "sha256": "29C6805458EDC5F717116B365CE90EEBC3C929585C076AFD0B7E66CA4B06DCBC"
+      {
+        "id": "P3-adult-task-1-page-break",
+        "scope": "Adult task 1 model continues from page 1 onto page 2; text and all five criteria complete. No keep-together claim."
       }
-    },
-    "releasedPreviewNewAppPdfs": 0,
-    "normalAppA4Pages": {
-      "pureChild": 1,
-      "pureAdult": 1,
-      "mixedChildQualifiedExisting": 3,
-      "mixedAdult": 4
-    },
-    "actualExecutionRepeatedForFinal": false,
-    "viewerBodyAccepted": false,
-    "viewerPaintingAccepted": false,
-    "physicalDeviceAccepted": false,
-    "physicalPaperAccepted": false,
-    "childSearchObserved": false,
-    "schoolPlacementConfirmed": false
+    ]
   },
-  "independentFinalPackageReviewAccepted": false,
-  "publicationApproved": false,
+  "originalThreePdfsUnchanged": true,
+  "newRuntimeOrPrintExecutedForFinal": false,
+  "independentFinalReviewAccepted": false,
+  "published": false,
   "publicDeliveryAccepted": false,
+  "actualFirstReadingAccepted": false,
+  "actualKnowledgeUseAccepted": false,
+  "physicalDeviceAccepted": false,
+  "physicalPrintAccepted": false,
   "wholeSubjectAccepted": false,
   "annualAccepted": false
 }

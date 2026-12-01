@@ -1,5 +1,5 @@
 window.LOTTE_CATALOG = {
-  "version": "2026.12.01-es6-wortliste.1",
+  "version": "2026.12.01-de-lesekarten.1",
   "status": "familienversion",
   "subjects": [
     {
@@ -6291,8 +6291,9 @@ window.LOTTE_CATALOG = {
       "releaseEvidence": {
         "validFor": "2026/27",
         "gradeBand": "7/8",
-        "competencyRef": "PDF-S. 2: Klasse 7 ab 2026/27. § 2.2.2 PDF-S. 27 unter Zielmarke Klassenstufe 8: orientierendes und selektives Lesen, Strategien vor/während/nach dem Lesen, Wortklärung, Schlüsselstellen, Stichwörter/Randnotizen, Sinnabschnitte, strukturierte Ergebnisse und Austausch über verschiedene Deutungen. Die dort ebenfalls genannte praktische Bibliotheks-/Archivrecherche und digitale Navigation prüft dieser Textfall nicht.",
-        "checkedAt": "2026-10-21"
+        "competencyRef": "PDF-S. 2: Klasse 7 ab 2026/27. § 2.2.2 PDF-S. 27 unter Zielmarke Klassenstufe 8: orientierendes und selektives Lesen, Strategien vor/während/nach dem Lesen, Wortklärung, Schlüsselstellen, Stichwörter/Randnotizen, Sinnabschnitte, strukturierte Ergebnisse und Austausch über verschiedene Deutungen. Die dort ebenfalls genannte praktische Bibliotheks-/Archivrecherche und digitale Navigation prüft dieser Textfall nicht. Zusätzlicher freiwilliger Papieranschluss an § 2.2.2 PDF-S. 27: Vorwissen aktivieren und als Verstehenshilfe nutzen (Projektkürzel M01) sowie Leseerwartungen und -erfahrungen vor dem Lesen bewusst nutzen (M07 als Unterpunkt von M06). Eigener Vorhergedanke, konkrete Textstelle und neues Textwissen werden getrennt. Tatsächliche Erstlesereihenfolge, Wissensnutzung und Selbstständigkeit werden durch die Ausgabe nicht nachgewiesen.",
+        "checkedAt": "2026-12-01",
+        "reviewNote": "Lokal geprüft sind der direkte Erwachsenen-Zugang, die getrennten Rollen, die geöffnete Themenquellenzeile, fünf neue Textziele bei 320 und 390 Pixeln, drei lokale PDF-Linkziele mit PDF-MIME, Sicherung und Import mit einem bestehenden Aufgabenwert sowie je vier App-Druckseiten für Kind und Begleitung. Die fünf bestehenden Aufgaben behalten 25 Lernpunkte. Der freiwillige Papieranschluss vergibt keine zusätzlichen Punkte. Diese lokalen Prüfungen belegen keine öffentliche Auslieferung, Viewer-Darstellung, Geräte- oder Papierausgabe, tatsächliche Erstlesefolge, Wissensnutzung oder Fach- und Jahresabnahme."
       },
       "practice": {
         "title": "Freiwillig: einen unklaren Zusammenhang klären",
@@ -6302,10 +6303,29 @@ window.LOTTE_CATALOG = {
         ],
         "adultNote": "Freiwillige Begleitung ohne zusätzliche Punkte. Nur eine tatsächlich eigene Verstehensfrage aufgreifen; Modelle erst nach dem eigenen Versuch besprechen. Keine Schwierigkeit verlangen und nichts protokollieren.",
         "adultGuide": [
-          "Nur bei einer tatsächlich eigenen Verstehensfrage begleiten; keine Schwierigkeit vorgeben. Beispiel nur für Erwachsene: Das Kind könnte sagen: „Ich verstehe, dass es zwei Pausen gibt. In Z6 weiss ich aber noch nicht, worauf ‚an diesen beiden Tagen‘ zeigt und wie das mit Z5 zusammenhängt.“ Nur wenn dies seine echte Frage ist, Z5 und Z6 nebeneinander lesen lassen und zuerst die eigene Verbindung anhören; keine fertige Antwort zu Aufgabe 2 vorsagen. Eine offene Information im Text oder eine begründet mehrdeutige Lesart ist nicht automatisch eigenes Nichtverstehen. Keine Schwierigkeit ist zulässig und kein vollständiger Verstehensnachweis. Beim erneuten Lesen ist echte Klärung möglich; eine erst nachträglich gewählte Stelle bleibt Rückblick. Genutzte Modelle und Hilfen berücksichtigen."
+          "Nur bei einer tatsächlich eigenen Verstehensfrage begleiten; keine Schwierigkeit vorgeben. Beispiel nur für Erwachsene: Das Kind könnte sagen: „Ich verstehe, dass es zwei Pausen gibt. In Z6 weiss ich aber noch nicht, worauf ‚an diesen beiden Tagen‘ zeigt und wie das mit Z5 zusammenhängt.“ Nur wenn dies seine echte Frage ist, Z5 und Z6 nebeneinander lesen lassen und zuerst die eigene Verbindung anhören; keine fertige Antwort zu Aufgabe 2 vorsagen. Eine offene Information im Text oder eine begründet mehrdeutige Lesart ist nicht automatisch eigenes Nichtverstehen. Keine Schwierigkeit ist zulässig und kein vollständiger Verstehensnachweis. Beim erneuten Lesen ist echte Klärung möglich; eine erst nachträglich gewählte Stelle bleibt Rückblick. Genutzte Modelle und Hilfen berücksichtigen.",
+          "Vor dem ersten Lesen: Wenn Sie den freiwilligen Wissensanschluss nutzen möchten, bereiten Sie die drei getrennten Karten vor, bevor das Kind die Arbeitsansicht oder das ganze Arbeitsblatt öffnet. Geben Sie zunächst nur die Vorabkarte mit Titel und Überschriften aus. Behalten Sie die Erwachsenenhilfe zurück. Erst danach folgt der Lesetisch-Text; die Karte für den Textabgleich begleitet das Lesen und den anschliessenden Rückblick. Ein bereits bekannter Text bleibt Rückblick oder erneutes Lesen. Wenn dem Kind keine passende eigene Kenntnis einfällt, darf es das offenlassen. Fremde Hinweise bleiben Hilfe. Der Zusatz ist freiwillig und ohne Punkte; die fünf Aufgaben behalten 25 Punkte. Die Karten sind eine Papieralternative, keine zusätzliche Pflichtserie."
         ],
         "adultCriteria": [],
-        "unscored": true
+        "unscored": true,
+        "handoutsNote": "Getrennte Karten für die Vorbereitung durch Erwachsene: Zuerst nur die Vorabkarte vor dem noch ungelesenen Text ausgeben, dann Text und Textabgleich. Die Erwachsenenhilfe bleibt bei der Begleitung. Jede PDF separat öffnen und drucken; der Ausdruck dieser Übersicht ersetzt keine Karte. Die App sperrt die Textphase nicht.",
+        "handouts": [
+          {
+            "label": "1 · Vorabkarte vor dem ersten Lesen",
+            "path": "assets/de-m01-m07-vorabkarte.pdf",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/de-m01-m07-vorabkarte.pdf"
+          },
+          {
+            "label": "2 · Textabgleich beim und nach dem Lesen",
+            "path": "assets/de-m01-m07-textabgleich.pdf",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/de-m01-m07-textabgleich.pdf"
+          },
+          {
+            "label": "Nur Erwachsene · Hilfe zum Wissensanschluss",
+            "path": "assets/de-m01-m07-erwachsenenhilfe.pdf",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/de-m01-m07-erwachsenenhilfe.pdf"
+          }
+        ]
       }
     },
     {

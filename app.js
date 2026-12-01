@@ -287,6 +287,10 @@
     return topic?.materialOnly === true && Array.isArray(topic.tasks) && topic.tasks.length === 0;
   }
 
+  function isPaperAccessOnly(topic) {
+    return isMaterialOnly(topic) && topic.practice?.outputMode === 'paper-access-only';
+  }
+
   function isMapMaterial(topic) {
     return isMaterialOnly(topic) && topic.materialFormat === 'interactive-map';
   }
@@ -1335,14 +1339,17 @@
 
   function renderPractice(topic, adult) {
     const practice = topic.practice;
+    const paperAccessOnly = isPaperAccessOnly(topic);
     const section = create('section', adult ? 'adult-practice' : 'practice-card');
-    appendText(section, 'p', 'eyebrow', adult ? 'Nur bei echter Beobachtung' : 'Praxis ausserhalb des Textfelds');
+    appendText(section, 'p', 'eyebrow', paperAccessOnly ? (adult ? 'Papiermaterial' : 'Zum Papiermaterial') : adult ? 'Nur bei echter Beobachtung' : 'Praxis ausserhalb des Textfelds');
     appendText(section, 'h3', '', practice.title);
     appendText(section, 'p', '', adult ? practice.adultNote : practice.childNote);
     if (adult) for (const paragraph of practice.adultGuide || []) appendText(section, 'p', '', paragraph);
-    const list = create('ol');
-    (adult ? practice.adultCriteria : practice.childSteps).forEach(step => appendText(list, 'li', '', step));
-    section.append(list);
+    if (!(adult && paperAccessOnly)) {
+      const list = create('ol');
+      (adult ? practice.adultCriteria : practice.childSteps).forEach(step => appendText(list, 'li', '', step));
+      section.append(list);
+    }
     if (!adult) appendLanguageClips(section, topic, 'practice');
     if (adult && practice.adultSupplementalCriteria) {
       appendText(section, 'h4', '', practice.adultSupplementalTitle);
@@ -1384,7 +1391,7 @@
         section.append(link);
       }
     }
-    if (adult) appendText(section, 'p', 'muted', practice.observationKind === 'private-reflection'
+    if (adult && !paperAccessOnly) appendText(section, 'p', 'muted', practice.observationKind === 'private-reflection'
       ? 'Nur bei freiwilligem Gespräch und fairer Gelegenheit beobachten. Ohne Gespräch alle vier Kriterien nicht erhoben. Keine Namen, Themenwahl, Aussagen oder Stichwörter notieren; keine automatische Punktzahl oder Schulnote.'
       : practice.unscored === true
       ? 'Nur tatsächlich Beobachtetes eintragen. Keine Gelegenheit und nicht beobachtet unterscheiden. Diese Praxisliste vergibt keine zusätzlichen Punkte oder Schulnote; Aufgabenpunkte bleiben getrennt.'
@@ -1477,11 +1484,51 @@
     }
   }
 
+  function renderVersionedEs6SourceCard(host, subject) {
+    const card = create('article', 'source-card');
+    appendText(card, 'h3', '', subject.name);
+    appendText(card, 'p', 'source-status', 'Gymnasium Klasse 6: Quellenfassungen und Aufgabenherleitungen werden getrennt geführt. Die Spanischbelegung an der konkreten Schule bleibt offen.');
+    const subjectTopics = availableTopics.filter(topic => topic.subjectId === subject.id && (topic.released || preview));
+    const legacyEs6Ids = new Set(['es6-mochila-tres-frases', 'es6-nachricht-aendern']);
+    const editionIdFor = topic => topic.releaseEvidence?.sourceEditionId ?? (legacyEs6Ids.has(topic.id) ? subject.legacySourceEditionId : null);
+    const taskPackages = subjectTopics.filter(topic => !isMaterialOnly(topic) && !hasMaterialGuide(topic));
+    const paperRoutes = subjectTopics.filter(isPaperAccessOnly);
+    appendText(card, 'p', 'source-status', `${preview ? 'Vorschau einschliesslich Entwürfen: ' : ''}Aufgabenpakete mit Musterlösung: ${taskPackages.length}. Reine Papierzugänge ohne digitale Aufgaben: ${paperRoutes.length}. Diese Zahlen belegen keine Lehrplanabdeckung.`);
+    for (const edition of subject.sourceEditions) {
+      appendText(card, 'h4', '', edition.label);
+      appendText(card, 'p', 'source-small', edition.note);
+      const link = create('a', 'source-link', `${edition.label} öffnen ↗`);
+      link.href = edition.url; link.target = '_blank'; link.rel = 'noopener noreferrer'; card.append(link);
+      if (edition.validityUrl) {
+        const validity = create('a', 'source-link', 'Historische Gültigkeitsübersicht 2025/26 öffnen ↗');
+        validity.href = edition.validityUrl; validity.target = '_blank'; validity.rel = 'noopener noreferrer'; card.append(validity);
+      }
+      const topics = subjectTopics.filter(topic => editionIdFor(topic) === edition.id);
+      if (topics.length) {
+        const detail = create('details', 'source-detail');
+        appendText(detail, 'summary', '', 'Belegstellen zu dieser Quellenfassung');
+        const list = create('ul');
+        for (const topic of topics) {
+          const evidence = topic.releaseEvidence;
+          const kind = isPaperAccessOnly(topic) ? 'Papiermaterial' : isMaterialOnly(topic) ? 'Materialweg' : hasMaterialGuide(topic) ? 'Anleitung' : 'Aufgabenpaket';
+          const checked = evidence.checkedAt || 'im historischen Eintrag nicht angegeben';
+          appendText(list, 'li', '', `${topic.title} · ${kind} · ${levelLabel(topic)}. ${evidence.competencyRef} Geprüfter Quellen- und Materialstand: ${checked}.${topic.released ? '' : ' Material in Vorbereitung.'}`);
+        }
+        detail.append(list); card.append(detail);
+      }
+    }
+    host.append(card);
+  }
+
   function renderSources() {
     const host = $('#parent-source-list'); host.replaceChildren();
     const overview = 'https://www.schulportal-thueringen.de/web/guest/lehrplaene/gymnasium';
     const currentIds = new Set(['de', 'en', 'fr', 'ma', 'mbi', 'bi', 'ch', 'ph', 'sp']);
     for (const subject of visibleSubjects()) {
+      if (activeGymMode === 'gymnasium-6' && subject.id === 'es' && Array.isArray(subject.sourceEditions)) {
+        renderVersionedEs6SourceCard(host, subject);
+        continue;
+      }
       const card = create('article', 'source-card');
       appendText(card, 'h3', '', subject.name);
       appendText(card, 'p', '', activeGymMode === 'gymnasium-6'
@@ -1783,6 +1830,7 @@
         appendText(practiceSection, 'h3', '', topic.practice.title);
         appendText(practiceSection, 'p', '', mode === 'child' ? topic.practice.childNote : topic.practice.printAdultNote || topic.practice.adultNote);
         if (mode === 'adult') for (const paragraph of topic.practice.printAdultGuide || topic.practice.adultGuide || []) appendText(practiceSection, 'p', '', paragraph);
+        if (!(mode === 'adult' && isPaperAccessOnly(topic))) {
         const list = create('ol');
         (mode === 'child' ? topic.practice.childSteps : topic.practice.adultCriteria).forEach((step, index) => {
           const item = appendText(list, 'li', '', mode === 'child' ? step : topic.practice.observationKind === 'private-reflection'
@@ -1798,6 +1846,7 @@
           }
         });
         practiceSection.append(list);
+        }
         if (mode === 'adult' && topic.practice.adultSupplementalCriteria) {
           appendText(practiceSection, 'h4', '', topic.practice.adultSupplementalTitle);
           appendText(practiceSection, 'p', '', topic.practice.adultSupplementalNote);
@@ -1811,11 +1860,23 @@
           for (let line = 0; line < topic.practice.childWritingLines; line++) lines.append(create('div', 'writing-line'));
           practiceSection.append(lines);
         }
+        if (mode === 'child' && isPaperAccessOnly(topic)) {
+          const localPaperPreview = preview || !topic.released;
+          for (const handout of topic.practice.childHandouts || []) {
+            const target = localPaperPreview ? handout.path : handout.publicUrl;
+            const stage = localPaperPreview ? 'Lokale Vorschau: ' : '';
+            appendText(practiceSection, 'p', 'print-context', `${stage}${handout.label}: ${target}`);
+          }
+        } else {
         if (mode === 'child') for (const handout of topic.practice.childHandouts || []) appendText(practiceSection, 'p', 'print-context', topic.released
           ? (topic.practice.childHandoutsPrintNote ? `${topic.practice.childHandoutsPrintNote} ${handout.publicUrl || handout.path}.` : `Freiwillige Zusatzkarte separat im Lernatlas öffnen und drucken: ${handout.publicUrl || handout.path}. Ohne echte Sprech- und Feedbackrunde ist sie nur eine Anleitung.`)
           : (isMapMaterial(topic) ? `Lokale Vorschau: Beide Karten über ${handout.path} am Bildschirm öffnen; noch nicht online. ${topic.practice.childHandoutsPrintNote || ''}` : `Lokale Vorschau: Zusatzkarte im Lernatlas über ${handout.path} öffnen und drucken; noch nicht online. Ohne echte Sprech- und Feedbackrunde ist sie nur eine Anleitung.`));
+        }
         if (mode === 'adult') {
-          if (isMapMaterial(topic) && !topic.released) {
+          const localPaperPreview = preview || !topic.released;
+          if (isPaperAccessOnly(topic) && localPaperPreview) {
+            for (const handout of topic.practice.handouts || []) appendText(practiceSection, 'p', 'print-context', `Lokale Vorschau: ${handout.label}: ${handout.path}`);
+          } else if (isMapMaterial(topic) && !topic.released) {
             for (const handout of topic.practice.handouts || []) appendText(practiceSection, 'p', 'print-context', `${handout.label}: lokale Vorschau ${handout.path} am Bildschirm öffnen; noch nicht online.`);
           } else if (topic.practice.printAdultHandoutsNote) appendText(practiceSection, 'p', 'print-context', topic.practice.printAdultHandoutsNote);
           else {
@@ -1823,6 +1884,7 @@
             ? `${handout.label}: ${handout.publicUrl || handout.path}. ${topic.practice.handoutsNote || 'Nur zur passenden Phase und ohne Erwachsenenlösung ausgeben.'}`
             : `${handout.label}: lokale Vorschau ${handout.path}, noch nicht online. Nur zur passenden Phase ausgeben.`);
           }
+          if (!isPaperAccessOnly(topic)) {
           if (topic.practice.observationKind === 'private-reflection') {
             appendText(practiceSection, 'p', '', 'Ohne freiwilliges Gespräch: alle vier Kriterien nicht erhoben. Nichtnutzung oder Nichtauskunft ist keine Fehlleistung. Nur bei fairer Gelegenheit für alle vier Kriterien: Gesprächsbeobachtung ____ / 8; sonst keine vergleichbare Summe. Keine Namen, Bereichswahl, persönlichen Aussagen oder Stichwörter auf dem Bogen notieren.');
           } else if (topic.practice.unscored === true) {
@@ -1860,6 +1922,7 @@
               appendText(practiceSection, 'p', '', 'Nachgereichte Hinweise und tatsächlich Gehörtes: _______________________________________________________');
               appendText(practiceSection, 'p', '', `Nur bei Durchführung und fairer Gelegenheit für alle Kriterien: Summe mündliche Übung ____ / ${observationMax}. Bei „—“ keine vergleichbare Gesamtsumme. Kein automatisches Urteil und keine Schulnote.`);
             }
+          }
           }
         }
         if ((topic.practiceBeforeLastTask || placeMntHelpBeforeVariant(topic)) && stagedUpdatePrint) section.insertBefore(practiceSection, stagedUpdatePrint);

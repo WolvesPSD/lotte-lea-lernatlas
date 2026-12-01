@@ -1,158 +1,178 @@
 {
-  "status": "SCOPED_LOCAL_DE_TECHNIK_AG_OUTPUTS_ACCEPTED_FINAL_REVIEW_AND_PUBLIC_DELIVERY_OPEN",
-  "version": "2026.12.01-de-technik-ag.1",
-  "topicId": "de-technik-ag-eigener-aushang",
-  "rollbackCommit": "571ade72b9c2a896644d4aa30fc3e8af99823d49",
-  "baselinePin": {
-    "path": "app/current-public-baseline.json",
-    "bytes": 8901,
-    "sha256": "FBE26F5362DFDB22B217DD333DA0383AF966A9A287BB116197C071A43538AF71"
-  },
-  "textAdoption": {
-    "path": "output/fachchats-20261201/de/p1-technik-ag-output/delta-v2/root-text-adoption.json",
-    "bytes": 1490,
-    "sha256": "8D2AD15A2CE1663584C1E35388B303BB5E7082FBFA7FCAD43C4B58D56AA76A89"
-  },
-  "textReview": {
-    "path": "output/fachchats-20261201/de/p1-technik-ag-output/delta-v2/independent-delta-review/review.json",
-    "bytes": 1307,
-    "sha256": "62CF4FEB89FCA8DC57B18496FBB056B6044117BB52FA16F79BCCF1FC6DEBC9F8"
-  },
-  "draft": {
-    "path": "output/fachchats-20261201/de/p1-technik-ag-output/delta-v2/draft-topic.json",
-    "bytes": 12591,
-    "sha256": "BAF349EB46654648E1C390324E99D0BB5095D0641D4D34E4F70C01E8DCBB33B3"
-  },
+  "status": "FINAL_ES6_METADATA_PACKAGE_PENDING_INDEPENDENT_STATIC_REVIEW",
+  "version": "2026.12.01-es6-wortliste.1",
+  "topicId": "es6-lm5-wortliste-papier",
+  "baseCommit": "79b9fba3827726bd663a6b57129b0882305f9c3f",
+  "totalFiles": 148,
   "inventory": {
-    "topics": 254,
-    "tasks": 1094,
-    "previousTopicsUnchanged": 253,
-    "previousTasksUnchanged": 1094
+    "topics": 255,
+    "tasks": 1094
   },
-  "gates": {
-    "independentPackage": true,
-    "independentFinalPackage": false,
-    "actualDom": true,
-    "actualRoleSeparation": true,
-    "openedSourceRow": true,
-    "mobileTargetedTexts": true,
-    "filledBackupImport": true,
-    "childA4": true,
-    "adultA4": true,
-    "printHintAndControlReachability": true,
-    "publicDelivery": false
+  "visibleOffers": {
+    "es6": 3,
+    "grade7Standard": 117,
+    "grade7All": 252
   },
-  "published": false,
-  "actualChildActionObserved": false,
-  "actualFeedbackObserved": false,
-  "actualCooperationObserved": false,
-  "wholeSubjectAccepted": false,
-  "annualAccepted": false,
+  "released": true,
+  "draftOnly": false,
   "localEvidence": {
-    "text": {
-      "adoption": {
-        "path": "output/fachchats-20261201/de/p1-technik-ag-output/delta-v2/root-text-adoption.json",
-        "bytes": 1490,
-        "sha256": "8D2AD15A2CE1663584C1E35388B303BB5E7082FBFA7FCAD43C4B58D56AA76A89"
+    "scope": "Exact V2 local Testpaket. Metadatenparität allein ist keine neue Ausführung.",
+    "review": {
+      "path": "output/release-es6-word-list-20261201/runtime-v2/independent-final-evidence-review/review.json",
+      "bytes": 73614,
+      "sha256": "12C2E5AFC181AA86D184D92BFBDC6364774DBDACEAC0FB859C60C76EAFDD73F1"
+    },
+    "report": {
+      "path": "output/release-es6-word-list-20261201/runtime-v2/independent-final-evidence-review/report.md",
+      "bytes": 5227,
+      "sha256": "7FD5FE8489881BD2B48306F47638DEF601F9BC85126C734662EDBB5B6A1D9943"
+    },
+    "manifest": {
+      "path": "output/release-es6-word-list-20261201/runtime-v2/independent-final-evidence-review/manifest.json",
+      "bytes": 69245,
+      "sha256": "67FE25D0958CFE37B52E448D4CB0644DCB609C394A2354230C2FC896DDDF4CD4"
+    },
+    "stages": [
+      {
+        "name": "preview",
+        "chunk": "fd4d20",
+        "exit": 0,
+        "result": {
+          "path": "output/release-es6-word-list-20261201/runtime-v2/preview/result.json",
+          "bytes": 3876,
+          "sha256": "BE08B2D39FE31D883B380230BAF06C9E920A464C64EC055E8D29A80F3577A665"
+        },
+        "adoption": {
+          "path": "output/release-es6-word-list-20261201/runtime-v2/preview/root-stage-adoption.json",
+          "bytes": 1164,
+          "sha256": "435D6AEDC77181169BF6E944C1F3A2E3408FAAC9177B84D486E8586795D803B4"
+        }
       },
-      "review": {
-        "path": "output/fachchats-20261201/de/p1-technik-ag-output/delta-v2/independent-delta-review/review.json",
-        "bytes": 1307,
-        "sha256": "62CF4FEB89FCA8DC57B18496FBB056B6044117BB52FA16F79BCCF1FC6DEBC9F8"
+      {
+        "name": "normal",
+        "chunk": "73612a",
+        "exit": 0,
+        "result": {
+          "path": "output/release-es6-word-list-20261201/runtime-v2/normal/result.json",
+          "bytes": 9098,
+          "sha256": "F64519EF9B9AA04773825B172D4EDF076577CB7230D712AEE38C249E1A84D687"
+        },
+        "adoption": {
+          "path": "output/release-es6-word-list-20261201/runtime-v2/normal/root-stage-adoption.json",
+          "bytes": 2127,
+          "sha256": "A35BF3BA0D86281AEB2DB705F6F5BBD6409D8F55004599AFD02D244E66C425F1"
+        }
+      },
+      {
+        "name": "pure-child",
+        "chunk": "17d433",
+        "exit": 0,
+        "result": {
+          "path": "output/release-es6-word-list-20261201/runtime-v2/pure-child/result.json",
+          "bytes": 2408,
+          "sha256": "5497418680E100D27917C60E90AB7E241CA6681C28E8E68DC43D6328926F9CA4"
+        },
+        "adoption": {
+          "path": "output/release-es6-word-list-20261201/runtime-v2/pure-child/root-stage-adoption.json",
+          "bytes": 1546,
+          "sha256": "2EF29FFBAE23F837153058E6525B19201742403305BA8EF9BE0E8DC95ABFB02D"
+        }
+      },
+      {
+        "name": "pure-adult",
+        "chunk": "9b230b",
+        "exit": 0,
+        "result": {
+          "path": "output/release-es6-word-list-20261201/runtime-v2/pure-adult/result.json",
+          "bytes": 2412,
+          "sha256": "C886FE3D2CA2C905B32D26FC1CBD7D7B63D54217BA82CE47051482DD32FC906E"
+        },
+        "adoption": {
+          "path": "output/release-es6-word-list-20261201/runtime-v2/pure-adult/root-stage-adoption.json",
+          "bytes": 1546,
+          "sha256": "1813F31D3E8E16E47095CD04E38E750EB9E346664639D1141BBA387AF24A9525"
+        }
+      },
+      {
+        "name": "mixed-child",
+        "chunk": "d4de41",
+        "exit": 1,
+        "result": {
+          "path": "output/release-es6-word-list-20261201/runtime-v2/mixed-child/result.json",
+          "bytes": 3862,
+          "sha256": "576C0E62E3572EEF73FED1E00CF78F87BAF3E0A589DE73F55480836A05D52C86"
+        },
+        "qualification": {
+          "path": "output/release-es6-word-list-20261201/runtime-v2/mixed-child/root-qualified-offline-adoption.json",
+          "bytes": 3664,
+          "sha256": "D95885C0BBAEFDF3EEF1CE1C6D57AEEC816AEE4FDA3A7C863D7B013A336D697B"
+        },
+        "offline": {
+          "chunk": "1df752",
+          "exit": 0,
+          "process": {
+            "path": "output/release-es6-word-list-20261201/runtime-v2/mixed-child/offline-audit-correction/process.json",
+            "bytes": 473,
+            "sha256": "36A6645196DE05F69D1754C014561A44E8B15405967F1D3405428732E0811936"
+          },
+          "result": {
+            "path": "output/release-es6-word-list-20261201/runtime-v2/mixed-child/offline-audit-correction/result.json",
+            "bytes": 19544,
+            "sha256": "B66EA2C37A07D21B406D81206FF6CF230CE1EDC64BB97FB3DD971609A0F9C443"
+          }
+        }
+      },
+      {
+        "name": "mixed-adult-qualified",
+        "chunk": "95d510",
+        "exit": 0,
+        "result": {
+          "path": "output/release-es6-word-list-20261201/runtime-v2/mixed-adult-qualified/result.json",
+          "bytes": 3220,
+          "sha256": "453EC15302D4B3ADDF5F5D01DD5DF38B0834FD957BAE585F14EEB57A6D7074F0"
+        },
+        "adoption": {
+          "path": "output/release-es6-word-list-20261201/runtime-v2/mixed-adult-qualified/root-stage-adoption.json",
+          "bytes": 2781,
+          "sha256": "5D45691E75558C0583CCA8CCB8814B84B1EB0FC3259591FE6869C6F7CB84C3FB"
+        }
+      }
+    ],
+    "inventoryEvidence": {
+      "es6": {
+        "path": "output/release-es6-word-list-20261201/runtime-v2/normal/es6-offers.json",
+        "bytes": 233,
+        "sha256": "AC742D24D9B1699BAA84D25AEE985D5BD23DF542CFDC3425EBAD4FADE036FCCE"
+      },
+      "grade7Standard": {
+        "path": "output/release-es6-word-list-20261201/runtime-v2/normal/grade7-grade7-and-flex.json",
+        "bytes": 7791,
+        "sha256": "3C93AF41040A7B09853FC53AE8169B4EC1248524458E009433D2A434B372A27F"
+      },
+      "grade7All": {
+        "path": "output/release-es6-word-list-20261201/runtime-v2/normal/grade7-all.json",
+        "bytes": 16857,
+        "sha256": "29C6805458EDC5F717116B365CE90EEBC3C929585C076AFD0B7E66CA4B06DCBC"
       }
     },
-    "static": {
-      "review": {
-        "path": "output/release-de-technik-ag-20261201/independent-static-review/review.json",
-        "bytes": 72091,
-        "sha256": "18340F2797598F55A89F1022D43EFD3CA663DCE6DC25F0E9AB58BA5FB83C3E25"
-      },
-      "v1": {
-        "path": "output/release-de-technik-ag-20261201/candidate-build-manifest-v1.json",
-        "bytes": 71053,
-        "sha256": "C8EA4282719A0BEA05C96A11456D5CF8ACF60636772B9CE8C13B16ABF16D4727"
-      }
+    "releasedPreviewNewAppPdfs": 0,
+    "normalAppA4Pages": {
+      "pureChild": 1,
+      "pureAdult": 1,
+      "mixedChildQualifiedExisting": 3,
+      "mixedAdult": 4
     },
-    "desktopAndPureA4": {
-      "adoption": {
-        "path": "output/release-de-technik-ag-20261201/root-desktop-a4-adoption.json",
-        "bytes": 873,
-        "sha256": "706013F8B6FD51DD316D0B4220F98811E93CEAF7C08AB00CCFBC6E90DB098218"
-      },
-      "review": {
-        "path": "output/release-de-technik-ag-20261201/independent-runtime-a4-review/review.json",
-        "bytes": 45319,
-        "sha256": "BC32EE836AD9C0C3D725F0D670CD070B2F248EB7D56DF632C045D24E65F1F2C2"
-      },
-      "manifest": {
-        "path": "output/release-de-technik-ag-20261201/runtime-v1/manifest.json",
-        "bytes": 13764,
-        "sha256": "5BF106134BAC8F0FC2A0F6982C2AA5190B56B33A260E3D10A007255C9FFF2E55"
-      },
-      "child": {
-        "path": "output/release-de-technik-ag-20261201/runtime-v1/child/output.pdf",
-        "bytes": 77918,
-        "sha256": "BB716E883670DBD713E7087D5CB862BF06AC8FE8C0059185B67CC5605693F21E"
-      },
-      "childPages": 2,
-      "adult": {
-        "path": "output/release-de-technik-ag-20261201/runtime-v1/adult/output.pdf",
-        "bytes": 79298,
-        "sha256": "30D104B880FBC7AB4FDDF4B7F2F2A0AFEF77546D3CAB1AFE2DB29D9543BA5690"
-      },
-      "adultPages": 2
-    },
-    "remaining": {
-      "review": {
-        "path": "output/release-de-technik-ag-20261201/independent-remaining-review/review.json",
-        "bytes": 48022,
-        "sha256": "9294860E7D48CF41A3B364FA2D3F2AC217046D31BFC4BF5F60BF5528670FCC70"
-      },
-      "manifest": {
-        "path": "output/release-de-technik-ag-20261201/remaining-gates-v1/actual/manifest.json",
-        "bytes": 7593,
-        "sha256": "F371D8CA51A38FFA03A453F6848941DF37EDD2936F64A90A96362AF61EC92625"
-      },
-      "childBlocks": 15,
-      "adultBlocks": 14,
-      "widths": [
-        320,
-        390
-      ],
-      "measuredTextRectangles": 513,
-      "hits": 4617,
-      "filledSyntheticBytes": 360,
-      "confirmedFreshImport": true
-    },
-    "printControl": {
-      "manifest": {
-        "path": "output/release-de-technik-ag-20261201/print-hint-scroll-addendum/manifest.json",
-        "bytes": 4251,
-        "sha256": "013A33B5FD7FA66B2484B8B40CAB6AD6EA9205B553F7B8E50B565228BB71476D"
-      },
-      "independentReview": {
-        "path": "output/release-de-technik-ag-20261201/print-hint-scroll-addendum/independent-review/review.json",
-        "bytes": 38699,
-        "sha256": "5F054755C8BB7340E169082B0B5B19857B6C9A63F8A97084111B749C74402797"
-      },
-      "rootLocalAdoption": {
-        "path": "output/release-de-technik-ag-20261201/root-local-gates-adoption.json",
-        "bytes": 2941,
-        "sha256": "8F2E63B3216AD4B63CC09E26F351728F43B03985BBEE691ACD1BD1685763DF4E"
-      },
-      "widths": [
-        320,
-        390
-      ],
-      "rectangles": 7,
-      "hits": 63,
-      "activatedPrint": false,
-      "newPdf": false
-    }
+    "actualExecutionRepeatedForFinal": false,
+    "viewerBodyAccepted": false,
+    "viewerPaintingAccepted": false,
+    "physicalDeviceAccepted": false,
+    "physicalPaperAccepted": false,
+    "childSearchObserved": false,
+    "schoolPlacementConfirmed": false
   },
-  "reuseScope": "Desktop roles, source row, mobile text ranges, filled synthetic backup/import, and pure role A4s are distinct actual V1 evidence. The final review-note metadata and release record do not provide a new run.",
-  "mixedPaginationAccepted": false,
-  "physicalDeviceAccepted": false,
+  "independentFinalPackageReviewAccepted": false,
   "publicationApproved": false,
-  "publicDeliveryAccepted": false
+  "publicDeliveryAccepted": false,
+  "wholeSubjectAccepted": false,
+  "annualAccepted": false
 }

@@ -1,5 +1,5 @@
 window.LOTTE_CATALOG = {
-  "version": "2026.12.01-de-technik-ag.1",
+  "version": "2026.12.01-es6-wortliste.1",
   "status": "familienversion",
   "subjects": [
     {
@@ -108,7 +108,23 @@ window.LOTTE_CATALOG = {
       ],
       "plan": "Gymnasium Klasse 6: amtliche Entwurfsfassung 2025; für 2025/26 belegt",
       "scope": "Fortgeltung 2026/27 und konkrete Schulbelegung offen. Eigene Klasse-6-Übungen, keine Klasse-7-Jahresabdeckung.",
-      "source": "https://www.schulportal-thueringen.de/tip/resources/medien/65646?dateiname=LP_GY_Spanisch_Entwurfsfassung2025.pdf"
+      "source": "https://www.schulportal-thueringen.de/tip/resources/medien/65646?dateiname=LP_GY_Spanisch_Entwurfsfassung2025.pdf",
+      "sourceEditions": [
+        {
+          "id": "es-2025",
+          "label": "Historische Herleitung · Spanisch-Entwurfsfassung 2025",
+          "url": "https://www.schulportal-thueringen.de/tip/resources/medien/65646?dateiname=LP_GY_Spanisch_Entwurfsfassung2025.pdf",
+          "validityUrl": "https://www.schulportal-thueringen.de/get-data/cb0fc796-40e8-4305-b4d6-fbae88bdefa4/Uebersicht_Gueltigkeit_Lehrplaene.pdf",
+          "note": "Die beiden älteren Übungen leiten sich unverändert aus der Fassung 2025 ab; ihre Klasse-6-Zuordnung ist für 2025/26 belegt. Diese Herleitung wird nicht rückwirkend auf die neue Fassung umgestellt."
+        },
+        {
+          "id": "es-2026",
+          "label": "Aktuelle Quellenfassung · Spanisch-Erprobungsfassung 2026",
+          "url": "https://www.schulportal-thueringen.de/tip/resources/medien/69181?dateiname=LP_Spanisch_GY_Erprobung_2026-11-13.pdf",
+          "note": "Für Klasse 6 gilt diese Fassung ab 2026/27. Für die Papierwortliste ist genau der fünfte Methodenstrich in §2.1.2, Seite 18, als Quellenanschluss geprüft; keine Gleichheit der ganzen alten und neuen Matrix und keine vollständige Zielabdeckung."
+        }
+      ],
+      "legacySourceEditionId": "es-2025"
     }
   ],
   "topics": [
@@ -27577,6 +27593,77 @@ window.LOTTE_CATALOG = {
             "text": "Der Quellenrahmen ist Deutsch 2026 §2.2.4, Seiten 29–30, mit Zielhorizont Ende Klasse 8; die Fassung gilt für Klasse 7 ab 2026/27. Die konkrete Unterrichtsfolge ist offen."
           }
         ]
+      }
+    },
+    {
+      "id": "es6-lm5-wortliste-papier",
+      "subjectId": "es",
+      "title": "Ein Wort in der Wortliste finden · Papierzugang",
+      "released": true,
+      "draftOnly": false,
+      "schoolModes": [
+        "gymnasium-6"
+      ],
+      "levelStatus": "grade6",
+      "materialOnly": true,
+      "scope": "Freiwillige Modellübung für Spanisch, Klasse 6. Eine selbst erstellte Papierwortliste bereitet einen begrenzten analogen Umgang mit einem Hilfsmittel vor. Die Spanischbelegung an deiner Schule ist offen. Keine reale Lehrwerksnutzung, digitale Suche oder vollständige Erfüllung des Lehrplanziels durch diesen einzelnen Weg.",
+      "prerequisite": "Zum Bearbeiten brauchst du einen Ausdruck beider Kinderseiten und einen Stift. Bitte die Begleitung darum. Lege die zwei Seiten nebeneinander, damit die vollständige Wortliste die ganze Zeit sichtbar bleibt.",
+      "introduction": "Hier findest du das vorhandene Kinderblatt. Im PDF kannst du es ansehen; bearbeiten sollst du den Ausdruck. Die Markierung gehört direkt in die gedruckte Liste. Schreibe keine zweite Wortliste ab. Das Öffnen der Datei allein ist keine Bearbeitung.",
+      "tasks": [],
+      "practice": {
+        "title": "Zum gedruckten Kinderblatt",
+        "unscored": true,
+        "childNote": "Hier gibt es keine Antwort- oder Punktefelder. Die fünf Fragen und ihre Antwortorte stehen auf dem Kinderblatt. Nur Ansehen oder Anklicken gilt nicht als bearbeitet oder als beobachtete Suche.",
+        "childSteps": [
+          "Bitte die Begleitung um einen Ausdruck des vollständigen Kinderblatts mit zwei Seiten. Du kannst dir das Kinder-PDF vorher ansehen; es ist hier kein ausfüllbares digitales Arbeitsblatt.",
+          "Lege beide Kinderseiten nebeneinander. Die Wortliste auf Seite 1 bleibt beim Bearbeiten der Fragen auf Seite 2 sichtbar. Schreibe die Liste nicht noch einmal ab.",
+          "Nutze die Fragen und Antwortorte auf dem Ausdruck. Eine Markierung in der Liste braucht die Papierkopie. Die Begleitung behält ihre eigene Datei mit Übersetzung und Rückmeldung getrennt.",
+          "Die Übung und das Zeigen deines Vorgehens sind freiwillig. Du darfst Hilfe bekommen, eine Pause machen oder aufhören. Besprochen wird nur, was du wirklich bearbeitet oder gezeigt hast."
+        ],
+        "adultNote": "Kinderblatt mit zwei Seiten und Begleitung mit vier Seiten separat öffnen und vorbereiten. Beide Kinderseiten einseitig ausdrucken und nebeneinander bereitlegen; die Liste muss ständig verfügbar sein. Für die Markierung direkt in der Liste braucht das Kind den Ausdruck. Die getrennte Begleitung ist keine technische Zugriffssperre.",
+        "adultGuide": [
+          "Verwenden Sie genau das vollständige zweiseitige Kinderblatt und die zugehörige vierseitige Begleitung. Keine neue Liste abschreiben lassen und die Liste während der Fragen nicht verdecken. Dateiöffnung oder PDF-Ansehen belegen weder Bearbeitung noch Interaktivität.",
+          "Die fünf Antwortpunkte bleiben ausschliesslich Papierfeedback nach der Rubrik in der Begleitung. Kein digitaler Punkte-Eintrag, keine automatisch erledigte Praxis und kein Bonus für Suchbewegungen. Die App sammelt hier keine Papierantworten oder Beobachtungen.",
+          "Die Begleitung enthält vollständige deutsche Nachricht, Modelle, Fehlerhilfe und Beobachtung A/B/C. Eine bereits gewusste oder richtige Bedeutung belegt keinen Suchvollzug. Tatsächliche Suche und genutzte Hilfe getrennt behandeln; ohne Suchbeobachtung nicht erhoben. Teilnahme, Zeigen, Pause und Abbruch bleiben freiwillig.",
+          "Die Modellliste bereitet nur einen analogen Teil am Quellenbeispiel vor. Schulbelegung, digitaler Anteil, reale Suchhandlung und vollständiges Lehrplanziel sind dadurch nicht nachgewiesen. Diese sichtbare schriftliche Aufgabe benötigt selbst keinen Ton; allgemeine Aussprache- und Höranforderungen bleiben getrennt."
+        ],
+        "adultCriteria": [],
+        "handoutsNote": "Getrennte Dateien: Kinderblatt mit zwei Seiten zum einseitigen Ausdrucken für das Kind; Begleitung mit vier Seiten bei Erwachsenen. Beide Kinderseiten nebeneinander bereitlegen. Die vollständige Wortliste bleibt sichtbar; keine zweite Liste abschreiben lassen.",
+        "handouts": [
+          {
+            "path": "assets/es6-lm5-kind-20261201.pdf",
+            "label": "Kinderblatt · 2 Seiten · beide Seiten ausdrucken",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/es6-lm5-kind-20261201.pdf"
+          },
+          {
+            "path": "assets/es6-lm5-begleitung-20261201.pdf",
+            "label": "Getrennte Begleitung · 4 Seiten · Übersetzung und Rückmeldung",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/es6-lm5-begleitung-20261201.pdf"
+          }
+        ],
+        "childHandoutsNote": "Hier öffnest du nur das Kinderblatt. Bitte zum Bearbeiten die Begleitung um einen Ausdruck beider Seiten und lege sie nebeneinander. PDF-Ansehen allein ist keine Bearbeitung; die Markierung gehört in die gedruckte Liste.",
+        "childHandouts": [
+          {
+            "path": "assets/es6-lm5-kind-20261201.pdf",
+            "label": "Kinderblatt ansehen · 2 Seiten · zum Bearbeiten Ausdruck holen",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/es6-lm5-kind-20261201.pdf"
+          }
+        ],
+        "childHandoutsPrintNote": "Diese Übersicht ersetzt das Kinderblatt nicht. Bitte die Begleitung um einen Ausdruck beider Kinderseiten. Lege sie nebeneinander, damit die Liste sichtbar bleibt. Markiere direkt im Ausdruck und schreibe die Liste nicht noch einmal ab.",
+        "printAdultNote": "Diese Übersicht ersetzt weder Kinderblatt noch Begleitung. Das vollständige Kinderblatt mit zwei Seiten einseitig ausdrucken und nebeneinander ausgeben. Die vierseitige Begleitung getrennt behalten; für die Markierung in der Liste ist Papier nötig.",
+        "printAdultGuide": [
+          "Die vollständigen Fragen, fünf Papierantwortpunkte und Beobachtung A/B/C stehen ausschliesslich in den getrennten PDFs. Hier keine Antwort-, Punkte- oder Praxisangaben eintragen. Eine richtige Bedeutung oder das Öffnen einer Datei beweist keine Suchhandlung.",
+          "Die selbst erstellte Liste bleibt sichtbar. Hilfe, bekannte Wörter und tatsächliche Beobachtung getrennt behandeln; ohne Beobachtung nicht erhoben. Teilnahme und Zeigen sind freiwillig, Pause und Aufhören jederzeit möglich."
+        ],
+        "printAdultHandoutsNote": "Druckdateien: Kinderblatt (2 Seiten): https://wolvespsd.github.io/lotte-lea-lernatlas/assets/es6-lm5-kind-20261201.pdf. Getrennte Begleitung (4 Seiten): https://wolvespsd.github.io/lotte-lea-lernatlas/assets/es6-lm5-begleitung-20261201.pdf. Beide Kinderseiten nebeneinander ausgeben und die vollständige Wortliste sichtbar halten. Diese Übersicht ersetzt die PDF-Blätter nicht.",
+        "printObservationFooter": "Die getrennte Begleitung enthält den Beobachtungsbogen. Diese Übersicht ist nur ein Zugang zu den Papierdateien und erfasst keine Beobachtung.",
+        "outputMode": "paper-access-only"
+      },
+      "releaseEvidence": {
+        "checkedAt": "2026-12-01",
+        "competencyRef": "Thüringer Lehrplan für das Gymnasium, Spanisch, Erprobungsfassung 2026, § 2.1.2 Leseverstehen, Seite 18, Klassenstufe 6, Methodenkompetenz, fünfter von sieben Strichen: analoge und digitale Hilfsmittel nutzen (MB), z. B. Wörterverzeichnisse. Klasse 6 ab 2026/27. Anschluss nur über eine selbst erstellte analoge Papierwortliste; digitaler Anteil, tatsächliche Suche und vollständiger Elternstrich bleiben offen. Ursprüngliche Herleitung: Entwurfsfassung 2025, Seite 14. Amtliche Fassung 2026: https://www.schulportal-thueringen.de/tip/resources/medien/69181?dateiname=LP_Spanisch_GY_Erprobung_2026-11-13.pdf. Schulbelegung und vollständige Fach-/Jahresabnahme sind nicht nachgewiesen.",
+        "sourceEditionId": "es-2026",
+        "reviewNote": "Lokal geprüft sind die getrennten Rollen, die Anzeige der Quellenfassungen, die Erreichbarkeit der geprüften Texte bei 320 und 390 Pixeln, die drei PDF-Linkziele mit PDF-MIME, Sicherung und Import mit einem bestehenden Aufgabenwert sowie die App-Druckübersichten. Der Papierzugang erfasst keine Antworten oder Punkte. Öffentliche Auslieferung, Darstellung im PDF-Viewer, physischer Druck, tatsächliche Suche, Schulbelegung sowie Fach- und Jahresabnahme sind durch diese lokalen Belege nicht nachgewiesen."
       }
     }
   ]

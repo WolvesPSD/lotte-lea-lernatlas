@@ -583,3 +583,4 @@ body[data-print-mode^="child"] #print-surface .print-topic:has(.print-task[data-
     margin-block-start: 1rem;
   }
 }
+@media screen{#work-content .practice-card:has(> a.lab-open[href="https://www.loc.gov/exhibits/vatican/humanism.html#obj11"]) > h3 + p{overflow-wrap:anywhere}}

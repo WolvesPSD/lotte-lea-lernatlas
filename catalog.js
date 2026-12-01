@@ -1,5 +1,5 @@
 window.LOTTE_CATALOG = {
-  "version": "2026.12.01-ethik-grenzen.1",
+  "version": "2026.12.01-humanismus.1",
   "status": "familienversion",
   "subjects": [
     {
@@ -27784,6 +27784,191 @@ window.LOTTE_CATALOG = {
           {
             "type": "paragraph",
             "text": "Die eigene Übung und die erfundene Alternative sind gleichwertig. Kein Kind muss Gedanken, Notizen oder eine Wegwahl zeigen. Die erfundene Antwort ersetzt keinen eigenen Selbstbezug. Der Text bietet Nachdenken und eine gedachte Vertrauenswahl oder Warten; er beweist weder tatsächliches Vertrauen noch innere Akzeptanz. Die Kinderanleitung und diese Begleitung getrennt bereitstellen; das ist keine technische Zugriffssperre. Keine Pflichtantwort, keine Punkte, kein Bonus und keine Note. Keine Aufzeichnung, keine Namensliste und keine private Dokumentation."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ge-humanismus-antike-texte",
+      "subjectId": "ge",
+      "title": "Antike Texte: Autoren, Übersetzer und Kopisten unterscheiden",
+      "released": true,
+      "levelStatus": "grade8-outlook",
+      "levelLabel": "Gestützter 7/8-Einstieg · Ziel bis Ende Klasse 8",
+      "scope": "H-02a im Geschichteplan 2021: ein Humanismus-Teilfall zu antiken Texten. Amtliche Planbasis für Klasse 7/2026/27 belegt; Ziel bis Ende Klasse 8, tatsächliche Schulfolge offen. Keine vollständige Renaissance-, Humanismus- oder Wirkungsgeschichte.",
+      "prerequisite": "Historische Frage: Was lässt sich an zwei beschriebenen Handschriften über gelehrte Arbeit mit antiken Texten erkennen? Du nutzt deutsche Kurzfassungen und Objektbeschreibungen. Eine Antwort mit diesen Karten ist keine eigene Bild- oder Originaltextprüfung. Keine Familienangaben oder private Erfahrungen nötig.",
+      "introduction": "Vier Hauptaufträge mit 5 + 5 + 6 + 4 = 20 Kriterienpunkten. Danach eine freiwillige Druckwerk-Karte ohne Zusatzpunkte. Eigene Formulierungen manuell mit den getrennten Erwachsenenrubriken besprechen; keine automatische Bewertung oder Schulnote. Zusätzlich kannst du nach dem Rollen- und Arbeitsweisenvergleich freiwillig die Verbindung zur Buchgestaltung erklären, mündlich oder auf Papier, ohne Zusatzpunkte und ohne gespeichertes Antwortfeld. Karte L ist dafür keine Voraussetzung.",
+      "passage": "WÖRTERHILFE\nAntike = vergangene Zeit des griechischen und römischen Altertums. Humanismus = hier eine gelehrte Beschäftigung mit Sprachen und Texten der Antike. Eine Handschrift ist von Hand geschrieben. Ein Kolophon ist ein Vermerk im Buch, den ein Schreiber hinterlassen hat. Kopieren und Übersetzen sind verschiedene Tätigkeiten. Kuratorinnen und Kuratoren beschreiben und erklären heute Ausstellungsstücke.\n\nLEHRPLANBEZUG FÜR AUFGABE 4\nIm selben Bereich „Welt- und Menschenbilder – eine neue Zeit bricht an“ nennt der Plan neben Renaissance/Humanismus auch die europäische Expansion und die Reformation mit ihren Folgen. Du darfst diese Angabe für die Abgrenzung in Aufgabe 4 nutzen.",
+      "cardsHeading": "Vier Karten · vermittelter Vermerk, heutige Einordnung und erfundene Behauptung",
+      "sourceCards": [
+        {
+          "title": "Karte P – ein vermittelter Schreibervermerk",
+          "text": "Die Library of Congress (LoC) zeigt in einer Ausstellung eine Handschrift mit acht Reden des antiken römischen Autors Cicero. Poggio Bracciolini kopierte die Handschrift 1417. Die LoC gibt einen kurzen Vermerk Poggios in englischer Übersetzung wieder. Seine Aussage wird hier nochmals in eigenen deutschen Worten zusammengefasst: Er habe einen zuvor verlorenen Redetext in Gallien gefunden, ihn nach Italien gebracht und für Gelehrte abgeschrieben. Wir haben für dieses Blatt nicht den lateinischen Wortlaut selbst gelesen.",
+          "sourceLabel": "Eigene deutsche Sinnfassung eines durch LoC englisch vermittelten Kolophons",
+          "sourceUrl": "https://www.loc.gov/exhibits/vatican/humanism.html#obj25"
+        },
+        {
+          "title": "Karte V – heutige Objektbeschreibung",
+          "text": "Dieselbe Ausstellung beschreibt eine weitere Handschrift. Das Geschichtswerk des antiken griechischen Autors Herodot wurde von Lorenzo Valla ins Lateinische übersetzt. Johannes Monasteriensis schrieb die ausgestellte Handschrift dieser Übersetzung im dritten Viertel des 15. Jahrhunderts ab. Die Karte nennt kein genaues Jahr für das Übersetzen durch Valla. Sie enthält keinen griechischen oder lateinischen Buchtext.",
+          "sourceLabel": "Eigene Kurzfassung heutiger LoC-Objektmetadaten",
+          "sourceUrl": "https://www.loc.gov/exhibits/vatican/humanism.html#obj22"
+        },
+        {
+          "title": "Karte K – heutige Einordnung",
+          "text": "Die LoC nennt in ihrer Ausstellung zwei Arten gelehrter Arbeit: alte lateinische Texte wiederfinden und kopieren sowie griechische Texte ins Lateinische übersetzen. Das ist die heutige Erklärung der Ausstellung und kein Satz aus Poggios Vermerk.",
+          "sourceLabel": "Eigene Kurzfassung heutiger LoC-Einordnung"
+        },
+        {
+          "title": "Karte F – erfundene Behauptung",
+          "text": "Eine für diese Übung erfundene Bildunterschrift behauptet: „Poggio schrieb Ciceros Reden selbst. Valla war der antike griechische Verfasser des Herodot-Buches. Die zweite Handschrift beweist, dass Valla genau 1475 übersetzte und danach alle Menschen die antiken Texte lasen.“ Die Bildunterschrift ist keine Aussage der LoC.",
+          "sourceLabel": "Eigene erfundene Bildunterschrift, keine Aussage der Ausstellung"
+        }
+      ],
+      "stagedUpdate": {
+        "kind": "variant",
+        "mainTaskCount": 4,
+        "mainLabel": "1–4",
+        "childPrintAfterUnlock": true,
+        "buttonLabel": "Vier Hauptantworten festhalten und Druckwerk-Karte öffnen",
+        "text": "FREIWILLIGE NEUE KARTE NACH 1–4 · KEINE ZUSATZPUNKTE\nNeue Karte L: Die LoC-Ausstellung beschreibt ein weiteres Werk: Janus Lascaris stellte einen griechischsprachigen Kommentar zu Homer aus älteren Notizen zusammen; das gezeigte Buch wurde 1517 in Rom gedruckt. Die Ausstellung erläutert, dass ein Vermerk im Buch eine griechische Druckpresse im Haus eines Förderers nennt. Wir haben weder den griechischen Wortlaut noch eine Druckseite selbst geprüft.\n\nEine erfundene Kurzmeldung sagt: „Weil 1517 ein griechisches Buch gedruckt wurde, waren P und V ebenfalls gedruckte Bücher und alle Menschen konnten jetzt Griechisch lesen.“",
+        "printNote": "Die neue Karte L und Kurzmeldung folgen auf die vier Hauptaufgaben; keine Zusatzpunkte."
+      },
+      "tasks": [
+        {
+          "id": "ge-humanismus-1",
+          "kind": "reflection",
+          "points": 5,
+          "writingLines": 11,
+          "inputRows": 9,
+          "adultOnlySolution": true,
+          "prompt": "Personen und Zeit · 5 Punkte: Nenne die beiden antiken Autoren. Welche Tätigkeit hatte Poggio, welche Valla und welche Johannes Monasteriensis? Welche der beiden ausgestellten Handschriften wurde früher geschrieben? Begründe mit den Zeitangaben der Karten.",
+          "sample": "Cicero und Herodot sind die antiken Autoren. Poggio kopierte die Cicero-Handschrift 1417; Valla übersetzte Herodot ins Lateinische; Johannes Monasteriensis kopierte die ausgestellte Handschrift von Vallas Übersetzung. P ist die früher geschriebene ausgestellte Handschrift: 1417 liegt vor dem dritten Viertel des 15. Jahrhunderts.",
+          "criteria": [
+            "Zwei antike Autoren zusammen 1 (je 0,5), Poggio 1, Valla 1, Johannes 1, begründete Reihenfolge 1. Bei „Valla schrieb Herodot“ nach ursprünglicher Sprache und antikem Autor fragen."
+          ],
+          "hint": "Trenne ursprünglichen Autor, Übersetzer und Kopisten. Vergleiche die Zeitangaben der ausgestellten Exemplare."
+        },
+        {
+          "id": "ge-humanismus-2",
+          "kind": "reflection",
+          "points": 5,
+          "writingLines": 12,
+          "inputRows": 10,
+          "adultOnlySolution": true,
+          "prompt": "Quellenweg und Arbeitsweisen · 5 Punkte: Erkläre den Weg von Poggios damaligem Vermerk bis zu Karte P: Welche zwei Sprach- oder Darstellungsschritte liegen zwischen dem alten Vermerk und diesem Blatt? Ist Karte V ein alter Buchtext oder eine heutige Objektbeschreibung? Nenne die zwei verschiedenen Arbeitsweisen an antiken Texten, die P/V/K zeigen, mit je einem Kartenbeleg.",
+          "sample": "Der Vermerk stammt aus Poggios Handschrift von 1417. Die LoC gibt ihn in englischer Übersetzung wieder; Karte P ist daraus eine eigene deutsche Sinnfassung. Karte V ist eine heutige Objektbeschreibung, kein geprüfter griechischer oder lateinischer Buchtext. P zeigt Wiederfinden/Kopieren eines lateinischen antiken Textes, V Übersetzen eines griechischen Werks ins Lateinische und Abschreiben der Übersetzung. K erklärt diese Unterscheidung heute.",
+          "criteria": [
+            "LoC-Englisch als Vermittlungsschritt 1, eigene deutsche Sinnfassung 1, V als heutige Metadaten 1, Wiederfinden/Kopieren mit P 1, Übersetzen mit V 1. Bei „K ist Poggios eigene Aussage“ nach Urheber und Datum von K fragen."
+          ],
+          "hint": "Verfolge den Vermittlungsweg bis zum heutigen Blatt und belege die zwei Arbeitsweisen an den Karten."
+        },
+        {
+          "id": "ge-humanismus-3",
+          "kind": "reflection",
+          "points": 6,
+          "writingLines": 15,
+          "inputRows": 13,
+          "adultOnlySolution": true,
+          "prompt": "Bildunterschrift prüfen · 6 Punkte: Zerlege Karte F in vier Behauptungen: (a) Poggio verfasste Ciceros Reden; (b) Valla war der antike griechische Autor; (c) Valla übersetzte genau 1475; (d) alle Menschen lasen danach die Texte. Entscheide bei jeder Behauptung durch P/V/K widersprochen oder mit P/V/K nicht belegt und nenne die passende Kartenstelle oder Beleglücke. Formuliere danach eine vorsichtige Ersatzbildunterschrift in ein bis zwei Sätzen.",
+          "sample": "a widersprochen: Cicero ist Autor, Poggio Kopist. b widersprochen: Herodot ist antiker griechischer Autor, Valla Übersetzer. c nicht belegt: Das dritte Viertel des 15. Jahrhunderts datiert Johannes' ausgestellte Abschrift, nicht Vallas Übersetzungsakt; ein genaues Übersetzungsjahr 1475 steht nicht in V. d nicht belegt: Weder P, V noch K zählen alle damaligen Leser oder deren Sprachkenntnis.\n\nZum Beispiel: „Eine 1417 von Poggio kopierte Handschrift zeigt seine Arbeit an wiedergefundenen Cicero-Reden. Eine spätere ausgestellte Handschrift enthält Vallas lateinische Übersetzung Herodots; wann genau Valla übersetzte und wie viele Menschen die Texte lasen, zeigen diese Karten nicht.“",
+          "criteria": [
+            "Jede richtige Entscheidung mit passendem Kartenbeleg bzw. benannter Beleglücke 1 = 4. Bei c keine exakte Datierung aus einem Quartalszeitraum oder aus dem Kopierdatum erfinden. Bei d fehlende Reichweitenzahlen nennen.",
+            "P und V mit richtigen Rollen/Zeiten 1, vorsichtige Datums-/Wirkungsgrenze 1. Zusammen ist Aufgabe 3 6."
+          ],
+          "hint": "Prüfe die vier Aussagen einzeln; eine fehlende Angabe ist nicht automatisch ein Gegenbeweis."
+        },
+        {
+          "id": "ge-humanismus-4",
+          "kind": "reflection",
+          "points": 4,
+          "writingLines": 10,
+          "inputRows": 8,
+          "adultOnlySolution": true,
+          "prompt": "Urteil mit Grenze · 4 Punkte: Was ist ein gemeinsames Ziel der zwei Tätigkeiten? Welchen Adressatenkreis nennt Poggios Vermerk laut Karte P? Begründe, weshalb die Karten weder eine Wirkung auf alle Menschen noch eine vollständige Geschichte des Humanismus beweisen. Nenne ein anderes Thema aus demselben Lehrplanbereich, das diese Karten nicht behandeln.",
+          "sample": "Gemeinsames Ziel ist, antike Texte für gelehrte Beschäftigung verfügbar zu machen bzw. neu zu erschließen. Der über die LoC übersetzte Poggio-Vermerk nennt Gelehrte, nicht alle Menschen. P/V beweisen keine Reichweite in allen Bevölkerungsschichten oder gesamte Entwicklung des Humanismus. Der Lehrplanbereich enthält außerdem europäische Expansion oder Reformation und Folgen, die hier nicht behandelt werden.",
+          "criteria": [
+            "Gemeinsames Ziel 1, Poggios genannter Adressatenkreis 1, konkrete Reichweiten-/Gesamtgrenze 1, anderes H-02-Thema 1. Bei „jeder konnte lesen“ nach den fehlenden Belegen zu Bildung, Sprache und Zugriff fragen."
+          ],
+          "hint": "Nutze auch den Lehrplanbezug im Material. Unterscheide die genannte Zielgruppe von einer unbewiesenen tatsächlichen Reichweite."
+        },
+        {
+          "id": "ge-humanismus-transfer",
+          "kind": "reflection",
+          "points": 0,
+          "variant": true,
+          "writingLines": 11,
+          "inputRows": 9,
+          "adultOnlySolution": true,
+          "prompt": "Freiwillige Änderung ohne Zusatzpunkte: Prüfe die drei Teilbehauptungen mit P, V und L. Schreibe einen vorsichtigeren Satz darüber, was neu belegt ist und was offen bleibt.",
+          "sample": "Neue Karte L ist eine eigene Kurzfassung der LoC-Exponatbeschreibung zu Lascaris: gedruckter griechischsprachiger Kommentar zu Homer, Rom 1517. Die LoC erläutert einen Kolophonhinweis auf eine griechische Presse im Haus Angelo Coloccis; den Wortlaut haben wir nicht selbst gelesen.\n\n- „Ein griechisches Buch wurde 1517 gedruckt“ ist für das beschriebene L-Exemplar belegt; es sagt nichts über alle Bücher dieser Zeit.\n- „P und V waren ebenfalls gedruckte Bücher“ ist durch die Karten widersprochen: P und V beschreiben ausgestellte Handschriften. Einzelne andere Druckfassungen derselben Werke wären dadurch nicht ausgeschlossen.\n- „Alle Menschen konnten nun Griechisch lesen“ ist nicht belegt: Ein griechischer Druck belegt weder allgemeine Sprachkenntnisse noch Zugang aller Menschen.\n\nVorsichtiger Satz: „Die LoC beschreibt ein 1517 in Rom gedrucktes griechisches Werk neben zwei ausgestellten Handschriften zu antiken Texten; wie viele Menschen die Werke erhielten oder Griechisch lesen konnten, zeigen die Karten nicht.“",
+          "criteria": [
+            "Unbepunktet: neues beschriebenes Druckexemplar von den zwei Handschriften unterscheiden; keine allgemeine Leserschaft oder Griechischkenntnis ableiten. Andere Druckfassungen der Werke dadurch nicht ausschliessen."
+          ]
+        }
+      ],
+      "sourceBindings": {
+        "wissen/recherche/geschichte-h02-humanismus-handschriften-kinderblatt-2026.md": "FF796FD9937665C6EDD411FC1DEC5188AE80952D76705E6807ABAFC54D19D65A",
+        "wissen/recherche/geschichte-h02-humanismus-handschriften-erwachsenenloesung-2026.md": "AD69C945E3F79E8E7A1AB29A34B084A818F4EE91DF60DFBBCC0B5F191EFA9D20",
+        "wissen/recherche/geschichte-h02-humanismus-quellenpruefspur-2026.md": "F1A8ACE6E8E3955DB0262B7E2293A0F902F963503A586331302A4F12B4E15D3D",
+        "wissen/recherche/geschichte-h02-humanismus-handschriften-split-qa-2026.md": "7107306B141E89C7A449F533FF5F16864F91852210E130AB26D97C230234CD41",
+        "output/fachchats-20261201/ge/p4-h02a-book-culture-addendum/delta-v2/KIND.md": "C0B1D8321605E36DBCFD009766A8E557632BDA556E9BBFC1FB0B4079C95F7DA2",
+        "output/fachchats-20261201/ge/p4-h02a-book-culture-addendum/delta-v2/BEGLEITUNG.md": "357EE96E2944F360EE02AE9BE558894C5826800DF7A37B33333C29E0C366EC6B",
+        "output/fachchats-20261201/ge/p4-h02a-book-culture-addendum/root-material-adoption.json": "A9FE6DF23E1FF2B5EEE39137C391D73940ED56D2827EBE1D05BC2E20D2CB7B16",
+        "output/fachchats-20261201/ge/p5-humanism-public-output-selection/root-output-selection-adoption.json": "1E4494DA7FDC0E7ABF11699437D22AA2F35D7ECA35297DAEC40FC6261D9D8E61"
+      },
+      "releaseEvidence": {
+        "primaryLocalPdf": "pdf/LP_GY_Ge_Fassung_20210913.pdf",
+        "primarySha256": "ADEF1D39DEC54EA6ACF27F2EA8EB0FFB2B31417952358C3F7197CF9DCBE5C4BA",
+        "primaryUrl": "https://www.loc.gov/exhibits/vatican/humanism.html",
+        "competencyRef": "§2.2.2 PDF21: H-02a Renaissance und Humanismus, hier nur Wiederfinden/Kopieren/Übersetzen antiker Texte. Zusätzlich vorbereiteter freiwilliger Textanschluss zu konkreter Renaissance-Buchgestaltung und humanistischer Antikenorientierung; keine ganze H-02a-Abnahme.",
+        "gradeBand": "7/8, ZielEnde8",
+        "validFor": "Fassung2021 amtlich Klasse7/2026/27 belegt; tatsächliche Schulfolge offen.",
+        "checkedAt": "2026-12-01",
+        "reviewNote": "Grundmaterial zu Cicero, Herodot und Lascaris: Quellenstand der Library of Congress vom 17.11.2026. Der Sallust-Textbefund zu Objekt 11 und seine Übertragung in die Begleitung wurden separat am 01.12.2026 geprüft. Dargestellt sind deutsche Sachparaphrasen und ein begrenzter Textanschluss zur Renaissance-Buchkultur. App-Bedienung, A4-Ausgabe und öffentliche Auslieferung sind eigene Prüfungen. Selbstständige Anwendung, tatsächliche Schulfolge, ganzes H-02a und Jahresabnahme bleiben offen."
+      },
+      "practice": {
+        "title": "Antike Texte, neue Buchgestaltung",
+        "childNote": "Freiwilliger Anschluss an den Rollen- und Arbeitsweisenvergleich im Kinderblatt zu Poggio und Valla. Nimm die Karten P/V und die Wörterhilfe dazu; die Grundaufgaben brauchst du nicht nochmals zu bearbeiten. Der Anschluss gibt keine Zusatzpunkte.\n\nRenaissance bezeichnet hier kulturelle Veränderungen mit neuer Orientierung an der Antike. Humanistische Gelehrtenarbeit gehört dazu; Renaissance umfasst mehr als Humanismus.\n\nDie Library of Congress beschreibt eine Handschrift mit Werken des antiken Autors Sallust. Bartolomeo San Vito kopierte sie 1471–84 für Bernardo Bembo. San Vito arbeitete mit einem Buchmaler aus Mantegnas Umfeld. Der beschriebene neue Stil verwendete Grossbuchstaben nach antiken Inschriften statt der abgewandelten gotischen Grossbuchstaben früherer toskanischer Humanisten. Die Titelseite wurde wie ein beschriftetes Steinmonument oder ein Eingang gestaltet. Dabei wurden antike Elemente neu kombiniert, keine antike Gesamtvorlage direkt kopiert.\n\nDas ist eine eigene kurze Wiedergabe der heutigen LoC-Ausstellungsbeschreibung, Abschnitt Sallust (https://www.loc.gov/exhibits/vatican/humanism.html#obj11). Hier ist kein Bild abgebildet. Du erklärst den gelesenen Text, keine selbst gesehene Buchseite.\n\nWörterhilfe: Inschriften sind Texte auf festen Gegenständen, zum Beispiel in Stein. «Gotisch» bezeichnet hier die ältere Buchstabenform, mit der die Beschreibung vergleicht.\n\nDu kannst deine Erklärung mündlich geben oder kurz auf Papier festhalten. Die App speichert diesen freiwilligen Anschluss nicht als Antwort oder Leistung. Karte L ist dafür keine Voraussetzung.",
+        "childSteps": [
+          "Erkläre in eigenen Worten oder mündlich: Wie hängen die gelehrte Orientierung an der Antike in P/V und der beschriebene Wandel der Renaissance-Buchgestaltung zusammen? Nenne eine konkrete Änderung gegenüber der früheren Gestaltung und ihren antiken Bezug. Verbinde sie mit einer passenden Tätigkeit aus P oder V; nutze dabei eine Stelle aus P/V und eine aus der neuen Beschreibung. Sag auch, was dieser Vergleich nicht belegt. Eine neue Definition nur abzuschreiben genügt nicht.\n\nDenkstütze: Was verändert sich? Welches Vorbild wird genannt? Was wird in P/V mit antiken Texten gemacht? Wie kannst du die beiden Seiten verbinden, ohne eine persönliche Zusammenarbeit der dort genannten Menschen zu erfinden?"
+        ],
+        "childStepWritingLines": [
+          8
+        ],
+        "adultNote": "Zur Kinderkarte dieses Anschlusses, nach dem bereits bearbeiteten Rollen-/Arbeitsweisenvergleich im Poggio/Valla-Kinderblatt. Die getrennte Erwachsenenlösung des Grundfalls bleibt zuständig für dessen Raster. Nur die Kinderkarte ausgeben, diese Begleitung zurückhalten. Vorhandene Karten und Wörterhilfe genügen; keine Wiederholung der Grundaufgaben verlangen.\n\nDer Anschluss ist freiwillig und gibt 0 Zusatzpunkte. Die 20 Hauptpunkte und die bisherige unbepunktete Lascaris-Variante bleiben unverändert. Eine kurze mündliche Erklärung ist genauso möglich wie ein Text. Es geht um eine zusammenhängende Erklärung, nicht um ein neues Fragenpaket oder das Abfragen einer Definition.\n\nLass das Kind zuerst selbst erklären. Bei Bedarf die neutrale Denkstütze nutzen: «Welche Veränderung nennt die Beschreibung?», «Woran orientiert sie sich?», «Welche Stelle in P oder V passt zu deiner Verbindung?» Ein vorgegebener Schluss ist Hilfe und keine selbst gezeigte Erklärung.",
+        "adultGuide": [
+          "Mögliches Modell erst nach dem Eigenversuch",
+          "«Poggio findet und kopiert laut P einen antiken Text; Valla übersetzt laut V ein antikes Werk. Gelehrte erschliessen damit alte Texte neu. Die Sallust-Beschreibung nennt einen Wandel der Buchgestaltung: An die Stelle früherer abgewandelter gotischer Grossbuchstaben treten an antiken Inschriften orientierte Buchstaben; auch die Titelseite wird monumental gestaltet. Hier werden also nicht nur antike Texte weitergegeben, sondern antike Formen für eine neue Gestaltung verwendet. Diese Antikenorientierung verbindet die humanistische Gelehrtenarbeit mit einer kulturellen Veränderung der Renaissance. Der Vergleich belegt aber keine Zusammenarbeit Poggios oder Vallas mit San Vito und keine direkte antike Gesamtvorlage.»",
+          "Andere belegte Erklärungen zulassen. Das Modell ist keine Pflichtformulierung. Der Zusammenhang ist eine begründete Verbindung zweier Arten der Antikenaneignung, keine nachgewiesene persönliche Einfluss- oder Werkstattkette.",
+          "Gib eine konkrete Rückmeldung zur gelungenen Verbindung und höchstens eine passende Nachfrage zum unklaren Schritt. Keine neuen Punkte vergeben.",
+          "Quelle und Reichweite",
+          "Die Beschreibung stützt sich auf den am 01.12.2026 gelesenen und unabhängig geprüften Text der Ausstellung «Humanism» der Library of Congress (LoC), Sallust #obj11 (https://www.loc.gov/exhibits/vatican/humanism.html#obj11). Sie bezieht sich auf das dort erläuterte Buch und seinen Stilzusammenhang. Daraus lässt sich nicht die Entwicklung aller Renaissance-Bücher ableiten. Der Rankenschmuck gehört nicht zu dieser Übung.",
+          "In dieser Übung werden keine Bilder, Scans oder längeren Quellentexte übernommen. Dass eine Quelle öffentlich zugänglich ist, bedeutet nicht, dass ihre Medien frei verwendet werden dürfen. Die vorbereitete Beschreibung allein zeigt nicht, ob ein Kind den Zusammenhang tatsächlich erklärt hat. Ob es ihn selbstständig an anderen Beispielen erklären kann, bleibt ebenfalls offen. Der Geschichtslehrplan von 2021 ist für Klasse 7 im Schuljahr 2026/27 dokumentiert. Das Lernziel reicht bis Ende Klasse 8; wann der Stoff an der Schule behandelt wird, ist offen. Die Übung behandelt nur einen Teil der Renaissance-Buchkultur und belegt weder die Beherrschung des gesamten Renaissance-Themas noch des Fachs oder Schuljahres."
+        ],
+        "adultCriteria": [
+          "Konkreter Wandel: Wird der Wechsel von früheren toskanischen abgewandelten gotischen Grossbuchstaben zu an Inschriften orientierten Grossbuchstaben erklärt? Die monumentartige Titelseite kann die Erklärung ergänzen. Nur «schöner» oder «neu» macht die Änderung noch nicht konkret.",
+          "Beide Materialseiten: Stützt sich das Kind auf eine passende Tätigkeit aus P/V und eine konkrete Stelle der neuen Beschreibung? Sallust ist antiker Autor; San Vito ist der spätere Kopist, der mit einem Buchmaler aus Mantegnas Umfeld arbeitete. Bernardo Bembo ist Empfänger der Abschrift. Diese Rollen nicht vertauschen.",
+          "Zusammenhang: Erklärt das Kind, wie das erneute Erschliessen antiker Texte und die neue Verwendung antiker Formen zusammenpassen? Zwei unverbundene Inhaltsangaben oder das Wiederholen der Kontextdefinition reichen noch nicht. Eine passende Nachfrage lautet: «Was verbindet diese Tätigkeiten, und was ist an der Gestaltung neu?» Renaissance nicht mit Humanismus gleichsetzen.",
+          "Aussagegrenze: Die neue Beschreibung ist heutiger kuratorischer Text. Keine Bildbeobachtung, breite Leserschaft, Wirkung auf alle Menschen, direkte Poggio/Valla→San-Vito-Kette oder direkte antike Gesamtvorlage daraus ableiten. Eine treffend benannte Vergleichsgrenze genügt; keine vollständige Liste verlangen."
+        ],
+        "unscored": true,
+        "printAdultNote": "Zur Kinderkarte dieses Anschlusses, nach dem bereits bearbeiteten Rollen-/Arbeitsweisenvergleich im Poggio/Valla-Kinderblatt. Die getrennte Erwachsenenlösung des Grundfalls bleibt zuständig für dessen Raster. Nur die Kinderkarte ausgeben, diese Begleitung zurückhalten. Vorhandene Karten und Wörterhilfe genügen; keine Wiederholung der Grundaufgaben verlangen.\n\nDer Anschluss ist freiwillig und gibt 0 Zusatzpunkte. Die 20 Hauptpunkte und die bisherige unbepunktete Lascaris-Variante bleiben unverändert. Eine kurze mündliche Erklärung ist genauso möglich wie ein Text. Es geht um eine zusammenhängende Erklärung, nicht um ein neues Fragenpaket oder das Abfragen einer Definition.\n\nLass das Kind zuerst selbst erklären. Bei Bedarf die neutrale Denkstütze nutzen: «Welche Veränderung nennt die Beschreibung?», «Woran orientiert sie sich?», «Welche Stelle in P oder V passt zu deiner Verbindung?» Ein vorgegebener Schluss ist Hilfe und keine selbst gezeigte Erklärung.",
+        "printAdultGuide": [
+          "Mögliches Modell erst nach dem Eigenversuch",
+          "«Poggio findet und kopiert laut P einen antiken Text; Valla übersetzt laut V ein antikes Werk. Gelehrte erschliessen damit alte Texte neu. Die Sallust-Beschreibung nennt einen Wandel der Buchgestaltung: An die Stelle früherer abgewandelter gotischer Grossbuchstaben treten an antiken Inschriften orientierte Buchstaben; auch die Titelseite wird monumental gestaltet. Hier werden also nicht nur antike Texte weitergegeben, sondern antike Formen für eine neue Gestaltung verwendet. Diese Antikenorientierung verbindet die humanistische Gelehrtenarbeit mit einer kulturellen Veränderung der Renaissance. Der Vergleich belegt aber keine Zusammenarbeit Poggios oder Vallas mit San Vito und keine direkte antike Gesamtvorlage.»",
+          "Andere belegte Erklärungen zulassen. Das Modell ist keine Pflichtformulierung. Der Zusammenhang ist eine begründete Verbindung zweier Arten der Antikenaneignung, keine nachgewiesene persönliche Einfluss- oder Werkstattkette.",
+          "Gib eine konkrete Rückmeldung zur gelungenen Verbindung und höchstens eine passende Nachfrage zum unklaren Schritt. Keine neuen Punkte vergeben.",
+          "Quelle und Reichweite",
+          "Die Beschreibung stützt sich auf den am 01.12.2026 gelesenen und unabhängig geprüften Text der Ausstellung «Humanism» der Library of Congress (LoC), Sallust #obj11 (https://www.loc.gov/exhibits/vatican/humanism.html#obj11). Sie bezieht sich auf das dort erläuterte Buch und seinen Stilzusammenhang. Daraus lässt sich nicht die Entwicklung aller Renaissance-Bücher ableiten. Der Rankenschmuck gehört nicht zu dieser Übung.",
+          "In dieser Übung werden keine Bilder, Scans oder längeren Quellentexte übernommen. Dass eine Quelle öffentlich zugänglich ist, bedeutet nicht, dass ihre Medien frei verwendet werden dürfen. Die vorbereitete Beschreibung allein zeigt nicht, ob ein Kind den Zusammenhang tatsächlich erklärt hat. Ob es ihn selbstständig an anderen Beispielen erklären kann, bleibt ebenfalls offen. Der Geschichtslehrplan von 2021 ist für Klasse 7 im Schuljahr 2026/27 dokumentiert. Das Lernziel reicht bis Ende Klasse 8; wann der Stoff an der Schule behandelt wird, ist offen. Die Übung behandelt nur einen Teil der Renaissance-Buchkultur und belegt weder die Beherrschung des gesamten Renaissance-Themas noch des Fachs oder Schuljahres."
+        ],
+        "printObservationLabels": "☐ selbst erklärt  ☐ mit Hilfe erklärt  ☐ noch unklar  ☐ nicht erhoben",
+        "printObservationFooter": "Ohne tatsächliche Erklärung bleibt die Rückmeldung nicht erhoben. Kästchen und namenlose Notizen sind freiwillig. Freiwilliger Anschluss ohne Zusatzpunkte oder Summe; die 20 Hauptpunkte und die bisherige unbepunktete Variante bleiben getrennt.",
+        "externalLinks": [
+          {
+            "label": "LoC Humanism – Sallust: heutige Ausstellungsbeschreibung",
+            "url": "https://www.loc.gov/exhibits/vatican/humanism.html#obj11",
+            "printNote": "Textgrundlage, keine selbst gesehene Buchseite."
           }
         ]
       }

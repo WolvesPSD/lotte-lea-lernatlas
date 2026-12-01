@@ -1,5 +1,5 @@
 window.LOTTE_CATALOG = {
-  "version": "2026.12.01-de-lesekarten.1",
+  "version": "2026.12.01-ethik-grenzen.1",
   "status": "familienversion",
   "subjects": [
     {
@@ -27684,6 +27684,108 @@ window.LOTTE_CATALOG = {
         "competencyRef": "Thüringer Lehrplan für das Gymnasium, Spanisch, Erprobungsfassung 2026, § 2.1.2 Leseverstehen, Seite 18, Klassenstufe 6, Methodenkompetenz, fünfter von sieben Strichen: analoge und digitale Hilfsmittel nutzen (MB), z. B. Wörterverzeichnisse. Klasse 6 ab 2026/27. Anschluss nur über eine selbst erstellte analoge Papierwortliste; digitaler Anteil, tatsächliche Suche und vollständiger Elternstrich bleiben offen. Ursprüngliche Herleitung: Entwurfsfassung 2025, Seite 14. Amtliche Fassung 2026: https://www.schulportal-thueringen.de/tip/resources/medien/69181?dateiname=LP_Spanisch_GY_Erprobung_2026-11-13.pdf. Schulbelegung und vollständige Fach-/Jahresabnahme sind nicht nachgewiesen.",
         "sourceEditionId": "es-2026",
         "reviewNote": "Lokal geprüft sind die getrennten Rollen, die Anzeige der Quellenfassungen, die Erreichbarkeit der geprüften Texte bei 320 und 390 Pixeln, die drei PDF-Linkziele mit PDF-MIME, Sicherung und Import mit einem bestehenden Aufgabenwert sowie die App-Druckübersichten. Der Papierzugang erfasst keine Antworten oder Punkte. Öffentliche Auslieferung, Darstellung im PDF-Viewer, physischer Druck, tatsächliche Suche, Schulbelegung sowie Fach- und Jahresabnahme sind durch diese lokalen Belege nicht nachgewiesen."
+      }
+    },
+    {
+      "id": "et-eigene-grenzen-gedachtes-vertrauen",
+      "subjectId": "et",
+      "title": "Ich darf so sein – über Vertrauen nachdenken",
+      "released": true,
+      "draftOnly": false,
+      "schoolModes": [
+        "gymnasium"
+      ],
+      "materialOnly": true,
+      "levelStatus": "additional-unclear",
+      "levelLabel": "Freiwillige Leseübung · Zielhorizont Ende Klasse 8",
+      "scope": "Geschütztes Nachdenken über sich selbst oder eine erfundene Situation und eine nur gedachte Vertrauenswahl oder das Warten. Älterer Ethikplan 2012, Ende Klasse 8; formale Klasse-7-Geltung 2026/27 und Schulfolge offen. Keine Punkte und keine persönlichen Angaben.",
+      "prerequisite": "Beide Wege und Auslassen sind gleichwertig. Nichts Persönliches erzählen, keine Notiz abgeben und keinen Vertrauensschritt ausprobieren.",
+      "tasks": [],
+      "releaseEvidence": {
+        "competencyRef": "Thüringer Ethikplan Gymnasium 2012, §2.2.2, PDF-S.16/Druck-S.17: „sich selbst akzeptieren und Anderen vertrauen“, Ziel Klassenstufe 8. Dieser Text bietet nur geschützte Reflexion und gedachte Vertrauenswahl oder Warten; keine vollständige Erfüllung des Ziels, keine tatsächliche Vertrauenshandlung. Formale Klasse-7-Geltung 2026/27 und Schulfolge ungeklärt.",
+        "checkedAt": "2026-12-01",
+        "reviewNote": "Unabhängige A-only-Text-, Rollen- und Quellenprüfung sowie lokale Desktop-, Mobiltext-, Sicherungs-/Import- und A4-Ausgabeprüfungen am 01.12.2026 im jeweils dokumentierten Umfang angenommen. Beide Rollen getrennt, keine eigene Antwort- oder Praxiswerterfassung. Reine A4 1+1 Seiten, Guide-zuerst-Mischdruck 2+2 Seiten. Öffentliche Auslieferung separat zu prüfen. Keine individuelle Geräte-, reale Kinder-/Vertrauenshandlung, ganze SS1- oder Jahresabnahme."
+      },
+      "materialGuide": {
+        "child": [
+          {
+            "type": "heading",
+            "text": "Ich darf so sein – wem möchte ich wie weit vertrauen?"
+          },
+          {
+            "type": "paragraph",
+            "text": "Du kannst einen der beiden Wege wählen oder sie auslassen. Beide Wege sind gleichwertig. Es gibt keine Punkte. Du musst nichts Persönliches erzählen."
+          },
+          {
+            "type": "heading",
+            "text": "Zwei freiwillige Wege"
+          },
+          {
+            "type": "paragraph",
+            "text": "Wähle einen Weg. Beide kannst du für dich allein im Kopf bearbeiten. Wenn du etwas aufschreiben möchtest, darf die Notiz bei dir bleiben."
+          },
+          {
+            "type": "paragraph",
+            "text": "Weg 1 – für dich: Denke an eine harmlose Eigenschaft, eine Grenze oder eine Unsicherheit bei dir, zum Beispiel dass du bei einer neuen Aufgabe lieber erst zuschaust. Wähle selbst etwas, das du gern bedenken möchtest. Du musst nichts Schwieriges oder Privates auswählen."
+          },
+          {
+            "type": "paragraph",
+            "text": "Weg 2 – erfundene Situation: Juno aus dem Atelier möchte an einer Zeichnung arbeiten und erst später vielleicht darüber reden. Samira bietet an, zuzuhören, und lässt Juno die Zeit. Stell dir vor, Juno ist ausserdem unsicher, ob eine noch unfertige Skizze schon gezeigt werden soll."
+          },
+          {
+            "type": "orderedList",
+            "items": [
+              "Überlege für dich beziehungsweise aus Junos Sicht: Wie lässt sich diese Eigenschaft, Grenze oder Unsicherheit annehmen, ohne sich dafür abzuwerten? Finde einen freundlichen, ehrlichen Gedanken. Er darf auch ausdrücken, dass etwas noch nicht leichtfällt.",
+              "Was wäre ein kleiner, sicherer Schritt, bei dem du beziehungsweise Juno jemandem ein Stück Vertrauen schenken könntest, ohne eine eigene Grenze aufzugeben? Oder warum wäre es besser, damit noch zu warten? Überlege, woran du erkennen könntest, ob die gewählte Grenze respektiert wird. Es genügt, den Schritt zu überlegen; du sollst ihn nicht ausprobieren oder etwas preisgeben."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Wenn du unsicher bist, kannst du dir diese Fragen stellen: Was darf noch offen sein? Was möchte ich selbst entscheiden können? Was wäre ein Zeichen dafür, dass jemand meine Entscheidung achtet?"
+          },
+          {
+            "type": "paragraph",
+            "text": "Du kannst jederzeit aufhören oder zum erfundenen Weg wechseln. Niemand muss erfahren, was du gedacht hast."
+          },
+          {
+            "type": "paragraph",
+            "text": "Die Übung ist ein freiwilliger Ausblick auf ein Thema, das im älteren Ethikplan von 2012 für das Ende der 8. Klasse vorgesehen ist. Ob und wann es bei euch im Unterricht vorkommt, ist offen."
+          }
+        ],
+        "adult": [
+          {
+            "type": "heading",
+            "text": "Begleitung · Ich darf so sein – wem möchte ich wie weit vertrauen?"
+          },
+          {
+            "type": "paragraph",
+            "text": "Begleitung zur freiwilligen Leseübung mit zwei gleichwertigen Wegen. Beide Wege sowie Nichtteilnahme sind gleichberechtigt; es gibt keine Punkte. Die Begleitung bleibt von der Kinderanleitung getrennt. Kein Urteil über Persönlichkeit, Emotionen, Selbstakzeptanz, Vertrauen oder innere Haltung. Der ältere Thüringer Ethikplan (Titeljahr 2012), §2.2.2, PDF-S.16/Druck-S.17, nennt den Gedankenbereich für Klassenstufe 8. Formale Geltung 2026/27, Klasse-7-Einsatz und Schulfolge bleiben offen."
+          },
+          {
+            "type": "heading",
+            "text": "Geschützter Selbstbezug oder vollständig fiktive Übung"
+          },
+          {
+            "type": "paragraph",
+            "text": "Vorab sagen, dass beide Wege sowie Nichtteilnahme gleichberechtigt sind, der eigene Gedankenweg nicht geteilt werden muss und nichts ausprobiert werden soll. Kein Gespräch über Familie, intime Beziehungen, Konflikte, persönliche Erfahrungen, Gefühle oder bestehende Vertrauenspersonen anbahnen. Keine Notiz sammeln oder einsehen; keine Namen oder Begründung für die Wegwahl verlangen. Wenn eine Person Hilfe braucht, nur über den fiktiven Weg anbieten. Bei Unbehagen aufhören, ohne Gründe zu verlangen."
+          },
+          {
+            "type": "paragraph",
+            "text": "Selbstprüfung ohne Offenlegung: Habe ich einen eigenen freundlichen Gedanken gefunden, der die Eigenschaft, Grenze oder Unsicherheit nicht abwertet? Habe ich einen ungefährlichen, freiwilligen Vertrauensschritt oder einen Grund fürs Warten gefunden? Kann ich eine mögliche Reaktion benennen, die meine Grenze achten würde? Ein noch offener Gedanke ist zulässig. Die selbst gewählte Grenze ist nicht Gegenstand von Feedback."
+          },
+          {
+            "type": "paragraph",
+            "text": "Fiktives Beispiel, erst nach einem eigenen Versuch anbieten: Juno kann denken: «Ich darf eine Skizze erst fertig machen oder noch unsicher sein. Das macht mich nicht weniger wert.» Ein kleiner denkbarer Schritt wäre, Samira um Hilfe bei einem unpersönlichen Detail der Zeichnung zu bitten, ohne die Skizze zeigen zu müssen. Juno könnte damit auch warten. Wenn Samira die Entscheidung ohne Drängen respektiert, wäre das ein Anhaltspunkt für dieses begrenzte Vertrauen, keine Garantie für weiteres Verhalten. Andere begründete und sichere Wege gelten. Keine Geheimnisse anvertrauen, nichts riskieren, keinen tatsächlichen Vertrauensversuch verlangen. Das zusätzliche Skizzendetail ist eine ausdrücklich fiktive weitere Situation, keine Tatsache aus dem Atelier-Grundfall. Dessen Begleitung erläutert bereits das Recht auf Reden oder Alleinsein; sie wird nicht verändert."
+          },
+          {
+            "type": "paragraph",
+            "text": "Die private Übungsgelegenheit ist vorbereitet, aber ohne freiwilliges Teilen bewusst nicht fremdbeurteilbar. Auch eine freiwillig vorgestellte fiktive Antwort ist nur ein Modell. Nie daraus ableiten, dass ein Kind sich selbst akzeptiert, Vertrauen empfindet oder Vertrauen tatsächlich gegeben hat. Keine Punkte oder Leistungsbestätigung."
+          },
+          {
+            "type": "paragraph",
+            "text": "Die eigene Übung und die erfundene Alternative sind gleichwertig. Kein Kind muss Gedanken, Notizen oder eine Wegwahl zeigen. Die erfundene Antwort ersetzt keinen eigenen Selbstbezug. Der Text bietet Nachdenken und eine gedachte Vertrauenswahl oder Warten; er beweist weder tatsächliches Vertrauen noch innere Akzeptanz. Die Kinderanleitung und diese Begleitung getrennt bereitstellen; das ist keine technische Zugriffssperre. Keine Pflichtantwort, keine Punkte, kein Bonus und keine Note. Keine Aufzeichnung, keine Namensliste und keine private Dokumentation."
+          }
+        ]
       }
     }
   ]

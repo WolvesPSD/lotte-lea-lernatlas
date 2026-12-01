@@ -1,271 +1,408 @@
 {
-  "status": "FINAL_DE_M01_M07_METADATA_PACKAGE_PENDING_INDEPENDENT_STATIC_REVIEW",
-  "version": "2026.12.01-de-lesekarten.1",
-  "topicId": "de-lesestrategien-bibliothek",
-  "parent": "420d693a880695856a33d318928d00152320472d",
-  "parentTree": "5313fd294598455fad073f4b093fb0ecbebff759",
-  "totalFiles": 151,
+  "status": "SCOPED_LOCAL_ET_PRODUCT_GATES_ACCEPTED",
+  "snapshot": "PREPUBLICATION_LOCAL_EVIDENCE",
+  "date": "2026-12-01",
+  "candidate": "app/output/release-candidate-et-grenzen-20261201-final-reviewed/",
+  "version": "2026.12.01-ethik-grenzen.1",
+  "topicId": "et-eigene-grenzen-gedachtes-vertrauen",
+  "parent": "baa7e41aab9493e6cd5f5c429cffe3d6417539cd",
+  "parentTree": "12957b7c51e3b8d2e72cba1ee6b4cd6f1644ccc9",
+  "rollbackCommit": "baa7e41aab9493e6cd5f5c429cffe3d6417539cd",
   "inventory": {
-    "topics": 255,
+    "topics": 256,
     "tasks": 1094,
-    "grade7Standard": 117,
-    "grade7All": 252,
-    "es6Offers": 3
+    "oldTopicsPreserved": 255
   },
-  "sourceManifest": {
-    "path": "output/release-de-m01-m07-20261201/candidate-build-preparation/manifest.json",
-    "bytes": 85437,
-    "sha256": "BDAA190F22B0AECCC0E897247B5682C3271A6A084A8964997E694C84E532F059"
+  "totalFiles": 151,
+  "topicScope": {
+    "ordinaryGrade7NewTopic": false,
+    "allOffersAdditionalTopic": true,
+    "childBlocks": 10,
+    "adultBlocks": 8,
+    "points": 0,
+    "actualChildActionAccepted": false,
+    "formalGrade7Validity": false,
+    "wholeSS1Accepted": false,
+    "annualAccepted": false
   },
-  "sourceReceipt": {
-    "path": "output/release-de-m01-m07-20261201/candidate-build-preparation/preflight-receipt.json",
-    "bytes": 38092,
-    "sha256": "E29A19FD3C9FAFE402B1300047F151D8315827573C1F9314749826D207255FD7"
+  "localAdoption": {
+    "path": "output/release-et-grenzen-20261201/root-local-output-adoption.json",
+    "bytes": 6342,
+    "sha256": "E46D4FBB45CEAB2BD58FA8CFEEA7E528B2A3E222C61F9117950FAD75872F630F"
   },
-  "evidence": {
-    "localAdoption": {
-      "path": "output/release-de-m01-m07-20261201/root-local-output-adoption.json",
-      "bytes": 1781,
-      "sha256": "FFE96A953E586C5233B5C9BCC447DFAC059471E6B0F321728D0F89835E2C8C63"
+  "sourceCandidate": {
+    "path": "output/release-et-grenzen-20261201/candidate-preparation/manifest-candidate-v1.json",
+    "bytes": 72204,
+    "sha256": "A142957EB554EF98000CEEF2B40470ABF57EE96C96FFC52D273B26C5A23E90A9"
+  },
+  "sourcePreflight": {
+    "path": "output/release-et-grenzen-20261201/candidate-preparation/preflight-receipt.json",
+    "bytes": 35836,
+    "sha256": "CF1B32DA66CD9B4AB52ADF28C1F8E6C421FE3C5BC30E29C705D8CD0761765206"
+  },
+  "historicalPublicPin": {
+    "path": "output/release-et-grenzen-20261201/candidate-preparation/baseline-pin-snapshot.json",
+    "bytes": 11717,
+    "sha256": "6129E3B6D84C6B37DB786E614269DE41E86CB58F962D3C79917A75190B81989E"
+  },
+  "accepted": {
+    "optionalVisibilityAndDesktopRoles": true,
+    "exactOpenedSourceLineAndDate": true,
+    "pureChildAdultA4Pages": [
+      1,
+      1
+    ],
+    "guideFirstMixedChildAdultA4Pages": [
+      2,
+      2
+    ],
+    "mobileTextWidths": [
+      320,
+      390
+    ],
+    "mobileTextTargets": 54,
+    "mobileTextRects": 385,
+    "mobileTextHits": 3465,
+    "adultPrintControlRects": 4,
+    "adultPrintControlHits": 36,
+    "syntheticFilledExportFreshConfirmedImportReload": true,
+    "guideCreatesNoResponseOrObservationValues": true
+  },
+  "actualProcesses": {
+    "historicalV1": {
+      "exit": 1,
+      "completedGroups": 0,
+      "reason": "Harness required visible Ethik group in standard filter; actual hidden state correct."
     },
-    "localReview": {
-      "path": "output/release-de-m01-m07-20261201/remaining-gates-v1/independent-review/review.json",
-      "bytes": 59321,
-      "sha256": "02750EB41FE28A116D3400734F68F1C2A241AE49FA38EA533C3AAEE58A03A8EC"
+    "desktopV2": {
+      "exit": 0,
+      "groups": 4
     },
-    "localManifest": {
-      "path": "output/release-de-m01-m07-20261201/remaining-gates-v1/independent-review/manifest.json",
-      "bytes": 57366,
-      "sha256": "7F4879B018B44C7F2647D7AD99346EF74C2A5DB47338A8656D6929D0FAED82E4"
+    "printV3": {
+      "separateProcessExits": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pages": [
+        1,
+        1,
+        2,
+        2
+      ]
     },
-    "localReport": {
-      "path": "output/release-de-m01-m07-20261201/remaining-gates-v1/independent-review/report.md",
-      "bytes": 4549,
-      "sha256": "8D17C68E8F64E5870007C2C0AEA92FA215CCBE17B96F451CD825DB409D755957"
+    "mobileStateV4": {
+      "exit": 0,
+      "groups": 6
     },
-    "stages": [
+    "adultControlAddendum": {
+      "exit": 0,
+      "groups": 4
+    }
+  },
+  "countMeaning": "Distinct scoped processes and evidence families; no fabricated single-series or unique combined assertion count.",
+  "mixedPrintScope": "Ethik zuerst, danach ma-prozent-fixture. Reine und gemischte Ausgaben getrennt belegt.",
+  "rootSight": "Root personally viewed two desktop role screenshots, six actual A4 end pages, four mobile end screenshots and four adult control screenshots. Crops are not simultaneous whole-card proof.",
+  "evidence": [
+    {
+      "path": "output/release-et-grenzen-20261201/root-static-candidate-adoption.json",
+      "bytes": 2253,
+      "sha256": "54D88A19E217A1F984EFB745CF80ACDEADB294244D5E65FCA8442B2D956CAF4B"
+    },
+    {
+      "path": "output/release-et-grenzen-20261201/root-desktop-probe-adoption.json",
+      "bytes": 2647,
+      "sha256": "8FD49E4F11100C3FDFC3C14A5F9B7BEFDD1B033BB4ED397D925D91AB658779B5"
+    },
+    {
+      "path": "output/release-et-grenzen-20261201/root-print-adoption.json",
+      "bytes": 6552,
+      "sha256": "F21F0B6640192FC37DE10080A5C255E01453587DAE483F76C6B57DCD20657F26"
+    },
+    {
+      "path": "output/release-et-grenzen-20261201/root-v4-personal-sight.json",
+      "bytes": 3085,
+      "sha256": "A2FBE414D38C6A2E6FF3213C66FC0206B76789E29FD93961D382018D972503D9"
+    },
+    {
+      "path": "output/release-et-grenzen-20261201/candidate-preparation/manifest-candidate-v1.json",
+      "bytes": 72204,
+      "sha256": "A142957EB554EF98000CEEF2B40470ABF57EE96C96FFC52D273B26C5A23E90A9"
+    },
+    {
+      "path": "output/release-et-grenzen-20261201/candidate-preparation/preflight-receipt.json",
+      "bytes": 35836,
+      "sha256": "CF1B32DA66CD9B4AB52ADF28C1F8E6C421FE3C5BC30E29C705D8CD0761765206"
+    },
+    {
+      "path": "output/release-et-grenzen-20261201/independent-runtime-print-evidence/report.md",
+      "bytes": 2356,
+      "sha256": "BB86988120FF026D8573C135514E954183D1BEC0CE9543707E81C0B7DE03C144"
+    },
+    {
+      "path": "output/release-et-grenzen-20261201/independent-runtime-print-evidence/review.json",
+      "bytes": 78016,
+      "sha256": "94B00B365AFEF5C1CDE35B187C0270F71B4FC114EA1B703189CD053E39AA9213"
+    },
+    {
+      "path": "output/release-et-grenzen-20261201/independent-runtime-print-evidence/manifest.json",
+      "bytes": 1213,
+      "sha256": "9B26BB11058B298A846318AC3305CF741E7629C2EDE866B03FE403DAECC6213F"
+    },
+    {
+      "path": "output/release-et-grenzen-20261201/independent-runtime-print-evidence/v4-delta-review/report.md",
+      "bytes": 2882,
+      "sha256": "205F541B0327E6C471FEA8C99A884CB05BDCEBB341E2EBE12FECA4F37BFFEE25"
+    },
+    {
+      "path": "output/release-et-grenzen-20261201/independent-runtime-print-evidence/v4-delta-review/review.json",
+      "bytes": 51986,
+      "sha256": "38667916415AEA1B15699E04387332F75DCC3347B0445955FC5622DCE6530A5C"
+    },
+    {
+      "path": "output/release-et-grenzen-20261201/independent-runtime-print-evidence/v4-delta-review/manifest.json",
+      "bytes": 1053,
+      "sha256": "C6BF11278DFBDFF496AFC839800ECB0F7EB203E288EB6FFEBA7F26BF2D45DB96"
+    },
+    {
+      "path": "output/release-et-grenzen-20261201/independent-runtime-print-evidence/adult-print-controls-review/report.md",
+      "bytes": 2028,
+      "sha256": "CF3E9E73EFBCF701270D847F18FD36E0FF914BBC77BB379EB42F5233196B579B"
+    },
+    {
+      "path": "output/release-et-grenzen-20261201/independent-runtime-print-evidence/adult-print-controls-review/review.json",
+      "bytes": 62547,
+      "sha256": "BF66AEC9306E1BF80FA5DA9F49C482DF01E3EF484F6B235A9F01801F79E01C7C"
+    },
+    {
+      "path": "output/release-et-grenzen-20261201/independent-runtime-print-evidence/adult-print-controls-review/manifest.json",
+      "bytes": 1103,
+      "sha256": "8E9FC9FAEFB0CECCF1C87ED02EC8389E7CCB53B868B331C41A42B451CB070550"
+    }
+  ],
+  "directEvidence": {
+    "g2": {
+      "path": "output/fachchats-20261201/et/p3-a-only-material-guide-draft/root-g2-transfer-adoption.json",
+      "bytes": 3433,
+      "sha256": "16007A2390B2B1E2C9829983E146CC3A88F734608BAAC5FA495A00FA2149D507"
+    },
+    "historicalV1": [
       {
-        "name": "screen-links",
-        "chunk": "4fef55",
-        "shellExit": 0,
-        "nodeExit": 0,
-        "adoption": {
-          "path": "output/release-de-m01-m07-20261201/remaining-gates-v1/screen-links/root-stage-adoption.json",
-          "bytes": 767,
-          "sha256": "F11A3BA390E62C4E3DFCB5AA72B9CC98E9FC6273CDC8F9E335C029BF42F1282F"
-        },
-        "result": {
-          "path": "output/release-de-m01-m07-20261201/remaining-gates-v1/screen-links/result.json",
-          "bytes": 8378,
-          "sha256": "1028663C9E0C7E243FD26A16BB1AF17F7B6B669AA490871C6A89AFA1DD6A7B1A"
-        },
-        "checks": [
-          "exact-opened-de-topic-source-row-2026-12-01",
-          "five-target-adult-mobile-text-geometry-320-and-390",
-          "three-real-local-adult-pdf-links-with-mime-and-original-source-bytes"
-        ]
+        "path": "output/release-et-grenzen-20261201/runtime-v1-probe/process.json",
+        "bytes": 690,
+        "sha256": "8B100367BE3570AF11E0285A862B4623C14437C584EE25F464C1BC453D598A28"
       },
       {
-        "name": "backup",
-        "chunk": "dd1196",
-        "shellExit": 0,
-        "nodeExit": 0,
-        "adoption": {
-          "path": "output/release-de-m01-m07-20261201/remaining-gates-v1/backup/root-stage-adoption.json",
-          "bytes": 612,
-          "sha256": "EEE6A22E66236EED29D9A28216D8BAD484617D686FC192E22E346CA98D2632CA"
-        },
-        "result": {
-          "path": "output/release-de-m01-m07-20261201/remaining-gates-v1/backup/result.json",
-          "bytes": 2880,
-          "sha256": "AD416EC5E71D2AF653580028517E5060769D662DC69A309D07E182E52F532FB3"
-        },
-        "checks": [
-          "existing-manual-task-with-five-prompts-25-points-ss04-and-adult-only-cards",
-          "filled-reload-real-adult-export-confirmed-fresh-import-reload"
-        ]
-      },
-      {
-        "name": "child-a4",
-        "chunk": "5bc714",
-        "shellExit": 0,
-        "nodeExit": 0,
-        "adoption": {
-          "path": "output/release-de-m01-m07-20261201/remaining-gates-v1/child-a4/root-stage-adoption.json",
-          "bytes": 1879,
-          "sha256": "ED72E19B09DE331BC46E3784340A86ACE79E14A259701A7ADD544E1AE70363D0"
-        },
-        "result": {
-          "path": "output/release-de-m01-m07-20261201/remaining-gates-v1/child-a4/result.json",
-          "bytes": 3173,
-          "sha256": "BC87C69924E457334AEA42668ABAF8FC2919738B070A4EFE6F665246EE66A994"
-        },
-        "checks": [
-          "actual-print-medium-handler-and-complete-role-dom",
-          "actual-a4-glyphs-task-context-complete-text-and-role-links"
-        ],
-        "pdf": {
-          "path": "output/release-de-m01-m07-20261201/remaining-gates-v1/child-a4/output.pdf",
-          "bytes": 92436,
-          "sha256": "430822173CCE9146921BFB8054DE9DCC4E3779FBB56066709C6186F256BA0659"
-        },
-        "screens": [
-          {
-            "path": "output/release-de-m01-m07-20261201/remaining-gates-v1/child-a4/page-1.png",
-            "bytes": 408176,
-            "sha256": "468AE4D1C128312D8D062A710D113CD51EC4C46C72F3C9A6930F4189A33A4D1C"
-          },
-          {
-            "path": "output/release-de-m01-m07-20261201/remaining-gates-v1/child-a4/page-2.png",
-            "bytes": 191505,
-            "sha256": "D21D1F6DF911CAB8CDAFE9AF071E5F2AFCB6A06E9A3F2B278A580855F56B4506"
-          },
-          {
-            "path": "output/release-de-m01-m07-20261201/remaining-gates-v1/child-a4/page-3.png",
-            "bytes": 213069,
-            "sha256": "31AB4D3BBF5BEEE23629BD69B12E94AE786BA7E7A9E01AE948F9E29EE708BD73"
-          },
-          {
-            "path": "output/release-de-m01-m07-20261201/remaining-gates-v1/child-a4/page-4.png",
-            "bytes": 102130,
-            "sha256": "28CA0C84AFE312FAAC9DE97DC4D18BD832A7B359AA714ED4ABCCC5AB901840BE"
-          }
-        ],
-        "pages": 4
-      },
-      {
-        "name": "adult-a4",
-        "chunk": "443cdd",
-        "shellExit": 0,
-        "nodeExit": 0,
-        "adoption": {
-          "path": "output/release-de-m01-m07-20261201/remaining-gates-v1/adult-a4/root-stage-adoption.json",
-          "bytes": 1950,
-          "sha256": "18B1B33AEAA569E98CFF0DE26F0EC6323B903B557401277AD8394734C5A2E1BC"
-        },
-        "result": {
-          "path": "output/release-de-m01-m07-20261201/remaining-gates-v1/adult-a4/result.json",
-          "bytes": 3177,
-          "sha256": "77E0B7E8256C06E4755B2405AC98E8420E87674AD07A3F034948CF772E3F9CFB"
-        },
-        "checks": [
-          "actual-print-medium-handler-and-complete-role-dom",
-          "actual-a4-glyphs-task-context-complete-text-and-role-links"
-        ],
-        "pdf": {
-          "path": "output/release-de-m01-m07-20261201/remaining-gates-v1/adult-a4/output.pdf",
-          "bytes": 108085,
-          "sha256": "7FF59E02F58EEA1FAA47F4DB791EDE809A9074B82BDB0680C11F6982857FA67E"
-        },
-        "screens": [
-          {
-            "path": "output/release-de-m01-m07-20261201/remaining-gates-v1/adult-a4/page-1.png",
-            "bytes": 454640,
-            "sha256": "83A5E6857DE8B1D63E905917C318417336019E83743575E581FF5177C76C4117"
-          },
-          {
-            "path": "output/release-de-m01-m07-20261201/remaining-gates-v1/adult-a4/page-2.png",
-            "bytes": 477465,
-            "sha256": "D45EF4D4EEDAD0D4E3B5184835CCB4EEB2B3C9274D7FE8B40FAC7969CF7767F4"
-          },
-          {
-            "path": "output/release-de-m01-m07-20261201/remaining-gates-v1/adult-a4/page-3.png",
-            "bytes": 346398,
-            "sha256": "85E187B330B06C7A4F561724423430C3C4F2C34A66211D32B58CD0B82B81B533"
-          },
-          {
-            "path": "output/release-de-m01-m07-20261201/remaining-gates-v1/adult-a4/page-4.png",
-            "bytes": 379184,
-            "sha256": "E194572E459444033745AA0D9B605005933ACD0920F3D4061460FD09CE82FAAD"
-          }
-        ],
-        "pages": 4
+        "path": "output/release-et-grenzen-20261201/runtime-v1-probe/result.json",
+        "bytes": 2691,
+        "sha256": "3CA787F93D3ECCC40E185EF896678537F7BCCF7FD1A907490E09319CB05B695F"
       }
     ],
-    "sourceRow": {
-      "path": "output/release-de-m01-m07-20261201/remaining-gates-v1/screen-links/source-row.json",
-      "bytes": 1073,
-      "sha256": "C601C2080B3086F16C47C2BED077B139FC32F20551749D43F444F29CEA7530F6"
-    },
-    "mobile": {
-      "widths": [
-        320,
-        390
-      ],
-      "textsPerWidth": 5,
-      "rectangles": 88,
-      "hits": 792,
-      "details": [
+    "desktopV2": [
+      {
+        "path": "output/release-et-grenzen-20261201/runtime-v2-probe/process.json",
+        "bytes": 955,
+        "sha256": "6A6EEEAA714A7072C5EED192589EC433953C20753EF191F33A70660468DBB240"
+      },
+      {
+        "path": "output/release-et-grenzen-20261201/runtime-v2-probe/result.json",
+        "bytes": 3183,
+        "sha256": "40523D7989E13C60CEE675DEBF16D47820E0D788541F57D06F6695EC9033A905"
+      }
+    ],
+    "printV3": {
+      "pure-child": [
         {
-          "width": 320,
-          "counts": [
-            32,
-            12,
-            2,
-            2,
-            3
-          ],
-          "rectangles": 51,
-          "hits": 459
+          "path": "output/release-et-grenzen-20261201/runtime-v3-print/pure-child/process.json",
+          "bytes": 618,
+          "sha256": "E99843452EE3EE7089D284957B83EC5BA0E964A7FA19B7DD831B6F39E2DA2496"
         },
         {
-          "width": 390,
-          "counts": [
-            22,
-            9,
-            2,
-            2,
-            2
-          ],
-          "rectangles": 37,
-          "hits": 333
+          "path": "output/release-et-grenzen-20261201/runtime-v3-print/pure-child/result.json",
+          "bytes": 3038,
+          "sha256": "1F501D4E85374B7854FDDE6CB0FB3B89DD63344F283D19F6DECE81E7632B5A42"
+        },
+        {
+          "path": "output/release-et-grenzen-20261201/runtime-v3-print/pure-child/output.pdf",
+          "bytes": 70410,
+          "sha256": "438BD86CEA6A8011A164BE8CEC35DF950AF783B6C3E122644AE3CC3DB726434E"
         }
       ],
-      "wholeCardAccepted": false
+      "pure-adult": [
+        {
+          "path": "output/release-et-grenzen-20261201/runtime-v3-print/pure-adult/process.json",
+          "bytes": 618,
+          "sha256": "9A5A31A7AE03FCF2D665A29EB5643B210FC68D13F68A3B61ED1A57274672DEFC"
+        },
+        {
+          "path": "output/release-et-grenzen-20261201/runtime-v3-print/pure-adult/result.json",
+          "bytes": 3247,
+          "sha256": "DC7D40ED9C53DEF9BAFC527DD5DCEE24690342D2DAFACD3AFEB46C9740172D25"
+        },
+        {
+          "path": "output/release-et-grenzen-20261201/runtime-v3-print/pure-adult/output.pdf",
+          "bytes": 76264,
+          "sha256": "3901BA88C9454B5976AF1D8E71479D298D837319F61C03619F01E31F9603E419"
+        }
+      ],
+      "mixed-child": [
+        {
+          "path": "output/release-et-grenzen-20261201/runtime-v3-print/mixed-child/process.json",
+          "bytes": 808,
+          "sha256": "0D4DCBCA701EB86BB3425B7117928D461957203A46B5C6FE3C2F0A117962ED69"
+        },
+        {
+          "path": "output/release-et-grenzen-20261201/runtime-v3-print/mixed-child/result.json",
+          "bytes": 3667,
+          "sha256": "31DB173894A662FD8CDF6477EF149D61A7433F7D2864BDFE83320A41B58562D9"
+        },
+        {
+          "path": "output/release-et-grenzen-20261201/runtime-v3-print/mixed-child/output.pdf",
+          "bytes": 93015,
+          "sha256": "3FF6B9339BC85EFDCFB1923D8F5F833D6DE57EDBD615727B66357A4DEC5CB083"
+        }
+      ],
+      "mixed-adult": [
+        {
+          "path": "output/release-et-grenzen-20261201/runtime-v3-print/mixed-adult/process.json",
+          "bytes": 808,
+          "sha256": "646E7EB81AD0547E0372AFA37730B56A9F1B95BBD2FEFC338E08E4BA200CCC34"
+        },
+        {
+          "path": "output/release-et-grenzen-20261201/runtime-v3-print/mixed-adult/result.json",
+          "bytes": 3875,
+          "sha256": "D47FAB9BCF5B79D32EC87C4C7DED1647663CF06DB4EA07C84A8322A73645FD8D"
+        },
+        {
+          "path": "output/release-et-grenzen-20261201/runtime-v3-print/mixed-adult/output.pdf",
+          "bytes": 92993,
+          "sha256": "2FF6535B8CFD48AD3F1AE0BB899D1FFD7F17BA83B28B2EA50F93BE5BC1D0FB54"
+        }
+      ]
     },
-    "localPdfLinks": {
-      "count": 3,
-      "status": 200,
-      "mime": "application/pdf",
-      "originalAssetsUnchanged": true,
-      "responseBodyCompared": false,
-      "viewerPaintingAccepted": false
-    },
-    "filledBackup": {
-      "answers": 1,
-      "bytes": 334,
-      "export": {
-        "path": "output/release-de-m01-m07-20261201/remaining-gates-v1/backup/synthetic-backup.json",
-        "bytes": 334,
-        "sha256": "CDC1BC7634BC33CA413E5F85F780066132019598D55C84FEB8104E143DF62DB7"
-      },
-      "importConfirmed": true,
-      "reloadObserved": true
-    },
-    "actualAppA4": {
-      "childPages": 4,
-      "adultPages": 4
-    },
-    "cosmeticFindings": [
+    "printEndPages": [
       {
-        "id": "P3-adult-links-touch",
-        "scope": "Adult link buttons touch visually. The three labels are distinct, readable and reachable."
+        "path": "output/release-et-grenzen-20261201/runtime-v3-print/pure-child/page-1.png",
+        "bytes": 331469,
+        "sha256": "C2F0629E03A53343E18BF5FCD894F2D09C36BB47BEE7465093B7001B18563770"
       },
       {
-        "id": "P3-adult-task-1-page-break",
-        "scope": "Adult task 1 model continues from page 1 onto page 2; text and all five criteria complete. No keep-together claim."
+        "path": "output/release-et-grenzen-20261201/runtime-v3-print/pure-adult/page-1.png",
+        "bytes": 480361,
+        "sha256": "DA30E51E95EB844CA5F4561172624E118833AA26272418A1EAEF4B8DF9994DDE"
+      },
+      {
+        "path": "output/release-et-grenzen-20261201/runtime-v3-print/mixed-child/page-1.png",
+        "bytes": 334158,
+        "sha256": "F1D03B4E0F1C725E3B16F4705C67A200D8CEAFD77F2C61739C5A208E5106BD4E"
+      },
+      {
+        "path": "output/release-et-grenzen-20261201/runtime-v3-print/mixed-child/page-2.png",
+        "bytes": 184548,
+        "sha256": "E2A8BD9C31150950A1D74DD1207FC6922C1A052B908088CA622AA36DF05ABB25"
+      },
+      {
+        "path": "output/release-et-grenzen-20261201/runtime-v3-print/mixed-adult/page-1.png",
+        "bytes": 418328,
+        "sha256": "DDE966D6633034F91967816FF40CCEEC11B27021AD275B1E9B1C35BD5928554C"
+      },
+      {
+        "path": "output/release-et-grenzen-20261201/runtime-v3-print/mixed-adult/page-2.png",
+        "bytes": 273525,
+        "sha256": "72D509C9DA69AECB809461C766351657A7E41F3DCB8BDBFD48A9ABE4D8106094"
+      }
+    ],
+    "mobileStateV4": [
+      {
+        "path": "output/release-et-grenzen-20261201/runtime-v4-mobile-state/process.json",
+        "bytes": 1321,
+        "sha256": "A6E60E774D6CF1B68576B41467A4D06C281281059A2F75077F1D6A11B271C6DF"
+      },
+      {
+        "path": "output/release-et-grenzen-20261201/runtime-v4-mobile-state/result.json",
+        "bytes": 9426,
+        "sha256": "9174CD017C075C2E0014DFDA6BAFB5D382FD4284B712E1D5E73B2767B17477C9"
+      },
+      {
+        "path": "output/release-et-grenzen-20261201/runtime-v4-mobile-state/geometry-child-320.json",
+        "bytes": 290342,
+        "sha256": "D4641D4D88AB0DA085688A4776F8F64EA1C22969D13CAC33254DC46CDBB20639"
+      },
+      {
+        "path": "output/release-et-grenzen-20261201/runtime-v4-mobile-state/geometry-adult-320.json",
+        "bytes": 453813,
+        "sha256": "61AB234E1255810A9547E394522F7A31A463DFD57D485A95AAF3E3BDA7E2423C"
+      },
+      {
+        "path": "output/release-et-grenzen-20261201/runtime-v4-mobile-state/geometry-child-390.json",
+        "bytes": 231434,
+        "sha256": "0396489AD9879DE18741CF4C04062DD953894C6F6DBBF1CC48579A31D5CAB53F"
+      },
+      {
+        "path": "output/release-et-grenzen-20261201/runtime-v4-mobile-state/geometry-adult-390.json",
+        "bytes": 343152,
+        "sha256": "B6326E6562AF4C00D3764CE466D8D9D2F1ABFBE6ED20D7181FF7FAE189AF0CF7"
+      },
+      {
+        "path": "output/release-et-grenzen-20261201/runtime-v4-mobile-state/import.json",
+        "bytes": 520,
+        "sha256": "B5237154449E8FFD4C552938F9D35CBBA69DDA32714162BA0BE3FF61CE9BD8F3"
+      },
+      {
+        "path": "output/release-et-grenzen-20261201/runtime-v4-mobile-state/terminal-storage-export.json",
+        "bytes": 52,
+        "sha256": "3ED2EECFFEE4544A2A63635EE9F1F72A7BAEBB1324AE4A7BEC7516390C26CD1D"
+      },
+      {
+        "path": "output/release-et-grenzen-20261201/runtime-v4-mobile-state/terminal-storage-fresh-import.json",
+        "bytes": 52,
+        "sha256": "3ED2EECFFEE4544A2A63635EE9F1F72A7BAEBB1324AE4A7BEC7516390C26CD1D"
+      }
+    ],
+    "syntheticExport": {
+      "path": "output/release-et-grenzen-20261201/runtime-v4-mobile-state/synthetic-backup.json",
+      "bytes": 310,
+      "sha256": "2B1B00658EB30B11C6F242198322DCD88681B91E654C3D83B35FEA9B9BB9E000"
+    },
+    "adultControlAddendum": [
+      {
+        "path": "output/release-et-grenzen-20261201/runtime-v4-mobile-state/adult-print-controls-addendum/process.json",
+        "bytes": 1390,
+        "sha256": "E24B1D5816C9256E61B91A660E86486F41279EFE8AEDDC9F1F821DF300120B2E"
+      },
+      {
+        "path": "output/release-et-grenzen-20261201/runtime-v4-mobile-state/adult-print-controls-addendum/result.json",
+        "bytes": 3844,
+        "sha256": "7F30A5B3C87A996C6219619A6D13FE4D6F05B4C4734640127C78530C6AC2DCC7"
+      },
+      {
+        "path": "output/release-et-grenzen-20261201/runtime-v4-mobile-state/adult-print-controls-addendum/geometry-320.json",
+        "bytes": 9399,
+        "sha256": "F159C1523DFEC4E9274F72B62F663A9905AB510801D91D273500FCF0AD5C8E58"
+      },
+      {
+        "path": "output/release-et-grenzen-20261201/runtime-v4-mobile-state/adult-print-controls-addendum/geometry-390.json",
+        "bytes": 9409,
+        "sha256": "293FA61570756BE64C1F33983D36AB227DEFBDFF9E69117ECD7E4BC390BF71B7"
       }
     ]
   },
-  "originalThreePdfsUnchanged": true,
-  "newRuntimeOrPrintExecutedForFinal": false,
-  "independentFinalReviewAccepted": false,
-  "published": false,
+  "limits": {
+    "ordinaryGrade7Claim": false,
+    "formalGrade7Validity": false,
+    "schoolSequenceKnown": false,
+    "wholeSS1Accepted": false,
+    "physicalPrinterAccepted": false,
+    "actualLearnerActionAccepted": false,
+    "allMixedOrdersAccepted": false,
+    "screenreaderAccepted": false,
+    "publicDeliveryAccepted": false,
+    "viewerPaintingAccepted": false,
+    "annualAccepted": false
+  },
+  "finalStaticReviewAccepted": false,
+  "publicationAuthorized": false,
   "publicDeliveryAccepted": false,
-  "actualFirstReadingAccepted": false,
-  "actualKnowledgeUseAccepted": false,
-  "physicalDeviceAccepted": false,
-  "physicalPrintAccepted": false,
-  "wholeSubjectAccepted": false,
-  "annualAccepted": false
+  "published": false
 }

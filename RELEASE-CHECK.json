@@ -1,227 +1,158 @@
 {
-  "status": "SCOPED_LOCAL_EN_D05_TEXT_AND_GUIDANCE_GATES_ACCEPTED_PUBLIC_DELIVERY_OPEN",
-  "version": "2026.11.30-en-d05-poster.1",
-  "date": "2026-11-30",
-  "parentCommit": "4d9209df49e47de55842f8f9c7031f8ef118993e",
-  "rollbackCommit": "4d9209df49e47de55842f8f9c7031f8ef118993e",
-  "topicId": "en-garden-poster-dialogue",
-  "evidence": {
-    "textTransferAdoption": {
-      "path": "output/leitung-20261130/website-next-growth-selection-after-ge-m2/root-app-text-adoption.json",
-      "bytes": 2136,
-      "sha256": "93A1441538BA9600CFDC247A010DD7C09F67B8293941A651F9A0B5190A7ECECA"
-    },
-    "independentTextRoleReview": {
-      "path": "output/leitung-20261130/website-next-growth-selection-after-ge-m2/app-text-draft/independent-text-role-review/review.json",
-      "bytes": 1739,
-      "sha256": "4A31D33F161226FF1FA915EDFE22332DEE276A4582CA74AC3D5CE54B3B3926A9"
-    },
-    "acceptedTopicDraft": {
-      "path": "output/leitung-20261130/website-next-growth-selection-after-ge-m2/app-text-draft/topic.draft.json",
-      "bytes": 10411,
-      "sha256": "787F2497CF639067CCF224202E087D82DB55F89127CBC2C5CBF4B564FD49749B"
-    },
-    "v1CandidateManifest": {
-      "path": "output/release-en-d05-poster-20261130/candidate-build-manifest-v1.json",
-      "bytes": 71556,
-      "sha256": "0F590660F78976C91380CDD1522DBF23E2FBB82C1D354A982A19923D5EFDB7E2"
-    },
-    "v1StaticAdoption": {
-      "path": "output/release-en-d05-poster-20261130/root-static-candidate-adoption.json",
-      "bytes": 1318,
-      "sha256": "D7DB5D488DF34E70544336FDB5B322579E15C48FD29FCC6DC6DB202DF807C220"
-    },
-    "glossAdoption": {
-      "path": "output/release-en-d05-poster-20261130/root-glosses-language-entry-adoption.json",
-      "bytes": 2370,
-      "sha256": "51D1E2A6C45BA0739A0F6EDD985C2BD673C3638EEEE95C084FF9878C293CAE11"
-    },
-    "glossScope": {
-      "path": "output/release-en-d05-poster-20261130/root-language-support-scope-adoption.json",
-      "bytes": 1425,
-      "sha256": "79CCFB3D1F49129B4F20C90830609978EB4C0E7A7D36F3156BB496D97764EB03"
-    },
-    "glossDelta": {
-      "path": "output/leitung-20261130/website-next-growth-selection-after-ge-m2/translation-language-support-draft/insertion-delta.json",
-      "bytes": 2820,
-      "sha256": "8C69CC4ACEA68C786B2461DA715E8759E6EFF063E8957E0663D86921191AD9A7"
-    },
-    "staticV2": {
-      "path": "output/release-en-d05-poster-20261130/root-static-v2-glosses-adoption.json",
-      "bytes": 2413,
-      "sha256": "1DBA4080E631C664D5679E5E67396DF9143650C83171B780D260D1632079FBC3"
-    },
-    "languageRequirementsReview": {
-      "path": "output/release-en-d05-poster-20261130/language-support-acceptance-scope-review/review.json",
-      "bytes": 5259,
-      "sha256": "13ECA5DA89A06D6CC4507FA64380BA5C36BC7076D38C74DB86B226571337450A"
-    }
+  "status": "SCOPED_LOCAL_DE_TECHNIK_AG_OUTPUTS_ACCEPTED_FINAL_REVIEW_AND_PUBLIC_DELIVERY_OPEN",
+  "version": "2026.12.01-de-technik-ag.1",
+  "topicId": "de-technik-ag-eigener-aushang",
+  "rollbackCommit": "571ade72b9c2a896644d4aa30fc3e8af99823d49",
+  "baselinePin": {
+    "path": "app/current-public-baseline.json",
+    "bytes": 8901,
+    "sha256": "FBE26F5362DFDB22B217DD333DA0383AF966A9A287BB116197C071A43538AF71"
+  },
+  "textAdoption": {
+    "path": "output/fachchats-20261201/de/p1-technik-ag-output/delta-v2/root-text-adoption.json",
+    "bytes": 1490,
+    "sha256": "8D2AD15A2CE1663584C1E35388B303BB5E7082FBFA7FCAD43C4B58D56AA76A89"
+  },
+  "textReview": {
+    "path": "output/fachchats-20261201/de/p1-technik-ag-output/delta-v2/independent-delta-review/review.json",
+    "bytes": 1307,
+    "sha256": "62CF4FEB89FCA8DC57B18496FBB056B6044117BB52FA16F79BCCF1FC6DEBC9F8"
+  },
+  "draft": {
+    "path": "output/fachchats-20261201/de/p1-technik-ag-output/delta-v2/draft-topic.json",
+    "bytes": 12591,
+    "sha256": "BAF349EB46654648E1C390324E99D0BB5095D0641D4D34E4F70C01E8DCBB33B3"
   },
   "inventory": {
-    "catalogTopics": 253,
-    "taskObjects": 1094,
-    "standardVisibleOffers": 116,
-    "allVisibleOffers": 251
+    "topics": 254,
+    "tasks": 1094,
+    "previousTopicsUnchanged": 253,
+    "previousTasksUnchanged": 1094
   },
-  "inventoryScope": "Catalog quantities and inherited GE-M2 profile counts; no new browser count in this build.",
-  "delta": {
-    "filesFromV1": [
-      "RELEASE-CHECK.json",
-      "language-support.js"
-    ],
-    "filesFromPublic": [
-      "RELEASE-CHECK.json",
-      "catalog.js",
-      "index.html",
-      "language-support.js"
-    ],
-    "languageEntry": "en-garden-poster-dialogue.translations.adultSolutionDe[3]",
-    "insertedUtf8Bytes": 388,
-    "otherLanguageEntriesUnchanged": true,
-    "catalogChangedFromV1": false,
-    "releaseEvidenceChanged": false,
-    "adultGuideParagraphsUnchanged": 4
+  "gates": {
+    "independentPackage": true,
+    "independentFinalPackage": false,
+    "actualDom": true,
+    "actualRoleSeparation": true,
+    "openedSourceRow": true,
+    "mobileTargetedTexts": true,
+    "filledBackupImport": true,
+    "childA4": true,
+    "adultA4": true,
+    "printHintAndControlReachability": true,
+    "publicDelivery": false
   },
-  "verifiedByThisBuild": {
-    "files": 146,
-    "unchangedFromV2": 145,
-    "unchangedFromPublic": 142,
-    "changedFromV2": [
-      "RELEASE-CHECK.json"
-    ]
-  },
-  "scoring": {
-    "written": [
-      4,
-      4
-    ],
-    "existingOralRubricMax": 12,
-    "additional": 0
-  },
-  "possibleReuse": "V1 child, desktop and print evidence may be reused for unchanged surfaces after a separate bounded equivalence and role decision.",
-  "open": {
-    "independentFinalPackageReview": true,
-    "rootUploadDecision": true,
-    "publicGit": true,
-    "pages": true,
-    "https": true,
-    "publicUi": true,
-    "audio": true,
-    "physicalDevice": true,
-    "actualDialogue": true,
-    "wholeD05": true,
-    "annual": true
-  },
-  "audioPending": true,
-  "clips": [],
-  "audioAccepted": false,
-  "audioWaiverEstablished": false,
-  "generalFamilyReleaseEstablished": false,
-  "laterTextStage": "A separate scoped release decision requires all applicable gates and a suitable English-speaking partner.",
   "published": false,
-  "publicationApproved": false,
-  "localReleaseEvidence": {
-    "reusedV1Child": {
-      "desktopAdoption": {
-        "path": "output/release-en-d05-poster-20261130/root-desktop-dom-adoption.json",
-        "bytes": 2041,
-        "sha256": "36AA0B1DC8DA54666EE1CB4D23F89AC1DC56C3393F469AF2C09D5EAB2EB84174"
-      },
-      "pureA4Adoption": {
-        "path": "output/release-en-d05-poster-20261130/root-pure-a4-adoption.json",
-        "bytes": 4825,
-        "sha256": "E776F207A7EA6777D37754B327A2CAB56894BF162030BD9C73671E9A953FABCA"
-      },
-      "actualChildA4Pdf": {
-        "path": "output/release-en-d05-poster-20261130/runtime-v1-pure-a4/child/output.pdf",
-        "bytes": 81468,
-        "sha256": "AAF1E27226239276989C18128B1730F3E531CBA49A69F4F087803E7B7F3EFBB5"
-      },
-      "pages": 2,
-      "scope": "Unchanged child desktop and two-page pure child output only"
-    },
-    "v2AdultGlosses": {
+  "actualChildActionObserved": false,
+  "actualFeedbackObserved": false,
+  "actualCooperationObserved": false,
+  "wholeSubjectAccepted": false,
+  "annualAccepted": false,
+  "localEvidence": {
+    "text": {
       "adoption": {
-        "path": "output/release-en-d05-poster-20261130/root-gloss-output-adoption.json",
-        "bytes": 1928,
-        "sha256": "8216CABBB47912E27FCEFE9BF2F8976C1E4EB2F295E56EE51057C65F52B4C4F7"
-      },
-      "result": {
-        "path": "output/release-en-d05-poster-20261130/gloss-output-pilot/result.json",
-        "bytes": 3726,
-        "sha256": "88B03F9B841CFDF8D16CC2DC1D7C07C841C7CD40AE4F50F0D7667A8474AC80BB"
-      },
-      "process": {
-        "path": "output/release-en-d05-poster-20261130/gloss-output-pilot/root-process-and-sight.json",
-        "bytes": 1687,
-        "sha256": "37DC361EDC613F3CCD423F0561D651946194063BFFA8C66DDA6AB41464B66A26"
-      },
-      "actualAdultA4Pdf": {
-        "path": "output/release-en-d05-poster-20261130/gloss-output-pilot/output.pdf",
-        "bytes": 106923,
-        "sha256": "038A78194B9EBA7A8E06F8999983713C43B052030D500533E7E362634DCDDF08"
-      },
-      "desktopGlossPanel": true,
-      "pages": 3
-    },
-    "v2Remaining": {
-      "adoption": {
-        "path": "output/release-en-d05-poster-20261130/root-remaining-v2-adoption.json",
-        "bytes": 2476,
-        "sha256": "7168905A25BF32938651592F7F36C639FABE4714CB9F8739FBAA0DA585129133"
+        "path": "output/fachchats-20261201/de/p1-technik-ag-output/delta-v2/root-text-adoption.json",
+        "bytes": 1490,
+        "sha256": "8D2AD15A2CE1663584C1E35388B303BB5E7082FBFA7FCAD43C4B58D56AA76A89"
       },
       "review": {
-        "path": "output/release-en-d05-poster-20261130/remaining-gates-v2/independent-runtime-review/review.json",
-        "bytes": 2108,
-        "sha256": "7043B5B4DCAB410314DBDECB26788E5312343E6F8C72F99C6AAB1B6BA20008C6"
+        "path": "output/fachchats-20261201/de/p1-technik-ag-output/delta-v2/independent-delta-review/review.json",
+        "bytes": 1307,
+        "sha256": "62CF4FEB89FCA8DC57B18496FBB056B6044117BB52FA16F79BCCF1FC6DEBC9F8"
+      }
+    },
+    "static": {
+      "review": {
+        "path": "output/release-de-technik-ag-20261201/independent-static-review/review.json",
+        "bytes": 72091,
+        "sha256": "18340F2797598F55A89F1022D43EFD3CA663DCE6DC25F0E9AB58BA5FB83C3E25"
+      },
+      "v1": {
+        "path": "output/release-de-technik-ag-20261201/candidate-build-manifest-v1.json",
+        "bytes": 71053,
+        "sha256": "C8EA4282719A0BEA05C96A11456D5CF8ACF60636772B9CE8C13B16ABF16D4727"
+      }
+    },
+    "desktopAndPureA4": {
+      "adoption": {
+        "path": "output/release-de-technik-ag-20261201/root-desktop-a4-adoption.json",
+        "bytes": 873,
+        "sha256": "706013F8B6FD51DD316D0B4220F98811E93CEAF7C08AB00CCFBC6E90DB098218"
+      },
+      "review": {
+        "path": "output/release-de-technik-ag-20261201/independent-runtime-a4-review/review.json",
+        "bytes": 45319,
+        "sha256": "BC32EE836AD9C0C3D725F0D670CD070B2F248EB7D56DF632C045D24E65F1F2C2"
       },
       "manifest": {
-        "path": "output/release-en-d05-poster-20261130/remaining-gates-v2/independent-runtime-review/manifest.json",
-        "bytes": 52162,
-        "sha256": "2D714BBE7574945AD8994996B7C572BECAC6BF4615AD7A342087E20FBCEBA565"
+        "path": "output/release-de-technik-ag-20261201/runtime-v1/manifest.json",
+        "bytes": 13764,
+        "sha256": "5BF106134BAC8F0FC2A0F6982C2AA5190B56B33A260E3D10A007255C9FFF2E55"
       },
-      "exactIndependentReviewStatus": "PASS_SCOPED_EN_D05_V2_REMAINING_MOBILE_MANUAL_SOURCE_BACKUP_RUNTIME",
-      "historicalSourceDate": "2026-10-21",
-      "runManifest": {
-        "path": "output/release-en-d05-poster-20261130/remaining-gates-v2/manifest.json",
-        "bytes": 12762,
-        "sha256": "46822CA06ADA52554ACA1E04B445CFEC1A86BB66BFD87AECDE8AB600DA72AED8"
+      "child": {
+        "path": "output/release-de-technik-ag-20261201/runtime-v1/child/output.pdf",
+        "bytes": 77918,
+        "sha256": "BB716E883670DBD713E7087D5CB862BF06AC8FE8C0059185B67CC5605693F21E"
       },
-      "result": {
-        "path": "output/release-en-d05-poster-20261130/remaining-gates-v2/result.json",
-        "bytes": 4165,
-        "sha256": "2656C7A7526CBC9E58403F9C3B21CFF2FAE94AA3F0B303722C96BDF97BF632E9"
+      "childPages": 2,
+      "adult": {
+        "path": "output/release-de-technik-ag-20261201/runtime-v1/adult/output.pdf",
+        "bytes": 79298,
+        "sha256": "30D104B880FBC7AB4FDDF4B7F2F2A0AFEF77546D3CAB1AFE2DB29D9543BA5690"
       },
-      "process": {
-        "path": "output/release-en-d05-poster-20261130/remaining-gates-v2/root-process-and-sight.json",
-        "bytes": 1989,
-        "sha256": "FC4DC9DAACFAB250376BE08D08DF50E7BE91A6A4A0F6336CFF288EDC7E29BEDB"
+      "adultPages": 2
+    },
+    "remaining": {
+      "review": {
+        "path": "output/release-de-technik-ag-20261201/independent-remaining-review/review.json",
+        "bytes": 48022,
+        "sha256": "9294860E7D48CF41A3B364FA2D3F2AC217046D31BFC4BF5F60BF5528670FCC70"
       },
-      "groups": [
-        "child-complete-target-text-rectangles-320",
-        "child-complete-target-text-rectangles-390",
-        "two-manual-child-checks-original-A-feedback-B-and-new-adult-guide-separated",
-        "adult-complete-target-text-rectangles-320",
-        "adult-complete-target-text-rectangles-390",
-        "exact-existing-topic-source-open-both-levels",
-        "two-filled-synthetic-answers-export-confirm-fresh-import-reload-and-two-cleanups"
+      "manifest": {
+        "path": "output/release-de-technik-ag-20261201/remaining-gates-v1/actual/manifest.json",
+        "bytes": 7593,
+        "sha256": "F371D8CA51A38FFA03A453F6848941DF37EDD2936F64A90A96362AF61EC92625"
+      },
+      "childBlocks": 15,
+      "adultBlocks": 14,
+      "widths": [
+        320,
+        390
       ],
-      "scope": "Mobile text reachability, role/manual checks, topic source, and filled synthetic backup with confirmed fresh import, reload and cleanup"
+      "measuredTextRectangles": 513,
+      "hits": 4617,
+      "filledSyntheticBytes": 360,
+      "confirmedFreshImport": true
+    },
+    "printControl": {
+      "manifest": {
+        "path": "output/release-de-technik-ag-20261201/print-hint-scroll-addendum/manifest.json",
+        "bytes": 4251,
+        "sha256": "013A33B5FD7FA66B2484B8B40CAB6AD6EA9205B553F7B8E50B565228BB71476D"
+      },
+      "independentReview": {
+        "path": "output/release-de-technik-ag-20261201/print-hint-scroll-addendum/independent-review/review.json",
+        "bytes": 38699,
+        "sha256": "5F054755C8BB7340E169082B0B5B19857B6C9A63F8A97084111B749C74402797"
+      },
+      "rootLocalAdoption": {
+        "path": "output/release-de-technik-ag-20261201/root-local-gates-adoption.json",
+        "bytes": 2941,
+        "sha256": "8F2E63B3216AD4B63CC09E26F351728F43B03985BBEE691ACD1BD1685763DF4E"
+      },
+      "widths": [
+        320,
+        390
+      ],
+      "rectangles": 7,
+      "hits": 63,
+      "activatedPrint": false,
+      "newPdf": false
     }
   },
-  "history": {
-    "v1PurePrintAdoption": {
-      "path": "output/release-en-d05-poster-20261130/root-pure-a4-adoption.json",
-      "bytes": 4825,
-      "sha256": "E776F207A7EA6777D37754B327A2CAB56894BF162030BD9C73671E9A953FABCA"
-    },
-    "purePrintHandoff": {
-      "path": "output/release-en-d05-poster-20261130/pure-a4-v2-handoff.json",
-      "bytes": 13530,
-      "sha256": "9FB00925399BAF731F53EC6E91F9B062903F6798ECDE3185120A615139CB5DE6"
-    },
-    "processHistory": "Child76c61c/0 reused; adult f61a65/1 argument and9357e0/1 expectation stops preserved; adultV2 actual2fbf02/0. Separate genuine outputs, no one-series claim.",
-    "scope": "Historical adult stops and V1 adult follow-up are retained separately. V2 adult gloss print and the seven-group rest run are separate actual runs."
-  },
-  "scopedTextStageLabelAfterSeparateReleaseDecision": "Begrenzt freigegebener D05-Text- und Begleitanschluss für eine geeignete englischkundige Partnerperson. Deutsche Erwachsenenhilfe geprüft. Audiohilfe offen."
+  "reuseScope": "Desktop roles, source row, mobile text ranges, filled synthetic backup/import, and pure role A4s are distinct actual V1 evidence. The final review-note metadata and release record do not provide a new run.",
+  "mixedPaginationAccepted": false,
+  "physicalDeviceAccepted": false,
+  "publicationApproved": false,
+  "publicDeliveryAccepted": false
 }

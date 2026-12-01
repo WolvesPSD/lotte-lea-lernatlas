@@ -1,5 +1,5 @@
 window.LOTTE_CATALOG = {
-  "version": "2026.11.30-en-d05-poster.1",
+  "version": "2026.12.01-de-technik-ag.1",
   "status": "familienversion",
   "subjects": [
     {
@@ -27432,6 +27432,149 @@ window.LOTTE_CATALOG = {
           {
             "type": "paragraph",
             "text": "Die institutionellen Einstiege führen zu den Quellen. Der Guide übernimmt weder deren Texte noch eine Abbildung der Handschrift."
+          }
+        ]
+      }
+    },
+    {
+      "id": "de-technik-ag-eigener-aushang",
+      "subjectId": "de",
+      "title": "Deinen eigenen Technik-AG-Aushang schreiben und besprechen",
+      "released": true,
+      "schoolModes": [
+        "gymnasium"
+      ],
+      "materialOnly": true,
+      "levelStatus": "grade78-flex",
+      "scope": "Freiwilliger Schreibweg für Klasse 7/8, ohne Punkte. Deutsch §2.2.4: Ziel bis Ende Klasse 8; Fassung Klasse 7 ab 2026/27, konkrete Schulfolge offen.",
+      "prerequisite": "Nutze einen eigenen fiktiven Aushang oder wähle freiwillig den Dreisatz. Eigenes Blatt oder lokales Dokument genügt. Für gemeinsame Schritte brauchst du eine freiwillig mitarbeitende Person; der Einzelweg bleibt offen.",
+      "tasks": [],
+      "releaseEvidence": {
+        "primaryLocalPdf": "pdf/LP_Deutsch_GY_Erprobung_2026-08-13.pdf",
+        "primarySha256": "E2F2944051ED349BC1C5C86D2AC922D551E0D1D059833B15338462FA3ACF44F2",
+        "competencyRef": "Deutsch-Erprobungsfassung 2026 §2.2.4/PDF-S.29–30: SS01 „Schreibprozesse allein, kooperativ und kollaborativ planen und durchführen“; SS07 „Feedback zum eigenen Schreibprodukt einholen, annehmen und Feedback zu Texten anderer formulieren“; SS08 „eigene bzw. gemeinsame Schreib- und Überarbeitungsprozesse sowie ihren Strategieeinsatz zunehmend selbstständig reflektieren“. Hier nur begrenzter eigener Produkt-/Rückmeldeweg und optionale gemeinsame Prozesse; kein eigener Auftrag zum Feedback an einem fremden Text, keine vollständige SS07-Abdeckung. Redaktionelle IDs aus bestehender Originalhierarchie mit 14 Elternstrichen und 27 Unterpunkten. Ziel Ende Klasse 8; Klasse 7 ab 2026/27, Schulfolge offen.",
+        "checkedAt": "2026-12-01",
+        "reviewNote": "Der freiwillige Technik-AG-Schreibweg wurde in getrennten Kinder- und Begleitansichten mit Themenquellenzeile geprüft. Die lokale Prüfung umfasste erreichbare Guide-Texte und Kinderdruckbedienung bei 320 und 390 px, einen gefüllten synthetischen Altaufgaben-Lernstand mit bestätigtem Import sowie die reinen A4-Ausgaben beider Rollen. Tatsächliches Schreiben, Feedback und Zusammenarbeit, physische Geräte und Drucker, konkrete Schulfolge sowie Fachgesamt- und Jahresabnahme bleiben offen."
+      },
+      "materialGuide": {
+        "child": [
+          {
+            "type": "heading",
+            "text": "Dein eigener erfundener AG-Aushang"
+          },
+          {
+            "type": "paragraph",
+            "text": "Dieser Weg ist freiwillig und gibt keine Punkte. Nutze einen eigenen fiktiven Technik-AG-Aushang, wenn du schon einen geschrieben hast. Sonst kannst du drei eigene Sätze schreiben. Die korrigierte Abschrift eines vorgegebenen Protokolls ist noch kein eigener Aushang. Du musst den offenen Weg nicht zusätzlich wählen, wenn er gerade nicht passt."
+          },
+          {
+            "type": "paragraph",
+            "text": "Wenn du noch keinen eigenen Aushang hast und den Dreisatz ausprobieren möchtest, schreibe drei eigene Sätze: einen mit einer näheren Benennung einer Person als Einschub, einen mit einem Relativsatz und einen mit einem Nebensatz, der mit ob oder wenn beginnt. Wenn ihr gemeinsam arbeiten möchtet, lest vor dem Schreiben den Abschnitt «Gemeinsam planen und schreiben». Dein Text darf anders aussehen als ein Erwachsenenbeispiel. Verwende nur erfundene Angaben, keine privaten Namen oder Erlebnisse. Die Szene ist kein Auftrag, einen Versuch durchzuführen."
+          },
+          {
+            "type": "heading",
+            "text": "Wenn du Hilfe möchtest"
+          },
+          {
+            "type": "paragraph",
+            "text": "Ein Nebensatz enthält ein eigenes gebeugtes Verb und wird mit Komma abgegrenzt; ein eingeschobener Nebensatz braucht zwei Kommas. Eine Apposition benennt eine Person durch eine Nomengruppe näher, ohne selbst ein Satz mit eigenem Verb zu sein. Suche den Hauptsatzkern, indem du den Einschub probeweise weglässt. Diese Hilfe zeigt einen Prüfweg, keine fertige Fassung."
+          },
+          {
+            "type": "heading",
+            "text": "Gemeinsam planen und schreiben – wenn ihr möchtet"
+          },
+          {
+            "type": "paragraph",
+            "text": "Wenn du den Aushang erst noch schreibst: Überlegt vor dem Schreiben, was die Leute, die euren Aushang lesen, zuerst wissen sollen. Jede Person nennt eine eigene Idee oder einen Grund für ihre Wahl. Entscheidet zusammen, womit du beginnst. Ihr dürft von Anfang an derselben Meinung sein."
+          },
+          {
+            "type": "paragraph",
+            "text": "Du formulierst deine drei Sätze selbst. Die andere Person sagt oder zeigt dir schon am entstehenden Text, wo eure Wahl zu sehen ist oder wie sie beim nächsten Satz weiterhilft. Greif den Hinweis beim Schreiben auf. Falls ihr merkt, dass eine andere Reihenfolge besser passt, entscheidet ihr zusammen darüber."
+          },
+          {
+            "type": "heading",
+            "text": "Eine eigene Frage zu deinem Aushang"
+          },
+          {
+            "type": "paragraph",
+            "text": "Wähle eine Stelle deines Aushangs. Was soll eine passende freiwillige zweite Person dort prüfen? Formuliere deine eigene Frage mit einem klaren Prüfziel, statt nur «Ist alles gut?» zu fragen. Frage dann, ob die Person kurz Rückmeldung geben möchte. Wenn ihr den ganzen Dreisatz gemeinsam prüfen wollt, zeigt oder markiert die andere Person die drei Hauptsatzkerne und die Grenzen des Einschubs und der beiden Nebensätze. Erklärt beide, warum die Grenzen so passen oder wo ihr unsicher seid."
+          },
+          {
+            "type": "paragraph",
+            "text": "Erst nach einer wirklichen Rückmeldung: Sag in eigenen Worten, welchen Hinweis oder welche Bestätigung du bekommen hast. Du kannst dir dazu auch Stichwörter auf deinem Blatt machen, ohne Namen. Zeige, zu welcher Stelle die Rückmeldung passt. Prüfe sie am Text und bei Bedarf mit einer passenden Regelhilfe oder Begleitung. Eine Rückmeldung ist nicht automatisch richtig."
+          },
+          {
+            "type": "paragraph",
+            "text": "Was übernimmst du, was passt du an, was stellst du begründet zurück? Wenn die Stelle schon passt, darfst du sie begründet beibehalten. Du musst keinen Fehler, keine Kritik und keine Änderung erfinden. Beziehe deine Entscheidung auf die Stelle und das Prüfziel."
+          },
+          {
+            "type": "heading",
+            "text": "Nach einem Schritt, den ihr tatsächlich zusammen gemacht habt"
+          },
+          {
+            "type": "paragraph",
+            "text": "Ihr könnt auch einen schon fertigen Aushang gemeinsam prüfen oder überarbeiten und dann hier einsteigen. Zeigt euch eine Stelle und erzählt beide, wie ihr an ihr zusammengearbeitet habt. Was hat euch dabei geholfen? Wo blieb etwas schwierig? Sagt, was ihr beim nächsten Mal wieder so machen, anders versuchen oder offenlassen möchtet."
+          },
+          {
+            "type": "paragraph",
+            "text": "Wenn niemand Zeit hat oder du kein Gespräch möchtest, kannst du deinen Aushang allein schreiben oder prüfen und deine Frage vorbereiten. Rückmeldung und gemeinsamer Rückblick bleiben dann nicht erhoben. Erfinde keine Antwort; es gibt keinen Punktabzug und keinen Auftrag, extra einen Termin zu organisieren. Erklären oder Zeigen mit Erklärung genügt; private Stichwörter sind freiwillig. Verwendet keine echten Namen, macht keine Aufnahmen und verschickt nichts. Dein Aushang und deine Notizen bleiben auf deinem eigenen Blatt oder in einem lokalen Dokument."
+          }
+        ],
+        "adult": [
+          {
+            "type": "heading",
+            "text": "Begleitung zum eigenen Aushang"
+          },
+          {
+            "type": "paragraph",
+            "text": "Freiwilliger offener Dreisatz, 0 Punkte, keine automatische Bewertung. Die vier Aufgaben des bestehenden Korrekturthemas behalten 8+6+3+3=20 Punkte. Die lokal vorhandene feste Sechs-Punkte-Änderungskarte bleibt ein getrennter Weg; sie wird durch diesen Guide weder übertragen noch verändert. Hier gibt es keine Voraussetzung, zuerst den Korrekturtest abzuschliessen."
+          },
+          {
+            "type": "paragraph",
+            "text": "Vorhandenen eigenen fiktiven Aushang weiterverwenden. Sonst nur bei freiwilliger Wahl drei eigene Sätze mit Apposition/näherer Benennung, Relativsatz und ob- oder wenn-Satz schreiben lassen. Die korrigierte Abschrift des Protokolls allein ist kein eigener Aushang. Keine Pflichtproduktion, gemeinsame Ganztextautorschaft oder zweite künstliche Feedbackrunde."
+          },
+          {
+            "type": "heading",
+            "text": "Erst nach dem eigenen Versuch: ein mögliches Modell"
+          },
+          {
+            "type": "paragraph",
+            "text": "Am Freitag prüft Nora, die Sprecherin der AG, die Liste. Das Gerät, das gestern fehlte, liegt wieder im Schrank. Nora fragt, ob der Versuch heute beginnt."
+          },
+          {
+            "type": "paragraph",
+            "text": "Hauptsatzkerne: „Nora prüft die Liste“, „Das Gerät liegt wieder im Schrank“, „Nora fragt“. Die nähere Benennung ist kein Nebensatz; die zwei Nebensätze haben eigene gebeugte Verben. Die Apposition ist beidseitig abgegrenzt, der eingeschobene Relativsatz ebenfalls; vor ob steht ein Komma. Andere korrekte eigene Texte sind gleichwertig. Binden Sie Rückmeldung an Funktion und Satzgrenzen, nicht an die Wortfolge des Beispiels. Die Szene ist erfunden, kein Versuchsauftrag."
+          },
+          {
+            "type": "heading",
+            "text": "Eigene Rückmeldebitte und begründete Entscheidung"
+          },
+          {
+            "type": "paragraph",
+            "text": "Zuerst die eigene konkrete Frage mit Textstelle und Prüfziel formulieren lassen. Die zweite Person beteiligt sich freiwillig und sollte die Frage fachlich beurteilen können. Sonst bleibt die Beurteilung offen. Geben Sie zur gewählten Stelle einen konkreten Hinweis oder bestätigen Sie eine passende Stelle. Wenn beide den ganzen Dreisatz gemeinsam prüfen, zeigt oder markiert die zweite Person die drei Hauptsatzkerne und die Grenzen der Apposition und der beiden Nebensätze. Beide erläutern ihre Satzgrenzenentscheidungen, auch bei Einigkeit oder wenn eine Frage offenbleibt. Lassen Sie das Kind die Rückmeldung am Text prüfen und Übernahme, Anpassung, Zurückstellen oder Beibehalten begründen. Zustimmung oder Änderung allein beweist keine gute Entscheidung."
+          },
+          {
+            "type": "heading",
+            "text": "Gemeinsame Planung und Umsetzung"
+          },
+          {
+            "type": "paragraph",
+            "text": "Vor dem Schreiben je einen eigenen Vorschlag oder Grund hören. Beide müssen die Wahl mittragen. Gleiche Vorschläge genügen, wenn die eigenen Beiträge erkennbar sind. Beim Schreiben spricht oder zeigt das Gegenüber einen konkreten Abgleich mit der Wahl am entstehenden Text. Beobachten Sie, wie das Kind diesen Beitrag beim Formulieren aufgreift oder den Plan begründet mit der anderen Person anpasst. Stilles Mitlesen oder späteres Korrigieren allein ist kein Nachweis für diese Schreibphase. Eine erwachsene Person kann freiwillig mitarbeiten. Geben Sie bei Bedarf einen neutralen Impuls und unterscheiden Sie Hilfen, Vorgaben und eigene Beiträge. Erwachsenensteuerung allein ist keine gemeinsame Planung."
+          },
+          {
+            "type": "heading",
+            "text": "Gemeinsamer Rückblick"
+          },
+          {
+            "type": "paragraph",
+            "text": "Lassen Sie beide einen tatsächlich gemeinsam ausgeführten Schreib-, Prüf- oder Überarbeitungsschritt am Aushang benennen. Fragen Sie, was die gewählte Vorgehensweise erleichtert oder erschwert hat und wie sie das nächste Mal arbeiten möchten. Eine begründete offene Frage ist möglich. Eine richtige Satzgrenze kann den Moment zeigen; für den Rückblick zählt die Erklärung der Arbeitsweise und Strategie. Dieser Rückblick ist auch an einem schon fertigen Aushang möglich, sobald beide ihn tatsächlich gemeinsam prüfen oder überarbeiten. Planung vor dem Schreiben wird dann nicht rückwirkend zugeschrieben. Kein zweiter Text ist nötig."
+          },
+          {
+            "type": "paragraph",
+            "text": "Halten Sie getrennt, was in Planung, Umsetzung, Rückmeldebitte, Entscheidung und Rückblick tatsächlich geschah. Ohne gemeinsamen Schritt ist der gemeinsame Rückblick nicht erhoben. Ohne freiwilliges Gegenüber bleibt der Einzelweg offen; fehlende Gelegenheit ist keine Fehlleistung. Mündlich oder durch Zeigen mit Erklärung ist gleichwertig zu privater Notiz. Keine echten Namen, Rückmeldungsinhalte, Fotos oder Aufnahmen übermitteln. Die getrennte Ansicht ist keine technische Zugriffssperre."
+          },
+          {
+            "type": "paragraph",
+            "text": "Der Quellenrahmen ist Deutsch 2026 §2.2.4, Seiten 29–30, mit Zielhorizont Ende Klasse 8; die Fassung gilt für Klasse 7 ab 2026/27. Die konkrete Unterrichtsfolge ist offen."
           }
         ]
       }

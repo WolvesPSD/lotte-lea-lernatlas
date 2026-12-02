@@ -1,504 +1,401 @@
 {
-  "status": "SCOPED_DE_EN_LOCAL_EVIDENCE_ACCEPTED_PENDING_FINAL_PACKAGE_AND_PUBLIC_DELIVERY",
-  "version": "2026.12.02-de-solo-en-planabschluss.1",
-  "parent": "36e68ab848ffc0af92c3c9bd4c216c54947707d3",
-  "parentTree": "04d03215a2c88afa8a22960937acf55763d4a857",
-  "rollbackCommit": "36e68ab848ffc0af92c3c9bd4c216c54947707d3",
+  "status": "SCOPED_LOCAL_KU_P14_M7_OUTPUT_ACCEPTED_PENDING_PUBLIC_DELIVERY",
+  "version": "2026.12.02-ku-p14-m7-ausgabe.2",
+  "parent": "f458d2c3f09d87b3705a34b0ad8de7455769603d",
+  "parentTree": "08468a734b270335592b75e7ba7905fe5685ae27",
+  "rollbackCommit": "f458d2c3f09d87b3705a34b0ad8de7455769603d",
   "inventory": {
     "topics": 258,
     "tasks": 1099
   },
-  "sourceFinalManifest": {
-    "path": "output/release-go-gewinnungswege-20261202/final-metadata-preparation/manifest-final.json",
-    "bytes": 38713,
-    "sha256": "327DC64E70FC11F06646EFB4CC78471BE6BDFC2AE38E50D11A6FCD514B2941DB"
-  },
-  "sourceFinalReceipt": {
-    "path": "output/release-go-gewinnungswege-20261202/final-metadata-preparation/preflight-receipt-final.json",
-    "bytes": 38470,
-    "sha256": "D006E66747AAEE087B83DF25BB17CD2537EBA73CA00EB784A4524C37FE05383C"
-  },
   "sourceReleaseCheck": {
-    "path": "app/output/release-candidate-go-gewinnungswege-20261202-final-reviewed/RELEASE-CHECK.json",
-    "bytes": 12780,
-    "sha256": "D9503A553D758D60FEE69A72C3A263C35DEB22D530E4C6609C0F5B18D07180B9"
+    "path": "app/output/release-candidate-de-solo-en-planabschluss-20261202-final-reviewed/RELEASE-CHECK.json",
+    "bytes": 21402,
+    "sha256": "89287672969682FCB7C93D756CF6168534F76DBFE0601811103C919C36F0A5A4"
   },
-  "sourcePinPoststate": {
-    "path": "output/release-go-gewinnungswege-20261202/root-pin-poststate-adoption.json",
-    "bytes": 1682,
-    "sha256": "536B0FA65C57799A2003139BD7641213ABC09054E817C439E6564AD20CBE8511"
+  "sourceContext": {
+    "source": "Thüringer Lehrplan Kunst, Gymnasium, 2012",
+    "section": "2.2.1.1 Malerei",
+    "originalId": "S3",
+    "pdfPage": 21,
+    "gradeBand": "7/8",
+    "target": 8,
+    "materialAdoption": {
+      "path": "output/fachchats-20261201/ku/p66-p14-reviewed-source-bundle/root-material-adoption.json",
+      "bytes": 17459,
+      "sha256": "1E2913F84E8E4D4981C12B8B7CC14717A56B3C46B33099E9AB96BEB1AF6AE555"
+    },
+    "localOutputAdoption": {
+      "path": "output/release-ku-p14-local-output-20261202/root-local-output-adoption.json",
+      "bytes": 4468,
+      "sha256": "4F68A59026D7B5CA706B35A447190FB2B2B697E3DB3185D2A0A91E24CF06FF79"
+    },
+    "scope": "Begrenzter A/B-Vergleich von Linien und Helligkeitsabstufungen; Gültigkeit im Schuljahr 2026/27 offen.",
+    "wholeS3Accepted": false,
+    "annualAccepted": false
   },
-  "combinedStaticAdoption": {
-    "path": "output/koordination-20261201/de-en-next-output-contract-preparation/root-static-contract-adoption.json",
-    "bytes": 1278,
-    "sha256": "BD5D023B40BBFD456E8615F1897461BA4668D424FC7DB8CD7BE29BC007B911C3"
+  "topicId": "ma-schraegbild-darstellungen",
+  "preserved": {
+    "mathematics": true,
+    "practiceAdultGuide": true,
+    "practicePrintAdultGuide": true,
+    "mathematicsReleaseEvidence": true,
+    "points": [
+      20,
+      6
+    ]
   },
-  "targetAllocation": {
-    "path": "output/koordination-20261201/de-en-next-output-contract-preparation/root-isolated-target-allocation.json",
-    "bytes": 1121,
-    "sha256": "1E2D89F98E9DBDBAA25A81CEE374E36766805D74B354AF230F9F22947CBEC531"
-  },
-  "metadataAdoption": {
-    "path": "output/koordination-20261201/de-en-next-output-contract-preparation/root-metadata-adoption.json",
-    "bytes": 5288,
-    "sha256": "E7F5AEA5546A3EFAF6BBF3BAD2927918D6DB0E020B27885C1139DF9C86E58D01"
-  },
-  "metadataDelta": {
-    "path": "output/koordination-20261201/de-en-next-output-contract-preparation/metadata-addendum/metadata-delta.json",
-    "bytes": 18317,
-    "sha256": "311D08842EE1A1BF6D34E78D12600B8893C6309C856E2EF9F158B296D26C1D3F"
-  },
-  "temporalClarification": {
-    "path": "output/koordination-20261201/de-en-next-output-contract-preparation/metadata-addendum/temporal-clarification-v2/delta.json",
-    "bytes": 1934,
-    "sha256": "6CABF89625EEEEB4DD56D4337EC3732DC1F7A5D605828F9B3372B9F1055A0090"
-  },
-  "topicDeltas": [
+  "sourceAssetPlan": [
     {
-      "id": "de-technik-ag-eigener-aushang",
-      "position": 253,
-      "content": [
-        "/materialGuide/child",
-        "/materialGuide/adult"
-      ],
-      "metadata": [
-        "/releaseEvidence/competencyRef",
-        "/releaseEvidence/checkedAt",
-        "/releaseEvidence/reviewNote"
-      ],
-      "before": {
-        "path": "output/fachchats-20261201/de/writing-own-planning-reflection-20261201/app-output-draft/before-topic.json",
-        "bytes": 12605,
-        "sha256": "364C922B9239DA70950487C6DACD71D41218093D5E1D56EEF497B6024169F033"
-      },
-      "contentResult": {
-        "path": "output/fachchats-20261201/de/writing-own-planning-reflection-20261201/app-output-draft/after-topic.json",
-        "bytes": 20869,
-        "sha256": "2A1884AEEECE9497BAAB126B492C7970E5A8591F6F91B0FD4D2B5E210E5F0E37"
-      },
-      "finalTopic": {
-        "path": "output/koordination-20261201/de-en-next-output-contract-preparation/metadata-addendum/temporal-clarification-v2/de.after-topic-v2.json",
-        "bytes": 21547,
-        "sha256": "F29788178506295D8AC092D84DF34F7B06AE4C988EBB65A6B2E48CD29042DEA7"
-      }
+      "name": "assets/ku-p14/kind/index.html",
+      "role": "kind",
+      "format": "html",
+      "annotationHttpsOnly": false
     },
     {
-      "id": "en-garden-poster-dialogue",
-      "position": 92,
-      "content": [
-        "/practice/childSteps/4",
-        "/practice/adultGuide"
-      ],
-      "metadata": [
-        "/releaseEvidence/competencyRef",
-        "/releaseEvidence/checkedAt"
-      ],
-      "before": {
-        "path": "output/fachchats-20261201/en/p2-d05-nonverbal-means-addendum/app-output-draft/correction-f1/topic.before.json",
-        "bytes": 10108,
-        "sha256": "A86B527362DC68F17E191E3643304A5E4718C279AF9F398FBD9B408AD917422B"
-      },
-      "contentResult": {
-        "path": "output/fachchats-20261201/en/p2-d05-nonverbal-means-addendum/app-output-draft/correction-f1/topic.after.json",
-        "bytes": 15850,
-        "sha256": "453295FC84E3D9BA6FEE4E4D6D9C7209D65012F2446243C2049396A748274E3A"
-      },
-      "finalTopic": {
-        "path": "output/koordination-20261201/de-en-next-output-contract-preparation/metadata-addendum/en.after-topic.json",
-        "bytes": 16494,
-        "sha256": "1C8D6EFAE48EBD644CF88F8A311B26897586C7E4BCC48FB35A68A4FBB22CFBD3"
-      }
+      "name": "assets/ku-p14/kind.pdf",
+      "role": "kind",
+      "format": "pdf",
+      "annotationHttpsOnly": true
+    },
+    {
+      "name": "assets/ku-p14/hilfe/index.html",
+      "role": "hilfe",
+      "format": "html",
+      "annotationHttpsOnly": false
+    },
+    {
+      "name": "assets/ku-p14/hilfe.pdf",
+      "role": "hilfe",
+      "format": "pdf",
+      "annotationHttpsOnly": true
+    },
+    {
+      "name": "assets/ku-p14/begleitung/index.html",
+      "role": "begleitung",
+      "format": "html",
+      "annotationHttpsOnly": false
+    },
+    {
+      "name": "assets/ku-p14/begleitung.pdf",
+      "role": "begleitung",
+      "format": "pdf",
+      "annotationHttpsOnly": false
+    },
+    {
+      "name": "assets/ku-p14/kind/karten.png",
+      "role": "kind",
+      "format": "png",
+      "annotationHttpsOnly": false
     }
   ],
-  "changedFiles": [
-    "RELEASE-CHECK.json",
-    "catalog.js",
-    "index.html"
-  ],
-  "unchangedFiles": 148,
-  "scope": {
-    "de": "Freiwilliger Einzelplanungs- und Rückblickweg am eigenen Aushang, 0 Aufgaben/0 Zusatzpunkte.",
-    "en": "Freiwilliger nichtsprachlicher Hinweis beim D05-Planabschluss, geeignete englischkundige Partnerperson erforderlich. Bestehende Aufgaben und Punkte bleiben erhalten."
-  },
-  "runtimeAccepted": true,
-  "mobileAccepted": true,
-  "importAccepted": true,
-  "A4Accepted": true,
-  "publicAccepted": false,
-  "actualLearnerPerformance": false,
-  "wholeSubjectAccepted": false,
+  "approvedLocalRolesReused": true,
+  "appAdaptationAccepted": true,
+  "publicDeliveryAccepted": false,
+  "publicUrlsReached": false,
+  "actualLearnerAccepted": false,
+  "wholeS3Accepted": false,
+  "yearValidity2026_27": "OPEN",
   "annualAccepted": false,
-  "historicalReleaseCheck": {
-    "path": "app/output/release-candidate-de-solo-en-planabschluss-20261202-v1/RELEASE-CHECK.json",
-    "bytes": 5468,
-    "sha256": "A9B3E8FA5662177BF0FD969D6856471FFE56F041EABB9A62B48356DAB854C0A9"
+  "historicalCandidateReleaseCheck": {
+    "path": "app/output/release-candidate-ku-p14-m7-adult-output-20261202-v2/RELEASE-CHECK.json",
+    "bytes": 2984,
+    "sha256": "B444DD6E5175B6BBCC3881D4320C0B6650850852F294695E4AF563AB06A2BF49"
   },
   "localEvidence": {
-    "rootAdoption": {
-      "path": "output/release-de-solo-en-planabschluss-20261202/root-local-evidence-adoption.json",
-      "bytes": 3414,
-      "sha256": "5ED1A533B68B4BAEE10AB0273EC23BBA76CA7C4101B10A1841E7EE352BF4C62C"
-    },
-    "rootReadingNote": {
-      "path": "output/release-de-solo-en-planabschluss-20261202/remaining-gates-v1/root-reading-note.md",
-      "bytes": 2234,
-      "sha256": "BF67908083FDD6F964913645CD5A147C2097F6D62EED2F4C57A6B12B27449800"
-    },
-    "independentReview": {
-      "path": "output/release-de-solo-en-planabschluss-20261202/remaining-gates-v1/independent-review/review.json",
-      "bytes": 3243,
-      "sha256": "20FB4A8E245C306E16D82E4FC50D9BD1F1543BC370360C22F36D328D516BCA34"
-    },
-    "independentManifest": {
-      "path": "output/release-de-solo-en-planabschluss-20261202/remaining-gates-v1/independent-review/manifest.json",
-      "bytes": 87513,
-      "sha256": "3E89BFF84ACE438987B232F53A9BAAEF0768CBE449F28D646757F9D3050AD95B"
-    },
-    "desktopAdoption": {
-      "path": "output/release-de-solo-en-planabschluss-20261202/root-dom-pilot-adoption.json",
-      "bytes": 2227,
-      "sha256": "86497459D1A4D31AE32CC902833690B472C541177F53F1758B4938822B518B37"
-    },
-    "desktop": {
-      "checks": 6,
-      "contexts": 2,
-      "screens": 4,
-      "sourceRows": 2
-    },
-    "runtimeManifest": {
-      "path": "output/release-de-solo-en-planabschluss-20261202/remaining-gates-v1/manifest.json",
-      "bytes": 52979,
-      "sha256": "1663BC5A2F3C3B41409E4FFCD03A1EFA283D01D5143BE0BE525A81AEF07A9ACE"
-    },
-    "counts": {
-      "stages": 9,
-      "mobileRectangles": 1730,
-      "mobileHits": 15570,
-      "personallyViewedImages": 36,
-      "a4Pages": [
-        [
-          "de-child",
-          3
+    "runtime": {
+      "adoption": {
+        "path": "output/release-ku-p14-local-output-20261202/m7-runtime-v1/root-local-runtime-adoption.json",
+        "bytes": 2549,
+        "sha256": "FE1505EFD36244FF61AAE741A636521AE50092A8681288A7586E2C0C7954FC07"
+      },
+      "producer": {
+        "path": "output/release-ku-p14-local-output-20261202/m7-runtime-v1/manifest.json",
+        "bytes": 22595,
+        "sha256": "D4EC3926F71BF6C0FF50BC7D314B5E866598A1CFD0CBF942AF546398EC486180"
+      },
+      "review": {
+        "path": "output/release-ku-p14-local-output-20261202/m7-runtime-v1/independent-actual-review/review.json",
+        "bytes": 11647,
+        "sha256": "E2C066EC583B73393615F1E9794294C1C8FE890251360CDE8B9AB29B5A8FD768"
+      },
+      "independentManifest": {
+        "path": "output/release-ku-p14-local-output-20261202/m7-runtime-v1/independent-actual-review/manifest.json",
+        "bytes": 63161,
+        "sha256": "8FFEFEC4D3E788A962E417BAAD50309909CA9D26D05D8C31D552DD92EBB8AAE5"
+      },
+      "measured": {
+        "stages": 4,
+        "screens": 8,
+        "candidateFilesUnchanged": 158,
+        "childScreenTasks": 5,
+        "childMainVisible": 4,
+        "childPrintMainTasks": 4,
+        "adultTasks": 5,
+        "adultArtLinks": 6,
+        "threeHtmlRoleRoutes": true,
+        "uriInverses": 2,
+        "pixelIdenticalArtPages": 2,
+        "artA4Pages": [
+          1,
+          1
         ],
-        [
-          "de-adult",
-          3
-        ],
-        [
-          "en-child",
-          2
-        ],
-        [
-          "en-adult",
-          4
-        ],
-        [
-          "mixed-child",
-          6
-        ],
-        [
-          "mixed-adult",
-          8
-        ]
+        "m7AdultA4Pages": 4,
+        "orderedTextBlocks": 52,
+        "fullPrintedUrlTexts": 6,
+        "unchangedCompanionPdfPages": 2
+      },
+      "qualifications": [
+        "Desktop screenshots are excerpts; complete DOM separately checked.",
+        "M7 adult page3 has a large blank remainder and practice starts on page4; no paper-optimization claim.",
+        "Six full printed URL texts do not establish printed clickability.",
+        "Unchanged two-page F1 companion PDF reuses its qualified prior sight evidence."
+      ],
+      "stages": [
+        {
+          "stage": "dom",
+          "start": {
+            "path": "output/release-ku-p14-local-output-20261202/m7-runtime-preparation/root-dom-start.json",
+            "bytes": 1348,
+            "sha256": "AF44DB75F8DD717E5CBBAA435290B01657B6CB834F300E5F53E7A62A003ECA47"
+          },
+          "check": {
+            "path": "output/release-ku-p14-local-output-20261202/m7-runtime-preparation/root-dom-check-process.json",
+            "bytes": 468,
+            "sha256": "36CCBF301670FA3E58AEC8CA98C483B318385F7E751AD966F0FE8C941685BC23"
+          },
+          "result": {
+            "path": "output/release-ku-p14-local-output-20261202/m7-runtime-v1/dom/result.json",
+            "bytes": 4632,
+            "sha256": "FE87217E4F0D424491D61153D32971C99A3FD8974DB80BFDD12ECCA45485E4CA"
+          },
+          "actual": {
+            "path": "output/release-ku-p14-local-output-20261202/m7-runtime-v1/dom/actual-process.json",
+            "bytes": 964,
+            "sha256": "B8E46CBE50A8AA5FA6DA5DC570F8FD37E04C166B2725340679EA47B4E1653B66"
+          },
+          "sight": {
+            "path": "output/release-ku-p14-local-output-20261202/m7-runtime-v1/dom/personal-sight.json",
+            "bytes": 1186,
+            "sha256": "C5D38C61D4627E0AADA8BBFFB48E76C81EB7923ED6D231A025FCFC1EA4CC449D"
+          },
+          "screens": [
+            {
+              "path": "output/release-ku-p14-local-output-20261202/m7-runtime-v1/dom/app-child.png",
+              "bytes": 84064,
+              "sha256": "D292439C60B9A20D513BB291C30C5C1A11DB6FD2173F53874732CBE10769C1D9"
+            },
+            {
+              "path": "output/release-ku-p14-local-output-20261202/m7-runtime-v1/dom/app-adult.png",
+              "bytes": 94276,
+              "sha256": "079333F1F962F1EF98BA8A97A1A5688D671EDF4410D4FFEC8597FE43BBDA4528"
+            }
+          ]
+        },
+        {
+          "stage": "a4-kind",
+          "start": {
+            "path": "output/release-ku-p14-local-output-20261202/m7-runtime-preparation/root-a4-kind-start.json",
+            "bytes": 2024,
+            "sha256": "E8F150734B37725703482A7EC5EC58C19A6771E44D8F395A4389DB4388DD3855"
+          },
+          "check": {
+            "path": "output/release-ku-p14-local-output-20261202/m7-runtime-preparation/root-a4-kind-check-process.json",
+            "bytes": 476,
+            "sha256": "71FD92FCE6DB0C803D2343A79F6DD6FB73D3674DACE48F69596F58CB67AABB60"
+          },
+          "result": {
+            "path": "output/release-ku-p14-local-output-20261202/m7-runtime-v1/a4-kind/result.json",
+            "bytes": 2366,
+            "sha256": "9D8205D903B3C54BB8D91E8927946B9870C251947E67306CAEC9C69E16B322F4"
+          },
+          "actual": {
+            "path": "output/release-ku-p14-local-output-20261202/m7-runtime-v1/a4-kind/actual-process.json",
+            "bytes": 554,
+            "sha256": "204BA766B34702FC86343C2F920C613D73FCA5B23FD7EA658EC2200AC67375F2"
+          },
+          "sight": {
+            "path": "output/release-ku-p14-local-output-20261202/m7-runtime-v1/a4-kind/personal-sight.json",
+            "bytes": 745,
+            "sha256": "8A0F5672B9C4701DC12D57CD2773F41AB1545A25BCCF16BA86EE473910BD4EC9"
+          },
+          "screens": [
+            {
+              "path": "output/release-ku-p14-local-output-20261202/m7-runtime-v1/a4-kind/page-1.png",
+              "bytes": 159406,
+              "sha256": "8CE0A9C4BF4772AC4DD7DD57A4AB20EF98D27149695A99646ED77D5402229447"
+            }
+          ]
+        },
+        {
+          "stage": "a4-hilfe",
+          "start": {
+            "path": "output/release-ku-p14-local-output-20261202/m7-runtime-preparation/root-a4-hilfe-start.json",
+            "bytes": 2026,
+            "sha256": "5A8FED534831B5D2F73A597E12A1E16B2D561168ECDB1C61767903942F328DE1"
+          },
+          "check": {
+            "path": "output/release-ku-p14-local-output-20261202/m7-runtime-preparation/root-a4-hilfe-check-process.json",
+            "bytes": 478,
+            "sha256": "E317E5FF92AB208BD3E5519E937A2960E010164EFE3E1625CF2770B249605ABD"
+          },
+          "result": {
+            "path": "output/release-ku-p14-local-output-20261202/m7-runtime-v1/a4-hilfe/result.json",
+            "bytes": 2372,
+            "sha256": "D919B7B39F41DAED0887D84A157970C1F4BBE312969C66F7B2CFF86A044BF55F"
+          },
+          "actual": {
+            "path": "output/release-ku-p14-local-output-20261202/m7-runtime-v1/a4-hilfe/actual-process.json",
+            "bytes": 548,
+            "sha256": "10F9544E9EADA23E6D643526EEE2350B30624F8A43F9FA9279DA41382C6ADD73"
+          },
+          "sight": {
+            "path": "output/release-ku-p14-local-output-20261202/m7-runtime-v1/a4-hilfe/personal-sight.json",
+            "bytes": 748,
+            "sha256": "C1F6623F5494F0FE73A33C94BFBFD4B057697A439FB33D6A8745C73A2618EF0E"
+          },
+          "screens": [
+            {
+              "path": "output/release-ku-p14-local-output-20261202/m7-runtime-v1/a4-hilfe/page-1.png",
+              "bytes": 168513,
+              "sha256": "B4A2FC6F6A700D4534A58063FF3576348285E69191CB379BD0CC163B7B53BB14"
+            }
+          ]
+        },
+        {
+          "stage": "a4-m7-adult",
+          "start": {
+            "path": "output/release-ku-p14-local-output-20261202/m7-runtime-preparation/root-a4-m7-adult-start.json",
+            "bytes": 2032,
+            "sha256": "927C1C9A5BD0C8C1941B6A88158653F4795AE7408DF5D45960CB874A5BBD0721"
+          },
+          "check": {
+            "path": "output/release-ku-p14-local-output-20261202/m7-runtime-preparation/root-a4-m7-adult-check-process.json",
+            "bytes": 484,
+            "sha256": "389E3670135CDA004629A769C383CB76CD9C143CC182CA5CD4B1C3449F3EA2E4"
+          },
+          "result": {
+            "path": "output/release-ku-p14-local-output-20261202/m7-runtime-v1/a4-m7-adult/result.json",
+            "bytes": 4217,
+            "sha256": "7D2E723F444B7DDE5FC06A0B51D7BFD3E23ED272ECFBAB2955AEEAB1EC61C218"
+          },
+          "actual": {
+            "path": "output/release-ku-p14-local-output-20261202/m7-runtime-v1/a4-m7-adult/actual-process.json",
+            "bytes": 1163,
+            "sha256": "32FBF3155DF6D5AB3C6C48963F5B63B03960AC382E5761506FE07A59950EF32B"
+          },
+          "sight": {
+            "path": "output/release-ku-p14-local-output-20261202/m7-runtime-v1/a4-m7-adult/personal-sight.json",
+            "bytes": 1473,
+            "sha256": "C4FA0BC72960C517E7546F7953E8443C81D824808F50DECE357B5E9A4D5D8188"
+          },
+          "screens": [
+            {
+              "path": "output/release-ku-p14-local-output-20261202/m7-runtime-v1/a4-m7-adult/page-1.png",
+              "bytes": 311720,
+              "sha256": "BFF70350AF81F8CF910E588DCC44533F25117961C1DE2CB34C2FE0B4A318E6D0"
+            },
+            {
+              "path": "output/release-ku-p14-local-output-20261202/m7-runtime-v1/a4-m7-adult/page-2.png",
+              "bytes": 430262,
+              "sha256": "75BD6FD39341FC33B468DC052E99E0D2D057F252C8D91DC8EEA10714368641AF"
+            },
+            {
+              "path": "output/release-ku-p14-local-output-20261202/m7-runtime-v1/a4-m7-adult/page-3.png",
+              "bytes": 197849,
+              "sha256": "01343E2475210D6CF93AF0520E8D0505DF8422DE89704155B803BDB326FFF957"
+            },
+            {
+              "path": "output/release-ku-p14-local-output-20261202/m7-runtime-v1/a4-m7-adult/page-4.png",
+              "bytes": 331719,
+              "sha256": "26EEE1A10768A1D4F9D0730679473A34E6D1B169D6EE8F97F548D25B52F21424"
+            }
+          ]
+        }
       ]
     },
-    "stages": [
-      {
-        "stage": "mobile-probe",
-        "start": {
-          "path": "output/release-de-solo-en-planabschluss-20261202/root-remaining-v1-mobile-probe-start.json",
-          "bytes": 1525,
-          "sha256": "83660001AFBB3B6F8D046C07FC85A9C3538ACB363CB381CCBC5AB704C52BB4A6"
-        },
-        "result": {
-          "path": "output/release-de-solo-en-planabschluss-20261202/remaining-gates-v1/mobile-probe/result.json",
-          "bytes": 3657,
-          "sha256": "FD36A5135F90D661F4CC2890A45F5E39B19B5C2456EDF8BB7AE1E26326CAB905"
-        },
-        "process": {
-          "path": "output/release-de-solo-en-planabschluss-20261202/remaining-gates-v1/mobile-probe/actual-process.json",
-          "bytes": 730,
-          "sha256": "81F2A20DB1749ECB458628272A6FA705126E58981D897E164CB49CCBE2BC162B"
-        },
-        "sight": {
-          "path": "output/release-de-solo-en-planabschluss-20261202/remaining-gates-v1/mobile-probe/personal-sight.json",
-          "bytes": 1752,
-          "sha256": "25A58F8BD77A6B66D208EC8C434DD98A9B064BD2E208F2BD8544AD118578E786"
-        }
-      },
-      {
-        "stage": "mobile-rest",
-        "start": {
-          "path": "output/release-de-solo-en-planabschluss-20261202/root-remaining-v1-mobile-rest-start.json",
-          "bytes": 2483,
-          "sha256": "388788606DFFC94294811BF2BEF89C9F587D4DC77E6F1CF314DA79BABDD17912"
-        },
-        "result": {
-          "path": "output/release-de-solo-en-planabschluss-20261202/remaining-gates-v1/mobile-rest/result.json",
-          "bytes": 6696,
-          "sha256": "931773E1E4C07AB305D7C4E0E067ADBCEF921667FE5A12D22012B994AD48FA1A"
-        },
-        "process": {
-          "path": "output/release-de-solo-en-planabschluss-20261202/remaining-gates-v1/mobile-rest/actual-process.json",
-          "bytes": 2142,
-          "sha256": "F3415E50E1B7577F6D2CCE377FB034ECD623419065DD9E84BA26A5731C6D33D9"
-        },
-        "sight": {
-          "path": "output/release-de-solo-en-planabschluss-20261202/remaining-gates-v1/mobile-rest/personal-sight.json",
-          "bytes": 4494,
-          "sha256": "6C80CCF55FD58F289D7E0B4F746A624BF23427B12CAFDF9F7BE02AA2613B724F"
-        }
-      },
-      {
-        "stage": "backup",
-        "start": {
-          "path": "output/release-de-solo-en-planabschluss-20261202/root-remaining-v1-backup-start.json",
-          "bytes": 2470,
-          "sha256": "884118456E76CA3E3CE969ADD97308347996D5553BB746B18DED78D06D6C8A16"
-        },
-        "result": {
-          "path": "output/release-de-solo-en-planabschluss-20261202/remaining-gates-v1/backup/result.json",
-          "bytes": 7409,
-          "sha256": "37FEFF2727E1CEDA97EE8B2FECEA092DFEBB53FEF36F8BDA3CB9FFE49AE3BA52"
-        },
-        "process": {
-          "path": "output/release-de-solo-en-planabschluss-20261202/remaining-gates-v1/backup/actual-process.json",
-          "bytes": 358,
-          "sha256": "C49C6E270520F6FA20573D93BF38F47C22CCE6BD769B59985B5BC603A586688D"
-        }
-      },
-      {
-        "stage": "de-child",
-        "start": {
-          "path": "output/release-de-solo-en-planabschluss-20261202/root-remaining-v1-de-child-start.json",
-          "bytes": 2215,
-          "sha256": "D3165D3EDE0F5C02C7ECDF5864A696D294CA5792F013BE3D65F9D5160A5F5067"
-        },
-        "result": {
-          "path": "output/release-de-solo-en-planabschluss-20261202/remaining-gates-v1/de-child/result.json",
-          "bytes": 4078,
-          "sha256": "B7B7A58914626DCEF5F89FB0DE3B8A37DF668863F979D4412C564435E78B66D3"
-        },
-        "process": {
-          "path": "output/release-de-solo-en-planabschluss-20261202/remaining-gates-v1/de-child/actual-process.json",
-          "bytes": 951,
-          "sha256": "6F03766FF3C318070DF8303D417789DEEA138B3B117B403DC4CBA0542511443F"
-        },
-        "sight": {
-          "path": "output/release-de-solo-en-planabschluss-20261202/remaining-gates-v1/de-child/personal-sight.json",
-          "bytes": 1888,
-          "sha256": "36E675F8283BB6DF32D8BCAAD8BD3211596D09B992839D66577CB40A1415F69B"
-        },
-        "pdf": {
-          "path": "output/release-de-solo-en-planabschluss-20261202/remaining-gates-v1/de-child/output.pdf",
-          "bytes": 84763,
-          "sha256": "544AF85D376C31791C16DF4D1EECCEAD10FC7B2CD16E892F6E8F3ABFFB3B009B"
-        },
-        "pages": 3
-      },
-      {
-        "stage": "de-adult",
-        "start": {
-          "path": "output/release-de-solo-en-planabschluss-20261202/root-remaining-v1-de-adult-start.json",
-          "bytes": 2461,
-          "sha256": "28E570DB1DCEBCF43F2029F3056972A453B9E2908C88450E4425AF6CA53F4823"
-        },
-        "result": {
-          "path": "output/release-de-solo-en-planabschluss-20261202/remaining-gates-v1/de-adult/result.json",
-          "bytes": 4079,
-          "sha256": "D0DA6D6B2878A2FB12DD869C87DB49C7FF4651D922EA560FB2E8242C1F4F6472"
-        },
-        "process": {
-          "path": "output/release-de-solo-en-planabschluss-20261202/remaining-gates-v1/de-adult/actual-process.json",
-          "bytes": 952,
-          "sha256": "E18C1A8B25B4F496A83C752FAB349DECB1A0184A266876885A84BEC1741D6CFC"
-        },
-        "sight": {
-          "path": "output/release-de-solo-en-planabschluss-20261202/remaining-gates-v1/de-adult/personal-sight.json",
-          "bytes": 1592,
-          "sha256": "0429BA71725A5E4BC225FB6F627955E4F80C85020F73EA162819AB55BDAC298D"
-        },
-        "pdf": {
-          "path": "output/release-de-solo-en-planabschluss-20261202/remaining-gates-v1/de-adult/output.pdf",
-          "bytes": 89962,
-          "sha256": "F307825C7172E6DD8D7AA4002A59290F39726DE7BCA481F5CD8BBB9DB1ADF4FC"
-        },
-        "pages": 3
-      },
-      {
-        "stage": "en-child",
-        "start": {
-          "path": "output/release-de-solo-en-planabschluss-20261202/root-remaining-v1-en-child-start.json",
-          "bytes": 2461,
-          "sha256": "391EC72FFC17F23C18D847AD167B6420E13325528AD83A64D912FD3487083C54"
-        },
-        "result": {
-          "path": "output/release-de-solo-en-planabschluss-20261202/remaining-gates-v1/en-child/result.json",
-          "bytes": 3855,
-          "sha256": "EF869E71BFCFD38E2FF6EEF5957D63E8AD63823686CB13E5115016D6D9BCDB9F"
-        },
-        "process": {
-          "path": "output/release-de-solo-en-planabschluss-20261202/remaining-gates-v1/en-child/actual-process.json",
-          "bytes": 751,
-          "sha256": "2BA73431F4596AA52E08DC3F22DBEA0B8679CBDACB776EDB8694B8961853B9B2"
-        },
-        "sight": {
-          "path": "output/release-de-solo-en-planabschluss-20261202/remaining-gates-v1/en-child/personal-sight.json",
-          "bytes": 1368,
-          "sha256": "A14D6A1D4FD3A2C86005C004105EFD26D0778B657D51C6B7ABD20348807BEA97"
-        },
-        "pdf": {
-          "path": "output/release-de-solo-en-planabschluss-20261202/remaining-gates-v1/en-child/output.pdf",
-          "bytes": 83477,
-          "sha256": "E15C27B805D845FB3090B4EB4BC7150569E073A392C7C12BCE92F6ED2212E5E5"
-        },
-        "pages": 2
-      },
-      {
-        "stage": "en-adult",
-        "start": {
-          "path": "output/release-de-solo-en-planabschluss-20261202/root-remaining-v1-en-adult-start.json",
-          "bytes": 2461,
-          "sha256": "2C33407391FA3FAA5E825187E00F4EE3BF3125B0236B809D2290B000EF5AA636"
-        },
-        "result": {
-          "path": "output/release-de-solo-en-planabschluss-20261202/remaining-gates-v1/en-adult/result.json",
-          "bytes": 4304,
-          "sha256": "B34E8891C1570624A85977248C0C819163D300318B4B9D65F3B0051600612BE1"
-        },
-        "process": {
-          "path": "output/release-de-solo-en-planabschluss-20261202/remaining-gates-v1/en-adult/actual-process.json",
-          "bytes": 1152,
-          "sha256": "BE2E205F9AE2B5BDEC62CEA00A3503DA39E95C45A5E18C0CC53C07FC45B0B6E6"
-        },
-        "sight": {
-          "path": "output/release-de-solo-en-planabschluss-20261202/remaining-gates-v1/en-adult/personal-sight.json",
-          "bytes": 1817,
-          "sha256": "FC96137EB563D1519926EC8B8191781A697C2728C4B55705F8E22ECB6D013587"
-        },
-        "pdf": {
-          "path": "output/release-de-solo-en-planabschluss-20261202/remaining-gates-v1/en-adult/output.pdf",
-          "bytes": 115184,
-          "sha256": "38915A1763F2294CE5E95BFC17FDC21971786680630D83A2621ADA0CD3CA697C"
-        },
-        "pages": 4
-      },
-      {
-        "stage": "mixed-child",
-        "start": {
-          "path": "output/release-de-solo-en-planabschluss-20261202/root-remaining-v1-mixed-child-start.json",
-          "bytes": 2468,
-          "sha256": "2244A321A7C328AB2E7DA498418A490DF586AADF5460B91F5E562AD6E7A9F384"
-        },
-        "result": {
-          "path": "output/release-de-solo-en-planabschluss-20261202/remaining-gates-v1/mixed-child/result.json",
-          "bytes": 4787,
-          "sha256": "C2931A9F77DD287273623211C866564F480EAFCBA48985AC751F6F5F06A241CE"
-        },
-        "process": {
-          "path": "output/release-de-solo-en-planabschluss-20261202/remaining-gates-v1/mixed-child/actual-process.json",
-          "bytes": 1575,
-          "sha256": "D120615E1CF000AE79B707AE5C097EEC89B6BD143948C23EB2B233D3CDE16DD1"
-        },
-        "sight": {
-          "path": "output/release-de-solo-en-planabschluss-20261202/remaining-gates-v1/mixed-child/personal-sight.json",
-          "bytes": 2291,
-          "sha256": "4F86EBD4BCAF2DC2AF07FF0E55B85FD2A57354778F70E0238FC695240140A4A4"
-        },
-        "pdf": {
-          "path": "output/release-de-solo-en-planabschluss-20261202/remaining-gates-v1/mixed-child/output.pdf",
-          "bytes": 122558,
-          "sha256": "900F084011B05581D837DD745CAF582E4EFF4F917EF3B65E728DF6F21BD755A0"
-        },
-        "pages": 6
-      },
-      {
-        "stage": "mixed-adult",
-        "start": {
-          "path": "output/release-de-solo-en-planabschluss-20261202/root-remaining-v1-mixed-adult-start.json",
-          "bytes": 2480,
-          "sha256": "8FCB67E67CEE0F12F434DE2C0AF5070A9E889618000E05B2642DEEA542D87502"
-        },
-        "result": {
-          "path": "output/release-de-solo-en-planabschluss-20261202/remaining-gates-v1/mixed-adult/result.json",
-          "bytes": 5241,
-          "sha256": "1862434E89F68EF228BB043E87BFD740FA8D68C109EBF52AF2E2AA784F0A4E68"
-        },
-        "process": {
-          "path": "output/release-de-solo-en-planabschluss-20261202/remaining-gates-v1/mixed-adult/actual-process.json",
-          "bytes": 1981,
-          "sha256": "C777D29E3485E298DAE87686F2D820027AB54D51DA3BB730DE4843282F868A76"
-        },
-        "sight": {
-          "path": "output/release-de-solo-en-planabschluss-20261202/remaining-gates-v1/mixed-adult/personal-sight.json",
-          "bytes": 2745,
-          "sha256": "5B993BD79908C226A2737E2FC250296CF7BAA4B1FBFA6A2597A18EBDD64FD3C4"
-        },
-        "pdf": {
-          "path": "output/release-de-solo-en-planabschluss-20261202/remaining-gates-v1/mixed-adult/output.pdf",
-          "bytes": 147089,
-          "sha256": "4B5964602648AB0D441FE3DC4B88208BB73A7A98AA1D1A84ABD9E0E71543B039"
-        },
-        "pages": 8
-      }
-    ],
     "mobile": {
-      "widths": [
+      "adoption": {
+        "path": "output/release-ku-p14-local-output-20261202/m7-mobile-v1/root-mobile-adoption.json",
+        "bytes": 3151,
+        "sha256": "02EB7AE234DE96D5BFA5140196BCC2B3C0C3720A83362D9576D34C4B73FFDEB9"
+      },
+      "producer": {
+        "path": "output/release-ku-p14-local-output-20261202/m7-mobile-v1/manifest.json",
+        "bytes": 5220,
+        "sha256": "E997B45485F139D5421F54F88EB7157F17D9EE57A25EAA905B005CAB664A64A1"
+      },
+      "review": {
+        "path": "output/release-ku-p14-local-output-20261202/m7-mobile-v1/independent-actual-review/review.json",
+        "bytes": 3912,
+        "sha256": "BDBAC812D854B1DA32BB3ED0673E1714C8D8B597200DF3266B6B9121F099B27B"
+      },
+      "independentManifest": {
+        "path": "output/release-ku-p14-local-output-20261202/m7-mobile-v1/independent-actual-review/manifest.json",
+        "bytes": 45934,
+        "sha256": "8C76BC50B9348209CD87313578E87A823E5B4D0A11067EE167AE5CE1F5E41112"
+      },
+      "measured": {
+        "candidateFilesUnchanged": 158,
+        "linkCount": 6,
+        "targetsPerWidth": 7,
+        "rectangles": 50,
+        "hits": 450,
+        "widths": [
+          {
+            "width": 320,
+            "targets": 7,
+            "rectangles": 30,
+            "hits": 270,
+            "distinctMeasuredScrollPositions": [
+              9718,
+              10105,
+              10494
+            ]
+          },
+          {
+            "width": 390,
+            "targets": 7,
+            "rectangles": 20,
+            "hits": 180,
+            "distinctMeasuredScrollPositions": [
+              7936
+            ]
+          }
+        ]
+      },
+      "qualifications": [
+        "320 shows four complete labels plus part of fifth after scroll to first link; full reachability is proved by distinct measured scroll states.390 shows all six labels.",
+        "Line geometry proves each exact target at its measured scroll state; no simultaneous whole-topic or full-scroll pass."
+      ],
+      "viewports": [
         320,
         390
       ],
-      "targets": 182,
-      "targetedTextAndControls": true,
-      "representativeScreens": 10,
-      "physicalDeviceAccepted": false
+      "targetsPerViewport": 7,
+      "rectangles": 50,
+      "hits": 450,
+      "screens": 2,
+      "excerptOnly": true
     },
-    "backup": {
-      "exactlyOneSyntheticLegacyAnswer": true,
-      "actualDownload": true,
-      "confirmedFreshImport": true,
-      "reloaded": true,
-      "uiAndTerminalCleanup": true,
-      "download": {
-        "path": "output/release-de-solo-en-planabschluss-20261202/remaining-gates-v1/backup/download.json",
-        "bytes": 681,
-        "sha256": "56D9FDB9C940F4E6A43B2AAA16E3DE52DEA6D2687D1E855DB926CB2BFD6DF58C"
-      },
-      "import": {
-        "path": "output/release-de-solo-en-planabschluss-20261202/remaining-gates-v1/backup/import.json",
-        "bytes": 539,
-        "sha256": "5FD441A5B9E02F6D758B48CB7F39F18AB7B87192CE2B1B287FA88DB5EF15FC35"
-      },
-      "freshReload": {
-        "path": "output/release-de-solo-en-planabschluss-20261202/remaining-gates-v1/backup/fresh-reload-selection.json",
-        "bytes": 459,
-        "sha256": "1271D9A3E7DDED35321B95B05823F6E129947FEFCA35257C3357D24E546DF887"
-      }
+    "localRoleOutput": {
+      "path": "output/release-ku-p14-local-output-20261202/root-local-output-adoption.json",
+      "bytes": 4468,
+      "sha256": "4F68A59026D7B5CA706B35A447190FB2B2B697E3DB3185D2A0A91E24CF06FF79"
     },
-    "print": {
-      "actualA4Outputs": 6,
-      "personallyViewedEndPages": 26,
-      "physicalPrintAccepted": false,
-      "layoutLimit": "Im reinen DE-Kinderdruck und in beiden Mischdrucken enthält Seite 3 eine kurze DE-Fortsetzung. Die Seitennutzung wurde nicht optimiert."
-    },
-    "limits": [
-      "Actual local Chromium contexts and generated A4 PDFs only; no physical printer, real learner, actual speaking or audio qualification, public delivery or whole-year acceptance.",
-      "DE child page3 is a short final continuation; mixed DE child/adult page3 also contains short continuations. Complete and legible, but page economy is not optimised.",
-      "Mobile screenshots are excerpts; complete text reachability is evidenced separately by all line rectangles and nine-point hits."
-    ]
+    "newBackupImportPass": false,
+    "physicalDeviceAccepted": false,
+    "physicalPrinterAccepted": false,
+    "actualLearnerAccepted": false
   },
   "publication": {
-    "status": "PENDING_INDEPENDENT_FINAL_PACKAGE_REVIEW_AND_PUBLIC_DELIVERY",
-    "parent": "36e68ab848ffc0af92c3c9bd4c216c54947707d3",
-    "parentTree": "04d03215a2c88afa8a22960937acf55763d4a857",
-    "rollbackCommit": "36e68ab848ffc0af92c3c9bd4c216c54947707d3",
-    "gitPagesAccepted": false,
-    "httpsAccepted": false,
-    "publicUiAccepted": false,
-    "physicalDeviceAccepted": false,
-    "physicalPrintAccepted": false,
-    "actualLearnerAccepted": false,
-    "schoolSequenceAccepted": false,
-    "wholeSubjectAccepted": false,
+    "status": "PENDING_FINAL_PACKAGE_REVIEW_GIT_PAGES_HTTPS_AND_PUBLIC_UI",
+    "parent": "f458d2c3f09d87b3705a34b0ad8de7455769603d",
+    "parentTree": "08468a734b270335592b75e7ba7905fe5685ae27",
+    "rollbackCommit": "f458d2c3f09d87b3705a34b0ad8de7455769603d",
+    "publicUrlsReached": false,
+    "wholeS3Accepted": false,
+    "yearValidity2026_27": "OPEN",
     "annualAccepted": false
   }
 }

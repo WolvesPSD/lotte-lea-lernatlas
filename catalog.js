@@ -1,5 +1,5 @@
 window.LOTTE_CATALOG = {
-  "version": "2026.12.02-de-solo-en-planabschluss.1",
+  "version": "2026.12.02-ku-p14-m7-ausgabe.2",
   "status": "familienversion",
   "subjects": [
     {
@@ -14882,7 +14882,41 @@ window.LOTTE_CATALOG = {
         "printAdultGuide": [
           "Neutral nach Stelle und Prüfmöglichkeit fragen. Danach ein passendes Beispiel: bei B die gezeichnete Tiefenkante von 3 cm mit der wirklichen Tiefe von 6 cm verknüpfen, beim Netz zusammengehörige Kanten prüfen; andere korrekte Netze zulassen. Vorgaben zum Hilfsmittelverzicht bei anderen Aufgaben bleiben bestehen."
         ],
-        "printObservationFooter": "Hilfe und eigenen Beitrag getrennt festhalten. Selbstauskunft über frühere Arbeit ist kein Nachweis von Fortschritt. Auch eine bestätigte Stelle oder offene Frage ist ein mögliches Ergebnis."
+        "printObservationFooter": "Hilfe und eigenen Beitrag getrennt festhalten. Selbstauskunft über frühere Arbeit ist kein Nachweis von Fortschritt. Auch eine bestätigte Stelle oder offene Frage ist ein mögliches Ergebnis.",
+        "handouts": [
+          {
+            "label": "Kunst-Bildfrage · Browser",
+            "path": "assets/ku-p14/kind/index.html",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/ku-p14/kind/index.html"
+          },
+          {
+            "label": "Kunst-Bildfrage · A4-PDF",
+            "path": "assets/ku-p14/kind.pdf",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/ku-p14/kind.pdf"
+          },
+          {
+            "label": "Kunst-Hilfe (freiwillig) · Browser",
+            "path": "assets/ku-p14/hilfe/index.html",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/ku-p14/hilfe/index.html"
+          },
+          {
+            "label": "Kunst-Hilfe (freiwillig) · A4-PDF",
+            "path": "assets/ku-p14/hilfe.pdf",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/ku-p14/hilfe.pdf"
+          },
+          {
+            "label": "Kunst-Begleitung (nach dem Eigenversuch) · Browser",
+            "path": "assets/ku-p14/begleitung/index.html",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/ku-p14/begleitung/index.html"
+          },
+          {
+            "label": "Kunst-Begleitung (nach dem Eigenversuch) · A4-PDF",
+            "path": "assets/ku-p14/begleitung.pdf",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/ku-p14/begleitung.pdf"
+          }
+        ],
+        "handoutsNote": "Freiwilliger Zusatz in Kunst, ohne Punkte. Geben Sie Bildfrage und freiwillige Hilfekarte erst nach allfälligen offenen Mathematikaufgaben am selben Bild aus. Besprechen Sie das Modell erst nach einem eigenen Kunstversuch. Begrenzter Bildvergleich nach dem Thüringer Lehrplan Kunst (2012), § 2.2.1.1 Malerei, S3, PDF-S. 21, Klassenband 7/8. Die Gültigkeit 2026/27 ist offen.",
+        "printAdultHandoutsNote": "Freiwilliger Zusatz in Kunst, ohne Punkte. Geben Sie Bildfrage und freiwillige Hilfekarte erst nach allfälligen offenen Mathematikaufgaben am selben Bild aus. Besprechen Sie das Modell erst nach einem eigenen Kunstversuch. Begrenzter Bildvergleich nach dem Thüringer Lehrplan Kunst (2012), § 2.2.1.1 Malerei, S3, PDF-S. 21, Klassenband 7/8. Die Gültigkeit 2026/27 ist offen. Kunst-Bildfrage · Browser: https://wolvespsd.github.io/lotte-lea-lernatlas/assets/ku-p14/kind/index.html · Kunst-Bildfrage · A4-PDF: https://wolvespsd.github.io/lotte-lea-lernatlas/assets/ku-p14/kind.pdf · Kunst-Hilfe (freiwillig) · Browser: https://wolvespsd.github.io/lotte-lea-lernatlas/assets/ku-p14/hilfe/index.html · Kunst-Hilfe (freiwillig) · A4-PDF: https://wolvespsd.github.io/lotte-lea-lernatlas/assets/ku-p14/hilfe.pdf · Kunst-Begleitung (nach dem Eigenversuch) · Browser: https://wolvespsd.github.io/lotte-lea-lernatlas/assets/ku-p14/begleitung/index.html · Kunst-Begleitung (nach dem Eigenversuch) · A4-PDF: https://wolvespsd.github.io/lotte-lea-lernatlas/assets/ku-p14/begleitung.pdf"
       }
     },
     {

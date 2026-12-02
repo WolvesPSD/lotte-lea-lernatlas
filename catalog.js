@@ -1,5 +1,5 @@
 window.LOTTE_CATALOG = {
-  "version": "2026.12.02-ku-p14-m7-ausgabe.2",
+  "version": "2026.12.02-de-fr-lesen-vortrag.1",
   "status": "familienversion",
   "subjects": [
     {
@@ -53,21 +53,21 @@ window.LOTTE_CATALOG = {
     },
     {
       "id": "bi",
-      "name": "Biologie · freiwillig",
+      "name": "Biologie",
       "plan": "Gymnasium 2026, Erprobungsfassung; Klasse 7 ab 2026/27",
-      "scope": "Zusätzlich wählbar; kein bestätigtes eigenes Unterrichtsfach von Lotte. § 2.1 Ziele bis Ende Klasse 8; MNT-Zuordnung offen."
+      "scope": "§ 2.1 Ziele bis Ende Klasse 8; MNT-Zuordnung offen."
     },
     {
       "id": "ch",
-      "name": "Chemie · freiwillig",
+      "name": "Chemie",
       "plan": "Gymnasium 2026, Erprobungsfassung; Klasse 7 ab 2026/27",
-      "scope": "Zusätzlich wählbar; kein bestätigtes eigenes Unterrichtsfach von Lotte. § 2.1.1.1 Ziel bis Ende Klasse 8; MNT-Zuordnung offen."
+      "scope": "§ 2.1.1.1 Ziel bis Ende Klasse 8; MNT-Zuordnung offen."
     },
     {
       "id": "ph",
-      "name": "Physik und Astronomie · freiwillig",
+      "name": "Physik und Astronomie",
       "plan": "Gymnasium 2026, Erprobungsfassung; Klasse 7 ab 2026/27",
-      "scope": "Zusätzlich wählbar; kein bestätigtes eigenes Unterrichtsfach von Lotte. § 2.1.1.2 Ziel bis Ende Klasse 8; MNT-Zuordnung offen."
+      "scope": "§ 2.1.1.2 Ziel bis Ende Klasse 8; MNT-Zuordnung offen."
     },
     {
       "id": "mu",
@@ -28275,6 +28275,140 @@ window.LOTTE_CATALOG = {
             "text": "Fachlicher Rahmen: Geografie 2012/2013, Ziel Ende Klasse 8, freiwilliger Vorgriff 7/8. Die Arbeitsbasis 2026/27 ist durch die amtliche fachweite Nachfolge-Inkraftsetzung 2027/28 gestützt; Klasse 7 bleibt als Kontinuitätsinferenz eingeordnet, keine explizite aktuelle Gültigkeitszelle. Konkrete Schulfolge offen. Reale Bearbeitung, Ausgabe-/Geräteprüfung sowie Fach- und Jahresabnahme bleiben gesondert offen."
           }
         ]
+      }
+    },
+    {
+      "id": "de-storm-die-stadt-vortrag-dateien",
+      "subjectId": "de",
+      "title": "Theodor Storm: «Die Stadt» vortragen",
+      "scope": "Freiwillige Einzelübung mit getrenntem Kinderblatt und Begleitung.",
+      "levelStatus": "grade7",
+      "released": true,
+      "materialOnly": true,
+      "tasks": [],
+      "introduction": "Wenn du dieses Gedicht freiwillig üben möchtest, öffne das Kinderblatt. Du brauchst das vollständige Gedicht in der dort genannten Ausgabe und für schriftliche Antworten ein eigenes Blatt.",
+      "practice": {
+        "outputMode": "paper-access-only",
+        "title": "Zu den Materialien",
+        "childNote": "Wähle das Kinderblatt für den Browser oder als A4-PDF.",
+        "childSteps": [
+          "Nutze die vollständige gleichlautende Gedichtvorlage, drei Strophen mit je fünf Verszeilen. Wenn der Text fehlt, lass die Übung offen."
+        ],
+        "adultNote": "Geben Sie das Kinderblatt mit der vollständigen gleichlautenden Gedichtvorlage aus der genannten Ausgabe von 1889 aus. Stellen Sie für schriftliche Antworten ein separates Blatt bereit. Besprechen Sie die Begleitung nach dem eigenen Versuch.",
+        "adultGuide": [
+          "Die Begleitung führt 6 Vorbereitungspunkte und 16 Punkte nur für einen tatsächlich beobachteten Vortrag getrennt. Die schulische Textwahl und der geforderte Umfang bleiben offen."
+        ],
+        "adultCriteria": [],
+        "childHandouts": [
+          {
+            "path": "assets/de-fr-lesen-vortrag/storm-kind.html",
+            "label": "Kinderblatt · im Browser",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/de-fr-lesen-vortrag/storm-kind.html"
+          },
+          {
+            "path": "assets/de-fr-lesen-vortrag/storm-kind.pdf",
+            "label": "Kinderblatt · A4-PDF",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/de-fr-lesen-vortrag/storm-kind.pdf"
+          }
+        ],
+        "handouts": [
+          {
+            "path": "assets/de-fr-lesen-vortrag/storm-kind.html",
+            "label": "Kinderblatt · im Browser",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/de-fr-lesen-vortrag/storm-kind.html"
+          },
+          {
+            "path": "assets/de-fr-lesen-vortrag/storm-kind.pdf",
+            "label": "Kinderblatt · A4-PDF",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/de-fr-lesen-vortrag/storm-kind.pdf"
+          },
+          {
+            "path": "assets/de-fr-lesen-vortrag/storm-begleitung.html",
+            "label": "Begleitung für Erwachsene · im Browser",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/de-fr-lesen-vortrag/storm-begleitung.html"
+          },
+          {
+            "path": "assets/de-fr-lesen-vortrag/storm-begleitung.pdf",
+            "label": "Begleitung für Erwachsene · A4-PDF",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/de-fr-lesen-vortrag/storm-begleitung.pdf"
+          }
+        ],
+        "childHandoutsNote": "Hier findest du das Kinderblatt in beiden Formaten.",
+        "childHandoutsPrintNote": "Das Kinderblatt separat öffnen oder drucken. Für schriftliche Antworten ein separates Blatt verwenden.",
+        "handoutsNote": "Wählen Sie für das Kind eines der beiden Kinderformate. Geben Sie die Begleitung erst zur Besprechung dazu. Die Linktrennung ist keine Zugriffssperre.",
+        "printAdultHandoutsNote": "Kinderblatt · im Browser: https://wolvespsd.github.io/lotte-lea-lernatlas/assets/de-fr-lesen-vortrag/storm-kind.html · Kinderblatt · A4-PDF: https://wolvespsd.github.io/lotte-lea-lernatlas/assets/de-fr-lesen-vortrag/storm-kind.pdf · Begleitung für Erwachsene · im Browser: https://wolvespsd.github.io/lotte-lea-lernatlas/assets/de-fr-lesen-vortrag/storm-begleitung.html · Begleitung für Erwachsene · A4-PDF: https://wolvespsd.github.io/lotte-lea-lernatlas/assets/de-fr-lesen-vortrag/storm-begleitung.pdf"
+      },
+      "releaseEvidence": {
+        "checkedAt": "2026-12-02",
+        "competencyRef": "Deutsch Gymnasium Thüringen, Erprobungsfassung 2026, § 3.2, PDF-S. 47: jährliches Auswendiglernen und Präsentieren eines Textes angemessenen Umfangs. Freiwilliger vorbereiteter Klasse-7-Weg mit Storm, Die Stadt, Gedichte, Berlin 1889, 8. Auflage, S. 9. Schulische Textwahl und tatsächlicher Vortrag offen.",
+        "reviewNote": "Die getrennten Rollenblätter wurden als lokale HTML- und A4-Ausgaben geprüft. App-Anbindung und öffentliche Auslieferung haben eigene Prüfungen."
+      }
+    },
+    {
+      "id": "fr-paris-mediathek-oeffnungszeiten-dateien",
+      "subjectId": "fr",
+      "title": "Französisch lesen: Öffnungszeiten einer Pariser Mediathek",
+      "scope": "Freiwillige Einzelübung mit getrenntem Kinderblatt und Begleitung.",
+      "levelStatus": "grade78-flex",
+      "released": true,
+      "materialOnly": true,
+      "tasks": [],
+      "introduction": "Öffne das Kinderblatt. Halte deine Erwartung zuerst auf einem eigenen Blatt fest. Schau erst danach auf die Originalseite oder die Wortstütze.",
+      "practice": {
+        "outputMode": "paper-access-only",
+        "title": "Zu den Materialien",
+        "childNote": "Wähle das Kinderblatt für den Browser oder als A4-PDF.",
+        "childSteps": [
+          "Vergleiche deine Erwartung mit dem, was du im selben französischen Original findest. Bitte die Begleitung vorab zu prüfen, ob die benötigten Angaben noch angezeigt werden."
+        ],
+        "adultNote": "Prüfen Sie vor der Nutzung, ob die Pariser Originalseite noch die regulären Zeiten für 2026 und die Ausnahme am 25.12.2026 zeigt. Fehlt eine Angabe, lassen Sie den betroffenen Teil offen. Geben Sie das Kinderblatt separat aus und halten Sie Papier für Antworten bereit.",
+        "adultGuide": [
+          "Die eigene Erwartung kommt vor Wortstütze und Quelle. Besprechen Sie das getrennte Begleitmodell erst nach dem eigenen Versuch. Es ersetzt keine fehlende Originalstelle."
+        ],
+        "adultCriteria": [],
+        "childHandouts": [
+          {
+            "path": "assets/de-fr-lesen-vortrag/paris-kind.html",
+            "label": "Kinderblatt · im Browser",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/de-fr-lesen-vortrag/paris-kind.html"
+          },
+          {
+            "path": "assets/de-fr-lesen-vortrag/paris-kind.pdf",
+            "label": "Kinderblatt · A4-PDF",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/de-fr-lesen-vortrag/paris-kind.pdf"
+          }
+        ],
+        "handouts": [
+          {
+            "path": "assets/de-fr-lesen-vortrag/paris-kind.html",
+            "label": "Kinderblatt · im Browser",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/de-fr-lesen-vortrag/paris-kind.html"
+          },
+          {
+            "path": "assets/de-fr-lesen-vortrag/paris-kind.pdf",
+            "label": "Kinderblatt · A4-PDF",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/de-fr-lesen-vortrag/paris-kind.pdf"
+          },
+          {
+            "path": "assets/de-fr-lesen-vortrag/paris-begleitung.html",
+            "label": "Begleitung für Erwachsene · im Browser",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/de-fr-lesen-vortrag/paris-begleitung.html"
+          },
+          {
+            "path": "assets/de-fr-lesen-vortrag/paris-begleitung.pdf",
+            "label": "Begleitung für Erwachsene · A4-PDF",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/de-fr-lesen-vortrag/paris-begleitung.pdf"
+          }
+        ],
+        "childHandoutsNote": "Hier findest du das Kinderblatt in beiden Formaten.",
+        "childHandoutsPrintNote": "Das Kinderblatt separat öffnen oder drucken. Für schriftliche Antworten ein separates Blatt verwenden.",
+        "handoutsNote": "Wählen Sie für das Kind eines der beiden Kinderformate. Geben Sie die Begleitung erst zur Besprechung dazu. Die Linktrennung ist keine Zugriffssperre.",
+        "printAdultHandoutsNote": "Kinderblatt · im Browser: https://wolvespsd.github.io/lotte-lea-lernatlas/assets/de-fr-lesen-vortrag/paris-kind.html · Kinderblatt · A4-PDF: https://wolvespsd.github.io/lotte-lea-lernatlas/assets/de-fr-lesen-vortrag/paris-kind.pdf · Begleitung für Erwachsene · im Browser: https://wolvespsd.github.io/lotte-lea-lernatlas/assets/de-fr-lesen-vortrag/paris-begleitung.html · Begleitung für Erwachsene · A4-PDF: https://wolvespsd.github.io/lotte-lea-lernatlas/assets/de-fr-lesen-vortrag/paris-begleitung.pdf"
+      },
+      "releaseEvidence": {
+        "checkedAt": "2026-12-02",
+        "competencyRef": "Französisch als zweite Fremdsprache, Thüringer Gymnasium, Erprobungsfassung 2026, § 3.2.2, PDF-S. 60, Zielstand Ende Klasse 8: kurzen authentischen Text lesen und eine eigene Erwartung aufbauen und nutzen. Begrenzter angeleiteter Leseweg am Original der Ville de Paris. Schulfolge und selbstständige Durchführung offen.",
+        "reviewNote": "Die getrennten Rollenblätter wurden als lokale HTML- und A4-Ausgaben geprüft. App-Anbindung und öffentliche Auslieferung haben eigene Prüfungen."
       }
     }
   ]

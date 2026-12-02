@@ -1,5 +1,5 @@
 window.LOTTE_CATALOG = {
-  "version": "2026.12.01-humanismus.1",
+  "version": "2026.12.02-geografie-gewinnungswege.2",
   "status": "familienversion",
   "subjects": [
     {
@@ -27969,6 +27969,156 @@ window.LOTTE_CATALOG = {
             "label": "LoC Humanism – Sallust: heutige Ausstellungsbeschreibung",
             "url": "https://www.loc.gov/exhibits/vatican/humanism.html#obj11",
             "printNote": "Textgrundlage, keine selbst gesehene Buchseite."
+          }
+        ]
+      }
+    },
+    {
+      "id": "go-kohle-gewinnungswege",
+      "subjectId": "go",
+      "title": "Wie wird die Kohle gewonnen?",
+      "released": true,
+      "draftOnly": false,
+      "schoolModes": [
+        "gymnasium"
+      ],
+      "materialOnly": true,
+      "levelStatus": "additional-unclear",
+      "levelLabel": "Freiwilliger Zusatz zu Profil P · Ziel Ende Klasse 8",
+      "scope": "Dieser freiwillige Zusatz ergänzt Profil P und zielt auf das Ende der 8. Klasse. Ob er schon jetzt zu deinem Unterricht passt, klärst du mit deiner Begleitung.",
+      "prerequisite": "Freiwilliger Zusatz zu Profil P · 0 Zusatzpunkte",
+      "tasks": [],
+      "releaseEvidence": {
+        "competencyRef": "Geografie Gymnasium2012/2013, §2.2 PDF15/Druck17: G04 energetische Ressourcen, separater Begriffsblock Tagebau/Untertagebau, räumlicher Bezug global/regional. Ein angenommener lokaler Profil-P-Begriffsweg; keine ganzeG04-/Fach-/Jahresannahme.",
+        "checkedAt": "2026-12-01",
+        "reviewNote": "Angenommener lokaler P3/P4-Rollenweg und isolierte P5-Parität. Isolierter Releasekandidat: tatsächliche Anzeige-, Rollen-, Sicherungs-/Import-, A4- und Auslieferungsannahme noch offen; keine reale Kinderhandlung oder Fach-/Jahresannahme."
+      },
+      "materialGuide": {
+        "child": [
+          {
+            "type": "heading",
+            "text": "Wie wird die Kohle gewonnen?"
+          },
+          {
+            "type": "paragraph",
+            "text": "Freiwilliger Zusatz zu Profil P · 0 Zusatzpunkte"
+          },
+          {
+            "type": "paragraph",
+            "text": "Die ursprüngliche Notiz bleibt unverändert: „Kohleschicht mit erkennbaren Pflanzenresten darin“. Zu Alter und genauer Herkunft fehlen Daten."
+          },
+          {
+            "type": "heading",
+            "text": "Eine kurze Sachkarte"
+          },
+          {
+            "type": "paragraph",
+            "text": "Beim Tagebau wird die Kohle von der Oberfläche aus freigelegt und gewonnen. Beim Untertagebau findet die Gewinnung in einem unterirdischen Arbeitsbereich statt; ein Schacht und unterirdische Gänge können den Zugang ermöglichen."
+          },
+          {
+            "type": "paragraph",
+            "text": "Eigene kurze Zusammenfassung nach der US-Energiebehörde EIA, „Mining and transportation of coal“, Abschnitt „Removing coal“ (https://www.eia.gov/energyexplained/coal/mining-and-transportation.php), gelesen am 01.12.2026. Die Karte enthält keine Regel, ab welcher Tiefe ein Verfahren gewählt werden muss."
+          },
+          {
+            "type": "heading",
+            "text": "Zwei erfundene Annahmen zum selben Profil"
+          },
+          {
+            "type": "paragraph",
+            "text": "Die folgenden Annahmen sind zwei getrennte Möglichkeiten im Modell, keine Beobachtungen an einem echten Ort und keine zeitliche Abfolge."
+          },
+          {
+            "type": "bulletList",
+            "items": [
+              "Annahme A: Die Kohle aus der Schicht wird in einem Arbeitsbereich unter der Geländeoberfläche gewonnen. Der Zugang führt durch einen Schacht zu unterirdischen Gängen und von dort zum Arbeitsbereich.",
+              "Annahme B: Die Kohle aus der Schicht wird von der Oberfläche aus in einer offenen Grube freigelegt und gewonnen."
+            ]
+          },
+          {
+            "type": "heading",
+            "text": "Dein Auftrag"
+          },
+          {
+            "type": "paragraph",
+            "text": "Ordne jeder Annahme den passenden Begriff Tagebau oder Untertagebau zu. Begründe beide Zuordnungen mit dem beschriebenen Gewinnungsweg. Erkläre danach: Warum kannst du aus der ursprünglichen Notiz zu P allein noch keines der beiden Verfahren bestimmen?"
+          },
+          {
+            "type": "paragraph",
+            "text": "Du kannst deine Erklärung auf Papier schreiben oder sie einer erwachsenen Person sagen. Wenn du Hilfe brauchst: Markiere in jeder Annahme, wo die Kohle gewonnen wird und wie der Zugang beschrieben ist. Vergleiche diese Angaben mit der Sachkarte."
+          },
+          {
+            "type": "paragraph",
+            "text": "Die Zuordnung gilt nur unter der jeweiligen erfundenen Annahme. Sie beweist keine reale Förderbarkeit, Sicherheit oder Wirtschaftlichkeit und entscheidet nicht über den Betrieb eines Bergwerks. Die bisherigen Aufgaben und Punkte bleiben unverändert."
+          }
+        ],
+        "adult": [
+          {
+            "type": "heading",
+            "text": "Begleitung · Gewinnungswege an Profil P unterscheiden"
+          },
+          {
+            "type": "paragraph",
+            "text": "Dieses Blatt bleibt bei der Begleitung. Erst das Kinderblatt geben und den eigenen Versuch abwarten; das Modell unten nicht vorlesen, bevor das Kind selbst begründet hat."
+          },
+          {
+            "type": "paragraph",
+            "text": "Der Zusatz ist freiwillig und zählt 0 Zusatzpunkte. Der bestehende Grundteil mit 20 Punkten und seine getrennte spätere Variante mit 6 Punkten bleiben unverändert. Profil P behält seine ursprüngliche Notiz; A und B sind ausdrücklich erfundene alternative Zusatzannahmen am selben Gegenstand. Keine echte Lagerstätte wird beschrieben oder beurteilt."
+          },
+          {
+            "type": "heading",
+            "text": "Neutral helfen"
+          },
+          {
+            "type": "paragraph",
+            "text": "Bei Bedarf die Angaben gemeinsam lesen und fragen: „Wo wird die Kohle in A gewonnen? Was steht über den Zugang? Welche Angaben findest du in B?“ Auf die Sachkarte verweisen, ohne die Begriffe für A oder B vorzugeben. Das Kind darf mündlich erklären, zeigen und erläutern oder auf Papier antworten. Festhalten, welche Nachfrage geholfen hat."
+          },
+          {
+            "type": "heading",
+            "text": "Modell nach dem Eigenversuch"
+          },
+          {
+            "type": "paragraph",
+            "text": "„A passt zum Untertagebau, weil die Gewinnung im unterirdischen Arbeitsbereich stattfindet; der beschriebene Zugang führt dorthin. B passt zum Tagebau, weil die Kohle von der Oberfläche aus in der offenen Grube gewonnen wird. Die ursprüngliche Notiz beschreibt nur die Schicht und Pflanzenreste. Sie sagt nicht, wo und auf welchem Weg Kohle gewonnen wird. Deshalb kann ich ohne die Zusatzannahmen kein Verfahren zuordnen.“"
+          },
+          {
+            "type": "heading",
+            "text": "Rückmeldung zur eigenen Begründung"
+          },
+          {
+            "type": "bulletList",
+            "items": [
+              "Nur den Begriff genannt: „Welche Angabe aus der jeweiligen Annahme begründet deine Zuordnung?“",
+              "Nur den Schacht genannt: „Wo findet die eigentliche Gewinnung statt?“ Ein Zugangsmerkmal allein ersetzt diese Angabe nicht.",
+              "Lage oder Bildung mit Gewinnung verwechselt: „Was erfahren wir schon aus der alten Notiz? Was kommt erst in A oder B hinzu?“",
+              "Eine feste Tiefengrenze erfunden: „Welche Tiefe nennt unser Modell? Begründe mit dem beschriebenen Gewinnungsweg.“ Hier wird keine Zahl benötigt oder als allgemeine Auswahlregel gewertet.",
+              "Aus der ursprünglichen Notiz zu P ein Verfahren abgeleitet: „Welche Angaben sind ausdrücklich erfunden? Was steht in der ursprünglichen Notiz über die Gewinnung?“"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Sinngleiche Formulierungen gelten. Prüfen, ob das Kind beide Begriffe am jeweiligen Gewinnungsweg begründet und die Informationsgrenze von P erklärt hat. Eigene Erklärung, Hilfe und aus dem Modell übernommene Formulierung getrennt notieren. Keine neue Punktwertung oder automatische Leistungsbehauptung."
+          },
+          {
+            "type": "heading",
+            "text": "Herkunft und Grenzen"
+          },
+          {
+            "type": "sourceParagraph",
+            "text": "Die Sachkarte ist eine kurze eigene Paraphrase aus genau einer direkt gelesenen amtlichen Quelle: U.S. Energy Information Administration, „Mining and transportation of coal“, „Removing coal“, Abruf 01.12.2026. Ihre US-bezogenen Tiefen-, Kosten- und Produktionsangaben werden nicht in den Zusatz übernommen. A und B stammen aus der didaktischen Modellsetzung, nicht aus EIA-Messdaten.",
+            "links": [
+              {
+                "label": "U.S. Energy Information Administration, „Mining and transportation of coal“, „Removing coal“",
+                "url": "https://www.eia.gov/energyexplained/coal/mining-and-transportation.php"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Die Zuordnung beschreibt die angenommenen Wege; sie belegt weder tatsächliche Gewinnung noch technische Eignung, Sicherheit, Wirtschaftlichkeit oder eine Betriebsentscheidung. Keine Anleitung zum Betreten, Erkunden oder Betreiben eines Bergwerks."
+          },
+          {
+            "type": "paragraph",
+            "text": "Fachlicher Rahmen: Geografie 2012/2013, Ziel Ende Klasse 8, freiwilliger Vorgriff 7/8. Die Arbeitsbasis 2026/27 ist durch die amtliche fachweite Nachfolge-Inkraftsetzung 2027/28 gestützt; Klasse 7 bleibt als Kontinuitätsinferenz eingeordnet, keine explizite aktuelle Gültigkeitszelle. Konkrete Schulfolge offen. Reale Bearbeitung, Ausgabe-/Geräteprüfung sowie Fach- und Jahresabnahme bleiben gesondert offen."
           }
         ]
       }

@@ -584,3 +584,4 @@ body[data-print-mode^="child"] #print-surface .print-topic:has(.print-task[data-
   }
 }
 @media screen{#work-content .practice-card:has(> a.lab-open[href="https://www.loc.gov/exhibits/vatican/humanism.html#obj11"]) > h3 + p{overflow-wrap:anywhere}}
+@media screen{#work-layout:has(#topic-tabs .topic-tab[data-topic-id="go-kohle-gewinnungswege"][aria-current="true"]) #work-content .material-guide-content>p{overflow-wrap:anywhere}}

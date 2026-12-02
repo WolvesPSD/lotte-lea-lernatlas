@@ -1,323 +1,302 @@
 {
-  "status": "SCOPED_LOCAL_GE_HUMANISMUS_PRODUCT_GATES_ACCEPTED",
-  "candidate": "app/output/release-candidate-ge-humanismus-20261201-final-reviewed/",
-  "version": "2026.12.01-humanismus.1",
-  "topicId": "ge-humanismus-antike-texte",
-  "parent": "2f1bc583357de6b1aa1dabbd65e664b64b57cb5f",
-  "parentTree": "499c8953fa59766e1db3ced855c5ed0c229e6d40",
-  "rollbackCommit": "2f1bc583357de6b1aa1dabbd65e664b64b57cb5f",
+  "status": "GO_SCOPED_LOCAL_RUNTIME_AND_A4_ACCEPTED_PUBLIC_GATES_PENDING",
+  "version": "2026.12.02-geografie-gewinnungswege.2",
+  "parent": "8d8d82d2e9063476eb62b6a398f22ed1c23f03de",
+  "parentTree": "01c67c31a80f525715bd3c884231ba95211d5777",
+  "topicId": "go-kohle-gewinnungswege",
   "inventory": {
-    "topics": 257,
+    "topics": 258,
     "tasks": 1099
   },
-  "totalFiles": 151,
-  "scope": {
-    "ordinaryGrade7NewTopic": false,
-    "childTasks": 5,
-    "mainTaskPoints": 20,
-    "variantPoints": 0,
-    "voluntaryPractice": true,
-    "historicalLoCSourceCheck": "2026-11-17",
-    "sallustAndTransferCheck": "2026-12-01",
-    "actualLearnerActionAccepted": false,
-    "wholeH02aAccepted": false,
-    "annualAccepted": false
+  "p5Draft": {
+    "path": "E:\\gpt\\Lotte & Lea\\output\\fachchats-20261201\\go\\p5-untertagebau-current-baseline-transfer\\draft-after.json",
+    "bytes": 9212,
+    "sha256": "4F6098ABBB90BFB2E49B56557C5156C6DF0544CCF06CDEEF36F957132FF7C676",
+    "readDepth": "P5 byteidentical accepted P4 draft"
   },
-  "evidence": {
-    "draft": {
-      "path": "output/fachchats-20261201/ge/p6-humanism-practice-topic-draft/delta-v3/draft.json",
-      "bytes": 27503,
-      "sha256": "20E0E9FDFFC42A79AED8ED528D1BF8B0C3273230EF2CF30DB894B49409CA8220"
+  "contractPath": "E:\\gpt\\Lotte & Lea\\output\\fachchats-20261201\\go\\p6-untertagebau-reversible-build-contract\\input-contract.json",
+  "sourceAndRoleBasis": "Existing accepted P3/P4/P5 bindings; no new source research",
+  "runtimeAccepted": true,
+  "A4Accepted": true,
+  "publicAccepted": false,
+  "wholeSubjectAccepted": false,
+  "annualAccepted": false,
+  "scopeWordingCorrection": {
+    "adoption": {
+      "path": "output/release-go-gewinnungswege-20261202/screen-scope-wording-v2/root-adoption.json",
+      "bytes": 1333,
+      "sha256": "00D1F2C5B220A5E48F86C0BE3DE49ABD9D231BF25DB9C948C8E4D02D20B80FE7"
     },
-    "rootV3Adoption": {
-      "path": "output/fachchats-20261201/ge/p6-humanism-practice-topic-draft/root-v3-transfer-adoption.json",
-      "bytes": 3227,
-      "sha256": "0A6AE83FF969F62C4A19990CB45F65F0C1D7D1F3F06A600089277405A04C6B8E"
-    },
-    "rootV2Transfer": {
-      "path": "output/fachchats-20261201/ge/p6-humanism-practice-topic-draft/root-transfer-adoption.json",
-      "bytes": 2598,
-      "sha256": "27A6F58AB3E3E7EF5F9344E0C95B6550098FED454631D5FDDD9B85E2E2C3CB2C"
-    },
-    "baseline": {
-      "path": "output/release-et-grenzen-20261201/final-metadata-preparation/manifest-final.json",
-      "bytes": 39374,
-      "sha256": "D0EFD675F2C6EEC3309A174C1339FA9557BD144161D40B66F399743A2FFA4468"
+    "onlyDataPath": "/scope",
+    "formalScopeRetainedInAdult": true,
+    "actualExecutedWriter": {
+      "path": "output/release-go-gewinnungswege-20261202/build-scope-v2b.cjs",
+      "bytes": 5034,
+      "sha256": "2855CDA8A5329960C4D4FEDE2472F9C01702A06BBFE45BF57BE269EE2E52BB06"
     }
   },
-  "gates": {
-    "independentCandidateStatic": true,
-    "localRuntime": true,
-    "actualA4": true,
-    "publicDelivery": false
-  },
-  "published": false,
-  "history": {
-    "sourceManifest": {
-      "path": "output/release-ge-humanismus-20261201/screen-wrap-v2-build/manifest-candidate-v2.json",
-      "bytes": 35594,
-      "sha256": "AFE24C6667F191BEF358DDE3B27276FDD68AEA97E6315C807607138CBCAD021A"
+  "isolatedRevision": {
+    "revision": 3,
+    "source": {
+      "path": "output/release-go-gewinnungswege-20261202/manifest-candidate-v2.json",
+      "bytes": 36373,
+      "sha256": "8629D15EBD58B8BFC8E7ED1C3B62B3867373BA449C2A59C096354FCA1216ACA4"
     },
     "sourceReceipt": {
-      "path": "output/release-ge-humanismus-20261201/screen-wrap-v2-build/preflight-receipt.json",
-      "bytes": 35594,
-      "sha256": "952A92EAA7E819F598C169B42FA6E1A615F45E284090FD8C067EF0C675470AF4"
+      "path": "output/release-go-gewinnungswege-20261202/preflight-receipt-v2.json",
+      "bytes": 36057,
+      "sha256": "DD6A547818A006B95740E494D61F1F5F6485784FDFA3CF11D5CB93C82249CF6D"
     },
-    "priorReleaseCheck": {
-      "path": "app/output/release-candidate-ge-humanismus-20261201-v2/RELEASE-CHECK.json",
-      "bytes": 3138,
-      "sha256": "CACFAF5228218D9BE3029F2352B3FE78A84AB4C3AFAEAD98676EA5EF347343E7"
+    "changedFiles": [
+      "RELEASE-CHECK.json",
+      "styles.css"
+    ],
+    "unchangedFiles": 149,
+    "cssAppend": {
+      "path": "output/release-go-gewinnungswege-20261202/mobile-wrap-v3-preparation/delta.css",
+      "bytes": 182,
+      "sha256": "49E5F30465CC6586F44BAFDD6ACF6BBB925E203A625B1F1FBAAEFB352FF37D80"
     },
-    "priorChecks": {
-      "status": "PENDING_INDEPENDENT_STATIC_REVIEW_AND_SCREEN_WRAP_RUNTIME_GE_HUMANISMUS_V2",
-      "gates": {
-        "independentCandidateStatic": false,
-        "localRuntime": false,
-        "actualA4": false,
-        "publicDelivery": false
+    "scopeContract": {
+      "path": "output/release-go-gewinnungswege-20261202/mobile-wrap-v3-preparation/contract.md",
+      "bytes": 1950,
+      "sha256": "20781F7B17B2C242FA25EBFC160EF56476C74B6B47BCCAD28D8F4FC103151A99"
+    },
+    "priorMobileStop": {
+      "process": {
+        "path": "output/release-go-gewinnungswege-20261202/remaining-gates/mobile/process.json",
+        "bytes": 792,
+        "sha256": "A928AC8821778AEAE8BF197CA7670938B56914E4FCFD27EFA93DD0F1D6230F6F"
       },
-      "isolatedRevision": {
-        "sourceManifest": {
-          "path": "output/release-ge-humanismus-20261201/candidate-preparation/manifest-candidate-v1.json",
-          "bytes": 43009,
-          "sha256": "4692A9911BA2E1AAB4B8348F7E1F77EE8DBAAD23414C3F95DF5A8EE20F13378D"
-        },
-        "changedFiles": [
-          "RELEASE-CHECK.json",
-          "styles.css"
-        ],
-        "unchangedFiles": 149,
-        "cssAppend": {
-          "path": "output/release-ge-humanismus-20261201/mobile-url-wrap-fix/screen-only.css",
-          "bytes": 160,
-          "sha256": "F4C1CBC56006E2276E2246F36D5FCC51E05ACE3EE43737CDC279816172A4B804"
-        },
-        "priorMobileStop": {
-          "path": "output/release-ge-humanismus-20261201/runtime-v3-mobile-print/mobile-probe/process.json",
-          "bytes": 1036,
-          "sha256": "029EEB509A102D3A055FF1A177CF6C9D765EF4859C9EF3C8EEDC85E240BDD9F9"
-        },
-        "effect": "Exact screen-only overflow-wrap rule for the direct child practice paragraph. Actual 320/390 recheck pending.",
-        "evidenceBoundary": "V1 desktop, phase and backup evidence remains V1. Targeted reuse depends on catalog, renderer, task and state byte parity. Actual V2 mobile/A4/public evidence is pending."
-      }
+      "result": {
+        "path": "output/release-go-gewinnungswege-20261202/remaining-gates/mobile/result.json",
+        "bytes": 3084,
+        "sha256": "A32799DA5D390A1A0FD3F05D0EA10F98952CA5B69DDD1B21A58A89B9CACB0C61"
+      },
+      "geometry": {
+        "path": "output/release-go-gewinnungswege-20261202/remaining-gates/mobile/geometry-child-320.json",
+        "bytes": 107032,
+        "sha256": "1F462D824D274C96E976C5E8C4A9D01C09E1212DFFAD18710C697BEF6D276CCB"
+      },
+      "screenshot": {
+        "path": "output/release-go-gewinnungswege-20261202/remaining-gates/mobile/failure.png",
+        "bytes": 41060,
+        "sha256": "C36778F44378C4E2B24152F14A83DBBBBB756B172CDB9EE2AAC0B8521CB0038E"
+      },
+      "shellExit": 1,
+      "nodeExit": 1
     },
-    "mobileStop": {
-      "path": "output/release-ge-humanismus-20261201/runtime-v3-mobile-print/mobile-probe/process.json",
-      "bytes": 1036,
-      "sha256": "029EEB509A102D3A055FF1A177CF6C9D765EF4859C9EF3C8EEDC85E240BDD9F9"
-    }
+    "inheritedEvidence": {
+      "v2Static": {
+        "path": "output/release-go-gewinnungswege-20261202/root-v2-static-candidate-adoption.json",
+        "bytes": 1054,
+        "sha256": "67D9FBCC02D6869A32D4F05D8DBB142F367D88FC2414393247420447B6F0C58D"
+      },
+      "v2Scope": {
+        "path": "output/release-go-gewinnungswege-20261202/root-v2-scope-probe-adoption-v2.json",
+        "bytes": 1726,
+        "sha256": "948BEAA7F62744AA261BFEEAB133EB39F1DA84033A5C73E05FA074DAF96C7BF1"
+      },
+      "limit": "Qualified V1 role/source and V2 scope reuse after exact catalogue, index and renderer parity. The append excludes print."
+    },
+    "pending": [
+      "V3 independent actual package review",
+      "actual target paragraph at 320 and 390 px",
+      "remaining mobile",
+      "filled backup and confirmed fresh import",
+      "actual pure and mixed A4s",
+      "public delivery"
+    ]
   },
   "localEvidence": {
-    "preparedThematicCore": {
-      "path": "output/fachchats-20261201/ge/p7-h02a-prepared-coverage-reassessment/root-prepared-core-adoption.json",
-      "bytes": 6052,
-      "sha256": "A481022227EF93CEAE46E760F43587773436455B11691F178968288F32C0F708"
+    "rootAdoption": {
+      "path": "output/release-go-gewinnungswege-20261202/root-v3-local-evidence-adoption.json",
+      "bytes": 2111,
+      "sha256": "7804E50E69FFE32038F34CB800B88CB60B5429F5040D5272183C9CDE4706FE20"
     },
-    "staticAdoption": {
-      "path": "output/release-ge-humanismus-20261201/root-v2-screen-wrap-static-adoption.json",
-      "bytes": 1694,
-      "sha256": "F496A2E66A32B66C8E4E60043C9A7673A964B591BABA74EE412A0EC94B7F4522"
+    "runtimeManifest": {
+      "path": "output/release-go-gewinnungswege-20261202/remaining-gates-v3/manifest.json",
+      "bytes": 28508,
+      "sha256": "9E9E110A3794DD3B2EBCCEC091BAD34D3AC3C45636CABEA15938DA3C1FE013A1"
     },
-    "v1Desktop": {
-      "path": "output/release-ge-humanismus-20261201/root-dom-probe-adoption.json",
-      "bytes": 3375,
-      "sha256": "BAE998A858C6D6177FD76C00BB6684FC5315B9098A28016741B55AB141F4AD57"
+    "independentReview": {
+      "path": "output/release-go-gewinnungswege-20261202/remaining-gates-v3/independent-review/review.json",
+      "bytes": 13588,
+      "sha256": "761480050F56AB52FBE05B9AEED120D26FBDE0740126B7541BD65C8498F70805"
     },
-    "v1PhaseAndBackup": {
-      "path": "output/release-ge-humanismus-20261201/root-phase-backup-evidence-adoption-v2.json",
-      "bytes": 2901,
-      "sha256": "B9C6187822D9D826A2C280592D15A3306EF405CE43135F9D8A2D25C6F93261BE"
+    "independentManifest": {
+      "path": "output/release-go-gewinnungswege-20261202/remaining-gates-v3/independent-review/manifest.json",
+      "bytes": 29816,
+      "sha256": "37AC8A64BC520E9242780CB5E0A9548FE568A2A9CF1497EA0E3D2439CDA8EA0E"
     },
-    "v1Reuse": {
-      "path": "output/release-ge-humanismus-20261201/runtime-v4-wrap-preparation/reuse.json",
-      "bytes": 3177,
-      "sha256": "EC88B7F63FA4D0021CC90BCF00EA9374D8C882163B9AFA33A7AD6A7DEAB08AA8"
+    "qualifiedScope": {
+      "path": "output/release-go-gewinnungswege-20261202/root-v2-scope-probe-adoption-v2.json",
+      "bytes": 1726,
+      "sha256": "948BEAA7F62744AA261BFEEAB133EB39F1DA84033A5C73E05FA074DAF96C7BF1"
     },
-    "v4FrozenEvidence": {
-      "path": "output/release-ge-humanismus-20261201/runtime-v4-wrap/manifest.json",
-      "bytes": 33933,
-      "sha256": "5B03315040945DB8F4D3A9EA71F5AACB09AC46FA6560F1052DC6ED4E40D0A099"
+    "qualifyingSourceWrap": {
+      "path": "output/release-go-gewinnungswege-20261202/root-v3-url-probe-adoption.json",
+      "bytes": 1425,
+      "sha256": "B2032D904EE11D598D1711EBA30C317193067411D4514E30820AEFCC76B97A64"
     },
-    "v4Stages": [
+    "mobile": {
+      "newRectangles": 386,
+      "newHits": 3474,
+      "qualifiedV2Targets": 4,
+      "acceptedV3SourceTargets": 2
+    },
+    "backup": {
+      "download": {
+        "path": "output/release-go-gewinnungswege-20261202/remaining-gates-v3/backup/synthetic-backup.json",
+        "bytes": 282,
+        "sha256": "7E7208E1E9DCD4CA8C77F64AE34AE8464C8527B758CB9224A0A19A9D29ED0E10"
+      },
+      "passedFreshImport": true,
+      "cleanup": true
+    },
+    "stages": [
       {
-        "stage": "mobile-probe",
-        "actualChunk": "bd151a",
-        "result": {
-          "path": "output/release-ge-humanismus-20261201/runtime-v4-wrap/mobile-probe/result.json",
-          "bytes": 4889,
-          "sha256": "FD94F97B8D520C883D6F5CD39D69DC38A089A83A1606CBC221D66A2CB5B6E669"
-        },
+        "stage": "mobile",
         "process": {
-          "path": "output/release-ge-humanismus-20261201/runtime-v4-wrap/mobile-probe/process.json",
-          "bytes": 925,
-          "sha256": "1BFD63E527346BD5C779719554F343E5B09DD921C4507DA101566A56E8F6F2D1"
+          "path": "output/release-go-gewinnungswege-20261202/remaining-gates-v3/mobile/process.json",
+          "bytes": 1168,
+          "sha256": "2A5C7D7FA89E89C2B8C6C6718343689688D0C88020879DE77DF10B38A23FC25C"
+        },
+        "result": {
+          "path": "output/release-go-gewinnungswege-20261202/remaining-gates-v3/mobile/result.json",
+          "bytes": 3578,
+          "sha256": "54FBBDA5D19BB96D32C28A07ED42D3498DA59FDE0C8141A6CA37B63907C5FFCB"
         },
         "sight": {
-          "path": "output/release-ge-humanismus-20261201/runtime-v4-wrap/mobile-probe/sight.json",
-          "bytes": 1405,
-          "sha256": "FFB4B2C1BBA3F727E73EF506F7E490CC2BF22512000DC74A8405775CF9479669"
-        },
-        "widthsCssPx": [
-          320,
-          390
-        ],
-        "screens": 2
+          "path": "output/release-go-gewinnungswege-20261202/remaining-gates-v3/mobile/personal-sight.json",
+          "bytes": 1516,
+          "sha256": "3320C8E1F66E53F4B532BAE2C85370DCBA2B692A1E47548B3F4EE343620FCB97"
+        }
       },
       {
-        "stage": "mobile-rest",
-        "actualChunk": "f13564",
-        "result": {
-          "path": "output/release-ge-humanismus-20261201/runtime-v4-wrap/mobile-rest/result.json",
-          "bytes": 6563,
-          "sha256": "616CCF43A1F278343096D1E9E960433BEF265C13CA3A5A5036BE9B70BCEE7022"
-        },
+        "stage": "backup",
         "process": {
-          "path": "output/release-ge-humanismus-20261201/runtime-v4-wrap/mobile-rest/process.json",
-          "bytes": 1687,
-          "sha256": "019347575482F58D31BEBC7C0DF9BBEB13E8B767C0003DD228CF2853CF7B24FF"
+          "path": "output/release-go-gewinnungswege-20261202/remaining-gates-v3/backup/process.json",
+          "bytes": 384,
+          "sha256": "561E22FA0DDA2E7F5CC49B79387A335372F62BD6C2806613FBA36C3CC60FD749"
         },
-        "sight": {
-          "path": "output/release-ge-humanismus-20261201/runtime-v4-wrap/mobile-rest/sight.json",
-          "bytes": 2906,
-          "sha256": "0B4F6F9238DF21B872C49C6486F2ECDCAC8D8BC23A09D12C62C7F71AB9902508"
-        },
-        "widthsCssPx": [
-          320,
-          390
-        ],
-        "screens": 6
+        "result": {
+          "path": "output/release-go-gewinnungswege-20261202/remaining-gates-v3/backup/result.json",
+          "bytes": 7132,
+          "sha256": "E7A0A46C3AD2C4928E42A4BB42E90AD757BD7304704EC166C9F1193B767BAA6B"
+        }
       },
       {
-        "stage": "print-before",
-        "actualChunk": "109868",
-        "result": {
-          "path": "output/release-ge-humanismus-20261201/runtime-v4-wrap/print-before/result.json",
-          "bytes": 6277,
-          "sha256": "603B610DD8052776C2DD9590B994C921831013FF2F10AE17E63033B2DC10D695"
-        },
+        "stage": "pure-child",
         "process": {
-          "path": "output/release-ge-humanismus-20261201/runtime-v4-wrap/print-before/process.json",
-          "bytes": 1307,
-          "sha256": "895072BE63492C3177999F5CB561CFD7A9749FC3114C6845F759B849102C028B"
+          "path": "output/release-go-gewinnungswege-20261202/remaining-gates-v3/pure-child/process.json",
+          "bytes": 534,
+          "sha256": "64CBB6DE1355A67D15F06AB6AD2CC988D6C50801E5D737D0ED1ACA0448D3B52A"
+        },
+        "result": {
+          "path": "output/release-go-gewinnungswege-20261202/remaining-gates-v3/pure-child/result.json",
+          "bytes": 3168,
+          "sha256": "EF3BACE7406DDC9DBB7F4DFA3D9FFC5CB13EBBD04ED9B40ACE77753FF4F24351"
         },
         "sight": {
-          "path": "output/release-ge-humanismus-20261201/runtime-v4-wrap/print-before/sight.json",
-          "bytes": 2118,
-          "sha256": "3F5B7F770A7FF68F4577B3266F12582450EEA6055E23449FF78F84AF377B88B5"
+          "path": "output/release-go-gewinnungswege-20261202/remaining-gates-v3/pure-child/personal-sight.json",
+          "bytes": 928,
+          "sha256": "28126B7ED2BECCD3B8C1861E3BD5136D08065D4245E298715057FA9EDD4C1DA5"
         },
         "pdf": {
-          "path": "output/release-ge-humanismus-20261201/runtime-v4-wrap/print-before/output.pdf",
-          "bytes": 100964,
-          "sha256": "0BD662B112EC8D28D5D4F921FDACF4D11C613D13E940A6811C4F86ABF36015B7"
+          "path": "output/release-go-gewinnungswege-20261202/remaining-gates-v3/pure-child/output.pdf",
+          "bytes": 73704,
+          "sha256": "1252EB8BFD277D5B43950F5A2EA2D93AC6562FBC9483075A23A3D73ABF8A378D"
         },
-        "audit": {
-          "path": "output/release-ge-humanismus-20261201/runtime-v4-wrap/print-before/pdf-audit.json",
-          "bytes": 27792,
-          "sha256": "8BBC772A40A0D92718B8A16DCF75320932FAD129901A21018711BCFCA1876ACD"
-        },
-        "pages": 4
+        "pages": 1
       },
       {
-        "stage": "print-after",
-        "actualChunk": "e80836",
-        "result": {
-          "path": "output/release-ge-humanismus-20261201/runtime-v4-wrap/print-after/result.json",
-          "bytes": 7550,
-          "sha256": "554A711D9BDFD9B50BF683119F564063324BF5E45E9507083AC1B11EFEDB3355"
-        },
+        "stage": "pure-adult",
         "process": {
-          "path": "output/release-ge-humanismus-20261201/runtime-v4-wrap/print-after/process.json",
-          "bytes": 1490,
-          "sha256": "AD53AD0F90824F34D3EDEE36F785F6FBFFB446708489751B48A0B378FC8ADA9D"
+          "path": "output/release-go-gewinnungswege-20261202/remaining-gates-v3/pure-adult/process.json",
+          "bytes": 729,
+          "sha256": "287AE02625584DCE8B6D71BE5E49FF4D7990350DC0C519D9943EB7B04030BAAA"
+        },
+        "result": {
+          "path": "output/release-go-gewinnungswege-20261202/remaining-gates-v3/pure-adult/result.json",
+          "bytes": 3387,
+          "sha256": "1DEA1BCE38928548E50DD1D2DDD1D95BCBA4899E8523915664DCE66DBB15A19D"
         },
         "sight": {
-          "path": "output/release-ge-humanismus-20261201/runtime-v4-wrap/print-after/sight.json",
-          "bytes": 2324,
-          "sha256": "F368BE6B7392E348733B794832FA576DD27CEC6581ACBE1167608DE8B644D33A"
+          "path": "output/release-go-gewinnungswege-20261202/remaining-gates-v3/pure-adult/personal-sight.json",
+          "bytes": 1147,
+          "sha256": "89F0A54A11144A5EE1E87312539EE3642F87EF7CF152D3E22B9A9AD06F24ABEB"
         },
         "pdf": {
-          "path": "output/release-ge-humanismus-20261201/runtime-v4-wrap/print-after/output.pdf",
-          "bytes": 104357,
-          "sha256": "1E11130CE41D42C7F0BE62C4BFA71320401E4A9AC00D5C1FA678586A32723A24"
+          "path": "output/release-go-gewinnungswege-20261202/remaining-gates-v3/pure-adult/output.pdf",
+          "bytes": 80225,
+          "sha256": "8E5ECAE4923845ECB047FAB6895AC08A1321A0EE5CD8B86F109DE0458C91757E"
         },
-        "audit": {
-          "path": "output/release-ge-humanismus-20261201/runtime-v4-wrap/print-after/pdf-audit.json",
-          "bytes": 31833,
-          "sha256": "6DE3F349BB18ECED22BA59733948DF325064ADAA2267E33C4D1B59F713C74BA4"
-        },
-        "pages": 5
+        "pages": 2
       },
       {
-        "stage": "print-adult",
-        "actualChunk": "6a33a5",
-        "result": {
-          "path": "output/release-ge-humanismus-20261201/runtime-v4-wrap/print-adult/result.json",
-          "bytes": 8615,
-          "sha256": "958EA40E2FC978376F29C77D68A6F75C620D0AEC1B931B8E72F7D055395444F7"
-        },
+        "stage": "mixed-child",
         "process": {
-          "path": "output/release-ge-humanismus-20261201/runtime-v4-wrap/print-adult/process.json",
-          "bytes": 1490,
-          "sha256": "FBE6A0A0A3CA364CAA25A051F318D46783D227B8A649393BCFA38610EF760343"
+          "path": "output/release-go-gewinnungswege-20261202/remaining-gates-v3/mixed-child/process.json",
+          "bytes": 733,
+          "sha256": "4759379A31E4243AA6B8AAA14886CDAC45F92A207324A6901FEE5FA9C51D5CF5"
+        },
+        "result": {
+          "path": "output/release-go-gewinnungswege-20261202/remaining-gates-v3/mixed-child/result.json",
+          "bytes": 3391,
+          "sha256": "6065C7F1446A96D92CCD329F1CF50BEA4D547BFE540DCC820289DEC6BF7677EC"
         },
         "sight": {
-          "path": "output/release-ge-humanismus-20261201/runtime-v4-wrap/print-adult/sight.json",
-          "bytes": 2324,
-          "sha256": "934116BFDD934486687CE83E44B1554A7E134456B829A5EC395C1841AB783060"
+          "path": "output/release-go-gewinnungswege-20261202/remaining-gates-v3/mixed-child/personal-sight.json",
+          "bytes": 1152,
+          "sha256": "6725CDBE764CC608EF63B889C51659CC7C802F447FFF3A070917454AB28DCC78"
         },
         "pdf": {
-          "path": "output/release-ge-humanismus-20261201/runtime-v4-wrap/print-adult/output.pdf",
-          "bytes": 132774,
-          "sha256": "95423F6DE4A81F94FC8E11DF00093C13B4FA61E1CA368235A402B755EB633F25"
+          "path": "output/release-go-gewinnungswege-20261202/remaining-gates-v3/mixed-child/output.pdf",
+          "bytes": 94360,
+          "sha256": "44E4F34698CD4D54885F6923C2B92A7BABDB9EC6C95EFC66E6E021A0F13BD591"
         },
-        "audit": {
-          "path": "output/release-ge-humanismus-20261201/runtime-v4-wrap/print-adult/pdf-audit.json",
-          "bytes": 33939,
-          "sha256": "0ECEC7F395EDFE3AEA2692DC9BF69A77BA884DCAB01E18227847BC5A2AA0B05C"
+        "pages": 2
+      },
+      {
+        "stage": "mixed-adult",
+        "process": {
+          "path": "output/release-go-gewinnungswege-20261202/remaining-gates-v3/mixed-adult/process.json",
+          "bytes": 928,
+          "sha256": "ACDA1F7EC0086E5AC9F5F1EEE182427D6E32FD56F0F5B8A133F9B9B4D95D2662"
         },
-        "pages": 5
+        "result": {
+          "path": "output/release-go-gewinnungswege-20261202/remaining-gates-v3/mixed-adult/result.json",
+          "bytes": 3610,
+          "sha256": "909DC1CFF5B6EB853243160C3A2845B2197AC8BA1FB88A646EB63D6B137C8859"
+        },
+        "sight": {
+          "path": "output/release-go-gewinnungswege-20261202/remaining-gates-v3/mixed-adult/personal-sight.json",
+          "bytes": 1371,
+          "sha256": "3FC74289A1549DB3918A19AECE63E1BD9C058C24524504A782B20FBA427B6AE3"
+        },
+        "pdf": {
+          "path": "output/release-go-gewinnungswege-20261202/remaining-gates-v3/mixed-adult/output.pdf",
+          "bytes": 95423,
+          "sha256": "C01E32B11D9FE78C64365DDDE88061B76F05DA0575D5F8A3B587F80894F13478"
+        },
+        "pages": 3
       }
     ],
-    "v4LocalAcceptance": {
-      "adoption": {
-        "path": "output/release-ge-humanismus-20261201/root-v4-local-evidence-adoption.json",
-        "bytes": 2216,
-        "sha256": "CC63776512B9367896267BFA1FA00508CA57CC9CB16B4D8DBFD014059A1F37E2"
-      },
-      "review": {
-        "path": "output/release-ge-humanismus-20261201/runtime-v4-wrap/independent-review/review.json",
-        "bytes": 15715,
-        "sha256": "7367DF5835F3365D4786395F02C54663F9F610A0BC600B9FB34BC735862EE088"
-      },
-      "independentManifest": {
-        "path": "output/release-ge-humanismus-20261201/runtime-v4-wrap/independent-review/manifest.json",
-        "bytes": 64678,
-        "sha256": "38255760DAC84E6A414FA8740C86A899B001031433FE29D8C70F9EBC3D3A23F4"
-      }
-    }
+    "mixedAdultLayout": "Page 2 contains only the complete final formal scope paragraph. No page-count optimisation claimed."
   },
-  "finalPackageStaticAccepted": false,
-  "publicationAuthorized": false,
-  "delivery": {
-    "previousCommit": "2f1bc583357de6b1aa1dabbd65e664b64b57cb5f",
-    "previousTree": "499c8953fa59766e1db3ced855c5ed0c229e6d40",
-    "readmeToPreserve": {
-      "path": "README.md",
-      "mode": "100644",
-      "blob": "924403a95dba0b413dad91c6e62e6d88248a42da",
-      "bytes": 232
-    },
-    "readmeTree": {
-      "path": "output/release-et-grenzen-20261201/postpublication-git-pages/new-tree.json",
-      "bytes": 92533,
-      "sha256": "4C09ED8AFECE68C513C1F92A1791B32C74004239EE358711D33D7CDC605B4E17"
-    }
+  "historicalReleaseCheck": {
+    "path": "app/output/release-candidate-go-gewinnungswege-20261202-v3/RELEASE-CHECK.json",
+    "bytes": 4540,
+    "sha256": "B75CCDBB7C9F8E87C2F906563013C232AE8AC5E6D50A1C5EFF076342169CD0B1"
   },
-  "open": [
-    "independent final package static check and Root publication authority",
-    "actual HTTPS/Pages and public UI for this package",
-    "physical devices and physical paper printing",
-    "actual learner action, self-directed transfer and school sequence",
-    "whole H-02a, whole subject and annual acceptance"
-  ]
+  "publication": {
+    "status": "PENDING_FINAL_STATIC_REVIEW_AND_PUBLIC_DELIVERY",
+    "parent": "8d8d82d2e9063476eb62b6a398f22ed1c23f03de",
+    "parentTree": "01c67c31a80f525715bd3c884231ba95211d5777",
+    "rollbackCommit": "8d8d82d2e9063476eb62b6a398f22ed1c23f03de",
+    "physicalPrinterAccepted": false,
+    "actualLearnerAccepted": false,
+    "schoolSequenceAccepted": false
+  }
 }

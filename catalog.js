@@ -1,5 +1,5 @@
 window.LOTTE_CATALOG = {
-  "version": "2026.12.02-de-fr-lesen-vortrag.1",
+  "version": "2026.12.02-storytrail-c-verstehen.1",
   "status": "familienversion",
   "subjects": [
     {
@@ -7775,7 +7775,7 @@ window.LOTTE_CATALOG = {
           "points": 5,
           "writingLines": 9,
           "inputRows": 9,
-          "prompt": "C · 5 Punkte: (1) Was bedeutet borrow in L6? Schreibe zuerst deine Vermutung, dann den Hinweis in L6 und erkläre, wie du daraus die Bedeutung erschließt. Ein Wörterbuch darfst du erst danach zur Kontrolle nutzen; notiere eine Änderung, falls nötig. (2) Jemand sagt: „Alle müssen A–D am selben Tag lesen.“ Stimmt das? Nenne die Zeile und die engere Aussage.",
+          "prompt": "C · 5 Punkte: (1) Ein Wort erschließen. Was könnte borrow in L6 bedeuten? Schreibe zuerst deine Vermutung auf. Nenne den Hinweis in L6 und erkläre, wie er dir hilft, die Bedeutung zu erschließen. Erst danach darfst du zur Kontrolle ein Wörterbuch benutzen. Notiere eine Änderung, falls nötig. (2) Eine Aussage prüfen. Jemand sagt: „Alle müssen A–D am selben Tag lesen.“ Stimmt das? Nenne die passende Zeile. Formuliere genauer, was der Text zu A–D erlaubt.",
           "sample": "borrow = ausleihen / vorübergehend mitnehmen. Der Satz „bring the book back by the following Monday“ in L6 zeigt eine spätere Rückgabe; deshalb ist das Mitnehmen zeitweilig. Die Behauptung ist falsch: L5 erlaubt A/B an einem Tag, C/D an einem anderen Tag derselben Woche. Ein Wörterbuch ist optional und hat keinen eigenen Punkt.",
           "criteria": [
             "1 Punkt: borrow als ausleihen/zeitweilig mitnehmen verstanden.",

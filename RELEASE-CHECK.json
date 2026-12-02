@@ -1,282 +1,188 @@
 {
-  "status": "SCOPED_LOCAL_DE_FR_OUTPUT_ACCEPTED_PENDING_PUBLIC_DELIVERY",
-  "version": "2026.12.02-de-fr-lesen-vortrag.1",
-  "parent": "15d95a7d543be5fec4c8dea894f5b4458f79b0a1",
-  "parentTree": "667a4da99ce182eb97cb583c4a3008c6c0dd3959",
-  "rollbackCommit": "15d95a7d543be5fec4c8dea894f5b4458f79b0a1",
-  "localOutputAdoption": {
-    "path": "output/koordination-20261202/class7-ready-output-preparation/de-fr/root-local-output-adoption.json",
-    "bytes": 6822,
-    "sha256": "1A28095C3244CD42F4BBEC642349E1C10474D20F02A6A8D1E92109E31CFD6B61"
+  "status": "SCOPED_ADAPTER_LOCAL_CONTEXT_STATE_VIEW_ACCEPTED_PENDING_PUBLIC_DELIVERY",
+  "version": "2026.12.02-schulart-klassenwahl.1",
+  "catalogContentVersion": "2026.12.02-de-fr-lesen-vortrag.1",
+  "parent": "7c062f4c7101c4cacea112a492e188c58b170384",
+  "parentTree": "e8edc356be2edc3f196e3e2cc5aa0fb94ba4b09f",
+  "rollbackCommit": "7c062f4c7101c4cacea112a492e188c58b170384",
+  "sourcePin": {
+    "path": "app/current-public-baseline.json",
+    "bytes": 20583,
+    "sha256": "1AA0346A460EC9719CCF9EC91C828B261BD45E3D9991D797421B873D2A2E3E64"
   },
-  "materialAdoption": {
-    "path": "output/koordination-20261202/class7-ready-output-selection/root-de-fr-adoption.json",
-    "bytes": 4371,
-    "sha256": "6F714F57A133DAA92D3F552F4AAE81C48BD75919B77B27CDEF662202C3B913FE"
+  "rootPreparationDecision": {
+    "path": "output/koordination-20261202/website-structure-current-preparation/root-contract-preparation-decision.json",
+    "bytes": 5541,
+    "sha256": "10779B25A4FC71C501FF21FEA0635E61FEB1AA96FF4CAC4C6680A7A5D8E5CBF5"
   },
-  "assets": [
-    {
-      "case": "storm",
-      "role": "child",
-      "format": "html",
-      "source": {
-        "path": "output/koordination-20261202/class7-ready-output-preparation/de-fr/local-output-storm/child/index.html",
-        "bytes": 3390,
-        "sha256": "EE5CE467CA04F5612CE2C657A4A07EAFA3AC195A3FA742C1968794DC0773508D"
-      },
-      "target": {
-        "path": "app/output/release-candidate-de-fr-lesen-vortrag-20261202-v2/assets/de-fr-lesen-vortrag/storm-kind.html",
-        "bytes": 3390,
-        "sha256": "EE5CE467CA04F5612CE2C657A4A07EAFA3AC195A3FA742C1968794DC0773508D"
-      }
-    },
-    {
-      "case": "storm",
-      "role": "child",
-      "format": "pdf",
-      "source": {
-        "path": "output/koordination-20261202/class7-ready-output-preparation/de-fr/actual-runtime-review/storm-child/output.pdf",
-        "bytes": 43267,
-        "sha256": "8E09CF79E5EE041669304D91A2EC0F11300EF76B94F2784BD76AF502A346A71F"
-      },
-      "target": {
-        "path": "app/output/release-candidate-de-fr-lesen-vortrag-20261202-v2/assets/de-fr-lesen-vortrag/storm-kind.pdf",
-        "bytes": 43267,
-        "sha256": "8E09CF79E5EE041669304D91A2EC0F11300EF76B94F2784BD76AF502A346A71F"
-      }
-    },
-    {
-      "case": "storm",
-      "role": "adult",
-      "format": "html",
-      "source": {
-        "path": "output/koordination-20261202/class7-ready-output-preparation/de-fr/delta-v3/local-output-storm-adult/index.html",
-        "bytes": 7173,
-        "sha256": "DC7314EA6AA9746E1E4875F7CF1B9E01A79100CFB6BB4B3664A0EB0D44C22923"
-      },
-      "target": {
-        "path": "app/output/release-candidate-de-fr-lesen-vortrag-20261202-v2/assets/de-fr-lesen-vortrag/storm-begleitung.html",
-        "bytes": 7173,
-        "sha256": "DC7314EA6AA9746E1E4875F7CF1B9E01A79100CFB6BB4B3664A0EB0D44C22923"
-      }
-    },
-    {
-      "case": "storm",
-      "role": "adult",
-      "format": "pdf",
-      "source": {
-        "path": "output/koordination-20261202/class7-ready-output-preparation/de-fr/actual-runtime-review/storm-adult/output.pdf",
-        "bytes": 38013,
-        "sha256": "02E5B2BB2BC6C508E222067C975A4464EE452F07399F367B78DA590EE053EDED"
-      },
-      "target": {
-        "path": "app/output/release-candidate-de-fr-lesen-vortrag-20261202-v2/assets/de-fr-lesen-vortrag/storm-begleitung.pdf",
-        "bytes": 38013,
-        "sha256": "02E5B2BB2BC6C508E222067C975A4464EE452F07399F367B78DA590EE053EDED"
-      }
-    },
-    {
-      "case": "paris",
-      "role": "child",
-      "format": "html",
-      "source": {
-        "path": "output/koordination-20261202/class7-ready-output-preparation/de-fr/local-output-paris/child/index.html",
-        "bytes": 3400,
-        "sha256": "251C9C4E0B2A085032EE7DCEB658869F51174F7E42370230B6D4F0033A1211D2"
-      },
-      "target": {
-        "path": "app/output/release-candidate-de-fr-lesen-vortrag-20261202-v2/assets/de-fr-lesen-vortrag/paris-kind.html",
-        "bytes": 3400,
-        "sha256": "251C9C4E0B2A085032EE7DCEB658869F51174F7E42370230B6D4F0033A1211D2"
-      }
-    },
-    {
-      "case": "paris",
-      "role": "child",
-      "format": "pdf",
-      "source": {
-        "path": "output/koordination-20261202/class7-ready-output-preparation/de-fr/actual-runtime-review/paris-child/output.pdf",
-        "bytes": 43988,
-        "sha256": "84D6D1A7700919EAE1BE34D3198BC6D8405C227BDBA2EB6B15507B7A4FA9D48D"
-      },
-      "target": {
-        "path": "app/output/release-candidate-de-fr-lesen-vortrag-20261202-v2/assets/de-fr-lesen-vortrag/paris-kind.pdf",
-        "bytes": 43988,
-        "sha256": "84D6D1A7700919EAE1BE34D3198BC6D8405C227BDBA2EB6B15507B7A4FA9D48D"
-      }
-    },
-    {
-      "case": "paris",
-      "role": "adult",
-      "format": "html",
-      "source": {
-        "path": "output/koordination-20261202/class7-ready-output-preparation/de-fr/local-output-paris/adult/index.html",
-        "bytes": 4219,
-        "sha256": "653B78710FF27E9B861AD7E68F2381B7E50118B6D35745AC7589230A5D93C826"
-      },
-      "target": {
-        "path": "app/output/release-candidate-de-fr-lesen-vortrag-20261202-v2/assets/de-fr-lesen-vortrag/paris-begleitung.html",
-        "bytes": 4219,
-        "sha256": "653B78710FF27E9B861AD7E68F2381B7E50118B6D35745AC7589230A5D93C826"
-      }
-    },
-    {
-      "case": "paris",
-      "role": "adult",
-      "format": "pdf",
-      "source": {
-        "path": "output/koordination-20261202/class7-ready-output-preparation/de-fr/actual-runtime-review/paris-adult/output.pdf",
-        "bytes": 33684,
-        "sha256": "7498B82764A675CE27BDEED16DFD99296FF9AF7C40868A125B970C182D2DAEAA"
-      },
-      "target": {
-        "path": "app/output/release-candidate-de-fr-lesen-vortrag-20261202-v2/assets/de-fr-lesen-vortrag/paris-begleitung.pdf",
-        "bytes": 33684,
-        "sha256": "7498B82764A675CE27BDEED16DFD99296FF9AF7C40868A125B970C182D2DAEAA"
-      }
-    }
-  ],
-  "changedExisting": [
-    "RELEASE-CHECK.json",
-    "catalog.js",
-    "index.html"
-  ],
-  "unchangedExisting": 155,
-  "counts": {
+  "previousReleaseCheck": {
+    "path": "app/output/release-candidate-de-fr-lesen-vortrag-20261202-final-reviewed/RELEASE-CHECK.json",
+    "bytes": 11962,
+    "sha256": "733D37466D75AF61501BB49EB21294F205B5040101742DE06C86B9F8F0AC52FD"
+  },
+  "scope": "Only separate school/grade controls on existing Gym6/Gym7 and locked school placeholders; catalog/tasks/points/assets/state/import byte-identical. No new grade/curriculum/account acceptance.",
+  "inventory": {
     "files": 166,
     "topics": 260,
-    "tasks": 1099,
-    "addedAppTaskPoints": 0
+    "tasks": 1099
   },
-  "pending": [
-    "Independent final actual-package check",
-    "Git/Pages, exact HTTPS bodies and public UI",
-    "Physical print, actual learner performance and annual acceptance"
-  ],
-  "historicalCandidateReleaseCheck": {
-    "path": "app/output/release-candidate-de-fr-lesen-vortrag-20261202-v2/RELEASE-CHECK.json",
-    "bytes": 6102,
-    "sha256": "6F090A2A10011C5591BB79CB67AD68A171DAF170DFCEEB2F4D9234C936AA6105"
-  },
-  "localRuntimeAccepted": true,
-  "localEvidence": {
-    "adoption": {
-      "path": "output/koordination-20261202/de-fr-public-output-preparation/delta-v2/root-runtime-adoption.json",
-      "bytes": 3792,
-      "sha256": "5E63B142A5CEF9143F3D36966D14AE4B8C5818E8CB52B02D434D6FF8AF641B9B"
-    },
-    "review": {
-      "path": "output/koordination-20261202/de-fr-public-output-preparation/delta-v2/independent-actual-runtime-review/review.json",
-      "bytes": 3236,
-      "sha256": "885D6CEEE26DC27C15B4F025261EC1E04F25C46594B93C0A1A127377640C18F0"
-    },
-    "independentManifest": {
-      "path": "output/koordination-20261202/de-fr-public-output-preparation/delta-v2/independent-actual-runtime-review/manifest.json",
-      "bytes": 69241,
-      "sha256": "49C8EFF11FCFE39D92BC588AAFB789901476DEAF9EEB99AD7ECB4B63AA68C624"
-    },
-    "qualifications": {
-      "scope": "Two new Gym7 material accesses; twelve role viewport views1280/320/390, four actual HTML routes, nine subject overview and fifteen fully opened precise source rows; narrow synthetic new-ID/old-answer backup-import-reload only.",
-      "measured": [
-        {
-          "kind": "roles",
-          "views": 12,
-          "rectangles": 313,
-          "hits": 2817
-        },
-        {
-          "kind": "subject-overview",
-          "views": 9,
-          "rectangles": 48,
-          "hits": 432
-        },
-        {
-          "kind": "opened-source-rows",
-          "views": 15,
-          "rectangles": 111,
-          "hits": 999
-        }
-      ],
-      "geometryTotals": {
-        "rectangles": 472,
-        "hits": 4248
-      },
-      "newAppOverviewA4s": 4,
-      "newAppOverviewPagesSeen": 4,
-      "oldRolePdfReuse": "Four accepted PDFs/five pages unchanged, qualified prior StormAdultV3 print parity; not regenerated.",
-      "mainProcessExitCode": 1,
-      "narrowBackupExitCode": 0,
-      "processLimit": "Failed hidden-selector mini and filtered-old-topic main harness preserved; positive mini and isolated backup close only those scopes, no retrospective whole Exit0.",
-      "screens": "Representative scroll excerpts; complete relevant text reachability separately measured, no whole-device pass.",
-      "usage": "Storm complete same edition poem required,6 preparation/16 observed recitation separate. Paris original2026/25December details checked before use, missing fields open; expectation before help/source; separate writing paper.",
-      "externalSourceNavigation": false,
-      "physicalPrintAccepted": false,
-      "physicalDeviceAccepted": false,
-      "nativePdfPaintingAccepted": false,
-      "actualLearnerAccepted": false,
-      "wholeSubjectAccepted": false,
-      "annualAccepted": false
-    },
-    "acceptedLocalRoles": {
-      "path": "output/koordination-20261202/class7-ready-output-preparation/de-fr/root-local-output-adoption.json",
-      "sha256": "1A28095C3244CD42F4BBEC642349E1C10474D20F02A6A8D1E92109E31CFD6B61",
-      "bytes": 6822
-    },
-    "sourceAssets": [
-      {
-        "path": "output/koordination-20261202/class7-ready-output-preparation/de-fr/local-output-storm/child/index.html",
-        "bytes": 3390,
-        "sha256": "EE5CE467CA04F5612CE2C657A4A07EAFA3AC195A3FA742C1968794DC0773508D"
-      },
-      {
-        "path": "output/koordination-20261202/class7-ready-output-preparation/de-fr/actual-runtime-review/storm-child/output.pdf",
-        "bytes": 43267,
-        "sha256": "8E09CF79E5EE041669304D91A2EC0F11300EF76B94F2784BD76AF502A346A71F"
-      },
-      {
-        "path": "output/koordination-20261202/class7-ready-output-preparation/de-fr/delta-v3/local-output-storm-adult/index.html",
-        "bytes": 7173,
-        "sha256": "DC7314EA6AA9746E1E4875F7CF1B9E01A79100CFB6BB4B3664A0EB0D44C22923"
-      },
-      {
-        "path": "output/koordination-20261202/class7-ready-output-preparation/de-fr/actual-runtime-review/storm-adult/output.pdf",
-        "bytes": 38013,
-        "sha256": "02E5B2BB2BC6C508E222067C975A4464EE452F07399F367B78DA590EE053EDED"
-      },
-      {
-        "path": "output/koordination-20261202/class7-ready-output-preparation/de-fr/local-output-paris/child/index.html",
-        "bytes": 3400,
-        "sha256": "251C9C4E0B2A085032EE7DCEB658869F51174F7E42370230B6D4F0033A1211D2"
-      },
-      {
-        "path": "output/koordination-20261202/class7-ready-output-preparation/de-fr/actual-runtime-review/paris-child/output.pdf",
-        "bytes": 43988,
-        "sha256": "84D6D1A7700919EAE1BE34D3198BC6D8405C227BDBA2EB6B15507B7A4FA9D48D"
-      },
-      {
-        "path": "output/koordination-20261202/class7-ready-output-preparation/de-fr/local-output-paris/adult/index.html",
-        "bytes": 4219,
-        "sha256": "653B78710FF27E9B861AD7E68F2381B7E50118B6D35745AC7589230A5D93C826"
-      },
-      {
-        "path": "output/koordination-20261202/class7-ready-output-preparation/de-fr/actual-runtime-review/paris-adult/output.pdf",
-        "bytes": 33684,
-        "sha256": "7498B82764A675CE27BDEED16DFD99296FF9AF7C40868A125B970C182D2DAEAA"
-      }
-    ],
-    "a4Reuse": "Four original accepted PDFs/five pages, qualified by actual StormAdultV3 print parity; no new physical print or learner acceptance."
-  },
-  "publicDeliveryAccepted": false,
-  "publication": {
-    "status": "PENDING_FINAL_PACKAGE_REVIEW_GIT_PAGES_HTTPS_AND_PUBLIC_UI",
-    "parent": "15d95a7d543be5fec4c8dea894f5b4458f79b0a1",
-    "parentTree": "667a4da99ce182eb97cb583c4a3008c6c0dd3959",
-    "rollbackCommit": "15d95a7d543be5fec4c8dea894f5b4458f79b0a1",
-    "publicUrlsReached": false
-  },
+  "preservedPriorEvidence": "Qualified local adapter context/view and tested Gym6/Gym7 backup/import runtime accepted by the bound Root adoption; source hint reachable after scroll, not the whole paragraph always unobscured. Prior159 assets and four DE/FR PDFs/five pages reused only under exact body parity. Public delivery, physical devices/print, native PDF painting, actual learner performance, whole subject and year remain unaccepted.",
+  "adapterRuntimeAccepted": true,
+  "backupImportAcceptedByThisRelease": true,
+  "publicAccepted": false,
   "physicalPrintAccepted": false,
-  "physicalDeviceAccepted": false,
   "actualLearnerAccepted": false,
   "wholeSubjectAccepted": false,
-  "annualAccepted": false
+  "annualAccepted": false,
+  "requiredGates": [
+    "Independent actual final RC-only package review",
+    "Git/Pages, exact HTTPS and public UI for this release",
+    "Physical devices/print, actual learner performance, whole subject/year remain unaccepted"
+  ],
+  "historicalCandidateReleaseCheck": {
+    "path": "app/output/release-candidate-school-grade-adapter-20261202-v1/RELEASE-CHECK.json",
+    "bytes": 2012,
+    "sha256": "482960B95F106940C4A76416D2456BC7A0B14F3CFA7C455D381892287D8633CA"
+  },
+  "localRuntimeAccepted": true,
+  "backupImportAcceptedInTestedModes": true,
+  "backupImportVerificationScope": "Gym7 version1/profile lotte including one legacy restore; Gym6 version2/profile+schoolMode gymnasium-6. Two actual downloaded filled exports restored after different own UI values, with reload. Two crossgrade rejections, native cancel, async read switch and separately instrumented confirm guard preserve both raw storages; synthetic fixtures only.",
+  "localEvidence": {
+    "adoption": {
+      "path": "output/koordination-20261202/website-structure-current-preparation/adapter-v1/root-runtime-adoption.json",
+      "bytes": 7689,
+      "sha256": "138F923BBD5D7C6239D4548A321849FC1BBD5DE4D3C8F5997CDAFC5B2BDB4C1A"
+    },
+    "review": {
+      "path": "output/koordination-20261202/website-structure-current-preparation/adapter-v1/independent-actual-runtime-review/review.json",
+      "bytes": 3708,
+      "sha256": "862199756380E68C5095F76FDDC1004755DC75A1D817C0B76C03ECE990E7B8B5"
+    },
+    "independentManifest": {
+      "path": "output/koordination-20261202/website-structure-current-preparation/adapter-v1/independent-actual-runtime-review/manifest.json",
+      "bytes": 49138,
+      "sha256": "C261518B0E9EF1652040349F00AFEC7D241B939CF21191B611620D8578C6D1B6"
+    },
+    "result": {
+      "path": "output/koordination-20261202/website-structure-current-preparation/adapter-v1/runtime-review-preparation/actual-main/result.json",
+      "bytes": 1459600,
+      "sha256": "9E638C50FA16C3A338D4E51874EA480EEA321CB332169695B64276BC941FE71E"
+    },
+    "pilotAdoption": {
+      "path": "output/koordination-20261202/website-structure-current-preparation/adapter-v1/runtime-review-preparation/root-pilot-adoption.json",
+      "bytes": 2001,
+      "sha256": "E40CA74F63906A3F46D08051CEC8438819D1AAF69A0F9AF4900FAC851F2CEE96"
+    },
+    "mainAuthority": {
+      "path": "output/koordination-20261202/website-structure-current-preparation/adapter-v1/runtime-review-preparation/root-main-runtime-start.json",
+      "bytes": 2586,
+      "sha256": "AC4E429360578FE040892423EC39EB0F8E8B87D558DC78245B0F132458C22A3C"
+    },
+    "mainProcess": {
+      "path": "output/koordination-20261202/website-structure-current-preparation/adapter-v1/runtime-review-preparation/root-main-run-process.json",
+      "bytes": 1400,
+      "sha256": "72621A73AE47EBEA84FFA0FE87AB54B67754B1754A438C57E02D218BD1ADF4C2"
+    },
+    "rootPersonallyViewedScreens": [
+      {
+        "path": "output/koordination-20261202/website-structure-current-preparation/adapter-v1/runtime-review-preparation/actual-main/gym7-1280-source-hint.png",
+        "bytes": 74701,
+        "sha256": "E4AF51D55F33DF8894EA13930BD66A81468FB7DAC0C172D61FDA23D6EAE666E7"
+      },
+      {
+        "path": "output/koordination-20261202/website-structure-current-preparation/adapter-v1/runtime-review-preparation/actual-main/gym7-1280.png",
+        "bytes": 73675,
+        "sha256": "07F24EEB50E2B2093787376A0ABEB860E0D44F463B81135419A1598DF4766E15"
+      },
+      {
+        "path": "output/koordination-20261202/website-structure-current-preparation/adapter-v1/runtime-review-preparation/actual-main/gym7-320-source-hint.png",
+        "bytes": 44644,
+        "sha256": "DFC44CEFF4774C98E0067D82652210A109FCA114081059264238B1D4AEF362BA"
+      },
+      {
+        "path": "output/koordination-20261202/website-structure-current-preparation/adapter-v1/runtime-review-preparation/actual-main/gym7-320.png",
+        "bytes": 45248,
+        "sha256": "F80A7BF90B9B1FF8DBCC707DA0BA5D74D521AEE25FFFB1D5742BC86491561534"
+      },
+      {
+        "path": "output/koordination-20261202/website-structure-current-preparation/adapter-v1/runtime-review-preparation/actual-main/gym7-390-source-hint.png",
+        "bytes": 50140,
+        "sha256": "9ED1ACB5A339AC3D559BD734AE761AC8346557CB67C943535A6FEFF496B6007C"
+      },
+      {
+        "path": "output/koordination-20261202/website-structure-current-preparation/adapter-v1/runtime-review-preparation/actual-main/gym7-390.png",
+        "bytes": 50465,
+        "sha256": "FECBFC221D48FE2A2F10BAF7665E11E41029FEFF287625285A5A9BB4DAFF47EC"
+      },
+      {
+        "path": "output/koordination-20261202/website-structure-current-preparation/adapter-v1/runtime-review-preparation/actual-main/gym6-1280-source-hint.png",
+        "bytes": 92150,
+        "sha256": "BA253CDB5C43256C79DC58EEAADA901CC78A5491E625ABF369BB4D43EA2EFB94"
+      },
+      {
+        "path": "output/koordination-20261202/website-structure-current-preparation/adapter-v1/runtime-review-preparation/actual-main/gym6-1280.png",
+        "bytes": 85606,
+        "sha256": "F7C013705163BC4C23AC1A8B28236C9CE4CD4327DC39A21FD1002BF5A38A5E7C"
+      },
+      {
+        "path": "output/koordination-20261202/website-structure-current-preparation/adapter-v1/runtime-review-preparation/actual-main/gym6-320-source-hint.png",
+        "bytes": 46565,
+        "sha256": "AF8F1EF0B749C44FBFF284B297278F6994BC770759C86F01E9C7C7CDBAA42B5F"
+      },
+      {
+        "path": "output/koordination-20261202/website-structure-current-preparation/adapter-v1/runtime-review-preparation/actual-main/gym6-320.png",
+        "bytes": 45869,
+        "sha256": "554907D9C8852953BA2AB9AA97138EE9D57A08AA97891A0EC9DFD2ED9E41E9D8"
+      },
+      {
+        "path": "output/koordination-20261202/website-structure-current-preparation/adapter-v1/runtime-review-preparation/actual-main/gym6-390-source-hint.png",
+        "bytes": 50644,
+        "sha256": "E57E30B0B48E832002E2F6587B7900DE8DCE16DB1A853247AE5517E9336AFC3C"
+      },
+      {
+        "path": "output/koordination-20261202/website-structure-current-preparation/adapter-v1/runtime-review-preparation/actual-main/gym6-390.png",
+        "bytes": 50375,
+        "sha256": "A03A2512EA1AB4C7C131E695C70276771473025F0588C5F4C804D1E7A111FCAB"
+      }
+    ],
+    "contextViews": 6,
+    "sourceHint": {
+      "completeLineRectangles": 46,
+      "hits": 414,
+      "reachableAfterScroll": true,
+      "wholeParagraphAlwaysUnobscured": false
+    },
+    "stateChecks": {
+      "nontrivialActualExportRestores": 2,
+      "legacyRestore": 1,
+      "crossgradeRejections": 2,
+      "nativeCancel": 1,
+      "asyncFileReadSwitchGuard": 1,
+      "instrumentedConfirmGuard": 1,
+      "foreignRawStoragePreserved": true
+    },
+    "printMediumRoleContextRecords": 4,
+    "runtimeVersions": {
+      "node": "v24.19.0",
+      "chrome": "158.0.8127.37",
+      "playwright": "1.62.1"
+    },
+    "limitations": [
+      "Confirm guard instrumented; native cancel separate",
+      "Mobile source hint reachable after scroll, not whole paragraph always unobscured",
+      "Print medium DOM only; historical assets/PDF qualified reuse",
+      "Synthetic fixture answers only"
+    ],
+    "qualifiedOldAssetsPdfAndPrintRules": "159 assets and prior four DE/FR PDFs/five pages only qualified body-parity reuse; no new PDF painting or whole-paper-layout pass."
+  },
+  "publication": {
+    "status": "PENDING_FINAL_PACKAGE_REVIEW_GIT_PAGES_HTTPS_AND_PUBLIC_UI",
+    "parent": "7c062f4c7101c4cacea112a492e188c58b170384",
+    "parentTree": "e8edc356be2edc3f196e3e2cc5aa0fb94ba4b09f",
+    "rollbackCommit": "7c062f4c7101c4cacea112a492e188c58b170384",
+    "publicUrlsReached": false
+  },
+  "physicalDeviceAccepted": false,
+  "nativePdfAccepted": false,
+  "nativePdfPaintingAccepted": false
 }

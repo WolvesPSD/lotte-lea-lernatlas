@@ -5,14 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light">
   <title>Lotte & Lea – Lernraum</title>
-  <link rel="stylesheet" href="styles.css?v=2026.12.02-de-fr-lesen-vortrag.1">
+  <link rel="stylesheet" href="styles.css?v=2026.12.02-schulart-klassenwahl.1">
 </head>
 <body>
   <a class="skip-link" href="#main">Zum Inhalt</a>
   <header class="site-header">
     <div class="brand"><span class="brand-mark" aria-hidden="true">L<span class="brand-dot">·</span>L</span><span>Lotte & Lea <small>Familien-Lernraum</small></span></div>
     <button class="adult-entry" type="button" data-nav="adult">Für Erwachsene</button>
-    <div class="header-context" role="group" aria-label="Schulart und Jahrgang wählen"><label class="school-type-label" for="school-type">Schulart und Jahrgang</label><select id="school-type" aria-label="Schulart und Jahrgang wählen"><option value="gymnasium">Gymnasium · Klasse 7</option><option value="gymnasium-6">Gymnasium · Klasse 6</option><option value="regelschule">Regelschule · in Vorbereitung</option><option value="gemeinschaftsschule">Gemeinschaftsschule · in Vorbereitung</option><option value="gesamtschule">Gesamtschule · in Vorbereitung</option></select><span class="device-chip">● Ohne Cloud</span></div>
+    <div class="header-context" role="group" aria-label="Schulart und Klasse wählen"><select id="school-type" aria-label="Interner Schulart- und Klassenkontext" hidden tabindex="-1" aria-hidden="true"><option value="gymnasium">Gymnasium · Klasse 7</option><option value="gymnasium-6">Gymnasium · Klasse 6</option><option value="regelschule">Regelschule · in Vorbereitung</option><option value="gemeinschaftsschule">Gemeinschaftsschule · in Vorbereitung</option><option value="gesamtschule">Gesamtschule · in Vorbereitung</option></select><span class="context-field"><label class="school-type-label" for="school-choice">Schulart</label><select id="school-choice" class="context-select" aria-describedby="context-scope-note"><option value="">Schulart wählen</option><option value="gymnasium">Gymnasium</option><option value="regelschule">Regelschule · in Vorbereitung</option><option value="gemeinschaftsschule">Gemeinschaftsschule · in Vorbereitung</option><option value="gesamtschule">Gesamtschule · in Vorbereitung</option></select></span><span class="context-field"><label class="school-type-label" for="grade-choice">Klasse</label><select id="grade-choice" class="context-select" aria-describedby="context-selection-status context-scope-note"><option value="">Klasse wählen</option><option value="6">6</option><option value="7">7</option></select></span><span id="context-selection-status" class="context-selection-status" role="status" aria-live="polite"></span><span class="device-chip">● Ohne Cloud</span></div>
     <nav aria-label="Hauptnavigation">
       <button type="button" data-nav="home"><span aria-hidden="true">⌂</span> Start</button>
       <button type="button" data-nav="choose"><span aria-hidden="true">▦</span> Themen</button>
@@ -23,7 +23,7 @@
   </header>
   <main id="main" tabindex="-1">
     <div id="release-status" class="status-banner" role="status">Interner Technikstand · noch keine vollständige Jahresversion.</div>
-    <p id="release-version" class="release-version">Paketversion 2026.12.02-de-fr-lesen-vortrag.1</p>
+    <p id="release-version" class="release-version">Paketversion 2026.12.02-schulart-klassenwahl.1</p>
     <div id="voice-help" class="voice-help" role="group" aria-label="Akustische Hilfe">
       <button id="voice-guide-overview" type="button" data-voice-guide="overview" aria-pressed="false">Einführung hören</button>
       <button id="voice-guide-area" type="button" data-voice-guide="home" aria-pressed="false">Start erklären</button>
@@ -52,6 +52,7 @@
     </section>
     <section id="choose-view" class="view" hidden aria-labelledby="choose-heading">
       <div class="section-heading"><p id="choose-grade-label" class="eyebrow">Gymnasium · Klasse 7</p><h1 id="choose-heading">Was steht heute an?</h1><p id="choose-description">Intern geprüfte Übungsmodule werden hier nach Prüfung auswählbar.</p></div>
+      <p id="context-scope-note" class="context-scope-note">Die Angebote beziehen sich auf Thüringer Quellen. Andere Bundesländer sind nicht abgeglichen. Jahrgang und Lehrplanquelle stehen beim Angebot; welche Themen ihr gerade im Unterricht behandelt, ist hier nicht bekannt. Freiwillig bezeichnet die Wahl einer Übung, nicht den Status eines Fachs. Weitere Klassen und Schularten sind in Vorbereitung.</p>
       <div class="topic-search"><label for="topic-search-input">Thema suchen</label><div class="topic-search-controls"><input id="topic-search-input" type="search" autocomplete="off" placeholder="Zum Beispiel Prozent, Deutsch oder Quellen"><button id="topic-search-clear" type="button">Suche löschen</button></div><div id="topic-stage-controls" class="topic-stage-controls"><label for="topic-stage-filter">Jahrgang und Zielstand</label><select id="topic-stage-filter"><option value="grade7-and-flex">Startauswahl · Klasse 7 und 7/8</option><option value="all">Alle Angebote</option><option value="grade7">Klasse 7</option><option value="grade6-review">Grundlagen Klasse 6</option><option value="grade78-flex">Zielstand Klasse 7/8</option><option value="grade8-outlook">Zielstand Ende Klasse 8</option><option value="additional-unclear">Fach- oder Planzuordnung offen</option></select></div><p id="topic-search-status" role="status" aria-live="polite"></p><p id="topic-stage-note"></p></div>
       <div class="choose-workspace"><div id="topic-list" class="subject-groups"></div>
       <aside class="selection-bar" aria-label="Deine Lernroute"><div><h2>Deine Lernroute</h2><p id="selection-summary" aria-live="polite"></p><p id="selection-by-subject" class="selection-detail"></p><ol id="selected-route-list"></ol></div><button class="primary" id="start-learning" type="button">Lerneinheit öffnen</button></aside></div>
@@ -82,6 +83,6 @@
   </main>
   <footer><span>Lotte & Lea · Familienversion</span><button type="button" data-nav="feedback">Rückmeldung</button></footer>
   <div id="print-surface" aria-hidden="true"></div>
-  <script src="catalog.js?v=2026.12.02-de-fr-lesen-vortrag.1"></script><script src="language-support.js?v=2026.12.02-de-fr-lesen-vortrag.1"></script><script src="contact.js?v=2026.12.02-de-fr-lesen-vortrag.1"></script><script src="app.js?v=2026.12.02-de-fr-lesen-vortrag.1"></script>
+  <script src="catalog.js?v=2026.12.02-schulart-klassenwahl.1"></script><script src="language-support.js?v=2026.12.02-schulart-klassenwahl.1"></script><script src="contact.js?v=2026.12.02-schulart-klassenwahl.1"></script><script src="app.js?v=2026.12.02-schulart-klassenwahl.1"></script>
 </body>
 </html>

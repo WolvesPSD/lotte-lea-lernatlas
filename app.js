@@ -9,7 +9,8 @@
   const params = new URLSearchParams(window.location.search);
   const preview = params.get('preview') === '1';
   const supportedSchoolTypes = new Set(['gymnasium', 'gymnasium-6', 'regelschule', 'gemeinschaftsschule', 'gesamtschule']);
-  let activeSchoolType = supportedSchoolTypes.has(params.get('school')) ? params.get('school') : params.get('profile') === 'lea' ? 'regelschule' : 'gymnasium';
+  const requestedSchoolType = params.get('school');
+  let activeSchoolType = requestedSchoolType === null ? (params.get('profile') === 'lea' ? 'regelschule' : 'gymnasium') : supportedSchoolTypes.has(requestedSchoolType) ? requestedSchoolType : null;
   let activeProfile = activeSchoolType === 'gymnasium' || activeSchoolType === 'gymnasium-6' ? 'lotte' : 'lea';
   let activeGymMode = activeSchoolType === 'gymnasium-6' ? 'gymnasium-6' : 'gymnasium';
   const hasMaterialGuide = topic => topic != null && Object.hasOwn(topic, 'materialGuide');
@@ -482,8 +483,36 @@
     if (heading) { heading.tabIndex = -1; heading.focus({ preventScroll: true }); }
   }
   document.querySelectorAll('[data-nav]').forEach(el => el.addEventListener('click', () => show(el.dataset.nav)));
+  // Closed UI adapter: these are existing contexts, not a new grade/content registry.
+  function adapterMode(school, grade) {
+    if (school === 'gymnasium') return grade === '6' ? 'gymnasium-6' : grade === '7' ? 'gymnasium' : null;
+    return ['regelschule', 'gemeinschaftsschule', 'gesamtschule'].includes(school) && grade === '' ? school : null;
+  }
+  function syncContextControls(mode) {
+    const gym = mode === 'gymnasium' || mode === 'gymnasium-6';
+    $('#school-choice').value = gym ? 'gymnasium' : supportedSchoolTypes.has(mode) ? mode : '';
+    $('#grade-choice').value = gym ? mode === 'gymnasium-6' ? '6' : '7' : '';
+    $('#grade-choice').disabled = !gym;
+    $('#grade-choice').options[0].textContent = gym ? 'Klasse wählen' : 'Noch keine Klasse verfügbar';
+    $('#context-selection-status').textContent = gym ? '' : mode ? 'Für diese Schulart ist noch kein Klassenbereich freigegeben.' : 'Diese Auswahl ist nicht verfügbar. Bitte Schulart und Klasse wählen.';
+  }
+  function closeUnavailableContext() {
+    activeSchoolType = null; activeProfile = 'lea';
+    document.body.dataset.profile = 'lea'; delete document.body.dataset.gymnasiumGrade;
+    $('#school-type').value = ''; syncContextControls(null);
+    $('#release-status').textContent = 'Für diese Auswahl ist noch kein geprüfter Lernbereich freigegeben.';
+    $('#choose-grade-label').textContent = 'Auswahl nicht verfügbar';
+    for (const id of ['print-surface','topic-list','subject-list','topic-tabs','work-content','adult-content','parent-source-list']) $('#' + id).replaceChildren();
+    delete document.body.dataset.printMode;
+    show('lea');
+  }
+  function commitContextControls() {
+    const mode = adapterMode($('#school-choice').value, $('#grade-choice').value);
+    if (mode === null) { closeUnavailableContext(); return; }
+    selectSchoolType(mode);
+  }
   function selectSchoolType(schoolType) {
-    if (!supportedSchoolTypes.has(schoolType)) return;
+    if (!supportedSchoolTypes.has(schoolType)) { closeUnavailableContext(); return; }
     const profile = schoolType === 'gymnasium' || schoolType === 'gymnasium-6' ? 'lotte' : 'lea';
     const nextGymMode = schoolType === 'gymnasium-6' ? 'gymnasium-6' : 'gymnasium';
     activeSchoolType = schoolType;
@@ -497,6 +526,7 @@
     document.body.dataset.profile = profile;
     document.body.dataset.gymnasiumGrade = activeGymMode === 'gymnasium-6' ? '6' : '7';
     $('#school-type').value = schoolType;
+    syncContextControls(schoolType);
     $('#release-status').textContent = profile === 'lea'
       ? 'Für diese Schulart sind noch keine eigens abgeglichenen Aufgaben freigegeben.'
       : preview ? 'Interner Prüfmodus · diese Ansicht kann ungeprüfte Aufgaben enthalten.'
@@ -531,6 +561,12 @@
     show(profile === 'lea' ? 'lea' : 'home');
   }
   $('#school-type').addEventListener('change', event => selectSchoolType(event.target.value));
+  $('#school-choice').addEventListener('change', () => {
+    if ($('#school-choice').value === 'gymnasium') $('#grade-choice').value = activeGymMode === 'gymnasium-6' ? '6' : '7';
+    else $('#grade-choice').value = '';
+    commitContextControls();
+  });
+  $('#grade-choice').addEventListener('change', commitContextControls);
   document.querySelectorAll('[data-school-type]').forEach(el => el.addEventListener('click', () => selectSchoolType(el.dataset.schoolType)));
   $('.source-jump').addEventListener('click', () => { $('.source-panel').open = true; $('#sources-heading').scrollIntoView({ block: 'start' }); });
   const adultJumpTargets = { sources: '#sources-heading', print: '#print-children', backup: '#backup-heading' };

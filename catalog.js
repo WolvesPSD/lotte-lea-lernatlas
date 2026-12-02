@@ -1,5 +1,5 @@
 window.LOTTE_CATALOG = {
-  "version": "2026.12.02-geografie-gewinnungswege.2",
+  "version": "2026.12.02-de-solo-en-planabschluss.1",
   "status": "familienversion",
   "subjects": [
     {
@@ -9748,7 +9748,7 @@ window.LOTTE_CATALOG = {
           "Beginne auf Englisch mit einem Vorschlag und einer Frage. Höre zu und frage nach, wenn etwas unklar ist.",
           "Reagiere auf die neue Termin- und Materialinformation. Vereinbart einen tatsächlich möglichen ersten Schritt; versprecht keinen fertigen Druck.",
           "Freiwilliger Zusatz · 0 Punkte. Wenn ihr euch auf einen machbaren ersten Entwurf geeinigt habt und digital beginnen wollt, bleib beim selben Gespräch: Sag auf Englisch, womit du als A anfangen möchtest. Lass B eine eigene Idee für denselben Anfang sagen und hör zu. Stimme der Idee dann auf Englisch zu oder lehne sie ab. Sag so, dass klar ist, auf welche Idee du antwortest. Ihr dürft dieselbe Idee haben. Du darfst bei deiner Idee bleiben oder wechseln. Einen Grund kannst du nennen, wenn du möchtest. Wenn du Hilfe brauchst: I’d like to start with … · Could you say that again? · Yes, let’s start with … · I’d rather start with … . Ohne geeignetes Gegenüber kannst du deine Idee vorbereiten. Die Wechselrede bleibt dann offen. Für den Zusatz musst du nichts aufschreiben, aufnehmen, herstellen oder Persönliches erzählen.",
-          "Schließe mit Tag, Uhrzeit, Ort und erstem Schritt. Notiere danach in Aufgabe B die vereinbarten Fakten."
+          "Schließe mit Tag, Uhrzeit, Ort und erstem Schritt. Freiwilliger Zusatz · 0 Zusatzpunkte · Zeige, was du meinst. Bleib beim selben Gespräch. Wenn du am Ende euren vereinbarten Plan auf Englisch zusammenfasst, überlege: Was möchtest du B dabei besonders deutlich machen? Wähle selbst eine passende Weise, mit der du deine englischen Worte ohne weitere Worte unterstützen kannst. Du könntest zum Beispiel auf die passende Stelle deiner eigenen Karte A zeigen oder die Karte so hinlegen, dass B diese Stelle erkennen kann. Eine andere für dich mögliche Weise ist genauso willkommen. Verbinde dein Zeigen oder Verweisen mit deiner englischen Zusammenfassung. Mache deutlich, was du meinst. Nutze nur das, was ihr wirklich vereinbart habt. Lass B antworten. Wenn du etwas klären möchtest, frage auf Englisch nach. Ob dein Hinweis B geholfen hat, zeigt sich erst an eurer wirklichen Verständigung; die Antwort steht nicht vorher fest. Hilfe bei Bedarf: Welche Stelle passt zu deinen Worten? Kann B erkennen, worauf du dich beziehst? Du kannst die Wort- und Satzhilfe deiner Karte A nutzen. Es gibt keine vorgeschriebene Geste oder Körperhaltung. Wenn keine passende Weise möglich ist, lass diesen Zusatz aus. Ohne eine geeignete Person für B kannst du deinen Hinweis und deine Worte vorbereiten; das gemeinsame Gespräch bleibt dann offen. Deine Karte A genügt: Du brauchst kein fertiges Poster und keine Aufnahme. Notiere danach in Aufgabe B die vereinbarten Fakten."
         ],
         "observationMax": 12,
         "observationLabel": "Gespräch",
@@ -9757,7 +9757,15 @@ window.LOTTE_CATALOG = {
           "Freiwilliger Anschluss im selben Poster-Gespräch · 0 Zusatzpunkte. Geben Sie A nur die Kinderansicht. Die verdeckte B-Karte und diese Begleitung bleiben getrennt. Die B-Angaben zu Verfügbarkeit und Ausstattung werden wie bisher erst im Gespräch bekannt. Die beiden schriftlichen Aufgaben behalten je 4 Punkte. Das bestehende Gesprächsraster bis 12 Punkte gilt weiter. Die folgende Rückmeldung zum Zusatz erfolgt ausserhalb dieses Rasters.",
           "Im selben Gespräch vor der bisherigen Zusammenfassung: Sobald der digitale Erstentwurf am Donnerstag von 16:00 bis 16:45 Uhr in der Bibliothek vereinbart ist, kann A eine eigene Startidee auf Englisch sagen. B wählt selbst eine machbare Idee für denselben Anfang und sagt sie in einfachem Englisch. B könnte etwa mit der Anordnung oder mit Überschriften beginnen. Andere machbare Ideen sind ebenso möglich. B lässt Drucken wie bisher offen, gibt As Antwort nicht vor und erzwingt keine andere Idee. A darf erkennbar zustimmen oder ablehnen. Gleiche Ideen, Beibehalten und Wechsel sind möglich. Eine Begründung, Wiederholung und offene Satzanfänge bleiben freiwillig.",
           "Rückmeldung nach dem Austausch: Eine geeignete englischkundige Person bezieht sich auf das, was sie tatsächlich gehört hat. Unterscheiden Sie As eigene Startidee, Bs wirklich geäusserten Vorschlag, As darauf bezogene Zustimmung oder Ablehnung und verwendete Hilfe. Beispielsweise können Sie nach tatsächlich gehörter Zustimmung sagen: «Deine Idee war verständlich. Man konnte hören, welchem Vorschlag du zugestimmt hast.» Bei unklarem Bezug können Sie genau diese Stelle aufgreifen.",
-          "Ohne geeignetes Gegenüber oder faire hörbare Gelegenheit bleibt die Wechselrede nicht erhoben. Schriftliche Vorbereitung und spätere Schilderung belegen kein gehörtes Gespräch. Für den Zusatz sind ein zweites Gespräch, eine Aufnahme, persönliche Angaben, Namen und ein fertiges Poster entbehrlich. Es bleibt eine freiwillige Sprechübung auf dem Weg zum Ziel Ende Klasse 8. Wann sie in Klasse 7 zum Unterricht passt, ist offen."
+          "Ohne geeignetes Gegenüber oder faire hörbare Gelegenheit bleibt die Wechselrede nicht erhoben. Schriftliche Vorbereitung und spätere Schilderung belegen kein gehörtes Gespräch. Für den Zusatz sind ein zweites Gespräch, eine Aufnahme, persönliche Angaben, Namen und ein fertiges Poster entbehrlich. Es bleibt eine freiwillige Sprechübung auf dem Weg zum Ziel Ende Klasse 8. Wann sie in Klasse 7 zum Unterricht passt, ist offen.",
+          "Freiwilliger Zusatz beim Planabschluss · Zeige, was du meinst. Geben Sie A ausschliesslich die Kinderansicht mit der vorhandenen Karte A und diesem Zusatz. Die B-Rolle und Grundbegleitung bleiben getrennt. Der bereits angenommene Austausch über eigene Startideen bleibt erhalten. Dieser freiwillige Zusatz wird beim bisherigen Planabschluss im selben Gespräch erprobt. Er gibt 0 Zusatzpunkte; die beiden schriftlichen Aufgaben mit je 4 Punkten und das getrennte Gesprächsraster bis 12 Punkte bleiben unverändert. Für diesen Zusatz keine neue Rasterzeile oder Punktzahl anlegen.",
+          "A wählt selbst einen Inhalt der tatsächlich vereinbarten Zusammenfassung und ein dazu passendes nichtsprachliches Mittel. Die eigene A-Karte bietet einen vorhandenen Bezugspunkt; ein Poster, ein neues Bild oder eine Datei muss nicht hergestellt werden. Prüfen Sie vorab lediglich, ob die Karte für beide auf eine passende Weise wahrnehmbar gemacht werden kann. Die geheime B-Karte wird dafür nicht gezeigt.",
+          "Lassen Sie A zuerst selbst versuchen. Bei Bedarf helfen neutrale Fragen wie «Was möchtest du mit deinen Worten deutlich machen?» und «Wie könnte B erkennen, worauf du dich beziehst?». Die vorhandene englische Satzhilfe und Wiederholung bleiben möglich. Geben Sie weder die zu zeigende Stelle noch As Formulierung oder Bs Antwort vor. B reagiert auf das, was B tatsächlich wahrnimmt und versteht, und kann ehrlich nachfragen. Schweigen, ein Nicken oder ein allgemeines «yes» allein beweisen noch nicht, dass B den gemeinten Bezug verstanden hat.",
+          "Zeigen, Verweisen oder ein passendes Anordnen der eigenen Karte können Wege sein. Ein bestimmter Bewegungsablauf ist nicht gefordert. Es gibt keine Pflicht zu Blickkontakt, Lächeln, Gestik oder Schauspiel. Weder Körperhaltung noch Schnelligkeit, Selbstsicherheit, Sympathie oder andere Personeneigenschaften werden bewertet. Wählen Sie keine Aufgabe, die eine bestimmte körperliche Fähigkeit voraussetzt. Kann A in dieser Situation kein passendes nichtsprachliches Mittel einsetzen oder kann B den Hinweis nicht wahrnehmen, bleibt dieser Zusatz ausgelassen beziehungsweise nicht erhoben. Die übrige Sprechübung kann weitergehen.",
+          "Modell erst nach dem Eigenversuch. Nur wenn die Personen im Gespräch tatsächlich einen Beginn um vier Uhr in der Library vereinbart haben, könnte A bei der Zusammenfassung auf Library auf der eigenen Karte A verweisen und etwa sagen: “So we'll meet in the Library at four. Is that right?” Die Worte bedeuten hier: «Wir treffen uns also um vier in der Bibliothek. Stimmt das?»",
+          "Das Verweisen und die englische Äusserung beziehen sich auf denselben vereinbarten Ort. Eine andere verständliche Formulierung, ein anderer wirklich vereinbarter Bezug und ein anderes passendes Mittel sind gleichwertig. Dieses Beispiel bleibt zunächst in der Begleitung und wird erst nach As eigenem Versuch als mögliches Modell besprochen. Es enthält keine vorgegebene B-Antwort und ist kein Bericht über ein durchgeführtes Gespräch. As tatsächlicher Abschluss nennt weiterhin Tag, Zeit, Ort und ersten Schritt; der einzelne Modellsatz ersetzt diese Zusammenfassung nicht.",
+          "Rückmeldung nur zum wirklichen Austausch. Besprechen Sie nach dem Versuch konkret, welcher Inhalt geklärt werden sollte, welches Mittel A gewählt und mit welchen englischen Worten A es verbunden hat. Benennen Sie verwendete Hilfe getrennt. Eine Reaktion oder Verständnisklärung von B darf nur dann in die Rückmeldung eingehen, wenn sie tatsächlich wahrgenommen wurde. Ein mögliches Rückmeldegerüst lautet: «Du hast bei … auf … verwiesen und dazu … gesagt. B hat darauf … .» Füllen Sie es nur mit wirklich beobachteten Stellen. Ist Bs Bezug nicht erkennbar, sagen Sie genau das; ergänzen Sie keine vermutete erfolgreiche Reaktion.",
+          "Ohne geeignetes englischkundiges Gegenüber oder Gelegenheit für einen fairen Austausch bleibt dieser Zusatz offen. Allein können Sie mit dem Kind den Hinweis und die englischen Worte vorbereiten. Besprechen Sie den Austausch erst, wenn er tatsächlich stattgefunden hat. Eine Aufnahme ist dafür nicht nötig. Die Audiohilfe ist separat offen. Die Übung ist freiwillig und bereitet auf das Sprechen bis Ende Klasse 8 vor. Ob sie gerade zum Unterricht in Klasse 7 passt, bleibt offen."
         ],
         "adultCriteria": [
           "Gespräch eröffnen und verständlichen Vorschlag machen: 0/1/2 oder — ohne faire Gelegenheit.",
@@ -9771,8 +9779,8 @@ window.LOTTE_CATALOG = {
       "releaseEvidence": {
         "validFor": "2026/27",
         "gradeBand": "7/8",
-        "competencyRef": "PDF-S. 2: Englisch-Lehrplan für Klasse 7 ab 2026/27. Erste Fremdsprache, § 2.2.3 PDF-S. 27–28: zu vertrauten Themen Gespräche beginnen, aufrechterhalten und beenden, nachfragen, Vorschläge machen und auf neue Angaben reagieren; Zielmarke Klassenstufe 8.",
-        "checkedAt": "2026-10-21"
+        "competencyRef": "PDF-S. 2: Englisch-Lehrplan für Klasse 7 ab 2026/27. Erste Fremdsprache, § 2.2.3 PDF-S. 27–28: zu vertrauten Themen Gespräche beginnen, aufrechterhalten und beenden, nachfragen, Vorschläge machen und auf neue Angaben reagieren; Zielmarke Klassenstufe 8. Für den D05-Fallanschluss D-5 (PDF-S. 27) kommt ein freiwilliger vorbereiteter Teil zur Gesprächsführung hinzu: Beim englischen Zusammenfassen des im selben Gespräch vereinbarten Plans unterstützt das Kind seine Worte mit einem selbst gewählten passenden nichtsprachlichen Hinweis. Methodenkompetenz P-3/P-4 (PDF-S. 28): sprachliche und nichtsprachliche Mittel für adressaten-, situations- und sachgerechte Gesprächsführung einsetzen. Die ergänzte Aufgabe betrifft den Gesprächsabschluss; ob der Hinweis zur Verständigung beiträgt, bleibt bis zum tatsächlichen Gespräch mit einer geeigneten englischkundigen Partnerperson offen.",
+        "checkedAt": "2026-12-02"
       }
     },
     {
@@ -27488,9 +27496,9 @@ window.LOTTE_CATALOG = {
       "releaseEvidence": {
         "primaryLocalPdf": "pdf/LP_Deutsch_GY_Erprobung_2026-08-13.pdf",
         "primarySha256": "E2F2944051ED349BC1C5C86D2AC922D551E0D1D059833B15338462FA3ACF44F2",
-        "competencyRef": "Deutsch-Erprobungsfassung 2026 §2.2.4/PDF-S.29–30: SS01 „Schreibprozesse allein, kooperativ und kollaborativ planen und durchführen“; SS07 „Feedback zum eigenen Schreibprodukt einholen, annehmen und Feedback zu Texten anderer formulieren“; SS08 „eigene bzw. gemeinsame Schreib- und Überarbeitungsprozesse sowie ihren Strategieeinsatz zunehmend selbstständig reflektieren“. Hier nur begrenzter eigener Produkt-/Rückmeldeweg und optionale gemeinsame Prozesse; kein eigener Auftrag zum Feedback an einem fremden Text, keine vollständige SS07-Abdeckung. Redaktionelle IDs aus bestehender Originalhierarchie mit 14 Elternstrichen und 27 Unterpunkten. Ziel Ende Klasse 8; Klasse 7 ab 2026/27, Schulfolge offen.",
-        "checkedAt": "2026-12-01",
-        "reviewNote": "Der freiwillige Technik-AG-Schreibweg wurde in getrennten Kinder- und Begleitansichten mit Themenquellenzeile geprüft. Die lokale Prüfung umfasste erreichbare Guide-Texte und Kinderdruckbedienung bei 320 und 390 px, einen gefüllten synthetischen Altaufgaben-Lernstand mit bestätigtem Import sowie die reinen A4-Ausgaben beider Rollen. Tatsächliches Schreiben, Feedback und Zusammenarbeit, physische Geräte und Drucker, konkrete Schulfolge sowie Fachgesamt- und Jahresabnahme bleiben offen."
+        "competencyRef": "Deutsch-Erprobungsfassung 2026 §2.2.4/PDF-S.29–30: SS01 „Schreibprozesse allein, kooperativ und kollaborativ planen und durchführen“; SS07 „Feedback zum eigenen Schreibprodukt einholen, annehmen und Feedback zu Texten anderer formulieren“; SS08 „eigene bzw. gemeinsame Schreib- und Überarbeitungsprozesse sowie ihren Strategieeinsatz zunehmend selbstständig reflektieren“. Hier nur begrenzter eigener Produkt-/Rückmeldeweg und optionale gemeinsame Prozesse; kein eigener Auftrag zum Feedback an einem fremden Text, keine vollständige SS07-Abdeckung. Redaktionelle IDs aus bestehender Originalhierarchie mit 14 Elternstrichen und 27 Unterpunkten. Ziel Ende Klasse 8; Klasse 7 ab 2026/27, Schulfolge offen. Der freiwillige Einzelweg ergänzt am selben eigenen Technik-AG-Aushang eine eigene Planungsentscheidung vor dem Schreiben und einen textbezogenen Rückblick auf einen tatsächlich ausgeführten eigenen Schreib- oder Überarbeitungsschritt. Er bereitet einen begrenzten Teil von SS01 und SS08 vor.",
+        "checkedAt": "2026-12-02",
+        "reviewNote": "Die frühere Ausgabe des freiwilligen Technik-AG-Schreibwegs wurde in getrennten Kinder- und Begleitansichten mit Themenquellenzeile geprüft. Ihre lokalen Belege umfassen erreichbare Guide-Texte und Kinderdruckbedienung bei 320 und 390 px, einen gefüllten synthetischen Altaufgaben-Lernstand mit bestätigtem Import sowie reine A4-Ausgaben beider Rollen. Am 02.12.2026 wurde der erweiterte Einzelplanungs- und Rückblickweg mit 13 neuen Kinder- und 14 neuen Begleitblöcken statisch im Text-, Rollen- und Datenvertrag geprüft. Diese statische Prüfung umfasst keine Laufzeit-, Mobil-, Sicherungs-/Import-, A4- oder Veröffentlichungsprüfung der erweiterten Ausgabe; spätere Ausgabebelege werden getrennt geführt. Tatsächliches Schreiben, Feedback und Zusammenarbeit, physische Geräte und Drucker, konkrete Schulfolge sowie Fachgesamt- und Jahresabnahme bleiben offen."
       },
       "materialGuide": {
         "child": [
@@ -27503,6 +27511,22 @@ window.LOTTE_CATALOG = {
             "text": "Dieser Weg ist freiwillig und gibt keine Punkte. Nutze einen eigenen fiktiven Technik-AG-Aushang, wenn du schon einen geschrieben hast. Sonst kannst du drei eigene Sätze schreiben. Die korrigierte Abschrift eines vorgegebenen Protokolls ist noch kein eigener Aushang. Du musst den offenen Weg nicht zusätzlich wählen, wenn er gerade nicht passt."
           },
           {
+            "type": "heading",
+            "text": "Deinen eigenen Schreibweg planen und zurückblicken"
+          },
+          {
+            "type": "paragraph",
+            "text": "Dieser Zusatz ist freiwillig und gibt keine Punkte. Du kannst ihn allein nutzen. Bleib bei deinem eigenen erfundenen Technik-AG-Aushang. Du brauchst keinen zweiten Aushang. Wähle den Abschnitt, der zu deinem Stand passt."
+          },
+          {
+            "type": "heading",
+            "text": "Wenn du deinen Aushang erst noch schreibst"
+          },
+          {
+            "type": "paragraph",
+            "text": "Überlege vor dem Schreiben, was die Lesenden zuerst erfahren sollen. Entscheide selbst, mit welcher Information du beginnst und warum diese Reihenfolge helfen könnte. Du kannst dir deine Wahl vorsagen oder freiwillig ein Stichwort auf deinem privaten Blatt notieren. Einen schriftlichen Plan brauchst du nicht."
+          },
+          {
             "type": "paragraph",
             "text": "Wenn du noch keinen eigenen Aushang hast und den Dreisatz ausprobieren möchtest, schreibe drei eigene Sätze: einen mit einer näheren Benennung einer Person als Einschub, einen mit einem Relativsatz und einen mit einem Nebensatz, der mit ob oder wenn beginnt. Wenn ihr gemeinsam arbeiten möchtet, lest vor dem Schreiben den Abschnitt «Gemeinsam planen und schreiben». Dein Text darf anders aussehen als ein Erwachsenenbeispiel. Verwende nur erfundene Angaben, keine privaten Namen oder Erlebnisse. Die Szene ist kein Auftrag, einen Versuch durchzuführen."
           },
@@ -27513,6 +27537,46 @@ window.LOTTE_CATALOG = {
           {
             "type": "paragraph",
             "text": "Ein Nebensatz enthält ein eigenes gebeugtes Verb und wird mit Komma abgegrenzt; ein eingeschobener Nebensatz braucht zwei Kommas. Eine Apposition benennt eine Person durch eine Nomengruppe näher, ohne selbst ein Satz mit eigenem Verb zu sein. Suche den Hauptsatzkern, indem du den Einschub probeweise weglässt. Diese Hilfe zeigt einen Prüfweg, keine fertige Fassung."
+          },
+          {
+            "type": "heading",
+            "text": "Beim Schreiben deines Aushangs"
+          },
+          {
+            "type": "paragraph",
+            "text": "Achte an einer Stelle darauf, wie du deine Wahl beim Formulieren nutzt. Wenn eine andere Reihenfolge besser passt, darfst du deinen Plan ändern. Merke dir für den Rückblick, was du tatsächlich gemacht hast und weshalb."
+          },
+          {
+            "type": "heading",
+            "text": "Wenn dein Aushang schon fertig ist"
+          },
+          {
+            "type": "paragraph",
+            "text": "Du musst keinen früheren Plan erfinden und keinen neuen Aushang schreiben. Entscheide jetzt vor dem erneuten Prüfen oder Überarbeiten, welche Stelle du dir ansehen möchtest, was du dort klären willst und wie du dabei vorgehst. Du kannst zum Beispiel die Reihenfolge der Informationen lesen oder eine unklare Stelle mit der vorhandenen Hilfe prüfen. Wähle selbst, was zu deinem Text passt."
+          },
+          {
+            "type": "paragraph",
+            "text": "Führe deinen gewählten Schritt wirklich aus. Du darfst eine passende Stelle begründet beibehalten; du musst keinen Fehler und keine Änderung erfinden. Dein Rückblick betrifft dann diesen jetzigen Prüf- oder Überarbeitungsschritt."
+          },
+          {
+            "type": "heading",
+            "text": "Nach deinem tatsächlich ausgeführten Schritt"
+          },
+          {
+            "type": "paragraph",
+            "text": "Zeige an deinem eigenen Aushang eine konkrete Stelle und erkläre dir selbst oder einer freiwillig zuhörenden Person:"
+          },
+          {
+            "type": "bulletList",
+            "items": [
+              "Welche eigene Wahl hast du beim Schreiben, Prüfen oder Überarbeiten dort tatsächlich genutzt? Hast du sie unterwegs geändert?",
+              "Wie hat dir deine Vorgehensweise an dieser Stelle geholfen, oder was blieb schwierig oder offen?",
+              "Was möchtest du beim nächsten Mal genauso machen, anders versuchen oder noch offenlassen? Begründe es mit deiner Erfahrung an der Stelle."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Erzählen oder Zeigen mit Erklärung genügt. Private Stichwörter sind freiwillig. Wenn du den Schritt noch nicht ausgeführt hast, lass den Rückblick dazu offen. Benenne eine erhaltene Hilfe als Hilfe. Verwende keine echten Namen, mache keine Aufnahmen und verschicke weder Text noch Notizen."
           },
           {
             "type": "heading",
@@ -27567,6 +27631,62 @@ window.LOTTE_CATALOG = {
           {
             "type": "paragraph",
             "text": "Vorhandenen eigenen fiktiven Aushang weiterverwenden. Sonst nur bei freiwilliger Wahl drei eigene Sätze mit Apposition/näherer Benennung, Relativsatz und ob- oder wenn-Satz schreiben lassen. Die korrigierte Abschrift des Protokolls allein ist kein eigener Aushang. Keine Pflichtproduktion, gemeinsame Ganztextautorschaft oder zweite künstliche Feedbackrunde."
+          },
+          {
+            "type": "heading",
+            "text": "Den eigenen Schreibweg am AG-Aushang begleiten"
+          },
+          {
+            "type": "paragraph",
+            "text": "Freiwilliger Einzelanschluss zum vorhandenen eigenen fiktiven Aushang, ohne Zusatzpunkte. Die Grundaufgaben behalten 20 Punkte, der bestehende lokale Sechs-Punkte-Transfer bleibt getrennt. Kein zweiter Aushang, keine neue Grammatikaufgabe und kein verpflichtender schriftlicher Plan."
+          },
+          {
+            "type": "paragraph",
+            "text": "Nutzen Sie bei gewähltem Einzelanschluss den Kinderabschnitt «Deinen eigenen Schreibweg planen und zurückblicken» vor dem jeweiligen Schreib-, Prüf- oder Überarbeitungsschritt. Der hier beschriebene eigene Dreisatz mit Satzgrenzenhilfe und Erwachsenenmodell bleibt die Grundlage. Zeigen Sie Modelle erst nach dem eigenen Versuch. Die getrennten Ansichten steuern die Ausgabe; sie sind keine technische Zugriffssperre."
+          },
+          {
+            "type": "heading",
+            "text": "Eigene Wahl ermöglichen"
+          },
+          {
+            "type": "paragraph",
+            "text": "Vor dem ersten Schreiben wählt das Kind selbst, welche Information am Anfang stehen soll, und erklärt den erwarteten Nutzen. Mündliche Planung genügt. Fragen Sie bei Bedarf neutral: «Was möchtest du zuerst sagen, und warum?» Geben Sie keine Reihenfolge vor. Wenn eine inhaltliche Wahl oder ein Prüfverfahren vorgeschlagen werden muss, bleibt dies Hilfe; würdigen Sie den anschliessenden eigenen Anteil getrennt. Die Nutzung erlaubter Hilfe ist kein Fehler."
+          },
+          {
+            "type": "paragraph",
+            "text": "Beim bereits fertigen Aushang wählt das Kind vor einem jetzigen Prüf- oder Überarbeitungsschritt eine konkrete Stelle, ein Prüfziel und sein Vorgehen. Nur dieser tatsächlich folgende Schritt gehört zum Rückblick. Eine frühere Planung wird weder erfragt, wenn das Kind sie nicht weiss, noch rückwirkend zugeschrieben. Beibehalten mit Begründung ist möglich; keine Korrektur um jeden Preis."
+          },
+          {
+            "type": "heading",
+            "text": "Den Rückblick an denselben Text binden"
+          },
+          {
+            "type": "paragraph",
+            "text": "Lassen Sie das Kind nach dem tatsächlich ausgeführten Schritt am selben eigenen Aushang zeigen, wo es seine Wahl benutzt oder verändert hat. Es erklärt die Wirkung seiner Vorgehensweise, eine Schwierigkeit oder Grenze und eine begründete nächste Entscheidung. Das Benennen eines richtigen Kommas oder einer übernommenen Rückmeldung allein erklärt noch keinen eigenen Planungs- oder Prüfprozess. Eine geeignete Rückfrage ist: «Wie bist du an dieser Stelle vorgegangen, und was hat dir daran geholfen?»"
+          },
+          {
+            "type": "paragraph",
+            "text": "Der Einzelweg braucht keine zweite mitarbeitende Person. Das Kind kann für sich mündlich oder mit privaten Stichwörtern zurückblicken. Wenn später eine Erklärung gehört wird, belegt diese allein nicht, dass die genannte Wahl schon vor dem Schreiben oder Prüfen feststand. Trennen Sie die tatsächlich beobachtete Reihenfolge, den späteren Selbstbericht und erhaltene Hilfen. Ohne Durchführung bleibt dieser Rückblick offen; fehlende Gelegenheit ist keine Fehlleistung."
+          },
+          {
+            "type": "heading",
+            "text": "Modell erst nach dem eigenen Versuch"
+          },
+          {
+            "type": "paragraph",
+            "text": "Im vorhandenen Erwachsenenmodell beginnt der Aushang: «Am Freitag prüft Nora, die Sprecherin der AG, die Liste.» Nur wenn eine entsprechende Wahl tatsächlich vorher getroffen und umgesetzt wurde, könnte eine eigene Rückschau etwa so erklärt werden: «Ich wollte zuerst sagen, wann etwas passiert und wer etwas tut. Das habe ich im ersten Satz gemacht. Beim Lesen hilft mir das, bevor der zweite Satz vom Gerät erzählt. Diese Reihenfolge würde ich hier beibehalten.»"
+          },
+          {
+            "type": "paragraph",
+            "text": "Das ist ein mögliches Modell für die Art der Erklärung, keine vorgeschriebene Kinderantwort und kein Beleg für die Entstehung der vorhandenen Modellfassung. Andere Planungswahlen, eine begründete Änderung oder ein offenes Ergebnis sind gleichwertig. Bei einem erst jetzt geprüften fertigen Text muss die Erklärung stattdessen das tatsächlich gewählte Prüfverfahren und dessen Wirkung betreffen."
+          },
+          {
+            "type": "heading",
+            "text": "Rückmeldung"
+          },
+          {
+            "type": "paragraph",
+            "text": "Binden Sie die Rückmeldung an den eigenen Versuch: Ist eine eigene Wahl erkennbar? Passt die gezeigte Stelle zum tatsächlich ausgeführten Vorgehen? Erklärt das Kind daran einen Nutzen, eine Schwierigkeit oder eine Grenze und seine nächste Entscheidung? Geben Sie bei Bedarf einen neutralen Impuls und lassen Sie die Erklärung beim Kind. Keine Musterantwort vorgeben, keine automatische Punktewertung und keine Zusatzrunde verlangen. Private Inhalte, Namen, Fotos oder Aufnahmen werden nicht übermittelt."
           },
           {
             "type": "heading",

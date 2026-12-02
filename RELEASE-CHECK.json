@@ -1,74 +1,89 @@
 {
-  "status": "SCOPED_FOUR_GENERAL_SUBJECT_HINTS_LOCAL_DISPLAY_ACCEPTED_PENDING_PUBLIC_DELIVERY",
-  "version": "2026.12.02-allgemeine-fachhinweise.1",
-  "catalogContentVersion": "2026.12.02-allgemeine-fachhinweise.1",
-  "parent": "ee1ed19a243dddf2feef2763a9fc29064b7d13f7",
-  "rollbackCommit": "ee1ed19a243dddf2feef2763a9fc29064b7d13f7",
+  "status": "LOCAL_SCOPED_GE_P22_OUTPUT_ACCEPTED_PUBLIC_DELIVERY_PENDING",
+  "version": "2026.12.02-tenochtitlan-wasser-akteur.1",
+  "catalogContentVersion": "2026.12.02-tenochtitlan-wasser-akteur.1",
+  "parent": "5a3ceccca6057cd0d1ce5455567fb7e7961625a4",
+  "rollbackCommit": "5a3ceccca6057cd0d1ce5455567fb7e7961625a4",
   "sourcePin": {
-    "path": "app/current-public-baseline.json",
-    "bytes": 26295,
-    "sha256": "27CF4741975F543B1C3B68FB269D4A4D7B0FA27391F97B08A6CD55297875A36A"
+    "path": "output/koordination-20261202/ge-four-existing-grade7-adoption/p22-source-public-pin-before.json",
+    "bytes": 27462,
+    "sha256": "2201667850E303EEE16704F7E74E4C0BA81C9920301969D4194C5B08F2AF57E7"
   },
-  "wordingProposal": {
-    "path": "output/koordination-20261202/general-use-subject-hints/proposal-v2.json",
-    "bytes": 5029,
-    "sha256": "EE2B2B486E18E595255CA0A3F43F813508669FB1AD2E61A6874F264123B42DC6"
+  "sourceManifest": {
+    "path": "output/koordination-20261202/general-use-subject-hints/final-manifest.json",
+    "bytes": 43215,
+    "sha256": "6A93D87F926442021C217C43B6064023D738B58470BAADD3D887A6DE90D8B9AC"
   },
-  "scope": "Four subject text fields only; no changed subject classification, topics, tasks, points, roles, storage or print data. Actual output acceptance is recorded separately by Root after independent checks.",
-  "contentDelta": [
-    {
-      "pointer": "/subjects/3/scope",
-      "subjectId": "fr",
-      "before": "Schulhinweis für Lottes Jahrgang: zweite Fremdsprache ab Klasse 6 angeboten; dieser Zweig ist wahrscheinlich. Persönlicher Beginn und Lernstand offen; § 3.2 Ziel A2 Ende 8",
-      "after": "Zweite Fremdsprache: § 3.2 mit Ziel A2 am Ende der Klasse 8. Wann Französisch beginnt und welcher Lernstand vorausgesetzt wird, hängt vom jeweiligen Sprachweg ab"
+  "sourceReleaseCheck": {
+    "path": "app/output/release-candidate-allgemeine-fachhinweise-20261202-final-reviewed/RELEASE-CHECK.json",
+    "bytes": 4241,
+    "sha256": "CD0D5588B1C4A86CF399AE3CC87E1CDC8C031950992B661BF1871A42035D1A4E"
+  },
+  "mappingAdoption": {
+    "path": "output/koordination-20261202/ge-four-existing-grade7-adoption/root-p22-mapping-adoption.json",
+    "bytes": 1615,
+    "sha256": "786BB9C620576356F87F0BF1EDBC04CC7B0781BB71B00C9084C17497071A01EA"
+  },
+  "scope": "Same existing Supply guide: optional actor-to-water-effect connection, exact accepted separated roles. Existing8/8 blocks, both base choices, tasks0/points and all other topics unchanged. Renderer permits only this reviewed child timeline link with exactly one source paragraph.",
+  "contentDelta": {
+    "topicId": "ge-h02b-tenochtitlan-1521-versorgung",
+    "pointer": "/topics/248",
+    "childAppended": 9,
+    "adultAppended": 12,
+    "rendererSites": 3,
+    "coupledRendererAndData": true,
+    "sourceLinkValidatorSites": 2,
+    "adultScreenSeparatorSites": 1
+  },
+  "metadataDelta": {
+    "catalogVersion": {
+      "before": "2026.12.02-allgemeine-fachhinweise.1",
+      "after": "2026.12.02-tenochtitlan-wasser-akteur.1"
     },
-    {
-      "pointer": "/subjects/6/scope",
-      "subjectId": "mnt",
-      "before": "Schulfach im aktuellen Klasse-7-Plan bestätigt; passender Klasse-7-Lehrplanbezug offen",
-      "after": "Vorbereitete Übungen mit Ende-6-Bezug; ein passender Lehrplanbezug für Klasse 7 ist noch nicht belegt"
-    },
-    {
-      "pointer": "/subjects/6/availabilityReason",
-      "subjectId": "mnt",
-      "before": "MNT steht auf Lottes Klasse-7-Stundenplan. Der neue MNT-Lehrplan startet 2026/27 aber mit Klasse 5. Welche Fachlehrpläne die Schule in dieser Klasse-7-Stunde nutzt, ist noch offen. Freiwillige Ende-6-Brücken sind keine bestätigten Klasse-7-Einheiten.",
-      "after": "Der neue MNT-Lehrplan wird 2026/27 für Klasse 5 eingeführt. Ein passender Lehrplanbezug für Klasse 7 ist hier noch nicht belegt. Welche Fachlehrpläne eine Schule für ihren MNT-Unterricht in Klasse 7 nutzt, muss gesondert geklärt werden. Die freiwilligen Ende-6-Übungen sind keine bestätigten Klasse-7-Unterrichtseinheiten."
-    },
-    {
-      "pointer": "/subjects/11/availabilityReason",
-      "subjectId": "ge",
-      "before": "Die aktuelle amtliche Gymnasiumsübersicht ordnet Geschichte 2021 der Klasse 7 im Schuljahr 2026/27 zu. Die vorhandenen Quellenfälle bleiben Übungsangebote. Welche der Wahlthemen Lottes Schule behandelt und in welcher Reihenfolge, ist unbekannt; aus der Planbasis folgt keine bestätigte einzelne Unterrichtseinheit.",
-      "after": "Die amtliche Thüringer Gymnasiumsübersicht ordnet Geschichte 2021 der Klasse 7 im Schuljahr 2026/27 zu. Die vorhandenen Quellenfälle sind Übungsangebote. Welche Wahlthemen eine Schule behandelt und in welcher Reihenfolge, ist hier nicht bekannt. Aus der Planbasis folgt keine Bestätigung, dass eine einzelne Übung dem aktuellen Unterricht entspricht."
-    }
-  ],
-  "metadataDelta": [
-    "catalog.version",
-    "six index version/cache literals",
-    "this release-check body"
-  ],
+    "indexVersionCacheLiterals": 6,
+    "topicReleaseEvidenceFields": [
+      "competencyRef",
+      "reviewNote",
+      "checkedAt"
+    ],
+    "releaseCheckReplaced": true
+  },
+  "inventory": {
+    "topics": 260,
+    "tasks": 1099
+  },
+  "newAssets": 0,
+  "otherThreeHistoryCasesPubliclyAdded": false,
   "publicAccepted": false,
   "annualAccepted": false,
-  "localDisplayAdoption": {
-    "path": "output/koordination-20261202/general-use-subject-hints/root-local-display-adoption.json",
-    "bytes": 2070,
-    "sha256": "33472289C4B8A8327E60C94BA1B2ED924D4D79C0C17C9EDBFEAA4829D89B2C45"
+  "screenSeparatorF1": {
+    "review": {
+      "path": "output/koordination-20261202/ge-four-existing-grade7-adoption/p22-output-rest-preparation-v2/actual-all/independent-review/review.json",
+      "bytes": 8922,
+      "sha256": "1D06829B45EA0CAF20AFD7F05B800B27AC75EC93048814D7A07E73D5D025BDAA"
+    },
+    "scope": "Only P22 adult screen: a visible middle-dot text node between multiple links in one sourceParagraph. Labels, URLs, catalog, child, print and every other topic unchanged.",
+    "targetedActualAccepted": true
   },
-  "localDisplayScope": {
-    "surfaces": 2,
-    "widths": [
-      1280,
-      320,
-      390
-    ],
-    "cases": 6,
-    "completeRangeLines": 62,
-    "hits": 558,
-    "hiddenReasons": "MNT/GE have existing topics; data only, no visible-reason acceptance",
-    "print": "No subject text field used in print; topic and renderer parity only, no A4 rerun"
+  "inheritedActualOutputReview": {
+    "path": "output/koordination-20261202/ge-four-existing-grade7-adoption/p22-output-rest-preparation-v2/actual-all/independent-review/review.json",
+    "bytes": 8922,
+    "sha256": "1D06829B45EA0CAF20AFD7F05B800B27AC75EC93048814D7A07E73D5D025BDAA"
   },
-  "previousCandidateReleaseCheck": {
-    "path": "app/output/release-candidate-allgemeine-fachhinweise-20261202-v1/RELEASE-CHECK.json",
-    "bytes": 3370,
-    "sha256": "6945972620AEBB3762764BF1B1292F20D0C84186D5BB2A6841E927E047E119D0"
+  "sourceLivePinAtBuild": {
+    "path": "app/current-public-baseline.json",
+    "bytes": 27462,
+    "sha256": "2201667850E303EEE16704F7E74E4C0BA81C9920301969D4194C5B08F2AF57E7"
+  },
+  "localOutputAdoption": {
+    "path": "output/koordination-20261202/ge-four-existing-grade7-adoption/root-p22-source-separator-f1-v2-adoption.json",
+    "bytes": 2858,
+    "sha256": "39411D1C2DA8C7C00328CEE23EBE0D1229BDC425FE1476769BDCD94A831C0356"
+  },
+  "localOutputScope": "Exact accepted P22 optional actor-to-water connection; desktop role DOM, full320/390 guide line reachability, exact390 source row, separated2+2A4 and real empty-answer selection backup/import; final adult screen separator closed. NativePDF/physical devices/learning/year not observed.",
+  "finalMetadataDelta": {
+    "reviewNoteOnly": true,
+    "reviewNoteNotReadByRenderer": true,
+    "contentAndPrintUnchanged": true
   }
 }

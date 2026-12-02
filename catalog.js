@@ -1,5 +1,5 @@
 window.LOTTE_CATALOG = {
-  "version": "2026.12.02-allgemeine-fachhinweise.1",
+  "version": "2026.12.02-tenochtitlan-wasser-akteur.1",
   "status": "familienversion",
   "subjects": [
     {
@@ -27082,9 +27082,9 @@ window.LOTTE_CATALOG = {
       "scope": "Geschichte · freiwillige Vertiefung im Doppeljahrgang 7/8. Ziel bis Ende Klasse 8. Wann das Thema im Unterricht vorkommt, ist offen.",
       "tasks": [],
       "releaseEvidence": {
-        "competencyRef": "Thüringer Geschichte-Lehrplan für das Gymnasium 2021, Klasse 7 im Schuljahr 2026/27. § 2.2.2, PDF-S. 21 / Druck-S. 23: Entdeckung und Europäisierung der „neuen“ Welt, Zielhorizont Ende Klasse 8. Hier eine quellengebundene Erklärung der unmittelbaren Versorgungsfolge für die belagerten Mexica in Tenochtitlan 1521. Schulfolge offen.",
-        "reviewNote": "Am 30.11.2026 unabhängig gegen die angenommenen Kinder- und Begleitmanuskripte geprüft. Dokumentierte lokale Rollen-, Quellen-, mobile Text-, Sicherungs-/Import- und getrennte A4-Ausgabenachweise sind im begrenzten Umfang angenommen; ursprüngliche Prüferabbrüche und gezielte Nachläufe bleiben erhalten. Kein Nachweis tatsächlicher Kinderleistung, physischer Geräte- oder Druckernutzung, ganzer Originalzeile oder Jahresabdeckung.",
-        "checkedAt": "2026-11-30"
+        "competencyRef": "Thüringer Geschichte-Lehrplan für das Gymnasium 2021, Klasse 7 im Schuljahr 2026/27. § 2.2.2, PDF-S. 21 / Druck-S. 23: Entdeckung und Europäisierung der „neuen“ Welt, Zielhorizont Ende Klasse 8. Hier eine quellengebundene Erklärung der unmittelbaren Versorgungsfolge für die belagerten Mexica in Tenochtitlan 1521. Schulfolge offen. Freiwilliger Anschluss: Die vorbereitete eigene Wassererklärung wird mit der belegten Zuordnung des Eingriffs zu spanischen Kräften verbunden; keine ganze Originalzeilen- oder Jahresannahme.",
+        "reviewNote": "Der bestehende Quellen- und Materialstand vom 30.11.2026 bleibt erhalten. Der ergänzende freiwillige Anschluss wurde am 02.12.2026 unabhängig fachlich und sprachlich/rollenbezogen geprüft. Kinder- und Begleitfassung sind lokal am Desktop, bei 320 und 390 Pixeln sowie in getrennten A4-Ausgaben kontrolliert; der genaue Quellenbezug wurde bei 390 Pixeln sichtbar geprüft. Sicherung und Wiederherstellung der Themenauswahl wurden ohne Lernantworten geprüft. Kein Nachweis tatsächlicher Kinderleistung, physischer Geräte- oder Druckernutzung, ganzer Originalzeile oder Jahresabdeckung.",
+        "checkedAt": "2026-12-02"
       },
       "materialGuide": {
         "child": [
@@ -27119,6 +27119,48 @@ window.LOTTE_CATALOG = {
           {
             "type": "paragraph",
             "text": "Die Quellenkarte fasst zwei englische Texte von Nancy Fitch für die American Historical Association (2004) auf Deutsch zusammen. Beide stammen von derselben Autorin. The Reconquest of Mexico · The Conquest of Mexico: Timeline"
+          },
+          {
+            "type": "heading",
+            "text": "Eine Versorgungsfolge einordnen"
+          },
+          {
+            "type": "paragraph",
+            "text": "Freiwilliger Anschluss · 0 Zusatzpunkte. Nutze die Quellenkarte oben. Wenn du den Wasserweg und seine Folge bereits erklärt hast, greife deine Erklärung auf; du brauchst sie nicht nochmals auszuarbeiten. Du kannst erzählen oder auf Papier antworten."
+          },
+          {
+            "type": "heading",
+            "text": "Eine ergänzende Quellenangabe"
+          },
+          {
+            "type": "sourceParagraph",
+            "text": "Die heutige Zeitleiste von Nancy Fitch für die American Historical Association ordnet die Unterbrechung der Wasserzufuhr im Mai 1521 spanischen Kräften zu. Das ist eine eigene kurze deutsche Wiedergabe der Zeitleiste, kein damaliger Bericht.",
+            "links": [
+              {
+                "label": "Zeitleiste von Nancy Fitch für die American Historical Association",
+                "url": "https://www.historians.org/resource/the-conquest-of-mexico-timeline/"
+              }
+            ]
+          },
+          {
+            "type": "heading",
+            "text": "Deine Verbindung"
+          },
+          {
+            "type": "paragraph",
+            "text": "Erkläre an diesem Wasserbeispiel, wie ein Eingriff spanischer Kräfte im Verlauf der Eroberung die Versorgung von Menschen in Tenochtitlan veränderte. Verbinde die ergänzende Angabe mit einem Hinweis aus der Versorgungskarte. Was lässt sich daran über den Einfluss der spanischen Eroberung auf eine konkrete Lebenssituation in Amerika erklären, und was bleibt über die betroffenen Menschen offen?"
+          },
+          {
+            "type": "heading",
+            "text": "Denkstütze bei Bedarf"
+          },
+          {
+            "type": "paragraph",
+            "text": "Welche Gruppe nennt die zusätzliche Angabe? Welcher Versorgungsweg ist gemeint? Was änderte sich für Menschen, die davon abhängig waren? Wie weit reichen deine Belege?"
+          },
+          {
+            "type": "paragraph",
+            "text": "Die ursprüngliche Karte lässt auch eine Erklärung über Lieferungen zu. Hier nutzt du die ergänzend zugeordnete Wasserangabe. Die vorhandenen Punkte und Wahlmöglichkeiten der Grundkarte bleiben bestehen."
           }
         ],
         "adult": [
@@ -27165,6 +27207,69 @@ window.LOTTE_CATALOG = {
           {
             "type": "paragraph",
             "text": "Die freiwillige Vertiefung hat 0 Punkte. Der bestehende lokale 20-Punkte-Grundweg und seine getrennte 6-Punkte-Variante bleiben eigenständig. Weder weitere Recherche noch Rollenspiel, Nachbildung oder persönliche Schilderungen sind nötig. Das Beispiel ergänzt den dokumentierten H-02b-Teilrest; es begründet keine Ortsvorgabe und keine Gesamtannahme."
+          },
+          {
+            "type": "heading",
+            "text": "Begleitung · Wirkung und Kontext verbinden"
+          },
+          {
+            "type": "paragraph",
+            "text": "Geben Sie die Kinderansicht mit der bisherigen Quellenkarte oben aus. Vorhandene Erklärungen dürfen genutzt werden. Der Anschluss ist freiwillig, 0 Zusatzpunkte, mündlich oder Papier. Die bisherige Begleitung oben, die Gleichwertigkeit ihrer beiden Wege und 20+6 des Grundangebots bleiben unverändert."
+          },
+          {
+            "type": "heading",
+            "text": "Beim eigenen Versuch"
+          },
+          {
+            "type": "paragraph",
+            "text": "Bei Bedarf Quelle oder Tipp vorlesen und beigesteuerte Hilfe festhalten. Die zusätzliche Zuordnung kommt aus der modernen Zeitleiste, nicht aus einer Schlussfolgerung über Cortés' berichtete Absicht von 1519."
+          },
+          {
+            "type": "heading",
+            "text": "Erst danach – ein mögliches Modell"
+          },
+          {
+            "type": "paragraph",
+            "text": "«Nach Fitchs Zeitleiste unterbrachen spanische Kräfte im Mai 1521 die Wasserzufuhr. Die Versorgungskarte erklärt, dass Wasser nicht mehr wie zuvor zu den belagerten Mexica gelangte. So kann ich eine konkrete Einwirkung der spanischen Eroberung auf das Leben in dieser amerikanischen Stadt erklären: Der Zugang zu Wasser veränderte sich für die Menschen, die auf diesen Weg angewiesen waren. Was eine bestimmte Familie noch bekam oder wie lange die einzelne Person betroffen war, sagen die Angaben nicht.»"
+          },
+          {
+            "type": "paragraph",
+            "text": "Andere passende Verbindungen und Grenzen gelten ebenso. Kein Pflichtwort «Europäisierung», keine politische Herrschaftsänderung und keine moralische Position verlangen. Die Zuordnung für die Wasserunterbrechung darf nicht pauschal für jede Handlung oder jeden beteiligten Akteur stehen. Der neue Anschluss erklärt keine langfristigen Kolonialfolgen und rekonstruiert keine militärischen Vorgehensweisen."
+          },
+          {
+            "type": "heading",
+            "text": "Rückmeldung nach dem Versuch"
+          },
+          {
+            "type": "bulletList",
+            "items": [
+              "Wird die Akteursangabe der Zeitleiste mit dem konkreten Wasserbeleg verbunden, statt nur ein Ereignis oder einen Namen zu nennen?",
+              "Erklärt das Kind die Veränderung für Menschen und deren Versorgung mit einem passenden Hinweis? Eine schon eigene Erklärung dafür anerkennen und nur die neue Verbindung ergänzen lassen.",
+              "Bleibt mindestens eine quellentreue Grenze offen, etwa Versorgung einzelner Haushalte oder individuelle Dauer? Keine Mengen, Sterbezahlen oder allgemeine Wirkung auf alle Menschen erfinden.",
+              "Sind eigene Erklärung und Vorlesen, Hinweis oder vorgegebenes Modell auseinandergehalten? Falls die Verbindung fehlt: «Was fügt die zusätzliche Angabe deiner bisherigen Erklärung hinzu?»"
+            ]
+          },
+          {
+            "type": "heading",
+            "text": "Quellenrahmen"
+          },
+          {
+            "type": "sourceParagraph",
+            "text": "Nancy Fitch, AHA-Projekt 2004, Zeitleiste, Mai 1521, nach der bereits geprüften institutionellen Textansicht. Sie dient hier der Zuordnung der Wasserunterbrechung. Der zugrunde liegende Prosatext und die Zeitleiste stammen von derselben Autorin; keine unabhängige Doppelbestätigung. Eigene knappe deutsche Paraphrase, keine neue Originaltextlektüre oder Bildübernahme.",
+            "links": [
+              {
+                "label": "Zeitleiste",
+                "url": "https://www.historians.org/resource/the-conquest-of-mexico-timeline/"
+              },
+              {
+                "label": "Prosatext",
+                "url": "https://www.historians.org/resource/the-reconquest-of-mexico/"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Keine private Schilderung, kein Rollenspiel und keine Nachbildung nötig. Tatsächliche Leistung sowie Schulfolge, weitere Ausgaben und Fach-/Jahresabnahme bleiben offen."
           }
         ]
       }

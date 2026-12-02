@@ -53,6 +53,8 @@
           ]) : topicId === 'ge-m2-generaldirektorium-recherche' ? new Set([
             "https://www.hiko-berlin.de/generaldirektorium-1722",
             "https://gsta.preussischer-kulturbesitz.de/recherche/thematischer-wegweiser/generaldirektorium.html"
+          ]) : topicId === 'ge-h02b-tenochtitlan-1521-versorgung' ? new Set([
+            "https://www.historians.org/resource/the-conquest-of-mexico-timeline/"
           ]) : null;
           if (role !== 'child' || !approved || block.links.length !== approved.size
             || new Set(block.links.map(link => link?.url)).size !== approved.size
@@ -83,7 +85,7 @@
     return ['child', 'adult'].every(role => {
       const blocks = topic.materialGuide[role];
       return Array.isArray(blocks) && blocks.length > 0
-        && (!['ma-cestiuspyramide-flaechen-kanten', 'ma-dendur-tempelgrundriss', 'ge-m2-generaldirektorium-recherche'].includes(topic.id) || role !== 'child'
+        && (!['ma-cestiuspyramide-flaechen-kanten', 'ma-dendur-tempelgrundriss', 'ge-m2-generaldirektorium-recherche', 'ge-h02b-tenochtitlan-1521-versorgung'].includes(topic.id) || role !== 'child'
           || blocks.filter(block => block?.type === 'sourceParagraph').length === 1)
         && [...blocks].every(block => validGuideBlock(block, role, topic.id));
     });
@@ -238,6 +240,7 @@
           if (forPrint) {
             appendText(guide, 'p', 'print-source-url', source.url);
           } else {
+            if (topic.id === 'ge-h02b-tenochtitlan-1521-versorgung' && role === 'adult' && source !== block.links[0]) guide.append(document.createTextNode(' · '));
             const link = create('a', 'source-link', source.label);
             link.href = guideSourceUrl(source.url).href;
             link.target = '_blank';

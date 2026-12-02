@@ -1,242 +1,74 @@
 {
-  "status": "SCOPED_STORY_C_LOCAL_PROMPT_GEOMETRY_PRINT_A4_ACCEPTED_PENDING_PUBLIC_DELIVERY",
-  "version": "2026.12.02-storytrail-c-verstehen.1",
-  "catalogContentVersion": "2026.12.02-storytrail-c-verstehen.1",
-  "parent": "bb8fb5f6ea07463586db215cdbf70b7317423ec7",
-  "parentTree": "9ea253b767f83eb6d2a63450fd6c231b71397db0",
-  "rollbackCommit": "bb8fb5f6ea07463586db215cdbf70b7317423ec7",
+  "status": "SCOPED_FOUR_GENERAL_SUBJECT_HINTS_LOCAL_DISPLAY_ACCEPTED_PENDING_PUBLIC_DELIVERY",
+  "version": "2026.12.02-allgemeine-fachhinweise.1",
+  "catalogContentVersion": "2026.12.02-allgemeine-fachhinweise.1",
+  "parent": "ee1ed19a243dddf2feef2763a9fc29064b7d13f7",
+  "rollbackCommit": "ee1ed19a243dddf2feef2763a9fc29064b7d13f7",
   "sourcePin": {
     "path": "app/current-public-baseline.json",
-    "bytes": 23521,
-    "sha256": "B86D3E068BCB0EAD5F545EB6469C740E3F426B895D4A3D4EC51E9E1F66D45E29"
+    "bytes": 26295,
+    "sha256": "27CF4741975F543B1C3B68FB269D4A4D7B0FA27391F97B08A6CD55297875A36A"
   },
-  "sourceManifest": {
-    "path": "output/koordination-20261202/website-structure-current-preparation/adapter-v1/final-metadata-preparation/manifest-final.json",
-    "bytes": 55212,
-    "sha256": "08A0688DBDA280A7A23DBAB098A92712F9E07953E7CCB4E405F232500AE5DFA7"
+  "wordingProposal": {
+    "path": "output/koordination-20261202/general-use-subject-hints/proposal-v2.json",
+    "bytes": 5029,
+    "sha256": "EE2B2B486E18E595255CA0A3F43F813508669FB1AD2E61A6874F264123B42DC6"
   },
-  "sourceReceipt": {
-    "path": "output/koordination-20261202/website-structure-current-preparation/adapter-v1/final-metadata-preparation/preflight-receipt-final.json",
-    "bytes": 54930,
-    "sha256": "34AA19171EDCF5F0F94CA7B60B3C6CC5E6390E0ABA36588D14895B9E83D3321F"
-  },
-  "sourceReleaseCheck": {
-    "path": "app/output/release-candidate-school-grade-adapter-20261202-final-reviewed/RELEASE-CHECK.json",
-    "bytes": 9823,
-    "sha256": "4C160D111ABFE43257B52605CA5C86CEBBD13457B567740B39EBF17585887B46"
-  },
-  "wordingAdoption": {
-    "path": "output/koordination-20261202/en-story-c-single-field-preparation/root-wording-adoption.json",
-    "bytes": 7167,
-    "sha256": "742B38F9880A9ABA4B6E5CB3E0B9468F46883FFB54A7E0CE580860C2ED87DD22"
-  },
-  "scope": "Exactly one accepted StoryTrail-C task.prompt; five criteria/five points/nine writing lines and all tasks/phases unchanged. Catalog version plus six index cache/version literals and this RC are explicit metadata changes.",
-  "contentDelta": {
-    "topicId": "en-story-trail-reading",
-    "taskId": "en-story-trail-5",
-    "path": "/topics/68/tasks/4/prompt",
-    "before": "C · 5 Punkte: (1) Was bedeutet borrow in L6? Schreibe zuerst deine Vermutung, dann den Hinweis in L6 und erkläre, wie du daraus die Bedeutung erschließt. Ein Wörterbuch darfst du erst danach zur Kontrolle nutzen; notiere eine Änderung, falls nötig. (2) Jemand sagt: „Alle müssen A–D am selben Tag lesen.“ Stimmt das? Nenne die Zeile und die engere Aussage.",
-    "after": "C · 5 Punkte: (1) Ein Wort erschließen. Was könnte borrow in L6 bedeuten? Schreibe zuerst deine Vermutung auf. Nenne den Hinweis in L6 und erkläre, wie er dir hilft, die Bedeutung zu erschließen. Erst danach darfst du zur Kontrolle ein Wörterbuch benutzen. Notiere eine Änderung, falls nötig. (2) Eine Aussage prüfen. Jemand sagt: „Alle müssen A–D am selben Tag lesen.“ Stimmt das? Nenne die passende Zeile. Formuliere genauer, was der Text zu A–D erlaubt."
-  },
-  "preservedPriorEvidence": {
-    "publicAdapterDelivery": {
-      "path": "output/koordination-20261202/website-structure-current-preparation/adapter-v1/root-public-delivery-adoption.json",
-      "bytes": 2464,
-      "sha256": "AD90B0534F5216DAE91D7034B5EA9619C24E39D549B08F52A514C0ACD8C1C7B8"
+  "scope": "Four subject text fields only; no changed subject classification, topics, tasks, points, roles, storage or print data. Actual output acceptance is recorded separately by Root after independent checks.",
+  "contentDelta": [
+    {
+      "pointer": "/subjects/3/scope",
+      "subjectId": "fr",
+      "before": "Schulhinweis für Lottes Jahrgang: zweite Fremdsprache ab Klasse 6 angeboten; dieser Zweig ist wahrscheinlich. Persönlicher Beginn und Lernstand offen; § 3.2 Ziel A2 Ende 8",
+      "after": "Zweite Fremdsprache: § 3.2 mit Ziel A2 am Ende der Klasse 8. Wann Französisch beginnt und welcher Lernstand vorausgesetzt wird, hängt vom jeweiligen Sprachweg ab"
     },
-    "pinAdoption": {
-      "path": "output/koordination-20261202/website-structure-current-preparation/adapter-v1/root-pin-poststate-adoption.json",
-      "bytes": 2401,
-      "sha256": "08F47B7B9695CF78A562DD28D060834301011509B3331CB9B30C3371BA0FF2F8"
+    {
+      "pointer": "/subjects/6/scope",
+      "subjectId": "mnt",
+      "before": "Schulfach im aktuellen Klasse-7-Plan bestätigt; passender Klasse-7-Lehrplanbezug offen",
+      "after": "Vorbereitete Übungen mit Ende-6-Bezug; ein passender Lehrplanbezug für Klasse 7 ist noch nicht belegt"
     },
-    "scope": "Actual changed-prompt role/phase DOM, complete line reachability at1280/320/390 and digital Child/Adult A4 accepted by the bound Root adoptions. Reachable after scroll, not whole-prompt simultaneous visibility at320. Unchanged adapter/state/import mechanisms and159assets only qualified byte-parity reuse; no new state/import test."
-  },
-  "inventory": {
-    "files": 166,
-    "topics": 260,
-    "tasks": 1099,
-    "assets": 159
-  },
-  "changedPromptDomAccepted": true,
-  "changedPromptMobileAccepted": true,
-  "changedPromptPrintMediumAccepted": true,
-  "changedPromptA4Accepted": true,
-  "publicAccepted": false,
-  "physicalDeviceAccepted": false,
-  "nativePdfAccepted": false,
-  "physicalPrintAccepted": false,
-  "actualLearnerAccepted": false,
-  "wholeSubjectAccepted": false,
-  "annualAccepted": false,
-  "requiredGates": [
-    "Independent actual final RC-only package parity",
-    "Git/Pages, exact HTTPS and targeted public UI for this release",
-    "Physical devices/native PDF/physical print/actual learners/whole subject/year remain unaccepted"
+    {
+      "pointer": "/subjects/6/availabilityReason",
+      "subjectId": "mnt",
+      "before": "MNT steht auf Lottes Klasse-7-Stundenplan. Der neue MNT-Lehrplan startet 2026/27 aber mit Klasse 5. Welche Fachlehrpläne die Schule in dieser Klasse-7-Stunde nutzt, ist noch offen. Freiwillige Ende-6-Brücken sind keine bestätigten Klasse-7-Einheiten.",
+      "after": "Der neue MNT-Lehrplan wird 2026/27 für Klasse 5 eingeführt. Ein passender Lehrplanbezug für Klasse 7 ist hier noch nicht belegt. Welche Fachlehrpläne eine Schule für ihren MNT-Unterricht in Klasse 7 nutzt, muss gesondert geklärt werden. Die freiwilligen Ende-6-Übungen sind keine bestätigten Klasse-7-Unterrichtseinheiten."
+    },
+    {
+      "pointer": "/subjects/11/availabilityReason",
+      "subjectId": "ge",
+      "before": "Die aktuelle amtliche Gymnasiumsübersicht ordnet Geschichte 2021 der Klasse 7 im Schuljahr 2026/27 zu. Die vorhandenen Quellenfälle bleiben Übungsangebote. Welche der Wahlthemen Lottes Schule behandelt und in welcher Reihenfolge, ist unbekannt; aus der Planbasis folgt keine bestätigte einzelne Unterrichtseinheit.",
+      "after": "Die amtliche Thüringer Gymnasiumsübersicht ordnet Geschichte 2021 der Klasse 7 im Schuljahr 2026/27 zu. Die vorhandenen Quellenfälle sind Übungsangebote. Welche Wahlthemen eine Schule behandelt und in welcher Reihenfolge, ist hier nicht bekannt. Aus der Planbasis folgt keine Bestätigung, dass eine einzelne Übung dem aktuellen Unterricht entspricht."
+    }
   ],
-  "historicalCandidateReleaseCheck": {
-    "path": "app/output/release-candidate-storytrail-c-verstehen-20261202-v1/RELEASE-CHECK.json",
-    "bytes": 4385,
-    "sha256": "5FE035802B79B3063FC7A2B92256F8CB717DB4F8373ABBBBB9A0E9A37BB8C4A2"
+  "metadataDelta": [
+    "catalog.version",
+    "six index version/cache literals",
+    "this release-check body"
+  ],
+  "publicAccepted": false,
+  "annualAccepted": false,
+  "localDisplayAdoption": {
+    "path": "output/koordination-20261202/general-use-subject-hints/root-local-display-adoption.json",
+    "bytes": 2070,
+    "sha256": "33472289C4B8A8327E60C94BA1B2ED924D4D79C0C17C9EDBFEAA4829D89B2C45"
   },
-  "localRuntimeAccepted": true,
-  "backupImportAcceptedByThisRelease": false,
-  "localEvidence": {
-    "runtimeAdoption": {
-      "path": "output/koordination-20261202/en-story-c-single-field-preparation/current-adapter-preparation/root-geometry-print-adoption.json",
-      "bytes": 3596,
-      "sha256": "ADFE8AC4BF267F975F310C89D5561E80F9D03F810393B1E85EC71CA4BCEAFED8"
-    },
-    "runtimeReview": {
-      "path": "output/koordination-20261202/en-story-c-single-field-preparation/current-adapter-preparation/remaining-preparation/independent-actual-review/review.json",
-      "bytes": 2361,
-      "sha256": "91AC0C1D7845E5A9085B84AA25B5275D0CA63D8FFDBDB72EB4E6695CC83256F0"
-    },
-    "runtimeIndependentManifest": {
-      "path": "output/koordination-20261202/en-story-c-single-field-preparation/current-adapter-preparation/remaining-preparation/independent-actual-review/manifest.json",
-      "bytes": 7536,
-      "sha256": "483D574186D53C4B8536B21AB1BEB0326D8BB991752B056361A70EA3BF5D4521"
-    },
-    "result": {
-      "path": "output/koordination-20261202/en-story-c-single-field-preparation/current-adapter-preparation/remaining-preparation/actual-geometry-print-dom/result.json",
-      "bytes": 190120,
-      "sha256": "97A49A96E11793AA13379DB738546605315DA6347E22768665452FF6F5A9650D"
-    },
-    "process": {
-      "path": "output/koordination-20261202/en-story-c-single-field-preparation/current-adapter-preparation/remaining-preparation/actual-process.json",
-      "bytes": 1100,
-      "sha256": "7D3534AE8DE0F1DDFDECE06C150C6893E32C81FC5BF36B6129E6A8AF92660F40"
-    },
-    "rootSight": {
-      "path": "output/koordination-20261202/en-story-c-single-field-preparation/current-adapter-preparation/remaining-preparation/actual-geometry-print-dom/root-personal-sight.json",
-      "bytes": 3431,
-      "sha256": "94CE6CB9F7B6D08A3024601486C30A2AEFF1D6198E435930F967F5123365FE27"
-    },
-    "views": 6,
-    "rangeLines": 73,
-    "hits": 657,
-    "scope": "Complete changed prompt reachable line by line in both roles at1280/320/390; real child/adult print buttons with instrumented window.print and active print medium. Child6tasks/9lines/noUpdateModel; Adult7tasks/5criteria/model. Not simultaneous full-prompt visibility at320.",
-    "a4Adoption": {
-      "path": "output/koordination-20261202/en-story-c-single-field-preparation/current-adapter-preparation/root-a4-adoption.json",
-      "bytes": 3339,
-      "sha256": "1718DD9F074D15C2B22DAD76456FBC7727D67992215077422B6BED4ABB8733EB"
-    },
-    "a4Review": {
-      "path": "output/koordination-20261202/en-story-c-single-field-preparation/current-adapter-preparation/a4-preparation/independent-actual-a4-review/review.json",
-      "bytes": 8105,
-      "sha256": "ED770D83FFF50F7289FF967C28B38DFF11516EF100856F6808977DE315154FEE"
-    },
-    "a4IndependentManifest": {
-      "path": "output/koordination-20261202/en-story-c-single-field-preparation/current-adapter-preparation/a4-preparation/independent-actual-a4-review/manifest.json",
-      "bytes": 12911,
-      "sha256": "DE102EA1E79A06263C98658F8254A275834F714021F06DADEEB10D03C2DF4393"
-    },
-    "a4RootSight": {
-      "path": "output/koordination-20261202/en-story-c-single-field-preparation/current-adapter-preparation/a4-preparation/root-all-pages-personal-sight.json",
-      "bytes": 4032,
-      "sha256": "AFF2672F9055EFC127230CB45F98E7C621D2089A905CCD7CE85ED8D064DA0386"
-    },
-    "a4Scope": "All six actual A4 pages personally seen by Root and independent reviewer. Child C complete prompt plus9 usable writing lines onpage3, no model/update,6tasks. Adult C complete model and5criteria continued readably acrosspages2/3,7tasks. Orderedtext/glyph/bounds/A4 and166-body parity verified.",
-    "roles": {
-      "child": {
-        "result": {
-          "path": "output/koordination-20261202/en-story-c-single-field-preparation/current-adapter-preparation/a4-preparation/actual-child/result.json",
-          "bytes": 6032,
-          "sha256": "90477BC386CFFA79EE05943E20246592637E7F8ADAEED0DBB18FFE1CEADB3E97"
-        },
-        "pdf": {
-          "path": "output/koordination-20261202/en-story-c-single-field-preparation/current-adapter-preparation/a4-preparation/actual-child/output.pdf",
-          "bytes": 89699,
-          "sha256": "BAC1FA6B964A2054C0B810DABA783A6B2ECFA39F47500CE001499B6690A39987"
-        },
-        "printDom": {
-          "path": "output/koordination-20261202/en-story-c-single-field-preparation/current-adapter-preparation/a4-preparation/actual-child/print-dom.json",
-          "bytes": 10238,
-          "sha256": "671E2A2E584E1977B6C6BBB313D8F0C255073D6AF11F328E46036A79FD5C99E9"
-        },
-        "audit": {
-          "path": "output/koordination-20261202/en-story-c-single-field-preparation/current-adapter-preparation/a4-preparation/actual-child/pdf-audit.json",
-          "bytes": 10418,
-          "sha256": "5463CAF11E1A3B314DEE2F8D2734935265C1644C53B0389957FA6EEADD607C7A"
-        },
-        "images": [
-          {
-            "path": "output/koordination-20261202/en-story-c-single-field-preparation/current-adapter-preparation/a4-preparation/actual-child/pages/page-1.png",
-            "bytes": 169286,
-            "sha256": "09A1D316F08B76BB6BC2E39F3D2410BD15F9D8F116F10DA939D56A41A38ADC5E"
-          },
-          {
-            "path": "output/koordination-20261202/en-story-c-single-field-preparation/current-adapter-preparation/a4-preparation/actual-child/pages/page-2.png",
-            "bytes": 164477,
-            "sha256": "3F78F92A47C3FFB9B9DFCABF3B1ED5C4F61FDC51ADB886A1F2B1948182A866EB"
-          },
-          {
-            "path": "output/koordination-20261202/en-story-c-single-field-preparation/current-adapter-preparation/a4-preparation/actual-child/pages/page-3.png",
-            "bytes": 131570,
-            "sha256": "E86711FA0C49F0604BDAC58C3217D0138AC10774D50A0D3019E8F5ABC5D0130F"
-          }
-        ],
-        "pages": 3,
-        "productAsset": false
-      },
-      "adult": {
-        "result": {
-          "path": "output/koordination-20261202/en-story-c-single-field-preparation/current-adapter-preparation/a4-preparation/actual-adult/result.json",
-          "bytes": 6033,
-          "sha256": "3120D4DBA90B09255BD856376C052EA844C834230E6323FA6D4B9933EE8B58D7"
-        },
-        "pdf": {
-          "path": "output/koordination-20261202/en-story-c-single-field-preparation/current-adapter-preparation/a4-preparation/actual-adult/output.pdf",
-          "bytes": 103731,
-          "sha256": "441A305E4ED1A8051F861A71279CC610F794D788383F157B89FC9D39DA2235D2"
-        },
-        "printDom": {
-          "path": "output/koordination-20261202/en-story-c-single-field-preparation/current-adapter-preparation/a4-preparation/actual-adult/print-dom.json",
-          "bytes": 23729,
-          "sha256": "AA15DB1B6B027A9419013DA79278C0974680864D6D71BCFD9942D3C2B1130795"
-        },
-        "audit": {
-          "path": "output/koordination-20261202/en-story-c-single-field-preparation/current-adapter-preparation/a4-preparation/actual-adult/pdf-audit.json",
-          "bytes": 12475,
-          "sha256": "B35C5B36AA5A4C432522BA26AC491D4A03A336393C120A66094345E5E49D5CFA"
-        },
-        "images": [
-          {
-            "path": "output/koordination-20261202/en-story-c-single-field-preparation/current-adapter-preparation/a4-preparation/actual-adult/pages/page-1.png",
-            "bytes": 392357,
-            "sha256": "6F62E23BA5B86446DA058D1A693DE55B2CE8FCD4AB462A1BB23308D79C0303F5"
-          },
-          {
-            "path": "output/koordination-20261202/en-story-c-single-field-preparation/current-adapter-preparation/a4-preparation/actual-adult/pages/page-2.png",
-            "bytes": 434122,
-            "sha256": "E403AA9A37AF40C29AB626D9648E3D7E1FB93961860BF2D92F1F0A747CEA1456"
-          },
-          {
-            "path": "output/koordination-20261202/en-story-c-single-field-preparation/current-adapter-preparation/a4-preparation/actual-adult/pages/page-3.png",
-            "bytes": 221967,
-            "sha256": "B0AE7F9B5527504AC7B0718B42DA286757DF24B43CD6897EBCA8C2C34398FEEA"
-          }
-        ],
-        "pages": 3,
-        "productAsset": false
-      }
-    },
-    "syntheticVerificationArtifactsOnly": true,
-    "productAssetsAdded": 0
+  "localDisplayScope": {
+    "surfaces": 2,
+    "widths": [
+      1280,
+      320,
+      390
+    ],
+    "cases": 6,
+    "completeRangeLines": 62,
+    "hits": 558,
+    "hiddenReasons": "MNT/GE have existing topics; data only, no visible-reason acceptance",
+    "print": "No subject text field used in print; topic and renderer parity only, no A4 rerun"
   },
-  "qualifiedUnchangedStateImportReuse": {
-    "adoption": {
-      "path": "output/koordination-20261202/website-structure-current-preparation/adapter-v1/root-runtime-adoption.json",
-      "bytes": 7689,
-      "sha256": "138F923BBD5D7C6239D4548A321849FC1BBD5DE4D3C8F5997CDAFC5B2BDB4C1A"
-    },
-    "rendererCssLanguageAnd159AssetsByteIdentical": true,
-    "scope": "Only the accepted adapter138F tested Gym6/Gym7 storage/backup/import mechanisms reused under byte parity. No new backup/download/import/cancel/restore test in StoryC."
-  },
-  "publication": {
-    "status": "PENDING_ACTUAL_FINAL_PACKAGE_REVIEW_GIT_PAGES_HTTPS_AND_PUBLIC_UI",
-    "parent": "bb8fb5f6ea07463586db215cdbf70b7317423ec7",
-    "parentTree": "9ea253b767f83eb6d2a63450fd6c231b71397db0",
-    "rollbackCommit": "bb8fb5f6ea07463586db215cdbf70b7317423ec7",
-    "publicUrlsReached": false
+  "previousCandidateReleaseCheck": {
+    "path": "app/output/release-candidate-allgemeine-fachhinweise-20261202-v1/RELEASE-CHECK.json",
+    "bytes": 3370,
+    "sha256": "6945972620AEBB3762764BF1B1292F20D0C84186D5BB2A6841E927E047E119D0"
   }
 }

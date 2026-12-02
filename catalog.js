@@ -1,5 +1,5 @@
 window.LOTTE_CATALOG = {
-  "version": "2026.12.02-storytrail-c-verstehen.1",
+  "version": "2026.12.02-allgemeine-fachhinweise.1",
   "status": "familienversion",
   "subjects": [
     {
@@ -24,7 +24,7 @@ window.LOTTE_CATALOG = {
       "id": "fr",
       "name": "Französisch",
       "plan": "Gymnasium 2026, Erprobungsfassung; Klasse 7 ab 2026/27",
-      "scope": "Schulhinweis für Lottes Jahrgang: zweite Fremdsprache ab Klasse 6 angeboten; dieser Zweig ist wahrscheinlich. Persönlicher Beginn und Lernstand offen; § 3.2 Ziel A2 Ende 8"
+      "scope": "Zweite Fremdsprache: § 3.2 mit Ziel A2 am Ende der Klasse 8. Wann Französisch beginnt und welcher Lernstand vorausgesetzt wird, hängt vom jeweiligen Sprachweg ab"
     },
     {
       "id": "et",
@@ -47,9 +47,9 @@ window.LOTTE_CATALOG = {
       "id": "mnt",
       "name": "Mensch–Natur–Technik",
       "plan": "Gymnasium 2026, Erprobungsfassung; Klasse 5 ab 2026/27",
-      "scope": "Schulfach im aktuellen Klasse-7-Plan bestätigt; passender Klasse-7-Lehrplanbezug offen",
+      "scope": "Vorbereitete Übungen mit Ende-6-Bezug; ein passender Lehrplanbezug für Klasse 7 ist noch nicht belegt",
       "availabilityLabel": "Klasse-7-Zuordnung offen",
-      "availabilityReason": "MNT steht auf Lottes Klasse-7-Stundenplan. Der neue MNT-Lehrplan startet 2026/27 aber mit Klasse 5. Welche Fachlehrpläne die Schule in dieser Klasse-7-Stunde nutzt, ist noch offen. Freiwillige Ende-6-Brücken sind keine bestätigten Klasse-7-Einheiten."
+      "availabilityReason": "Der neue MNT-Lehrplan wird 2026/27 für Klasse 5 eingeführt. Ein passender Lehrplanbezug für Klasse 7 ist hier noch nicht belegt. Welche Fachlehrpläne eine Schule für ihren MNT-Unterricht in Klasse 7 nutzt, muss gesondert geklärt werden. Die freiwilligen Ende-6-Übungen sind keine bestätigten Klasse-7-Unterrichtseinheiten."
     },
     {
       "id": "bi",
@@ -84,7 +84,7 @@ window.LOTTE_CATALOG = {
       "plan": "Gymnasium: Geschichte 2021 · Klasse 7 im Schuljahr 2026/27",
       "scope": "7/8-Zielraum; schulische Auswahl und Reihenfolge offen",
       "availabilityLabel": "Planbasis für Klasse 7 bestätigt",
-      "availabilityReason": "Die aktuelle amtliche Gymnasiumsübersicht ordnet Geschichte 2021 der Klasse 7 im Schuljahr 2026/27 zu. Die vorhandenen Quellenfälle bleiben Übungsangebote. Welche der Wahlthemen Lottes Schule behandelt und in welcher Reihenfolge, ist unbekannt; aus der Planbasis folgt keine bestätigte einzelne Unterrichtseinheit."
+      "availabilityReason": "Die amtliche Thüringer Gymnasiumsübersicht ordnet Geschichte 2021 der Klasse 7 im Schuljahr 2026/27 zu. Die vorhandenen Quellenfälle sind Übungsangebote. Welche Wahlthemen eine Schule behandelt und in welcher Reihenfolge, ist hier nicht bekannt. Aus der Planbasis folgt keine Bestätigung, dass eine einzelne Übung dem aktuellen Unterricht entspricht."
     },
     {
       "id": "go",

@@ -1,89 +1,124 @@
 {
-  "status": "LOCAL_SCOPED_GE_P22_OUTPUT_ACCEPTED_PUBLIC_DELIVERY_PENDING",
-  "version": "2026.12.02-tenochtitlan-wasser-akteur.1",
-  "catalogContentVersion": "2026.12.02-tenochtitlan-wasser-akteur.1",
-  "parent": "5a3ceccca6057cd0d1ce5455567fb7e7961625a4",
-  "rollbackCommit": "5a3ceccca6057cd0d1ce5455567fb7e7961625a4",
+  "status": "LOCAL_SCOPED_GE_P20_APP_AND_ROLE_OUTPUT_ACCEPTED_PUBLIC_DELIVERY_PENDING",
+  "version": "2026.12.02-bild-b-sehen-pruefen.1",
+  "catalogContentVersion": "2026.12.02-bild-b-sehen-pruefen.1",
+  "parent": "8d8c612d2fc28d4cd9440bace32f26db4ea709f0",
+  "parentTree": "624bfe7e4d7c2b659667447a04fe8b8eba88c544",
+  "rollbackCommit": "8d8c612d2fc28d4cd9440bace32f26db4ea709f0",
   "sourcePin": {
-    "path": "output/koordination-20261202/ge-four-existing-grade7-adoption/p22-source-public-pin-before.json",
-    "bytes": 27462,
-    "sha256": "2201667850E303EEE16704F7E74E4C0BA81C9920301969D4194C5B08F2AF57E7"
+    "path": "output/koordination-20261202/ge-p20-image-b-output/candidate-preparation/source-pin-snapshot.json",
+    "bytes": 29036,
+    "sha256": "B74BF3D12B75DA71D26CCB7A878FFC8124E98226CF7DEA2F6712E8BE98E785D5"
   },
   "sourceManifest": {
-    "path": "output/koordination-20261202/general-use-subject-hints/final-manifest.json",
-    "bytes": 43215,
-    "sha256": "6A93D87F926442021C217C43B6064023D738B58470BAADD3D887A6DE90D8B9AC"
+    "path": "output/koordination-20261202/ge-four-existing-grade7-adoption/p22-final-manifest.json",
+    "bytes": 172592,
+    "sha256": "2B993257FD06582142EBBAD3988405CDE89AB3471C9E947713ECE879D3C8A1D1"
   },
   "sourceReleaseCheck": {
-    "path": "app/output/release-candidate-allgemeine-fachhinweise-20261202-final-reviewed/RELEASE-CHECK.json",
-    "bytes": 4241,
-    "sha256": "CD0D5588B1C4A86CF399AE3CC87E1CDC8C031950992B661BF1871A42035D1A4E"
+    "path": "app/output/release-candidate-ge-p22-wasser-akteur-20261202-final/RELEASE-CHECK.json",
+    "bytes": 4062,
+    "sha256": "489AE86A685EF9C1186A12F54FFD4F88ABC5A50DB894CC9C0E38177A1BE947BC"
   },
-  "mappingAdoption": {
-    "path": "output/koordination-20261202/ge-four-existing-grade7-adoption/root-p22-mapping-adoption.json",
-    "bytes": 1615,
-    "sha256": "786BB9C620576356F87F0BF1EDBC04CC7B0781BB71B00C9084C17497071A01EA"
+  "rolesAdoption": {
+    "path": "output/koordination-20261202/ge-p20-image-b-output/root-role-context-adoption.json",
+    "bytes": 3206,
+    "sha256": "47F5A07359838162E0B36AADAF84E51DC4BB35AF8FA89914F247C4CA7D341314"
   },
-  "scope": "Same existing Supply guide: optional actor-to-water-effect connection, exact accepted separated roles. Existing8/8 blocks, both base choices, tasks0/points and all other topics unchanged. Renderer permits only this reviewed child timeline link with exactly one source paragraph.",
-  "contentDelta": {
-    "topicId": "ge-h02b-tenochtitlan-1521-versorgung",
-    "pointer": "/topics/248",
-    "childAppended": 9,
-    "adultAppended": 12,
-    "rendererSites": 3,
-    "coupledRendererAndData": true,
-    "sourceLinkValidatorSites": 2,
-    "adultScreenSeparatorSites": 1
-  },
-  "metadataDelta": {
-    "catalogVersion": {
-      "before": "2026.12.02-allgemeine-fachhinweise.1",
-      "after": "2026.12.02-tenochtitlan-wasser-akteur.1"
-    },
-    "indexVersionCacheLiterals": 6,
-    "topicReleaseEvidenceFields": [
-      "competencyRef",
-      "reviewNote",
-      "checkedAt"
-    ],
-    "releaseCheckReplaced": true
-  },
-  "inventory": {
-    "topics": 260,
-    "tasks": 1099
-  },
-  "newAssets": 0,
-  "otherThreeHistoryCasesPubliclyAdded": false,
-  "publicAccepted": false,
-  "annualAccepted": false,
-  "screenSeparatorF1": {
-    "review": {
-      "path": "output/koordination-20261202/ge-four-existing-grade7-adoption/p22-output-rest-preparation-v2/actual-all/independent-review/review.json",
-      "bytes": 8922,
-      "sha256": "1D06829B45EA0CAF20AFD7F05B800B27AC75EC93048814D7A07E73D5D025BDAA"
-    },
-    "scope": "Only P22 adult screen: a visible middle-dot text node between multiple links in one sourceParagraph. Labels, URLs, catalog, child, print and every other topic unchanged.",
-    "targetedActualAccepted": true
-  },
-  "inheritedActualOutputReview": {
-    "path": "output/koordination-20261202/ge-four-existing-grade7-adoption/p22-output-rest-preparation-v2/actual-all/independent-review/review.json",
-    "bytes": 8922,
-    "sha256": "1D06829B45EA0CAF20AFD7F05B800B27AC75EC93048814D7A07E73D5D025BDAA"
-  },
-  "sourceLivePinAtBuild": {
-    "path": "app/current-public-baseline.json",
-    "bytes": 27462,
-    "sha256": "2201667850E303EEE16704F7E74E4C0BA81C9920301969D4194C5B08F2AF57E7"
+  "topicTextAdoption": {
+    "path": "output/koordination-20261202/ge-p20-image-b-output/root-topic-text-adoption.json",
+    "bytes": 1962,
+    "sha256": "7BFB3D14AD12CEDB18BDE447FE3BB95412A66128986BB3B2B6026B66892EA1DF"
   },
   "localOutputAdoption": {
-    "path": "output/koordination-20261202/ge-four-existing-grade7-adoption/root-p22-source-separator-f1-v2-adoption.json",
-    "bytes": 2858,
-    "sha256": "39411D1C2DA8C7C00328CEE23EBE0D1229BDC425FE1476769BDCD94A831C0356"
+    "path": "output/koordination-20261202/ge-p20-image-b-output/root-local-output-adoption.json",
+    "bytes": 4710,
+    "sha256": "5BFB534870D7DE4359E5F13F0596485A8F3CDA66289FAAC259B0032CA1DC062F"
   },
-  "localOutputScope": "Exact accepted P22 optional actor-to-water connection; desktop role DOM, full320/390 guide line reachability, exact390 source row, separated2+2A4 and real empty-answer selection backup/import; final adult screen separator closed. NativePDF/physical devices/learning/year not observed.",
-  "finalMetadataDelta": {
-    "reviewNoteOnly": true,
-    "reviewNoteNotReadByRenderer": true,
-    "contentAndPrintUnchanged": true
+  "localOutputReview": {
+    "path": "output/koordination-20261202/ge-p20-image-b-output/independent-actual-output-review/review.json",
+    "bytes": 3681,
+    "sha256": "195A3B6E52879B62CA7EA4797AFD9A78412BD19AF46911DA6E741EE6678A2B3D"
+  },
+  "localOutputIndependentManifest": {
+    "path": "output/koordination-20261202/ge-p20-image-b-output/independent-actual-output-review/manifest.json",
+    "bytes": 14817,
+    "sha256": "F7A4ED4FF7F6B1DEF92F092F9E0B657F665194E7BF759F0270918FFADDAF6B37"
+  },
+  "rootSight": {
+    "path": "output/koordination-20261202/ge-p20-image-b-output/root-actual-output-sight.json",
+    "bytes": 9338,
+    "sha256": "8712D9A581B5DE8F2D2AA70CC60A9356C8216C7496981C367FFB8F9BCC2D8F42"
+  },
+  "outputFiles": {
+    "childHtml": {
+      "path": "output/koordination-20261202/ge-p20-image-b-output/output-preparation/local-output/kind.html",
+      "bytes": 3508,
+      "sha256": "1807BBA62FDCF1CEE591EB2BD061DCA1CEBF110311A39F5938B4EE23597AA839"
+    },
+    "adultHtml": {
+      "path": "output/koordination-20261202/ge-p20-image-b-output/output-preparation/local-output/begleitung.html",
+      "bytes": 5778,
+      "sha256": "93163300A4A92DF218F2E038B97D57791E2365B10382A48C2CCDD3049ED05792"
+    },
+    "image": {
+      "path": "output/koordination-20261202/ge-p20-image-b-output/output-preparation/local-output/bild-b.jpg",
+      "bytes": 113741,
+      "sha256": "AB39931F6663ABE5F6ECD3D209668AE1504E9B04DCDA16D8C742039F803965C5"
+    },
+    "childPdf": {
+      "path": "output/koordination-20261202/ge-p20-image-b-output/runtime-preparation/actual-main/child/output.pdf",
+      "bytes": 148154,
+      "sha256": "3B5ED3D5CABF73119AD94E6B7C927596FC3B7CC46852079C025F59AF32EC5966"
+    },
+    "adultPdf": {
+      "path": "output/koordination-20261202/ge-p20-image-b-output/runtime-preparation/actual-main/adult/output.pdf",
+      "bytes": 45739,
+      "sha256": "24D78C28F4824D923CD28F228F517E7A3C0118B5C3B178C6A425E4001C094A08"
+    }
+  },
+  "contentScope": "One optional paper-access-only image-B entry for existing 2B/3b, no new tasks or points; separated exact local HTML/PDFs, whole image before museum context; no whole ABC or original parent pass",
+  "inventory": {
+    "files": 171,
+    "assets": 164,
+    "topics": 261,
+    "taskObjects": 1099,
+    "inventoryOnly": true
+  },
+  "localRoleHtmlAndA4Accepted": true,
+  "appIntegrationAccepted": true,
+  "appMobileAccepted": true,
+  "appPrintAccepted": true,
+  "appBackupImportAccepted": true,
+  "publicAccepted": false,
+  "nativePdfViewerAccepted": false,
+  "physicalPrintAccepted": false,
+  "learnerActionAccepted": false,
+  "wholeOriginalParentAccepted": false,
+  "annualAccepted": false,
+  "preservedPriorEvidence": "All170 other local candidate bodies, including catalog, index, renderer, CSS and all five P20 assets, remain byte-identical. Exact separated local role HTML and actual2+2A4 pages are retained under their own Root adoption. The new App access/runtime, targeted mobile/source, print-overview and selection-export/import are now accepted only within the bound actual Root App scope. Public delivery, native PDF viewer, physical print, actual learner performance, whole original parent and annual acceptance remain open.",
+  "appBackupImportVerificationScope": "Only actual P20 topic selection export: newID selected, then deselected to[], one native confirm restores newID and same active topic, reload preserves selection, answers{} throughout. Foreign storage maps empty before/after. No filled-answer, crossgrade or general backup acceptance.",
+  "historicalCandidateReleaseCheck": {
+    "path": "app/output/release-candidate-ge-p20-bild-b-20261202-local/RELEASE-CHECK.json",
+    "bytes": 4667,
+    "sha256": "1FDFD4F07C0ABA63DED54EFF63EDC4CCF2DCFA43CDFE70C323DE948C0612C549"
+  },
+  "appOutputAdoption": {
+    "path": "output/koordination-20261202/ge-p20-image-b-output/root-app-output-adoption.json",
+    "bytes": 5318,
+    "sha256": "FA594EA9A8D105AD1239B488A3D4E8D6A520EEBF4C8652EDC9092C96A83BF6D0"
+  },
+  "localAppEvidence": {
+    "review": {
+      "path": "output/koordination-20261202/ge-p20-image-b-output/app-runtime-preparation/independent-actual-review/review.json",
+      "bytes": 3077,
+      "sha256": "789D5DDC9460A9F4D1EAA8B99096DE6CC5F0F6222103B1CC9A96058AA6FE36FF"
+    },
+    "independentManifest": {
+      "path": "output/koordination-20261202/ge-p20-image-b-output/app-runtime-preparation/independent-actual-review/manifest.json",
+      "bytes": 61534,
+      "sha256": "74196AC8EC09EA683FDE831B70AC75695446946932B2AF9EC5BB70D14D1A3311"
+    },
+    "scope": "Six viewport excerpts only; complete host text reachability159 rectangles/1431 hits, exact source at39020 rectangles/180 hits with no source PNG. Two one-page App overview A4s contain file references, not standalone image worksheets. Exact separate local rolePDFs2+2 pages reused under localOutputAdoption. No whole-topic, filled-answer, crossgrade, physical or native-PDF proof."
   }
 }

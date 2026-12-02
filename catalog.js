@@ -1,5 +1,5 @@
 window.LOTTE_CATALOG = {
-  "version": "2026.12.02-tenochtitlan-wasser-akteur.1",
+  "version": "2026.12.02-bild-b-sehen-pruefen.1",
   "status": "familienversion",
   "subjects": [
     {
@@ -28514,6 +28514,74 @@ window.LOTTE_CATALOG = {
         "checkedAt": "2026-12-02",
         "competencyRef": "Französisch als zweite Fremdsprache, Thüringer Gymnasium, Erprobungsfassung 2026, § 3.2.2, PDF-S. 60, Zielstand Ende Klasse 8: kurzen authentischen Text lesen und eine eigene Erwartung aufbauen und nutzen. Begrenzter angeleiteter Leseweg am Original der Ville de Paris. Schulfolge und selbstständige Durchführung offen.",
         "reviewNote": "Die getrennten Rollenblätter wurden als lokale HTML- und A4-Ausgaben geprüft. App-Anbindung und öffentliche Auslieferung haben eigene Prüfungen."
+      }
+    },
+    {
+      "id": "ge-h04c-bild-b-zugang",
+      "subjectId": "ge",
+      "title": "Bild B: sehen, deuten, prüfen",
+      "scope": "Freiwillige Bildarbeit mit getrenntem Kinderblatt und Begleitung; schulische Auswahl und Reihenfolge offen.",
+      "levelStatus": "grade78-flex",
+      "released": true,
+      "materialOnly": true,
+      "tasks": [],
+      "introduction": "Öffne das Kinderblatt mit der Aufnahme. Schau zuerst selbst hin und notiere ein sichtbares Merkmal und eine begründete mögliche Botschaft. Lies die Museumsangaben danach.",
+      "practice": {
+        "outputMode": "paper-access-only",
+        "title": "Zu den Materialien",
+        "childNote": "Wähle das Kinderblatt für den Browser oder als A4-PDF. Für deine Antworten brauchst du Papier oder ein Textdokument.",
+        "childSteps": [
+          "Hier geht es nur um Bild B. Wenn du diese B-Anteile des Grundblatts schon bearbeitet hast, musst du sie nicht wiederholen."
+        ],
+        "adultNote": "Geben Sie das Kinderblatt mit der Aufnahme aus. Ermöglichen Sie den eigenen Blick vor den Museumsangaben und besprechen Sie die Begleitung erst nach dem eigenen Versuch.",
+        "adultGuide": [
+          "Der Zugang gibt keine Zusatzpunkte. Antworten können nur die bisherigen Anteile 2B und 3b des Grundblatts bedienen; bereits bearbeitete Antworten nicht doppelt werten.",
+          "Die Aufnahme und die Texte ersetzen keinen vollständigen A/B/C-Vergleich. Welche Themen die Schule wann behandelt, ist offen."
+        ],
+        "adultCriteria": [],
+        "childHandouts": [
+          {
+            "path": "assets/ge-h04c-bild-b/kind.html",
+            "label": "Kinderblatt · im Browser",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/ge-h04c-bild-b/kind.html"
+          },
+          {
+            "path": "assets/ge-h04c-bild-b/kind.pdf",
+            "label": "Kinderblatt · A4-PDF",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/ge-h04c-bild-b/kind.pdf"
+          }
+        ],
+        "handouts": [
+          {
+            "path": "assets/ge-h04c-bild-b/kind.html",
+            "label": "Kinderblatt · im Browser",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/ge-h04c-bild-b/kind.html"
+          },
+          {
+            "path": "assets/ge-h04c-bild-b/kind.pdf",
+            "label": "Kinderblatt · A4-PDF",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/ge-h04c-bild-b/kind.pdf"
+          },
+          {
+            "path": "assets/ge-h04c-bild-b/begleitung.html",
+            "label": "Begleitung für Erwachsene · im Browser",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/ge-h04c-bild-b/begleitung.html"
+          },
+          {
+            "path": "assets/ge-h04c-bild-b/begleitung.pdf",
+            "label": "Begleitung für Erwachsene · A4-PDF",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/ge-h04c-bild-b/begleitung.pdf"
+          }
+        ],
+        "childHandoutsNote": "Hier findest du das Kinderblatt mit der Aufnahme in beiden Formaten.",
+        "childHandoutsPrintNote": "Das Kinderblatt mit der Aufnahme separat öffnen oder drucken. Für deine Antworten Papier oder ein Textdokument verwenden.",
+        "handoutsNote": "Wählen Sie für das Kind eines der beiden Kinderformate. Die Begleitung gehört zur späteren Besprechung. Die getrennten Links sind keine Zugriffssperre.",
+        "printAdultHandoutsNote": "Kinderblatt · im Browser: https://wolvespsd.github.io/lotte-lea-lernatlas/assets/ge-h04c-bild-b/kind.html · Kinderblatt · A4-PDF: https://wolvespsd.github.io/lotte-lea-lernatlas/assets/ge-h04c-bild-b/kind.pdf · Begleitung für Erwachsene · im Browser: https://wolvespsd.github.io/lotte-lea-lernatlas/assets/ge-h04c-bild-b/begleitung.html · Begleitung für Erwachsene · A4-PDF: https://wolvespsd.github.io/lotte-lea-lernatlas/assets/ge-h04c-bild-b/begleitung.pdf"
+      },
+      "releaseEvidence": {
+        "checkedAt": "2026-12-02",
+        "competencyRef": "Geschichte Gymnasium Thüringen 2021, § 2.2.2 Zentrale Inhalte, PDF-S. 21/Druck-S. 23, Lernbereich «Formen der Herrschaft im Vergleich»: Herrschaftsverständnis, Herrschaftsstrukturen und Herrschaftsinszenierungen an ausgewählten Beispielen der antiken, mittelalterlichen und frühneuzeitlichen Geschichte. Der Vergleichsrahmen stammt aus dem Lernbereichstitel. Nur vorbereiteter Bild-B-Teilweg: eigene Beobachtung und begründete Deutung sowie Prüfung der sicheren Identifikation und der Aussagekraft des Bildes; kein vollständiger Epochenvergleich. Geschichte 2021 ist die Planbasis für Klasse 7 im Schuljahr 2026/27; schulische Auswahl und Reihenfolge bleiben offen.",
+        "reviewNote": "Die getrennten Bild-B-Kinder- und Begleitdateien wurden als lokale HTML- und A4-Ausgaben geprüft. Der Zugang umfasst nur die vorhandenen Anteile 2B und 3b, keinen vollständigen Epochenvergleich. App-Anbindung und öffentliche Auslieferung haben eigene Prüfungen."
       }
     }
   ]

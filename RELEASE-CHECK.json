@@ -1,32 +1,21 @@
 {
-  "status": "LOCAL_SCOPED_GE_P19_APP_AND_ROLE_OUTPUT_ACCEPTED_PUBLIC_DELIVERY_PENDING",
-  "version": "2026.12.02-gleichheitsideen-europa.1",
-  "catalogContentVersion": "2026.12.02-gleichheitsideen-europa.1",
-  "parent": "ea9f8688794db7f68c55b87f9327a6352f41e817",
-  "parentTree": "3cd887d30feafcf21afa82db6c06dc01c754e1a2",
-  "rollbackCommit": "ea9f8688794db7f68c55b87f9327a6352f41e817",
-  "sourcePin": {
-    "path": "output/koordination-20261202/ge-p19-europe-output/source-pin-snapshot.json",
-    "bytes": 30728,
-    "sha256": "618358C4726C15CD42A7780B37DA32B1894A28FB7120083BA92CB43146FD97AA"
-  },
-  "sourceManifest": {
-    "path": "output/koordination-20261202/ge-p19-europe-output/candidate-preparation/candidate-manifest.json",
-    "bytes": 42849,
-    "sha256": "E20E4ABEF779992D6393C9FA61A8402386575D7AF9E3C62A2B971574F1F8E25A"
-  },
-  "sourceReceipt": {
-    "path": "output/koordination-20261202/ge-p19-europe-output/candidate-preparation/candidate-receipt.json",
-    "bytes": 41494,
-    "sha256": "31C587E2BA4880B9B0CCEA0737A444AEC8EEA1D79717CB32D37DEA89EB8A6D2F"
-  },
-  "historicalCandidateReleaseCheck": {
-    "path": "app/output/release-candidate-ge-p19-europa-20261202-local/RELEASE-CHECK.json",
-    "bytes": 13218,
-    "sha256": "1CFB76E52972247AF3B2C39D51E22CF8FE38AE49E76B617C0915F47C1753AF88"
-  },
-  "wholePreviousReleaseCheck": {
-    "status": "LOCAL_P19_ROLE_HTML_AND_A4_ACCEPTED_APP_INTEGRATION_AND_PUBLIC_PENDING",
+  "files": 183,
+  "catalogTopics": 262,
+  "catalogTaskObjects": 1099,
+  "publicAccepted": false,
+  "publicDeliveryPending": true,
+  "appRuntimeAccepted": false,
+  "appMobileAccepted": false,
+  "appPrintAccepted": false,
+  "appBackupImportAccepted": false,
+  "gitPagesAccepted": false,
+  "httpsAccepted": false,
+  "publicUiAccepted": false,
+  "releaseVersion": "2026.12.03-musik-noten-anleiten.1",
+  "version": "2026.12.03-musik-noten-anleiten.1",
+  "status": "ISOLATED_MU02_EIGHT_ROLE_ASSETS_PENDING_APP_OUTPUT_AND_PUBLIC_GATES",
+  "preservedPreviousReleaseCheck": {
+    "status": "LOCAL_SCOPED_GE_P19_APP_AND_ROLE_OUTPUT_ACCEPTED_PUBLIC_DELIVERY_PENDING",
     "version": "2026.12.02-gleichheitsideen-europa.1",
     "catalogContentVersion": "2026.12.02-gleichheitsideen-europa.1",
     "parent": "ea9f8688794db7f68c55b87f9327a6352f41e817",
@@ -38,411 +27,479 @@
       "sha256": "618358C4726C15CD42A7780B37DA32B1894A28FB7120083BA92CB43146FD97AA"
     },
     "sourceManifest": {
-      "path": "output/koordination-20261202/ge-p20-image-b-output/final-metadata-preparation/manifest-final.json",
-      "bytes": 72822,
-      "sha256": "626C7178001CC71811FF33441248DBAA042AD9DC9402E279FCF29112E7DC0D24"
+      "path": "output/koordination-20261202/ge-p19-europe-output/candidate-preparation/candidate-manifest.json",
+      "bytes": 42849,
+      "sha256": "E20E4ABEF779992D6393C9FA61A8402386575D7AF9E3C62A2B971574F1F8E25A"
     },
-    "sourceReleaseCheck": {
-      "path": "app/output/release-candidate-ge-p20-bild-b-20261202-final/RELEASE-CHECK.json",
-      "bytes": 6716,
-      "sha256": "4166636C23403F66322935AF6E8B8701E777B4549B862A3F899F1093FED54366"
+    "sourceReceipt": {
+      "path": "output/koordination-20261202/ge-p19-europe-output/candidate-preparation/candidate-receipt.json",
+      "bytes": 41494,
+      "sha256": "31C587E2BA4880B9B0CCEA0737A444AEC8EEA1D79717CB32D37DEA89EB8A6D2F"
+    },
+    "historicalCandidateReleaseCheck": {
+      "path": "app/output/release-candidate-ge-p19-europa-20261202-local/RELEASE-CHECK.json",
+      "bytes": 13218,
+      "sha256": "1CFB76E52972247AF3B2C39D51E22CF8FE38AE49E76B617C0915F47C1753AF88"
+    },
+    "wholePreviousReleaseCheck": {
+      "status": "LOCAL_P19_ROLE_HTML_AND_A4_ACCEPTED_APP_INTEGRATION_AND_PUBLIC_PENDING",
+      "version": "2026.12.02-gleichheitsideen-europa.1",
+      "catalogContentVersion": "2026.12.02-gleichheitsideen-europa.1",
+      "parent": "ea9f8688794db7f68c55b87f9327a6352f41e817",
+      "parentTree": "3cd887d30feafcf21afa82db6c06dc01c754e1a2",
+      "rollbackCommit": "ea9f8688794db7f68c55b87f9327a6352f41e817",
+      "sourcePin": {
+        "path": "output/koordination-20261202/ge-p19-europe-output/source-pin-snapshot.json",
+        "bytes": 30728,
+        "sha256": "618358C4726C15CD42A7780B37DA32B1894A28FB7120083BA92CB43146FD97AA"
+      },
+      "sourceManifest": {
+        "path": "output/koordination-20261202/ge-p20-image-b-output/final-metadata-preparation/manifest-final.json",
+        "bytes": 72822,
+        "sha256": "626C7178001CC71811FF33441248DBAA042AD9DC9402E279FCF29112E7DC0D24"
+      },
+      "sourceReleaseCheck": {
+        "path": "app/output/release-candidate-ge-p20-bild-b-20261202-final/RELEASE-CHECK.json",
+        "bytes": 6716,
+        "sha256": "4166636C23403F66322935AF6E8B8701E777B4549B862A3F899F1093FED54366"
+      },
+      "dataAdoption": {
+        "path": "output/koordination-20261202/ge-p19-europe-output/root-app-data-adoption.json",
+        "bytes": 6816,
+        "sha256": "99A2ECEE7E8B4C1949CA7D43BE3DF4E3A48A0E279460CBE28C9439774C86280F"
+      },
+      "dataReview": {
+        "path": "output/koordination-20261202/ge-p19-europe-output/app-intake-contract/correction-v2/independent-f1-closure/review.json",
+        "bytes": 3829,
+        "sha256": "B9A5785EAF396769F5D4D8540F331E83B1EEA76D018EA94BAFFE2434BAFC6057"
+      },
+      "dataReviewManifest": {
+        "path": "output/koordination-20261202/ge-p19-europe-output/app-intake-contract/correction-v2/independent-f1-closure/manifest.json",
+        "bytes": 3106,
+        "sha256": "AA100BFEB6FC78E5CB3065C052BAEC668C0F344A7EC2AD5BCC67919838C5FEE0"
+      },
+      "localOutputAdoption": {
+        "path": "output/koordination-20261202/ge-p19-europe-output/root-local-output-adoption.json",
+        "bytes": 4578,
+        "sha256": "8E33F4DDEBC3CBF262DC8550FCDD685F3BEF9AE36E420CE5BD08B57374185CD5"
+      },
+      "localOutputReview": {
+        "path": "output/koordination-20261202/ge-p19-europe-output/independent-actual-output-review/review.json",
+        "bytes": 5687,
+        "sha256": "CC57DB8ABFE8283C574BCD48B646409E3898A0D7028B0A3DDFAC6AED9196934B"
+      },
+      "localOutputReviewManifest": {
+        "path": "output/koordination-20261202/ge-p19-europe-output/independent-actual-output-review/manifest.json",
+        "bytes": 21359,
+        "sha256": "AE0A9B8C12F9DF3E448DC353C221B001BF64E34871FF4B49E2EA86863D68971B"
+      },
+      "localOutputFiles": [
+        {
+          "path": "output/koordination-20261202/ge-p19-europe-output/output-preparation/date-delta-v2/local-output/kind.html",
+          "bytes": 5679,
+          "sha256": "30810455B2F57F04F541C0AD94FC19B66F0B840BC2A63E5B76D5A3EE5AA7CC4E"
+        },
+        {
+          "path": "output/koordination-20261202/ge-p19-europe-output/output-preparation/date-delta-v2/local-output/begleitung.html",
+          "bytes": 7042,
+          "sha256": "82D3B4F869617F458398F727A1CB07D9922173ABC7DCE8081811A799D0169C82"
+        },
+        {
+          "path": "output/koordination-20261202/ge-p19-europe-output/runtime-preparation/execution-v2/actual-main/child/output.pdf",
+          "bytes": 47042,
+          "sha256": "A3A5800414CCBAF36D080C067F341638121C88D577E3385929707C836B554E64"
+        },
+        {
+          "path": "output/koordination-20261202/ge-p19-europe-output/runtime-preparation/execution-v2/actual-main/adult/output.pdf",
+          "bytes": 44035,
+          "sha256": "32496CA1262B42A863A76E4DFC4D8161278542D2CC8193C6C5AB7ACD6FBA3702"
+        }
+      ],
+      "inheritedLocalAdoptions": [
+        {
+          "path": "output/koordination-20261202/ge-p19-europe-output/role-date-f2-v4/root-role-context-adoption.json",
+          "bytes": 4782,
+          "sha256": "822E47EB8F4B945A2FA588EA41306D3D4650CAE0FC335CCBB22BADE99DA99F4A"
+        },
+        {
+          "path": "output/koordination-20261202/ge-p19-europe-output/root-specific-use-mode-adoption.json",
+          "bytes": 3265,
+          "sha256": "D3306558D65AFB52755FE22AA045E1E3D6BA05BA021173316EE8ABD0C12DB115"
+        },
+        {
+          "path": "output/koordination-20261202/ge-p19-europe-output/root-actual-html-build.json",
+          "bytes": 3113,
+          "sha256": "56C7AB08A933A67C9CF24E0BEAB257B7FDC3276BEEEBE329D1115424682FE262"
+        }
+      ],
+      "acceptedInitialReviewNote": "Genau die vier getrennten lokalen P19-HTML-/A4-Ausgaben sind am 02.12.2026 durch Root angenommen. App-Anbindung, Sicherung/Import, Übersichts-Druck und öffentliche Auslieferung bleiben eigene offene Prüfgates.",
+      "contentScope": "Only exact accepted optional P19 France/Westphalia1808 paper access, no new App tasks or points. Neutral help during own attempt; model and feedback afterwards. No full20+later6 base import or whole epoch comparison.",
+      "inventory": {
+        "files": 175,
+        "assets": 168,
+        "topics": 262,
+        "taskObjects": 1099,
+        "inventoryOnly": true
+      },
+      "localRoleHtmlAndA4Accepted": true,
+      "appIntegrationAccepted": false,
+      "appMobileAccepted": false,
+      "appPrintAccepted": false,
+      "appBackupImportAccepted": false,
+      "publicAccepted": false,
+      "nativePdfViewerAccepted": false,
+      "physicalPrintAccepted": false,
+      "learnerActionAccepted": false,
+      "wholeOriginalParentAccepted": false,
+      "annualAccepted": false,
+      "generalRightsClearance": false,
+      "preservedPriorEvidence": {
+        "releaseCheck": {
+          "path": "app/output/release-candidate-ge-p20-bild-b-20261202-final/RELEASE-CHECK.json",
+          "bytes": 6716,
+          "sha256": "4166636C23403F66322935AF6E8B8701E777B4549B862A3F899F1093FED54366"
+        },
+        "wholePreviousReleaseCheck": {
+          "status": "LOCAL_SCOPED_GE_P20_APP_AND_ROLE_OUTPUT_ACCEPTED_PUBLIC_DELIVERY_PENDING",
+          "version": "2026.12.02-bild-b-sehen-pruefen.1",
+          "catalogContentVersion": "2026.12.02-bild-b-sehen-pruefen.1",
+          "parent": "8d8c612d2fc28d4cd9440bace32f26db4ea709f0",
+          "parentTree": "624bfe7e4d7c2b659667447a04fe8b8eba88c544",
+          "rollbackCommit": "8d8c612d2fc28d4cd9440bace32f26db4ea709f0",
+          "sourcePin": {
+            "path": "output/koordination-20261202/ge-p20-image-b-output/candidate-preparation/source-pin-snapshot.json",
+            "bytes": 29036,
+            "sha256": "B74BF3D12B75DA71D26CCB7A878FFC8124E98226CF7DEA2F6712E8BE98E785D5"
+          },
+          "sourceManifest": {
+            "path": "output/koordination-20261202/ge-four-existing-grade7-adoption/p22-final-manifest.json",
+            "bytes": 172592,
+            "sha256": "2B993257FD06582142EBBAD3988405CDE89AB3471C9E947713ECE879D3C8A1D1"
+          },
+          "sourceReleaseCheck": {
+            "path": "app/output/release-candidate-ge-p22-wasser-akteur-20261202-final/RELEASE-CHECK.json",
+            "bytes": 4062,
+            "sha256": "489AE86A685EF9C1186A12F54FFD4F88ABC5A50DB894CC9C0E38177A1BE947BC"
+          },
+          "rolesAdoption": {
+            "path": "output/koordination-20261202/ge-p20-image-b-output/root-role-context-adoption.json",
+            "bytes": 3206,
+            "sha256": "47F5A07359838162E0B36AADAF84E51DC4BB35AF8FA89914F247C4CA7D341314"
+          },
+          "topicTextAdoption": {
+            "path": "output/koordination-20261202/ge-p20-image-b-output/root-topic-text-adoption.json",
+            "bytes": 1962,
+            "sha256": "7BFB3D14AD12CEDB18BDE447FE3BB95412A66128986BB3B2B6026B66892EA1DF"
+          },
+          "localOutputAdoption": {
+            "path": "output/koordination-20261202/ge-p20-image-b-output/root-local-output-adoption.json",
+            "bytes": 4710,
+            "sha256": "5BFB534870D7DE4359E5F13F0596485A8F3CDA66289FAAC259B0032CA1DC062F"
+          },
+          "localOutputReview": {
+            "path": "output/koordination-20261202/ge-p20-image-b-output/independent-actual-output-review/review.json",
+            "bytes": 3681,
+            "sha256": "195A3B6E52879B62CA7EA4797AFD9A78412BD19AF46911DA6E741EE6678A2B3D"
+          },
+          "localOutputIndependentManifest": {
+            "path": "output/koordination-20261202/ge-p20-image-b-output/independent-actual-output-review/manifest.json",
+            "bytes": 14817,
+            "sha256": "F7A4ED4FF7F6B1DEF92F092F9E0B657F665194E7BF759F0270918FFADDAF6B37"
+          },
+          "rootSight": {
+            "path": "output/koordination-20261202/ge-p20-image-b-output/root-actual-output-sight.json",
+            "bytes": 9338,
+            "sha256": "8712D9A581B5DE8F2D2AA70CC60A9356C8216C7496981C367FFB8F9BCC2D8F42"
+          },
+          "outputFiles": {
+            "childHtml": {
+              "path": "output/koordination-20261202/ge-p20-image-b-output/output-preparation/local-output/kind.html",
+              "bytes": 3508,
+              "sha256": "1807BBA62FDCF1CEE591EB2BD061DCA1CEBF110311A39F5938B4EE23597AA839"
+            },
+            "adultHtml": {
+              "path": "output/koordination-20261202/ge-p20-image-b-output/output-preparation/local-output/begleitung.html",
+              "bytes": 5778,
+              "sha256": "93163300A4A92DF218F2E038B97D57791E2365B10382A48C2CCDD3049ED05792"
+            },
+            "image": {
+              "path": "output/koordination-20261202/ge-p20-image-b-output/output-preparation/local-output/bild-b.jpg",
+              "bytes": 113741,
+              "sha256": "AB39931F6663ABE5F6ECD3D209668AE1504E9B04DCDA16D8C742039F803965C5"
+            },
+            "childPdf": {
+              "path": "output/koordination-20261202/ge-p20-image-b-output/runtime-preparation/actual-main/child/output.pdf",
+              "bytes": 148154,
+              "sha256": "3B5ED3D5CABF73119AD94E6B7C927596FC3B7CC46852079C025F59AF32EC5966"
+            },
+            "adultPdf": {
+              "path": "output/koordination-20261202/ge-p20-image-b-output/runtime-preparation/actual-main/adult/output.pdf",
+              "bytes": 45739,
+              "sha256": "24D78C28F4824D923CD28F228F517E7A3C0118B5C3B178C6A425E4001C094A08"
+            }
+          },
+          "contentScope": "One optional paper-access-only image-B entry for existing 2B/3b, no new tasks or points; separated exact local HTML/PDFs, whole image before museum context; no whole ABC or original parent pass",
+          "inventory": {
+            "files": 171,
+            "assets": 164,
+            "topics": 261,
+            "taskObjects": 1099,
+            "inventoryOnly": true
+          },
+          "localRoleHtmlAndA4Accepted": true,
+          "appIntegrationAccepted": true,
+          "appMobileAccepted": true,
+          "appPrintAccepted": true,
+          "appBackupImportAccepted": true,
+          "publicAccepted": false,
+          "nativePdfViewerAccepted": false,
+          "physicalPrintAccepted": false,
+          "learnerActionAccepted": false,
+          "wholeOriginalParentAccepted": false,
+          "annualAccepted": false,
+          "preservedPriorEvidence": "All170 other local candidate bodies, including catalog, index, renderer, CSS and all five P20 assets, remain byte-identical. Exact separated local role HTML and actual2+2A4 pages are retained under their own Root adoption. The new App access/runtime, targeted mobile/source, print-overview and selection-export/import are now accepted only within the bound actual Root App scope. Public delivery, native PDF viewer, physical print, actual learner performance, whole original parent and annual acceptance remain open.",
+          "appBackupImportVerificationScope": "Only actual P20 topic selection export: newID selected, then deselected to[], one native confirm restores newID and same active topic, reload preserves selection, answers{} throughout. Foreign storage maps empty before/after. No filled-answer, crossgrade or general backup acceptance.",
+          "historicalCandidateReleaseCheck": {
+            "path": "app/output/release-candidate-ge-p20-bild-b-20261202-local/RELEASE-CHECK.json",
+            "bytes": 4667,
+            "sha256": "1FDFD4F07C0ABA63DED54EFF63EDC4CCF2DCFA43CDFE70C323DE948C0612C549"
+          },
+          "appOutputAdoption": {
+            "path": "output/koordination-20261202/ge-p20-image-b-output/root-app-output-adoption.json",
+            "bytes": 5318,
+            "sha256": "FA594EA9A8D105AD1239B488A3D4E8D6A520EEBF4C8652EDC9092C96A83BF6D0"
+          },
+          "localAppEvidence": {
+            "review": {
+              "path": "output/koordination-20261202/ge-p20-image-b-output/app-runtime-preparation/independent-actual-review/review.json",
+              "bytes": 3077,
+              "sha256": "789D5DDC9460A9F4D1EAA8B99096DE6CC5F0F6222103B1CC9A96058AA6FE36FF"
+            },
+            "independentManifest": {
+              "path": "output/koordination-20261202/ge-p20-image-b-output/app-runtime-preparation/independent-actual-review/manifest.json",
+              "bytes": 61534,
+              "sha256": "74196AC8EC09EA683FDE831B70AC75695446946932B2AF9EC5BB70D14D1A3311"
+            },
+            "scope": "Six viewport excerpts only; complete host text reachability159 rectangles/1431 hits, exact source at39020 rectangles/180 hits with no source PNG. Two one-page App overview A4s contain file references, not standalone image worksheets. Exact separate local rolePDFs2+2 pages reused under localOutputAdoption. No whole-topic, filled-answer, crossgrade, physical or native-PDF proof."
+          }
+        },
+        "pinArchive": {
+          "path": "output/koordination-20261202/ge-p19-europe-output/source-pin-snapshot.json",
+          "bytes": 30728,
+          "sha256": "618358C4726C15CD42A7780B37DA32B1894A28FB7120083BA92CB43146FD97AA"
+        },
+        "scope": "Whole P20 and earlier release evidence remains historical and qualified. All171 source bodies except catalog/index/RC exact; new P19 App/mobile/source/backup-import/overview-print/public gates are not inherited as accepted."
+      }
+    },
+    "finalMetadataDecision": {
+      "path": "output/koordination-20261202/ge-p19-europe-output/root-final-metadata-decision.json",
+      "bytes": 3099,
+      "sha256": "AE3D8F5C22177FD1FDFDF322E0AB452059D95C5E236F49567D1BEFD12DFD68AA"
+    },
+    "candidatePackageAdoption": {
+      "path": "output/koordination-20261202/ge-p19-europe-output/root-candidate-package-adoption.json",
+      "bytes": 6310,
+      "sha256": "7CDF3AE657904EE90DF1E3030D49B14F80563773385AEE2D4C8FF8BCE0379FDF"
     },
     "dataAdoption": {
       "path": "output/koordination-20261202/ge-p19-europe-output/root-app-data-adoption.json",
       "bytes": 6816,
       "sha256": "99A2ECEE7E8B4C1949CA7D43BE3DF4E3A48A0E279460CBE28C9439774C86280F"
     },
-    "dataReview": {
-      "path": "output/koordination-20261202/ge-p19-europe-output/app-intake-contract/correction-v2/independent-f1-closure/review.json",
-      "bytes": 3829,
-      "sha256": "B9A5785EAF396769F5D4D8540F331E83B1EEA76D018EA94BAFFE2434BAFC6057"
-    },
-    "dataReviewManifest": {
-      "path": "output/koordination-20261202/ge-p19-europe-output/app-intake-contract/correction-v2/independent-f1-closure/manifest.json",
-      "bytes": 3106,
-      "sha256": "AA100BFEB6FC78E5CB3065C052BAEC668C0F344A7EC2AD5BCC67919838C5FEE0"
-    },
     "localOutputAdoption": {
       "path": "output/koordination-20261202/ge-p19-europe-output/root-local-output-adoption.json",
       "bytes": 4578,
       "sha256": "8E33F4DDEBC3CBF262DC8550FCDD685F3BEF9AE36E420CE5BD08B57374185CD5"
     },
-    "localOutputReview": {
-      "path": "output/koordination-20261202/ge-p19-europe-output/independent-actual-output-review/review.json",
-      "bytes": 5687,
-      "sha256": "CC57DB8ABFE8283C574BCD48B646409E3898A0D7028B0A3DDFAC6AED9196934B"
+    "localRoleHtmlAndA4Accepted": true,
+    "inheritedStandaloneRoleEvidence": {
+      "adoption": {
+        "path": "output/koordination-20261202/ge-p19-europe-output/root-local-output-adoption.json",
+        "bytes": 4578,
+        "sha256": "8E33F4DDEBC3CBF262DC8550FCDD685F3BEF9AE36E420CE5BD08B57374185CD5"
+      },
+      "exactFiles": [
+        {
+          "path": "output/koordination-20261202/ge-p19-europe-output/output-preparation/date-delta-v2/local-output/kind.html",
+          "bytes": 5679,
+          "sha256": "30810455B2F57F04F541C0AD94FC19B66F0B840BC2A63E5B76D5A3EE5AA7CC4E"
+        },
+        {
+          "path": "output/koordination-20261202/ge-p19-europe-output/output-preparation/date-delta-v2/local-output/begleitung.html",
+          "bytes": 7042,
+          "sha256": "82D3B4F869617F458398F727A1CB07D9922173ABC7DCE8081811A799D0169C82"
+        },
+        {
+          "path": "output/koordination-20261202/ge-p19-europe-output/runtime-preparation/execution-v2/actual-main/child/output.pdf",
+          "bytes": 47042,
+          "sha256": "A3A5800414CCBAF36D080C067F341638121C88D577E3385929707C836B554E64"
+        },
+        {
+          "path": "output/koordination-20261202/ge-p19-europe-output/runtime-preparation/execution-v2/actual-main/adult/output.pdf",
+          "bytes": 44035,
+          "sha256": "32496CA1262B42A863A76E4DFC4D8161278542D2CC8193C6C5AB7ACD6FBA3702"
+        }
+      ],
+      "rolePdfPages": 4,
+      "regenerated": false
     },
-    "localOutputReviewManifest": {
-      "path": "output/koordination-20261202/ge-p19-europe-output/independent-actual-output-review/manifest.json",
-      "bytes": 21359,
-      "sha256": "AE0A9B8C12F9DF3E448DC353C221B001BF64E34871FF4B49E2EA86863D68971B"
+    "catalogMetadata": {
+      "topicId": "ge-h05b-europa-papier",
+      "pointer": "/releaseEvidence/reviewNote",
+      "reviewNote": "Die getrennten P19-Kinder- und Begleitdateien sind als lokale HTML- und A4-Ausgaben geprüft. Am 03.12.2026 wurden der lokale App-Zugang in sechs Rollenansichten, die konkrete Quellenzeile, zwei Materialübersichten und ein Auswahl-Export mit bestätigtem Import und Neuladen geprüft. Die Sicherungsprobe enthielt keine Antworten. Die gedruckten Übersichtsadressen sind Text, keine geprüften klickbaren PDF-Links. Der Zugang bleibt ein freiwilliger Frankreich-/Westphalen-Teilweg; tatsächliche Kinderhandlung, physischer Druck, ganze Lehrplanabdeckung und öffentliche Auslieferung sind getrennte Nachweise.",
+      "rendererReadsField": false
     },
-    "localOutputFiles": [
-      {
-        "path": "output/koordination-20261202/ge-p19-europe-output/output-preparation/date-delta-v2/local-output/kind.html",
-        "bytes": 5679,
-        "sha256": "30810455B2F57F04F541C0AD94FC19B66F0B840BC2A63E5B76D5A3EE5AA7CC4E"
+    "appIntegrationAccepted": true,
+    "appMobileAccepted": true,
+    "appPrintAccepted": true,
+    "appBackupImportAccepted": true,
+    "actualAppAdoption": {
+      "path": "output/koordination-20261202/ge-p19-europe-output/root-app-output-adoption.json",
+      "bytes": 5557,
+      "sha256": "26041CB288750D990D229CA85ADD51131E96168FD624C4E877062B93D24B35BC"
+    },
+    "publicAccepted": false,
+    "annualAccepted": false,
+    "nativePdfViewerAccepted": false,
+    "physicalPrintAccepted": false,
+    "learnerActionAccepted": false,
+    "wholeOriginalParentAccepted": false,
+    "generalRightsClearance": false,
+    "localAppEvidence": {
+      "adoption": {
+        "path": "output/koordination-20261202/ge-p19-europe-output/root-app-output-adoption.json",
+        "bytes": 5557,
+        "sha256": "26041CB288750D990D229CA85ADD51131E96168FD624C4E877062B93D24B35BC"
       },
-      {
-        "path": "output/koordination-20261202/ge-p19-europe-output/output-preparation/date-delta-v2/local-output/begleitung.html",
-        "bytes": 7042,
-        "sha256": "82D3B4F869617F458398F727A1CB07D9922173ABC7DCE8081811A799D0169C82"
+      "review": {
+        "path": "output/koordination-20261202/ge-p19-europe-output/app-runtime-preparation-v2/independent-actual-review/review.json",
+        "bytes": 3647,
+        "sha256": "B5D9AE301758C38C852F4250DD88E1A001F7507A5376815496B3E6BE7036D7F9"
       },
-      {
-        "path": "output/koordination-20261202/ge-p19-europe-output/runtime-preparation/execution-v2/actual-main/child/output.pdf",
-        "bytes": 47042,
-        "sha256": "A3A5800414CCBAF36D080C067F341638121C88D577E3385929707C836B554E64"
+      "reviewManifest": {
+        "path": "output/koordination-20261202/ge-p19-europe-output/app-runtime-preparation-v2/independent-actual-review/manifest.json",
+        "bytes": 9287,
+        "sha256": "E15D4FEF14A9FBA4867FFACBBC636FF3BE3CE72CC03C4DB0C1FD583633BDBFD1"
       },
-      {
-        "path": "output/koordination-20261202/ge-p19-europe-output/runtime-preparation/execution-v2/actual-main/adult/output.pdf",
-        "bytes": 44035,
-        "sha256": "32496CA1262B42A863A76E4DFC4D8161278542D2CC8193C6C5AB7ACD6FBA3702"
-      }
-    ],
-    "inheritedLocalAdoptions": [
-      {
-        "path": "output/koordination-20261202/ge-p19-europe-output/role-date-f2-v4/root-role-context-adoption.json",
-        "bytes": 4782,
-        "sha256": "822E47EB8F4B945A2FA588EA41306D3D4650CAE0FC335CCBB22BADE99DA99F4A"
+      "report": {
+        "path": "output/koordination-20261202/ge-p19-europe-output/app-runtime-preparation-v2/independent-actual-review/report.md",
+        "bytes": 5506,
+        "sha256": "AE7C6F7DEBA13EFECC3CAC403092AD6B8FB347CFCA182797A6FB42892B55FB30"
       },
-      {
-        "path": "output/koordination-20261202/ge-p19-europe-output/root-specific-use-mode-adoption.json",
-        "bytes": 3265,
-        "sha256": "D3306558D65AFB52755FE22AA045E1E3D6BA05BA021173316EE8ABD0C12DB115"
+      "result": {
+        "path": "output/koordination-20261202/ge-p19-europe-output/app-runtime-preparation-v2/actual-main/result.json",
+        "bytes": 156217,
+        "sha256": "AD1FFF8A523CD308310222CD8D06B404085C0589161C9009B058DB191742149D"
       },
-      {
-        "path": "output/koordination-20261202/ge-p19-europe-output/root-actual-html-build.json",
-        "bytes": 3113,
-        "sha256": "56C7AB08A933A67C9CF24E0BEAB257B7FDC3276BEEEBE329D1115424682FE262"
-      }
-    ],
-    "acceptedInitialReviewNote": "Genau die vier getrennten lokalen P19-HTML-/A4-Ausgaben sind am 02.12.2026 durch Root angenommen. App-Anbindung, Sicherung/Import, Übersichts-Druck und öffentliche Auslieferung bleiben eigene offene Prüfgates.",
-    "contentScope": "Only exact accepted optional P19 France/Westphalia1808 paper access, no new App tasks or points. Neutral help during own attempt; model and feedback afterwards. No full20+later6 base import or whole epoch comparison.",
+      "actualProcess": {
+        "path": "output/koordination-20261202/ge-p19-europe-output/app-runtime-preparation-v2/main-run-process.json",
+        "bytes": 1306,
+        "sha256": "AFE3DC24410E954A755FA65A497954EEE011244A55A191B7ED703816F937553D"
+      },
+      "producerManifest": {
+        "path": "output/koordination-20261202/ge-p19-europe-output/app-runtime-preparation-v2/actual-main/manifest.json",
+        "bytes": 14208,
+        "sha256": "9AFE35E70D173249BBBD66606827079ED3B74DF9647CEA8A9BE6543E107B6E8A"
+      },
+      "probeAdoption": {
+        "path": "output/koordination-20261202/ge-p19-europe-output/app-runtime-preparation-v2/root-probe-adoption.json",
+        "bytes": 4621,
+        "sha256": "1F126AF1A07F407CC242CB44BEA0D3C1B0486CF065306B7246080D8981D233D2"
+      },
+      "rootSight": {
+        "path": "output/koordination-20261202/ge-p19-europe-output/root-app-actual-sight.json",
+        "bytes": 6315,
+        "sha256": "0B7F07D42FEFDD7A8B23EBCFC9AE0A06108664060A7A7FF1D09E0389B75CDABE"
+      },
+      "scope": {
+        "roleViews": 6,
+        "roleRectangles": 175,
+        "roleHits": 1575,
+        "source390Rectangles": 16,
+        "source390Hits": 144,
+        "bothSourceDetailsOpen": true,
+        "rawRoleInvocations": 9,
+        "childLinks": 2,
+        "adultLinks": 4,
+        "actualChildHtmlPopup": true,
+        "newOverviewPdfs": 2,
+        "newOverviewPages": 2,
+        "allOverviewPagesPersonallySeen": true,
+        "printedChildUrls": 2,
+        "printedAdultUrls": 4,
+        "actualPdfUriAnnotations": 0,
+        "printedUrlsClickable": false,
+        "syntheticSelectionOnly": true,
+        "answersEmpty": true,
+        "foreignStorageMapsEmpty": true,
+        "nativeImportConfirmCount": 1,
+        "reloadSelectionAndActiveSame": true,
+        "candidateBodiesUnchanged": 175,
+        "cleanupClosed": true
+      },
+      "backupImportVerificationScope": "Only actual synthetic selected/active newID with answers{}: exported, UI deselected[], one native confirm imports same ID, reload unchanged. Foreign maps were empty and remained empty; no filled-answer/crossprofile/general backup pass.",
+      "appPrintVerificationScope": "Two one-page App material overview A4s only, with printed2/4wholeURLs and0URIannotations. Exact standalone2+2rolePDFpages inherited under8E33, not newly generated.",
+      "rootSightScope": "Existing Root sight: six viewport excerpts and full overview pages; Adult original tool display was partial and fully inspected through three pixel-identical crops. Whole reachability comes only from175/1575role and16/144source measurements. No new visual inspection here."
+    },
+    "rootAppDecisionBoundary": "Peer rootAppAdoption:false was its prior undecided boundary; this explicit Rootadoption resolves that one decision. All outside-scope limits remain false.",
+    "outsideScopeLimits": {
+      "wholeApp": false,
+      "sourceOrRoleReReview": false,
+      "rights": false,
+      "nativePdfViewer": false,
+      "physicalDevice": false,
+      "physicalPrint": false,
+      "realLearner": false,
+      "public": false,
+      "wholeYear": false
+    },
+    "preservedPriorEvidenceScope": "Entire previous RC and its P20/history evidence retained as historical. New local P19 App gates accepted only under the exact bound Rootadoption; separate standalone2+2rolePDFs unchanged. Two new one-page overviews contain printed URLs with0URIannotations, no clickability pass. Selection import only synthetic ID/answers{}, deselect[], confirm1/reload; empty foreign maps, no general restore test.",
     "inventory": {
       "files": 175,
       "assets": 168,
       "topics": 262,
       "taskObjects": 1099,
       "inventoryOnly": true
-    },
-    "localRoleHtmlAndA4Accepted": true,
-    "appIntegrationAccepted": false,
-    "appMobileAccepted": false,
-    "appPrintAccepted": false,
-    "appBackupImportAccepted": false,
-    "publicAccepted": false,
-    "nativePdfViewerAccepted": false,
-    "physicalPrintAccepted": false,
-    "learnerActionAccepted": false,
-    "wholeOriginalParentAccepted": false,
-    "annualAccepted": false,
-    "generalRightsClearance": false,
-    "preservedPriorEvidence": {
-      "releaseCheck": {
-        "path": "app/output/release-candidate-ge-p20-bild-b-20261202-final/RELEASE-CHECK.json",
-        "bytes": 6716,
-        "sha256": "4166636C23403F66322935AF6E8B8701E777B4549B862A3F899F1093FED54366"
-      },
-      "wholePreviousReleaseCheck": {
-        "status": "LOCAL_SCOPED_GE_P20_APP_AND_ROLE_OUTPUT_ACCEPTED_PUBLIC_DELIVERY_PENDING",
-        "version": "2026.12.02-bild-b-sehen-pruefen.1",
-        "catalogContentVersion": "2026.12.02-bild-b-sehen-pruefen.1",
-        "parent": "8d8c612d2fc28d4cd9440bace32f26db4ea709f0",
-        "parentTree": "624bfe7e4d7c2b659667447a04fe8b8eba88c544",
-        "rollbackCommit": "8d8c612d2fc28d4cd9440bace32f26db4ea709f0",
-        "sourcePin": {
-          "path": "output/koordination-20261202/ge-p20-image-b-output/candidate-preparation/source-pin-snapshot.json",
-          "bytes": 29036,
-          "sha256": "B74BF3D12B75DA71D26CCB7A878FFC8124E98226CF7DEA2F6712E8BE98E785D5"
-        },
-        "sourceManifest": {
-          "path": "output/koordination-20261202/ge-four-existing-grade7-adoption/p22-final-manifest.json",
-          "bytes": 172592,
-          "sha256": "2B993257FD06582142EBBAD3988405CDE89AB3471C9E947713ECE879D3C8A1D1"
-        },
-        "sourceReleaseCheck": {
-          "path": "app/output/release-candidate-ge-p22-wasser-akteur-20261202-final/RELEASE-CHECK.json",
-          "bytes": 4062,
-          "sha256": "489AE86A685EF9C1186A12F54FFD4F88ABC5A50DB894CC9C0E38177A1BE947BC"
-        },
-        "rolesAdoption": {
-          "path": "output/koordination-20261202/ge-p20-image-b-output/root-role-context-adoption.json",
-          "bytes": 3206,
-          "sha256": "47F5A07359838162E0B36AADAF84E51DC4BB35AF8FA89914F247C4CA7D341314"
-        },
-        "topicTextAdoption": {
-          "path": "output/koordination-20261202/ge-p20-image-b-output/root-topic-text-adoption.json",
-          "bytes": 1962,
-          "sha256": "7BFB3D14AD12CEDB18BDE447FE3BB95412A66128986BB3B2B6026B66892EA1DF"
-        },
-        "localOutputAdoption": {
-          "path": "output/koordination-20261202/ge-p20-image-b-output/root-local-output-adoption.json",
-          "bytes": 4710,
-          "sha256": "5BFB534870D7DE4359E5F13F0596485A8F3CDA66289FAAC259B0032CA1DC062F"
-        },
-        "localOutputReview": {
-          "path": "output/koordination-20261202/ge-p20-image-b-output/independent-actual-output-review/review.json",
-          "bytes": 3681,
-          "sha256": "195A3B6E52879B62CA7EA4797AFD9A78412BD19AF46911DA6E741EE6678A2B3D"
-        },
-        "localOutputIndependentManifest": {
-          "path": "output/koordination-20261202/ge-p20-image-b-output/independent-actual-output-review/manifest.json",
-          "bytes": 14817,
-          "sha256": "F7A4ED4FF7F6B1DEF92F092F9E0B657F665194E7BF759F0270918FFADDAF6B37"
-        },
-        "rootSight": {
-          "path": "output/koordination-20261202/ge-p20-image-b-output/root-actual-output-sight.json",
-          "bytes": 9338,
-          "sha256": "8712D9A581B5DE8F2D2AA70CC60A9356C8216C7496981C367FFB8F9BCC2D8F42"
-        },
-        "outputFiles": {
-          "childHtml": {
-            "path": "output/koordination-20261202/ge-p20-image-b-output/output-preparation/local-output/kind.html",
-            "bytes": 3508,
-            "sha256": "1807BBA62FDCF1CEE591EB2BD061DCA1CEBF110311A39F5938B4EE23597AA839"
-          },
-          "adultHtml": {
-            "path": "output/koordination-20261202/ge-p20-image-b-output/output-preparation/local-output/begleitung.html",
-            "bytes": 5778,
-            "sha256": "93163300A4A92DF218F2E038B97D57791E2365B10382A48C2CCDD3049ED05792"
-          },
-          "image": {
-            "path": "output/koordination-20261202/ge-p20-image-b-output/output-preparation/local-output/bild-b.jpg",
-            "bytes": 113741,
-            "sha256": "AB39931F6663ABE5F6ECD3D209668AE1504E9B04DCDA16D8C742039F803965C5"
-          },
-          "childPdf": {
-            "path": "output/koordination-20261202/ge-p20-image-b-output/runtime-preparation/actual-main/child/output.pdf",
-            "bytes": 148154,
-            "sha256": "3B5ED3D5CABF73119AD94E6B7C927596FC3B7CC46852079C025F59AF32EC5966"
-          },
-          "adultPdf": {
-            "path": "output/koordination-20261202/ge-p20-image-b-output/runtime-preparation/actual-main/adult/output.pdf",
-            "bytes": 45739,
-            "sha256": "24D78C28F4824D923CD28F228F517E7A3C0118B5C3B178C6A425E4001C094A08"
-          }
-        },
-        "contentScope": "One optional paper-access-only image-B entry for existing 2B/3b, no new tasks or points; separated exact local HTML/PDFs, whole image before museum context; no whole ABC or original parent pass",
-        "inventory": {
-          "files": 171,
-          "assets": 164,
-          "topics": 261,
-          "taskObjects": 1099,
-          "inventoryOnly": true
-        },
-        "localRoleHtmlAndA4Accepted": true,
-        "appIntegrationAccepted": true,
-        "appMobileAccepted": true,
-        "appPrintAccepted": true,
-        "appBackupImportAccepted": true,
-        "publicAccepted": false,
-        "nativePdfViewerAccepted": false,
-        "physicalPrintAccepted": false,
-        "learnerActionAccepted": false,
-        "wholeOriginalParentAccepted": false,
-        "annualAccepted": false,
-        "preservedPriorEvidence": "All170 other local candidate bodies, including catalog, index, renderer, CSS and all five P20 assets, remain byte-identical. Exact separated local role HTML and actual2+2A4 pages are retained under their own Root adoption. The new App access/runtime, targeted mobile/source, print-overview and selection-export/import are now accepted only within the bound actual Root App scope. Public delivery, native PDF viewer, physical print, actual learner performance, whole original parent and annual acceptance remain open.",
-        "appBackupImportVerificationScope": "Only actual P20 topic selection export: newID selected, then deselected to[], one native confirm restores newID and same active topic, reload preserves selection, answers{} throughout. Foreign storage maps empty before/after. No filled-answer, crossgrade or general backup acceptance.",
-        "historicalCandidateReleaseCheck": {
-          "path": "app/output/release-candidate-ge-p20-bild-b-20261202-local/RELEASE-CHECK.json",
-          "bytes": 4667,
-          "sha256": "1FDFD4F07C0ABA63DED54EFF63EDC4CCF2DCFA43CDFE70C323DE948C0612C549"
-        },
-        "appOutputAdoption": {
-          "path": "output/koordination-20261202/ge-p20-image-b-output/root-app-output-adoption.json",
-          "bytes": 5318,
-          "sha256": "FA594EA9A8D105AD1239B488A3D4E8D6A520EEBF4C8652EDC9092C96A83BF6D0"
-        },
-        "localAppEvidence": {
-          "review": {
-            "path": "output/koordination-20261202/ge-p20-image-b-output/app-runtime-preparation/independent-actual-review/review.json",
-            "bytes": 3077,
-            "sha256": "789D5DDC9460A9F4D1EAA8B99096DE6CC5F0F6222103B1CC9A96058AA6FE36FF"
-          },
-          "independentManifest": {
-            "path": "output/koordination-20261202/ge-p20-image-b-output/app-runtime-preparation/independent-actual-review/manifest.json",
-            "bytes": 61534,
-            "sha256": "74196AC8EC09EA683FDE831B70AC75695446946932B2AF9EC5BB70D14D1A3311"
-          },
-          "scope": "Six viewport excerpts only; complete host text reachability159 rectangles/1431 hits, exact source at39020 rectangles/180 hits with no source PNG. Two one-page App overview A4s contain file references, not standalone image worksheets. Exact separate local rolePDFs2+2 pages reused under localOutputAdoption. No whole-topic, filled-answer, crossgrade, physical or native-PDF proof."
-        }
-      },
-      "pinArchive": {
-        "path": "output/koordination-20261202/ge-p19-europe-output/source-pin-snapshot.json",
-        "bytes": 30728,
-        "sha256": "618358C4726C15CD42A7780B37DA32B1894A28FB7120083BA92CB43146FD97AA"
-      },
-      "scope": "Whole P20 and earlier release evidence remains historical and qualified. All171 source bodies except catalog/index/RC exact; new P19 App/mobile/source/backup-import/overview-print/public gates are not inherited as accepted."
     }
   },
-  "finalMetadataDecision": {
-    "path": "output/koordination-20261202/ge-p19-europe-output/root-final-metadata-decision.json",
-    "bytes": 3099,
-    "sha256": "AE3D8F5C22177FD1FDFDF322E0AB452059D95C5E236F49567D1BEFD12DFD68AA"
+  "parentCommit": "2722edc348ec2fa508ad62515816242a83eb85cf",
+  "parentTree": "3076a2b7d6762a26946eb2715d3d5d25824e4576",
+  "musicPreparedRoleOutputAccepted": true,
+  "musicLocalRoleOutputAdoption": {
+    "path": "output/koordination-20261203/music-existing-theme-output/root-local-output-adoption.json",
+    "bytes": 4738,
+    "sha256": "315FC628ECE958A9C94A3EE84F73CD48047729330FFB4CDE2767495327054582"
   },
-  "candidatePackageAdoption": {
-    "path": "output/koordination-20261202/ge-p19-europe-output/root-candidate-package-adoption.json",
-    "bytes": 6310,
-    "sha256": "7CDF3AE657904EE90DF1E3030D49B14F80563773385AEE2D4C8FF8BCE0379FDF"
+  "musicDataPlanAdoption": {
+    "path": "output/koordination-20261203/music-existing-theme-output/root-app-data-wording-plan-adoption.json",
+    "bytes": 3400,
+    "sha256": "0891FC86A8A0DAB0A592E31103C5C66CCE83B056F6F5847FB6677FB99AE93522"
   },
-  "dataAdoption": {
-    "path": "output/koordination-20261202/ge-p19-europe-output/root-app-data-adoption.json",
-    "bytes": 6816,
-    "sha256": "99A2ECEE7E8B4C1949CA7D43BE3DF4E3A48A0E279460CBE28C9439774C86280F"
+  "musicRoleOutputResult": {
+    "path": "output/koordination-20261203/music-existing-theme-output/runtime-preparation/main-preparation/actual-main-v2/result.json",
+    "bytes": 39796,
+    "sha256": "6C53C2000165BB41EF0B05585DFC054014071141F7BC39344CF450F65AB6112D"
   },
-  "localOutputAdoption": {
-    "path": "output/koordination-20261202/ge-p19-europe-output/root-local-output-adoption.json",
-    "bytes": 4578,
-    "sha256": "8E33F4DDEBC3CBF262DC8550FCDD685F3BEF9AE36E420CE5BD08B57374185CD5"
-  },
-  "localRoleHtmlAndA4Accepted": true,
-  "inheritedStandaloneRoleEvidence": {
-    "adoption": {
-      "path": "output/koordination-20261202/ge-p19-europe-output/root-local-output-adoption.json",
-      "bytes": 4578,
-      "sha256": "8E33F4DDEBC3CBF262DC8550FCDD685F3BEF9AE36E420CE5BD08B57374185CD5"
-    },
-    "exactFiles": [
-      {
-        "path": "output/koordination-20261202/ge-p19-europe-output/output-preparation/date-delta-v2/local-output/kind.html",
-        "bytes": 5679,
-        "sha256": "30810455B2F57F04F541C0AD94FC19B66F0B840BC2A63E5B76D5A3EE5AA7CC4E"
-      },
-      {
-        "path": "output/koordination-20261202/ge-p19-europe-output/output-preparation/date-delta-v2/local-output/begleitung.html",
-        "bytes": 7042,
-        "sha256": "82D3B4F869617F458398F727A1CB07D9922173ABC7DCE8081811A799D0169C82"
-      },
-      {
-        "path": "output/koordination-20261202/ge-p19-europe-output/runtime-preparation/execution-v2/actual-main/child/output.pdf",
-        "bytes": 47042,
-        "sha256": "A3A5800414CCBAF36D080C067F341638121C88D577E3385929707C836B554E64"
-      },
-      {
-        "path": "output/koordination-20261202/ge-p19-europe-output/runtime-preparation/execution-v2/actual-main/adult/output.pdf",
-        "bytes": 44035,
-        "sha256": "32496CA1262B42A863A76E4DFC4D8161278542D2CC8193C6C5AB7ACD6FBA3702"
-      }
+  "musicInheritedRoleScope": {
+    "pdfPages": [
+      2,
+      5,
+      2,
+      2
     ],
-    "rolePdfPages": 4,
-    "regenerated": false
+    "targetedViews": 9,
+    "actualPracticeAccepted": false,
+    "sourceScope": "Existing prepared notation/leadership kernels, supported choices; no knowledgegain or actual playing/leadership.",
+    "printScope": "Four local actual A4 PDFs only, notation adult landscape; no App overview or public/native/physical pass."
   },
-  "catalogMetadata": {
-    "topicId": "ge-h05b-europa-papier",
-    "pointer": "/releaseEvidence/reviewNote",
-    "reviewNote": "Die getrennten P19-Kinder- und Begleitdateien sind als lokale HTML- und A4-Ausgaben geprüft. Am 03.12.2026 wurden der lokale App-Zugang in sechs Rollenansichten, die konkrete Quellenzeile, zwei Materialübersichten und ein Auswahl-Export mit bestätigtem Import und Neuladen geprüft. Die Sicherungsprobe enthielt keine Antworten. Die gedruckten Übersichtsadressen sind Text, keine geprüften klickbaren PDF-Links. Der Zugang bleibt ein freiwilliger Frankreich-/Westphalen-Teilweg; tatsächliche Kinderhandlung, physischer Druck, ganze Lehrplanabdeckung und öffentliche Auslieferung sind getrennte Nachweise.",
-    "rendererReadsField": false
-  },
-  "appIntegrationAccepted": true,
-  "appMobileAccepted": true,
-  "appPrintAccepted": true,
-  "appBackupImportAccepted": true,
-  "actualAppAdoption": {
-    "path": "output/koordination-20261202/ge-p19-europe-output/root-app-output-adoption.json",
-    "bytes": 5557,
-    "sha256": "26041CB288750D990D229CA85ADD51131E96168FD624C4E877062B93D24B35BC"
-  },
-  "publicAccepted": false,
-  "annualAccepted": false,
+  "musicNewAppRuntimeAccepted": false,
+  "musicNewAppMobileAccepted": false,
+  "musicNewAppPrintAccepted": false,
+  "musicNewAppBackupImportAccepted": false,
+  "musicPublicAccepted": false,
   "nativePdfViewerAccepted": false,
   "physicalPrintAccepted": false,
   "learnerActionAccepted": false,
   "wholeOriginalParentAccepted": false,
-  "generalRightsClearance": false,
-  "localAppEvidence": {
-    "adoption": {
-      "path": "output/koordination-20261202/ge-p19-europe-output/root-app-output-adoption.json",
-      "bytes": 5557,
-      "sha256": "26041CB288750D990D229CA85ADD51131E96168FD624C4E877062B93D24B35BC"
-    },
-    "review": {
-      "path": "output/koordination-20261202/ge-p19-europe-output/app-runtime-preparation-v2/independent-actual-review/review.json",
-      "bytes": 3647,
-      "sha256": "B5D9AE301758C38C852F4250DD88E1A001F7507A5376815496B3E6BE7036D7F9"
-    },
-    "reviewManifest": {
-      "path": "output/koordination-20261202/ge-p19-europe-output/app-runtime-preparation-v2/independent-actual-review/manifest.json",
-      "bytes": 9287,
-      "sha256": "E15D4FEF14A9FBA4867FFACBBC636FF3BE3CE72CC03C4DB0C1FD583633BDBFD1"
-    },
-    "report": {
-      "path": "output/koordination-20261202/ge-p19-europe-output/app-runtime-preparation-v2/independent-actual-review/report.md",
-      "bytes": 5506,
-      "sha256": "AE7C6F7DEBA13EFECC3CAC403092AD6B8FB347CFCA182797A6FB42892B55FB30"
-    },
-    "result": {
-      "path": "output/koordination-20261202/ge-p19-europe-output/app-runtime-preparation-v2/actual-main/result.json",
-      "bytes": 156217,
-      "sha256": "AD1FFF8A523CD308310222CD8D06B404085C0589161C9009B058DB191742149D"
-    },
-    "actualProcess": {
-      "path": "output/koordination-20261202/ge-p19-europe-output/app-runtime-preparation-v2/main-run-process.json",
-      "bytes": 1306,
-      "sha256": "AFE3DC24410E954A755FA65A497954EEE011244A55A191B7ED703816F937553D"
-    },
-    "producerManifest": {
-      "path": "output/koordination-20261202/ge-p19-europe-output/app-runtime-preparation-v2/actual-main/manifest.json",
-      "bytes": 14208,
-      "sha256": "9AFE35E70D173249BBBD66606827079ED3B74DF9647CEA8A9BE6543E107B6E8A"
-    },
-    "probeAdoption": {
-      "path": "output/koordination-20261202/ge-p19-europe-output/app-runtime-preparation-v2/root-probe-adoption.json",
-      "bytes": 4621,
-      "sha256": "1F126AF1A07F407CC242CB44BEA0D3C1B0486CF065306B7246080D8981D233D2"
-    },
-    "rootSight": {
-      "path": "output/koordination-20261202/ge-p19-europe-output/root-app-actual-sight.json",
-      "bytes": 6315,
-      "sha256": "0B7F07D42FEFDD7A8B23EBCFC9AE0A06108664060A7A7FF1D09E0389B75CDABE"
-    },
-    "scope": {
-      "roleViews": 6,
-      "roleRectangles": 175,
-      "roleHits": 1575,
-      "source390Rectangles": 16,
-      "source390Hits": 144,
-      "bothSourceDetailsOpen": true,
-      "rawRoleInvocations": 9,
-      "childLinks": 2,
-      "adultLinks": 4,
-      "actualChildHtmlPopup": true,
-      "newOverviewPdfs": 2,
-      "newOverviewPages": 2,
-      "allOverviewPagesPersonallySeen": true,
-      "printedChildUrls": 2,
-      "printedAdultUrls": 4,
-      "actualPdfUriAnnotations": 0,
-      "printedUrlsClickable": false,
-      "syntheticSelectionOnly": true,
-      "answersEmpty": true,
-      "foreignStorageMapsEmpty": true,
-      "nativeImportConfirmCount": 1,
-      "reloadSelectionAndActiveSame": true,
-      "candidateBodiesUnchanged": 175,
-      "cleanupClosed": true
-    },
-    "backupImportVerificationScope": "Only actual synthetic selected/active newID with answers{}: exported, UI deselected[], one native confirm imports same ID, reload unchanged. Foreign maps were empty and remained empty; no filled-answer/crossprofile/general backup pass.",
-    "appPrintVerificationScope": "Two one-page App material overview A4s only, with printed2/4wholeURLs and0URIannotations. Exact standalone2+2rolePDFpages inherited under8E33, not newly generated.",
-    "rootSightScope": "Existing Root sight: six viewport excerpts and full overview pages; Adult original tool display was partial and fully inspected through three pixel-identical crops. Whole reachability comes only from175/1575role and16/144source measurements. No new visual inspection here."
-  },
-  "rootAppDecisionBoundary": "Peer rootAppAdoption:false was its prior undecided boundary; this explicit Rootadoption resolves that one decision. All outside-scope limits remain false.",
-  "outsideScopeLimits": {
-    "wholeApp": false,
-    "sourceOrRoleReReview": false,
-    "rights": false,
-    "nativePdfViewer": false,
-    "physicalDevice": false,
-    "physicalPrint": false,
-    "realLearner": false,
-    "public": false,
-    "wholeYear": false
-  },
-  "preservedPriorEvidenceScope": "Entire previous RC and its P20/history evidence retained as historical. New local P19 App gates accepted only under the exact bound Rootadoption; separate standalone2+2rolePDFs unchanged. Two new one-page overviews contain printed URLs with0URIannotations, no clickability pass. Selection import only synthetic ID/answers{}, deselect[], confirm1/reload; empty foreign maps, no general restore test.",
-  "inventory": {
-    "files": 175,
-    "assets": 168,
-    "topics": 262,
-    "taskObjects": 1099,
-    "inventoryOnly": true
-  }
+  "annualAccepted": false
 }

@@ -1,5 +1,5 @@
 window.LOTTE_CATALOG = {
-  "version": "2026.12.02-gleichheitsideen-europa.1",
+  "version": "2026.12.03-musik-noten-anleiten.1",
   "status": "familienversion",
   "subjects": [
     {
@@ -74,8 +74,8 @@ window.LOTTE_CATALOG = {
       "name": "Musik",
       "plan": "Thüringer Gymnasium: Lehrplan Musik 2012, Klasse 7 im Schuljahr 2026/27",
       "scope": "Zielhorizont bis Ende Klasse 8. Die Unterrichtsfolge an deiner Schule ist offen",
-      "availabilityLabel": "Musik-Lehrplan 2026/27 noch nicht bestätigt",
-      "availabilityReason": "Das amtliche Schulportal veröffentlicht einen Musik-Entwurf 2026. Dessen PDF-S. 2 sieht Klasse 7 ab 2026/27 vor; eine getrennte amtliche Bestätigung der Geltung liegt uns noch nicht vor. Die zwei schriftlichen Übungen stammen aus dem älteren Plan. Ihre Zuordnung zum Entwurf wird geprüft. Hören und Musizieren werden hier nicht geprüft.",
+      "availabilityLabel": "Lehrplanfassung und Unterrichtsfolge deiner Schule offen",
+      "availabilityReason": "Die Übungen und freiwilligen Spiel- und Anleitungswege beziehen sich auf den Musik-Lehrplan 2012 mit Zielhorizont Ende Klasse 8. Ob diese Fassung für deine Klasse verbindlich ist und wie deine Schule die Inhalte verteilt, ist hier nicht bestätigt. Die Zuordnung zur neuen Fassung 2026 ist noch offen. Schriftliche Antworten belegen kein tatsächliches Hören, Musizieren oder Anleiten.",
       "source": "https://www.schulportal-thueringen.de/tip/resources/medien/15751?dateiname=LP_GY_Musik_Endfassung_Maerz_2013.pdf"
     },
     {
@@ -27024,15 +27024,23 @@ window.LOTTE_CATALOG = {
         "wissen/recherche/127-musik-zwei-instrumente-ensemble-aufgabenpaket.md": "1bb65cfd4d76c849b6509cc89a5b6355f9a5a83d2d17ccfb5956a3985151f2fe",
         "wissen/recherche/musik-mu02-zweierprobe-kinderkarte-2026.md": "edf4cc93e3be363e47e8e7a1ab6b1383a0b2ebaed3ccb1f8710b58369caceda4",
         "wissen/recherche/musik-mu02-zweierprobe-erwachsenenbogen-2026.md": "52ef45bb90e141674261af6a21ce7aaf6c8ac15a87554c621b90562a8c948cb5",
-        "wissen/recherche/musik-mu02-zweierprobe-qa-2026.md": "5e13b965f3e0b0b58bcb0a56ca90dba2ca7adcd9cd75e17a204f14bf0fb2df05"
+        "wissen/recherche/musik-mu02-zweierprobe-qa-2026.md": "5e13b965f3e0b0b58bcb0a56ca90dba2ca7adcd9cd75e17a204f14bf0fb2df05",
+        "output/koordination-20261203/music-existing-theme-output/root-material-and-display-adoption.json": "fd659ac8130c89b3502e06c00c5d0de2c514f5d6f33c037beb5a16271dc93d5e",
+        "output/koordination-20261203/music-existing-theme-output/root-output-wording-adoption.json": "a3dce7402a035e11e3810feabc85e432595803d65ca2a8b582d86b621b8c4ed6",
+        "output/fachchats-20261201/mu/p10-p5-notation-role-delta/KIND.md": "8e53ba6a5e299935d9121dd81651e7c335f8758310680ba182be67b3fa8d1a9e",
+        "output/fachchats-20261201/mu/p14-reviewed-roles-adoption-20261203/publication-output-proposal/BEGLEITUNG-ausgabe.md": "6d82f76f64cd657cdf048f61b7b955f681d4ec585375b69f3bc9b75580523f38",
+        "output/fachchats-20261201/mu/p13-rhythm-leadership-roles/KIND.md": "fe979fcb697ebcef25ba6b029608539daf42d0aa1725d94b4445e356c08e53a1",
+        "output/koordination-20261203/music-existing-theme-output/leadership-output-wording/BEGLEITUNG-ausgabe.md": "f4f1cde16fa599b853f9cff82c7d5145aba2a237a314740f4fcac164dc3a520f",
+        "output/fachchats-20261201/mu/p9-one-notation-based-playing-decision/independent-source-review/report.md": "f0571d89bab15c21bca28c83b656f7d2d5ccd3eda9157f38779374a67d46744d",
+        "output/fachchats-20261201/mu/p12-rhythm-leadership-spec/independent-source-review/report.md": "f554c3c7c6461406dfa3433ce1df2d80fe4b893ee1a3f5cb8df85b515ad8bb77"
       },
       "releaseEvidence": {
         "primaryUrl": "https://www.schulportal-thueringen.de/lehrplaene/gymnasium",
         "primaryLocalPdf": "pdf/LP_GY_Musik_Endfassung_Maerz_2013.pdf",
         "primaryPdfSha256": "0f7847f86fdfa779173e48b0d9ffaf4494252145d125db346a7991b300e3f981",
-        "competencyRef": "Thüringer Lehrplan Musik 2012, § 2.2.1.2, PDF- und Druckseite 19, Mu-02-S01: einfache Rhythmusmuster auf Instrumenten und im Zusammenspiel. Zielhorizont Ende Klasse 8. Die Unterrichtsfolge für Klasse 7 ist offen.",
-        "checkedAt": "2026-11-29",
-        "reviewNote": "Text und Quellenableitung am 29.11.2026 geprüft. Lokale Rollen-, Phasen-, Sicherungs-/Import-, A4- und mobile Text-/Feldprüfungen am 30.11.2026 im dokumentierten Umfang unabhängig angenommen. Spielkarte nur im Erwachsenenweg zur späteren Ausgabe nach Eigenversuchen. Keine beobachtete Instrumental-/Ensembleleistung oder ganze Fach-/Jahresannahme."
+        "competencyRef": "Thüringer Lehrplan Musik 2012, § 2.2.1.2, PDF- und Druckseite 19, Mu-02-S01: einfache Rhythmusmuster auf Instrumenten und im Zusammenspiel. Zielhorizont Ende Klasse 8. Die Unterrichtsfolge für Klasse 7 ist offen. Getrennt ergänzte vorbereitete Teilwege auf derselben Originalseite Musik2012 §2.2.1.2, PDF-/Druckseite19: (1) Notenschriftkenntnisse anwenden und erweitern – P10 verbindet eine unterstützte Zeichenentscheidung am vierten Ton vonT3 mit derselben Stelle im späteren eigenen Instrumentalspiel; Kenntniszuwachs nicht belegt. (2) Dritter eigenständiger Methodenstrich „musikalische Prozesse anleiten“ – P13 umfasst eigene Absprachen, Verständigung, Start und konkrete Rückschau an zweimalA; keine beobachtete Leitung. Beide imBand7/8 mit ZielEnde8, konkrete Klasse7-Schulfolge offen. Keine Verschmelzung mit dem ursprünglichen Ensembleauftrag.",
+        "checkedAt": "2026-12-03",
+        "reviewNote": "Text und Quellenableitung am 29.11.2026 geprüft. Lokale Rollen-, Phasen-, Sicherungs-/Import-, A4- und mobile Text-/Feldprüfungen am 30.11.2026 im dokumentierten Umfang unabhängig angenommen. Spielkarte nur im Erwachsenenweg zur späteren Ausgabe nach Eigenversuchen. Keine beobachtete Instrumental-/Ensembleleistung oder ganze Fach-/Jahresannahme. Die vier getrennten Rollen-HTMLs und vier A4-PDFs wurden im dokumentierten lokalen Umfang angenommen: Notation-Kind2Seiten, Notation-Begleitung5Querformatseiten, Anleitung-Kind2Seiten und Anleitung-Begleitung2Seiten; neun gezielte Rollenansichten. Unveränderte frühere Screen-/Kinderbelege werden nur im gebundenen Umfang übernommen. Die neue App-Anbindung, ihre Ansichts-/Druck-/Linkprüfung und die öffentliche Auslieferung bleiben eigene offene Gates. Fachkundiges Vormachen vor eigenem Instrumentalspiel und die getrennte Erwachsenen-Ausgabe der Anleitungs-Kinderkarte bleiben erhalten. Kein beobachtetes Spiel/Anleiten, Kenntniszuwachs, physischer/nativePDF-/Ganzfach-/Jahrespass."
       },
       "practice": {
         "title": "Zweierprobe mit echten leisen Instrumenten",
@@ -27058,9 +27066,67 @@ window.LOTTE_CATALOG = {
             "path": "assets/mu02-zweierprobe-spielkarte.pdf",
             "label": "Spielkarte zur Zweierprobe (2 Seiten, erst später ausgeben)",
             "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/mu02-zweierprobe-spielkarte.pdf"
+          },
+          {
+            "path": "assets/mu02-zusatzwege/notation-kind.html",
+            "label": "Notation · Kinderblatt im Browser",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/mu02-zusatzwege/notation-kind.html"
+          },
+          {
+            "path": "assets/mu02-zusatzwege/notation-kind.pdf",
+            "label": "Notation · Kinderblatt A4",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/mu02-zusatzwege/notation-kind.pdf"
+          },
+          {
+            "path": "assets/mu02-zusatzwege/notation-begleitung.html",
+            "label": "Notation · Begleitung im Browser",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/mu02-zusatzwege/notation-begleitung.html"
+          },
+          {
+            "path": "assets/mu02-zusatzwege/notation-begleitung.pdf",
+            "label": "Notation · Begleitung A4 quer",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/mu02-zusatzwege/notation-begleitung.pdf"
+          },
+          {
+            "path": "assets/mu02-zusatzwege/leitung-kind.html",
+            "label": "Anleitung zu A · Kinderkarte zur getrennten Ausgabe im Browser",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/mu02-zusatzwege/leitung-kind.html"
+          },
+          {
+            "path": "assets/mu02-zusatzwege/leitung-kind.pdf",
+            "label": "Anleitung zu A · Kinderkarte zur getrennten Ausgabe als A4-PDF",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/mu02-zusatzwege/leitung-kind.pdf"
+          },
+          {
+            "path": "assets/mu02-zusatzwege/leitung-begleitung.html",
+            "label": "Anleitung zu A · Begleitung im Browser",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/mu02-zusatzwege/leitung-begleitung.html"
+          },
+          {
+            "path": "assets/mu02-zusatzwege/leitung-begleitung.pdf",
+            "label": "Anleitung zu A · Begleitung als A4-PDF",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/mu02-zusatzwege/leitung-begleitung.pdf"
           }
         ],
-        "handoutsNote": "Die Spielkarte nennt genaue Kontrollstellen. Gib sie erst nach den eigenen Rasterantworten aus. Wird die freiwillige Variante bearbeitet, warte auch den eigenen Variantenversuch ab. Die anschliessende Spielprobe ist freiwillig und erhält keine zusätzlichen Punkte. Ohne tatsächliche Beobachtung bleibt das Zusammenspiel nicht erhoben."
+        "handoutsNote": "Die Spielkarte nennt genaue Kontrollstellen. Gib sie erst nach den eigenen Rasterantworten aus. Wird die freiwillige Variante bearbeitet, warte auch den eigenen Variantenversuch ab. Die anschliessende Spielprobe ist freiwillig und erhält keine zusätzlichen Punkte. Ohne tatsächliche Beobachtung bleibt das Zusammenspiel nicht erhoben. Die vorstehende Ausgaberegel betrifft die bisherige Spielkarte zur Zweierprobe. Die danach getrennt beschrifteten Notations- und Anleitungsdateien sind neue freiwillige Zusatzwege mit den oben beschriebenen eigenen Bedingungen. Begleitdateien getrennt vom jeweiligen Kind ausgeben; die Kinderkarte zur Anleitung bleibt im Erwachsenen-Ausgabeweg.",
+        "childHandouts": [
+          {
+            "path": "assets/mu02-zusatzwege/notation-kind.html",
+            "label": "Notation · Kinderblatt im Browser",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/mu02-zusatzwege/notation-kind.html"
+          },
+          {
+            "path": "assets/mu02-zusatzwege/notation-kind.pdf",
+            "label": "Notation · Kinderblatt als A4-PDF",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/mu02-zusatzwege/notation-kind.pdf"
+          }
+        ],
+        "childHandoutsNote": "Ein getrennter freiwilliger Zusatzweg zur Notation: Die Kinderkarte nutzt Takte 3–4 der Originalmelodie A, nicht das T/R-Rhythmusraster oben. Für diesen Zusatz musst du die alten 20+6-Aufgaben nicht zuerst bearbeiten. Vor einem eigenen Spiel muss eine musikfachkundige Begleitung die ganze Tonfolge sicher auf dem geeigneten Instrument vormachen und beurteilen können. Die Begleitung bleibt getrennt. Die neue Kinderkarte zum Anleiten des Rhythmus A bekommst du bei passender Gelegenheit von deiner Begleitung; sie steht nicht hier als direkter Link.",
+        "childHandoutsPrintNote": "Getrennter freiwilliger Notationsweg ohne Zusatzpunkte: Kinderdatei separat öffnen und drucken. Die Tonfolge muss vor eigenem Spiel fachkundig am passenden Instrument gezeigt werden. Diese Adresse ersetzt die getrennte Karte nicht; die Kinderkarte zum Anleiten von A wird über die Begleitung ausgegeben:",
+        "adultGuide": [
+          "Getrennte Zusatzwege: Notation verwendet die eigene Originalmelodie A, Takte3–4, nicht das alte T/R-Raster. Fachkundiges vollständiges instrumentales Vormachen und Eignungsprüfung gehören vor das eigene Spiel; das konkrete Erwachsenenblatt bleibt getrennt. Anleitung zu A nutzt dagegen dieselben A-Kontrollstellen wie die alten Rasteraufgaben. Geben Sie deren Kinderkarte bei gemeinsamer Nutzung erst nach eigenen Rasterantworten und, wenn die alte Variante gewählt wurde, auch nach dem eigenen Variantenversuch aus. Wird ausschliesslich der neue freiwillige Anleitungsweg genutzt, gilt die Karte ausdrücklich als Stütze; daraus keine unbeeinflusste alte Erstbearbeitung oder alte Aufgabenpunkte ableiten. Das ist eine Ausgabevereinbarung, keine technische Zugriffssperre. Für beide neuen Zusatzwege keine Punkte und kein tatsächlich ausgeführter Spiel-/Leitungs- oder Kenntniszuwachsnachweis."
+        ],
+        "printAdultHandoutsNote": "Bisherige Spielkarte: https://wolvespsd.github.io/lotte-lea-lernatlas/assets/mu02-zweierprobe-spielkarte.pdf. Die Spielkarte nennt genaue Kontrollstellen. Gib sie erst nach den eigenen Rasterantworten aus. Wird die freiwillige Variante bearbeitet, warte auch den eigenen Variantenversuch ab. Die anschliessende Spielprobe ist freiwillig und erhält keine zusätzlichen Punkte. Ohne tatsächliche Beobachtung bleibt das Zusammenspiel nicht erhoben. Getrennte Zusatzwege: Notation verwendet die eigene Originalmelodie A, Takte3–4, nicht das alte T/R-Raster. Fachkundiges vollständiges instrumentales Vormachen und Eignungsprüfung gehören vor das eigene Spiel; das konkrete Erwachsenenblatt bleibt getrennt. Anleitung zu A nutzt dagegen dieselben A-Kontrollstellen wie die alten Rasteraufgaben. Geben Sie deren Kinderkarte bei gemeinsamer Nutzung erst nach eigenen Rasterantworten und, wenn die alte Variante gewählt wurde, auch nach dem eigenen Variantenversuch aus. Wird ausschliesslich der neue freiwillige Anleitungsweg genutzt, gilt die Karte ausdrücklich als Stütze; daraus keine unbeeinflusste alte Erstbearbeitung oder alte Aufgabenpunkte ableiten. Das ist eine Ausgabevereinbarung, keine technische Zugriffssperre. Für beide neuen Zusatzwege keine Punkte und kein tatsächlich ausgeführter Spiel-/Leitungs- oder Kenntniszuwachsnachweis. Getrennte neue Dateien: Notation · Kinderblatt im Browser: https://wolvespsd.github.io/lotte-lea-lernatlas/assets/mu02-zusatzwege/notation-kind.html; Notation · Kinderblatt A4: https://wolvespsd.github.io/lotte-lea-lernatlas/assets/mu02-zusatzwege/notation-kind.pdf; Notation · Begleitung im Browser: https://wolvespsd.github.io/lotte-lea-lernatlas/assets/mu02-zusatzwege/notation-begleitung.html; Notation · Begleitung A4 quer: https://wolvespsd.github.io/lotte-lea-lernatlas/assets/mu02-zusatzwege/notation-begleitung.pdf; Anleitung zu A · Kinderkarte zur getrennten Ausgabe im Browser: https://wolvespsd.github.io/lotte-lea-lernatlas/assets/mu02-zusatzwege/leitung-kind.html; Anleitung zu A · Kinderkarte zur getrennten Ausgabe als A4-PDF: https://wolvespsd.github.io/lotte-lea-lernatlas/assets/mu02-zusatzwege/leitung-kind.pdf; Anleitung zu A · Begleitung im Browser: https://wolvespsd.github.io/lotte-lea-lernatlas/assets/mu02-zusatzwege/leitung-begleitung.html; Anleitung zu A · Begleitung als A4-PDF: https://wolvespsd.github.io/lotte-lea-lernatlas/assets/mu02-zusatzwege/leitung-begleitung.pdf. Diese Verweise ersetzen die eigenständigen Karten nicht."
       },
       "diagram": {
         "path": "assets/mu02-rhythmusraster.svg",

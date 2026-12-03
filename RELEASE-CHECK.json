@@ -1,90 +1,77 @@
 {
-  "files": 191,
-  "catalogTopics": 262,
+  "releaseVersion": "2026.12.03-kunst-gemaeldevergleich.1",
+  "version": "2026.12.03-kunst-gemaeldevergleich.1",
+  "files": 201,
+  "catalogSubjects": 16,
+  "catalogTopics": 263,
   "catalogTaskObjects": 1099,
-  "releaseVersion": "2026.12.03-gespraeche-poster.1",
-  "version": "2026.12.03-gespraeche-poster.1",
-  "status": "ISOLATED_MBI_EN_SCOPED_LOCAL_OUTPUT_ACCEPTED_PUBLIC_DELIVERY_PENDING",
-  "parentCommit": "d2416e41cb6b919f76d209c6c86cfc73a595b6f4",
-  "parentTree": "85332edbd71af2fcd1747fc9ba5172fb3976cd04",
-  "historical": {
-    "englishReleaseCheck": {
-      "path": "app/output/release-candidate-en-d09-meinung-20261203/RELEASE-CHECK.json",
-      "bytes": 1431,
-      "sha256": "91BA3F7B1D1710C7B4D35FCE8C08DA7A1DA8595038D59C5745E867C841C21AC8"
-    },
-    "publicMusicReleaseCheck": {
-      "path": "app/output/release-candidate-mu02-zusatzwege-20261203/RELEASE-CHECK.json",
-      "bytes": 26779,
-      "sha256": "A2483045D167289A4BDFA30CF84EECCD12360C0A5DB82C5916E151E570CDDFD8"
-    },
-    "englishPackageAdoption": {
-      "path": "output/koordination-20261203/en-d09-existing-theme-output/root-candidate-package-adoption.json",
-      "bytes": 2352,
-      "sha256": "3DBE3E8CCB6E4C5128150CDBD92EA25BC785A302FBFBC5A2A4BD58E33722A70A"
-    },
-    "mbiStaticAdoption": {
-      "path": "output/koordination-20261203/mbi-communication-readonly-output/root-static-v2-adoption.json",
-      "bytes": 2342,
-      "sha256": "7C7FF226F5A305C21F62E745DBBE141076127529C3175E9787F6FB1929C3212B"
-    },
-    "mbiIsolatedDomAdoption": {
-      "path": "output/koordination-20261203/mbi-communication-readonly-output/root-dom-only-runtime-adoption.json",
-      "bytes": 1445,
-      "sha256": "6A4F58370359790F966873615BFA620F6906FCAFCAD1A83929CBBAD84C98660A"
-    },
-    "mbiAccessWordingAdoption": {
-      "path": "output/koordination-20261203/mbi-en-direct-access-preparation/root-access-v2-adoption.json",
-      "bytes": 2186,
-      "sha256": "C9307E5A3B74387961822F1B148412D95601D0B6AB8F64A58B62AF98488C6150"
-    }
+  "status": "ISOLATED_KU_P19_SCOPED_LOCAL_OUTPUT_ACCEPTED_PUBLIC_DELIVERY_PENDING",
+  "parentCommit": "4a28da36deed14f3a9b60ab14698c9a757701a14",
+  "parentTree": "f16fcff2ddb969f16be48cec4a365e2515d19a4e",
+  "historicalReleaseCheck": {
+    "path": "app/output/release-candidate-mbi-en-gespraeche-20261203-final/RELEASE-CHECK.json",
+    "bytes": 3973,
+    "sha256": "7033B1B7F7A5920B12B844D066C4C796E3396015D35B3C99D0C3ACBE0C45E333"
   },
-  "candidateIndependentAccepted": false,
-  "appRuntimeAccepted": false,
-  "appEntryPrivacyAccepted": false,
-  "appMobileAccepted": false,
-  "appPrintAccepted": false,
-  "appBackupImportAccepted": false,
-  "visualA4Accepted": false,
-  "publicDeliveryPending": true,
-  "gitPagesAccepted": false,
-  "httpsAccepted": false,
-  "publicUiAccepted": false,
+  "localArtifacts": {
+    "path": "output/koordination-20261203/kunst-p19-existing-output/root-local-output-adoption.json",
+    "bytes": 2034,
+    "sha256": "F7DAE73342BA9AC2C7FC2AFAC940308C0162C0D6FB7E1BBEE6FEE4062054EEBF"
+  },
+  "packageAccepted": false,
+  "integrationRuntimeAccepted": true,
+  "appA4Accepted": true,
   "publicAccepted": false,
-  "nativePdfViewerAccepted": false,
-  "physicalPrintAccepted": false,
-  "learnerActionAccepted": false,
+  "actualChildObservation": false,
+  "physicalPrintVerified": false,
+  "nativePdfViewerVerified": false,
   "annualAccepted": false,
   "scopedLocalOutput": {
-    "basePackage": {
-      "path": "output/koordination-20261203/mbi-en-direct-access-preparation/root-combined-package-adoption.json",
-      "bytes": 1978,
-      "sha256": "D0BE25539092E63A8DC9643C20904569B2A0024C91F2AC3F5794BB0B689868C7"
+    "integration": {
+      "path": "output/koordination-20261203/kunst-p19-existing-output/root-integration-v2-adoption.json",
+      "bytes": 3236,
+      "sha256": "0AD05D7406C95404DE199D8E0314DF64C846C2F92057FF0EA5A75C02A1706F89"
     },
-    "freshEmptyEntry": {
-      "path": "output/koordination-20261203/mbi-en-direct-access-preparation/root-entry-probe-adoption.json",
-      "bytes": 2107,
-      "sha256": "CCD39CFD4A7CC6C2B2771DC8ACAF7727052D7A402A8CD6A42F7E8B43446FBBC5"
+    "integratedCandidate": {
+      "path": "output/koordination-20261203/kunst-p19-existing-output/integration-preparation/manifest-v2.json",
+      "bytes": 181477,
+      "sha256": "8679B7C7C5115898406BC236038C5B9D081C7153781E4D9A57C693B4D881D8F2"
     },
-    "existingSyntheticStateAndPrivateRoute": {
-      "path": "output/koordination-20261203/mbi-en-direct-access-preparation/root-existing-state-privacy-adoption.json",
-      "bytes": 2842,
-      "sha256": "491F32560DAABFF833146FED1A273B21C949C1E7497E19F42742EFE0FE87B37A"
+    "locallyAcceptedStaticRolesAndPaper": {
+      "path": "output/koordination-20261203/kunst-p19-existing-output/root-local-output-adoption.json",
+      "bytes": 2034,
+      "sha256": "F7DAE73342BA9AC2C7FC2AFAC940308C0162C0D6FB7E1BBEE6FEE4062054EEBF"
+    },
+    "pdfLinkDelta": {
+      "path": "output/koordination-20261203/kunst-p19-existing-output/integration-preparation/pdf-link-delta.json",
+      "bytes": 6950,
+      "sha256": "C213DF9617CA4F9A3B6FC7F34384B3C66C0010E7CA8DCFD5C0F3480C35B9E0A0"
+    },
+    "localhostRuntime": {
+      "path": "output/koordination-20261203/kunst-p19-existing-output/root-local-runtime-adoption.json",
+      "bytes": 4686,
+      "sha256": "86CA5F2885798B61CC35005769E8A201A0FEF1106C84467930C7F94F7AC0147B"
+    },
+    "localProbe": {
+      "path": "output/koordination-20261203/kunst-p19-existing-output/integration-preparation/runtime-preparation/actual-probe-v3/result.json",
+      "bytes": 13363,
+      "sha256": "1C434858E11069817D12EC594EC3001A85394EA80D62C3E77DC9BEFC0944007D"
+    },
+    "localMain": {
+      "path": "output/koordination-20261203/kunst-p19-existing-output/integration-preparation/runtime-preparation/actual-main-v3/result.json",
+      "bytes": 31130,
+      "sha256": "630B870AD5CDFF9773D63E422EB611E9F5ECAF1323571D1B8F534DEBE2BE2303"
     },
     "syntheticBackupImport": {
-      "path": "output/koordination-20261203/mbi-en-direct-access-preparation/root-existing-state-privacy-adoption.json",
-      "bytes": 2842,
-      "sha256": "491F32560DAABFF833146FED1A273B21C949C1E7497E19F42742EFE0FE87B37A"
+      "path": "output/koordination-20261203/kunst-p19-existing-output/root-local-runtime-adoption.json",
+      "bytes": 4686,
+      "sha256": "86CA5F2885798B61CC35005769E8A201A0FEF1106C84467930C7F94F7AC0147B"
     },
-    "mobileTextReachAndTwoKeyboardLinks": {
-      "path": "output/koordination-20261203/mbi-en-direct-access-preparation/root-entry-card-layout-adoption.json",
-      "bytes": 2147,
-      "sha256": "CEAF2D9B5900C2282C4F8F2C01D45E1B22670822736F34BF2BC7AB1FE9216A1D"
+    "localAppA4Overviews": {
+      "path": "output/koordination-20261203/kunst-p19-existing-output/root-local-runtime-adoption.json",
+      "bytes": 4686,
+      "sha256": "86CA5F2885798B61CC35005769E8A201A0FEF1106C84467930C7F94F7AC0147B"
     },
-    "localVisualAndA4": {
-      "path": "output/koordination-20261203/mbi-en-direct-access-preparation/root-local-a4-visual-adoption.json",
-      "bytes": 3799,
-      "sha256": "78E0C7071FB53EE3A84C721418870DC8EB293B2CC87462C37BD5C6C9E3FA06BC"
-    }
+    "note": "Nur der gebundene Kunst-Materialweg. Die statischen Papierrollen und ihre lokalen A4-Sichten sind der angenommene Vorgänger. App-Druckübersichten und synthetischer Auswahl-/Export-/Importfall sind separat lokal gebunden."
   }
 }

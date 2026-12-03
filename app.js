@@ -1564,6 +1564,27 @@
     const overview = 'https://www.schulportal-thueringen.de/web/guest/lehrplaene/gymnasium';
     const currentIds = new Set(['de', 'en', 'fr', 'ma', 'mbi', 'bi', 'ch', 'ph', 'sp']);
     for (const subject of visibleSubjects()) {
+      if (subject.id === 'ku' && activeGymMode === 'gymnasium') {
+        const card = create('article', 'source-card');
+        appendText(card, 'h3', '', subject.name);
+        appendText(card, 'p', '', subject.plan + '. ' + subject.scope + '.');
+        const link = create('a', 'source-link', 'Amtlichen Kunst-Lehrplan 2012 öffnen ↗');
+        link.href = subject.source; link.target = '_blank'; link.rel = 'noopener noreferrer';
+        card.append(link);
+        const routes = availableTopics.filter(topic => topic.subjectId === subject.id && topic.released && isPaperAccessOnly(topic));
+        if (routes.length) {
+          const detail = create('details', 'source-detail');
+          appendText(detail, 'summary', '', 'Belegstellen der freiwilligen Materialien');
+          const list = create('ul');
+          for (const topic of routes) {
+            const evidence = topic.releaseEvidence;
+            appendText(list, 'li', '', topic.title + ' · Materialweg · ' + levelLabel(topic) + '. ' + evidence.competencyRef + ' Quellen- und Materialstand geprüft am ' + evidence.checkedAt + '.');
+          }
+          detail.append(list); card.append(detail);
+        }
+        host.append(card);
+        continue;
+      }
       if (activeGymMode === 'gymnasium-6' && subject.id === 'es' && Array.isArray(subject.sourceEditions)) {
         renderVersionedEs6SourceCard(host, subject);
         continue;

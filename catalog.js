@@ -1,5 +1,5 @@
 window.LOTTE_CATALOG = {
-  "version": "2026.12.03-gespraeche-poster.1",
+  "version": "2026.12.03-kunst-gemaeldevergleich.1",
   "status": "familienversion",
   "subjects": [
     {
@@ -125,6 +125,16 @@ window.LOTTE_CATALOG = {
         }
       ],
       "legacySourceEditionId": "es-2025"
+    },
+    {
+      "id": "ku",
+      "name": "Kunst",
+      "schoolModes": [
+        "gymnasium"
+      ],
+      "plan": "Thüringer Gymnasiallehrplan Kunst 2012",
+      "scope": "Band 7/8 mit Ziel Ende Klasse 8; Schulfolge und Klasse-7-Geltung 2026/27 offen",
+      "source": "https://www.schulportal-thueringen.de/tip/resources/medien/15755?dateiname=LP_GY_Kunst_Endfassung_030614.pdf"
     }
   ],
   "topics": [
@@ -28723,6 +28733,112 @@ window.LOTTE_CATALOG = {
         "checkedAt": "2026-12-02",
         "competencyRef": "Geschichte Gymnasium Thüringen 2021, § 2.2.2 Zentrale Inhalte, PDF-S. 21/Druck-S. 23: «Auswirkungen der Revolution auf Deutschland und Europa in der ersten Hälfte des 19. Jahrhunderts». Nur vorbereiteter Frankreich-/Westphalen-Teilweg: eigene quellengebundene Erklärung, heutige Einordnung, Norm und örtlichen Bericht unterscheiden sowie eine Aussagegrenze benennen. Ende Klasse 8 als Horizont; Geschichte 2021 ist die amtlich zugeordnete Planbasis für Klasse 7 im Schuljahr 2026/27. Schulische Auswahl und Reihenfolge bleiben offen.",
         "reviewNote": "Die getrennten P19-Kinder- und Begleitdateien sind als lokale HTML- und A4-Ausgaben geprüft. Am 03.12.2026 wurden der lokale App-Zugang in sechs Rollenansichten, die konkrete Quellenzeile, zwei Materialübersichten und ein Auswahl-Export mit bestätigtem Import und Neuladen geprüft. Die Sicherungsprobe enthielt keine Antworten. Die gedruckten Übersichtsadressen sind Text, keine geprüften klickbaren PDF-Links. Der Zugang bleibt ein freiwilliger Frankreich-/Westphalen-Teilweg; tatsächliche Kinderhandlung, physischer Druck, ganze Lehrplanabdeckung und öffentliche Auslieferung sind getrennte Nachweise."
+      }
+    },
+    {
+      "id": "ku-p19-raum-ruhe-bewegung",
+      "subjectId": "ku",
+      "title": "Raum, Ruhe und Bewegung in zwei Gemälden",
+      "scope": "Freiwilliger Vorgriff auf ein Ziel für Ende Klasse 8. Welche Themen deine Schule in Klasse 7 behandelt, ist offen.",
+      "levelStatus": "grade78-flex",
+      "schoolModes": [
+        "gymnasium"
+      ],
+      "released": true,
+      "materialOnly": true,
+      "tasks": [],
+      "introduction": "Auf der Kinderkarte findest du zwei Gemälde und den Auftrag zum Betrachten und Vergleichen.",
+      "practice": {
+        "outputMode": "paper-access-only",
+        "title": "Zu den Materialien",
+        "childNote": "Öffne die Kinderkarte mit beiden Gemälden separat im Browser oder als A4-PDF.",
+        "childSteps": [],
+        "adultCriteria": [],
+        "adultNote": "Geben Sie die Kinderkarte mit beiden Gemälden aus. Die Hilfe ist freiwillig. Die Begleitung mit Modell und Rückmeldung bleibt getrennt.",
+        "printAdultNote": "Öffnen und drucken Sie die benötigten Blätter separat. Die Bilder sind auf der Kinderkarte.",
+        "childHandouts": [
+          {
+            "path": "assets/ku-p19-f1/kinder.html",
+            "label": "Kinderkarte mit beiden Gemälden · im Browser",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/ku-p19-f1/kinder.html"
+          },
+          {
+            "path": "assets/ku-p19-f1/kinder.pdf",
+            "label": "Kinderkarte mit beiden Gemälden · A4-PDF",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/ku-p19-f1/kinder.pdf"
+          },
+          {
+            "path": "assets/ku-p19-f1/hilfe.html",
+            "label": "Freiwillige Hilfe",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/ku-p19-f1/hilfe.html"
+          },
+          {
+            "path": "assets/ku-p19-f1/hilfe.pdf",
+            "label": "Freiwillige Hilfe · A4-PDF",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/ku-p19-f1/hilfe.pdf"
+          },
+          {
+            "path": "assets/ku-p19-f1/bildquellen.html",
+            "label": "Herkunft der Bilder",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/ku-p19-f1/bildquellen.html"
+          },
+          {
+            "path": "assets/ku-p19-f1/bildquellen.pdf",
+            "label": "Herkunft der Bilder · A4-PDF",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/ku-p19-f1/bildquellen.pdf"
+          }
+        ],
+        "handouts": [
+          {
+            "path": "assets/ku-p19-f1/kinder.html",
+            "label": "Kinderkarte mit beiden Gemälden · im Browser",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/ku-p19-f1/kinder.html"
+          },
+          {
+            "path": "assets/ku-p19-f1/kinder.pdf",
+            "label": "Kinderkarte mit beiden Gemälden · A4-PDF",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/ku-p19-f1/kinder.pdf"
+          },
+          {
+            "path": "assets/ku-p19-f1/hilfe.html",
+            "label": "Freiwillige Hilfe",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/ku-p19-f1/hilfe.html"
+          },
+          {
+            "path": "assets/ku-p19-f1/hilfe.pdf",
+            "label": "Freiwillige Hilfe · A4-PDF",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/ku-p19-f1/hilfe.pdf"
+          },
+          {
+            "path": "assets/ku-p19-f1/bildquellen.html",
+            "label": "Herkunft der Bilder",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/ku-p19-f1/bildquellen.html"
+          },
+          {
+            "path": "assets/ku-p19-f1/bildquellen.pdf",
+            "label": "Herkunft der Bilder · A4-PDF",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/ku-p19-f1/bildquellen.pdf"
+          },
+          {
+            "path": "assets/ku-p19-f1/begleitung.html",
+            "label": "Begleitung für Erwachsene · im Browser",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/ku-p19-f1/begleitung.html"
+          },
+          {
+            "path": "assets/ku-p19-f1/begleitung.pdf",
+            "label": "Begleitung für Erwachsene · A4-PDF",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/ku-p19-f1/begleitung.pdf"
+          }
+        ],
+        "childHandoutsNote": "Die Hilfe kannst du bei Bedarf öffnen. Die Herkunft der Bilder steht auf einem eigenen Blatt.",
+        "printAdultHandoutsNote": "Kinderkarte mit beiden Gemälden · im Browser: https://wolvespsd.github.io/lotte-lea-lernatlas/assets/ku-p19-f1/kinder.html · Kinderkarte mit beiden Gemälden · A4-PDF: https://wolvespsd.github.io/lotte-lea-lernatlas/assets/ku-p19-f1/kinder.pdf · Freiwillige Hilfe: https://wolvespsd.github.io/lotte-lea-lernatlas/assets/ku-p19-f1/hilfe.html · Freiwillige Hilfe · A4-PDF: https://wolvespsd.github.io/lotte-lea-lernatlas/assets/ku-p19-f1/hilfe.pdf · Herkunft der Bilder: https://wolvespsd.github.io/lotte-lea-lernatlas/assets/ku-p19-f1/bildquellen.html · Herkunft der Bilder · A4-PDF: https://wolvespsd.github.io/lotte-lea-lernatlas/assets/ku-p19-f1/bildquellen.pdf · Begleitung für Erwachsene · im Browser: https://wolvespsd.github.io/lotte-lea-lernatlas/assets/ku-p19-f1/begleitung.html · Begleitung für Erwachsene · A4-PDF: https://wolvespsd.github.io/lotte-lea-lernatlas/assets/ku-p19-f1/begleitung.pdf",
+        "handoutsNote": "Öffnen oder drucken Sie die passenden Blätter separat. Nutzen Sie das Modell für die Besprechung nach dem eigenen Versuch.",
+        "childHandoutsPrintNote": "Öffne die vollständigen Blätter separat. Für deine eigene Bildbeobachtung kannst du die Kinderkarte mit beiden Gemälden drucken. Die Hilfe ist freiwillig. Die Herkunft der Bilder steht auf einem eigenen Blatt."
+      },
+      "releaseEvidence": {
+        "checkedAt": "2026-12-03",
+        "competencyRef": "Thüringer Lehrplan Kunst am Gymnasium 2012, § 2.2.1.1 Malerei, Sachkompetenz, PDF-S. 21, Band 7/8, Ziel Ende Klasse 8. Der vorbereitete Vergleich zweier Gemälde verbindet eigene Bildstellen mit Raumillusion, Ruhe, Bewegung und ihrer Gestaltungswirkung. Unsicherheit kann auch im Vergleich offenbleiben. Die Zuordnung zu Klasse 7 im Schuljahr 2026/27 und die konkrete Unterrichtsfolge sind offen.",
+        "reviewNote": "Bestehender Original- und Rollenbeleg; getrennte lokale HTML-/A4-Ausgabe angenommen. Die App-Einbindung, ihre Druckübersicht sowie die öffentliche Auslieferung sind noch zu prüfen. Keine beobachtete Kinderhandlung und keine ganze S6- oder Jahresabdeckung."
       }
     }
   ]

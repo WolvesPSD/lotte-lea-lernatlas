@@ -1,5 +1,5 @@
 window.LOTTE_CATALOG = {
-  "version": "2026.12.03-musik-nussknacker.1",
+  "version": "2026.12.03-geschichte-bahn-monet.1",
   "status": "familienversion",
   "subjects": [
     {
@@ -29144,6 +29144,116 @@ window.LOTTE_CATALOG = {
         "checkedAt": "2026-12-02",
         "reviewNote": "Datum des gebundenen Quellen- und Rollenreviews. Der schriftliche Fall ergänzt den Opernweg und belegt weder den gesamten Originaloperator zum musikalischen Aufbau noch das ganze Musiktheater."
       }
+    },
+    {
+      "id": "ge-h07b-techniknetze-papier",
+      "subjectId": "ge",
+      "title": "Bahn und Telegraph: neue Verbindungen im 19. Jahrhundert",
+      "released": true,
+      "levelStatus": "grade8-outlook",
+      "materialOnly": true,
+      "scope": "Freiwilliger gestützter Einstieg in einen Teil des Geschichtsziels bis Ende Klasse 8: datierte Verkehrs- und Nachrichtennetze vergleichen, Quellenreichweite prüfen und Nachrichtenübermittlung von Reise- und Gütertransport unterscheiden. Unterrichtsfolge unbekannt; kein vollständiges Industrialisierungs- oder Klasse 7-Jahresziel.",
+      "prerequisite": "Du brauchst das Kinderblatt und Schreibpapier oder einen Ausdruck. Eine erwachsene Person hält die getrennte Lösungshilfe für die spätere Besprechung bereit. Keine persönlichen Erfahrungen, zusätzlichen Geräte oder externe Kontaktaufnahme nötig.",
+      "introduction": "Öffne das Kinderblatt und bearbeite die vier Hauptaufträge auf Papier. Die spätere Zusatzkarte ist freiwillig. Die 20 Haupt- und 6 getrennten Zusatzkriterienpunkte stehen im Papier und werden manuell besprochen; keine Schulnote. Diese Materialübersicht hat keine Antwortfelder oder automatische Leistungsmessung.",
+      "tasks": [],
+      "practice": {
+        "title": "Quellen lesen und auf Papier vergleichen",
+        "unscored": true,
+        "childNote": "Die Kinderdatei enthält drei Quellenkarten, Aufgaben und Schreibraum. Die getrennte Erwachsenenhilfe enthält Lösungen und bleibt bis zur eigenen Bearbeitung bei der Begleitung.",
+        "childSteps": [
+          "Lies die drei Quellenkarten im Kinderblatt. A ist eine Museumsdarstellung, B und C stammen aus einem Unternehmensrückblick; sie sind keine Augenzeugenberichte.",
+          "Bearbeite die vier Hauptaufträge auf Papier: Zeit und Räume ordnen, Nutzen und Zeitverhältnis begrenzen, Zusammenhänge belegen und einen vorsichtigen Museumstext schreiben. Die Aufgaben und Kriterien stehen vollständig im PDF.",
+          "Wähle die Zusatzkarte nur freiwillig nach dem Grundteil. Besprecht die eigenen Belege und offenen Grenzen anschliessend anhand der getrennten Erwachsenenhilfe."
+        ],
+        "childHandoutsNote": "Kinderblatt zum Grundweg und freiwilliger Monet-Anschluss sind getrennt. Für Monet musst du den Grundweg nicht wiederholen.",
+        "childHandouts": [
+          {
+            "path": "assets/ge-h07b-techniknetze/01-kinderblatt.pdf",
+            "label": "Grundweg · Kinderblatt: Quellenkarten und Aufgaben · 3 Seiten",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/ge-h07b-techniknetze/01-kinderblatt.pdf"
+          },
+          {
+            "path": "assets/ge-h07c-monet/kinder.html",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/ge-h07c-monet/kinder.html",
+            "label": "Freiwilliger Monet-Anschluss · Kinderblatt · im Browser"
+          },
+          {
+            "path": "assets/ge-h07c-monet/kinder.pdf",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/ge-h07c-monet/kinder.pdf",
+            "label": "Freiwilliger Monet-Anschluss · Kinderblatt · A4-PDF"
+          }
+        ],
+        "adultNote": "Die vollständige Lösungshilfe ist ein getrenntes PDF für die Besprechung nach eigener Papierbearbeitung. Die Links trennen die Darstellung, bieten aber keinen verlässlichen Zugriffsschutz.",
+        "adultGuide": [
+          "Kinderblatt mit drei Quellenkarten und vier Hauptaufträgen zuerst ausgeben; die Zusatzkarte ist ein späteres freiwilliges Angebot.",
+          "20 Haupt- und 6 Zusatzkriterienpunkte manuell und getrennt anhand der vollständigen Papierhilfe besprechen. Diese Übersicht verdoppelt keine Aufgaben oder Punkte und bestätigt keine Leistung. Eigene begründete Formulierungen und benannte Beleggrenzen akzeptieren; keine allgemeine Fortschrittserzählung ergänzen."
+        ],
+        "adultCriteria": [],
+        "handoutsNote": "Jeweils das Kinderblatt zuerst ausgeben. Die getrennte Begleitung und die H07b-Lösungshilfe erst zur späteren Besprechung nutzen.",
+        "handouts": [
+          {
+            "path": "assets/ge-h07b-techniknetze/01-kinderblatt.pdf",
+            "label": "Grundweg · Kinderblatt: Quellenkarten und Aufgaben · 3 Seiten",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/ge-h07b-techniknetze/01-kinderblatt.pdf"
+          },
+          {
+            "path": "assets/ge-h07b-techniknetze/02-erwachsenenhilfe.pdf",
+            "label": "Grundweg · Getrennte Erwachsenenhilfe · 2 Seiten",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/ge-h07b-techniknetze/02-erwachsenenhilfe.pdf"
+          },
+          {
+            "path": "assets/ge-h07c-monet/kinder.html",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/ge-h07c-monet/kinder.html",
+            "label": "Freiwilliger Monet-Anschluss · Kinderblatt · im Browser"
+          },
+          {
+            "path": "assets/ge-h07c-monet/kinder.pdf",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/ge-h07c-monet/kinder.pdf",
+            "label": "Freiwilliger Monet-Anschluss · Kinderblatt · A4-PDF"
+          },
+          {
+            "path": "assets/ge-h07c-monet/begleitung.html",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/ge-h07c-monet/begleitung.html",
+            "label": "Freiwilliger Monet-Anschluss · Begleitung für Erwachsene · im Browser"
+          },
+          {
+            "path": "assets/ge-h07c-monet/begleitung.pdf",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/ge-h07c-monet/begleitung.pdf",
+            "label": "Freiwilliger Monet-Anschluss · Begleitung für Erwachsene · A4-PDF"
+          }
+        ],
+        "outputMode": "paper-access-only",
+        "childHandoutsPrintNote": "Das Kinderblatt zum Grundweg mit vier Hauptaufträgen und späterer freiwilliger Zusatzkarte sowie den optionalen Monet-Anschluss separat öffnen oder drucken. Die getrennte Begleitung ist für die spätere Besprechung.",
+        "printAdultHandoutsNote": "Grundweg · Kinderblatt: Quellenkarten und Aufgaben · 3 Seiten: https://wolvespsd.github.io/lotte-lea-lernatlas/assets/ge-h07b-techniknetze/01-kinderblatt.pdf · Grundweg · Getrennte Erwachsenenhilfe · 2 Seiten: https://wolvespsd.github.io/lotte-lea-lernatlas/assets/ge-h07b-techniknetze/02-erwachsenenhilfe.pdf · Freiwilliger Monet-Anschluss · Kinderblatt · im Browser: https://wolvespsd.github.io/lotte-lea-lernatlas/assets/ge-h07c-monet/kinder.html · Freiwilliger Monet-Anschluss · Kinderblatt · A4-PDF: https://wolvespsd.github.io/lotte-lea-lernatlas/assets/ge-h07c-monet/kinder.pdf · Freiwilliger Monet-Anschluss · Begleitung für Erwachsene · im Browser: https://wolvespsd.github.io/lotte-lea-lernatlas/assets/ge-h07c-monet/begleitung.html · Freiwilliger Monet-Anschluss · Begleitung für Erwachsene · A4-PDF: https://wolvespsd.github.io/lotte-lea-lernatlas/assets/ge-h07c-monet/begleitung.pdf"
+      },
+      "sourceBindings": {
+        "output/ge-h07b-access-20261118/source-snapshot/01-geschichte-h07b-technik-netze-kinderblatt-2026-11-18-v2.md": "E50AF78BB7F714098A21F9D20853EE80A40CF2E505A5EFB102F5BBCAF70727EA",
+        "output/ge-h07b-access-20261118/source-snapshot/02-geschichte-h07b-technik-netze-erwachsenenloesung-2026-11-18-v2.md": "0B6F5370D87A6017C74B4853D5FAEF03B359195944536190466C8B43DD9BD73C",
+        "output/ge-h07b-access-20261118/source-snapshot/03-geschichte-h07b-technik-netze-quellen-2026-11-18-v2.md": "405B2C14F0E1C33744D9795EAE2C89E4F82F03EB08C603254AC2E0108D773677",
+        "output/ge-h07b-access-20261118/source-snapshot/04-geschichte-h07b-technik-netze-qa-2026-11-18-v2.md": "1708FD9B45EA0D0D6943425B1767A94F1172C2C1135D2A94F7DF132AD28F63D1",
+        "output/ge-h07b-access-20261118/source-snapshot/05-manifest.json": "68D0EB6BBDB1764418431F8BAF297850677E0C71D318513ACF63AA25DF572AAF",
+        "output/ge-h07b-access-20261118/source-snapshot/06-independent-final-paper-review.json": "2AE9B3BEE2E5C4ED644701CB1D29654BE4906EB2EA4467A2687E9E6480754356",
+        "output/ge-h07b-access-20261118/source-snapshot/07-GESCHICHTE-H07B-TECHNIKNETZE-PAPIER-2026-11-18.md": "727D072BE777E17F7951D731C93310F33AC0D4D8B5361A7471E7239482B882A5",
+        "output/ge-h07b-access-20261118/source-snapshot/08-geschichte-h07b-root-zugangsentscheid-2026-11-18.md": "EC3B3C91B3FAC14A96A854DDC96B5F398591B3EC52FD1AFD15D8BBD25CA7D905",
+        "output/ge-h07b-access-20261118/source-snapshot/09-read-only-recommendation.json": "21501972759E71B8C970B13EF68158CA2BB034FC4B97F119AA23BC260A30E7A4",
+        "output/ge-h07b-access-20261118/source-snapshot/10-01-kinderblatt.pdf": "8FBF27661F7CB19D02B427165CDE49FCC2BD7ADA31B1028ADD0102E8960AA915",
+        "output/ge-h07b-access-20261118/source-snapshot/11-02-erwachsenenhilfe.pdf": "F8593F390F902A4560FF8B212DCF8B35B4A1D3477DC65E60099D57EC059E140A",
+        "wissen/recherche/geschichte-h07c-monet-einstieg-2026-12-03/KINDER.md": "4FBE1B0CB1E39DBFEB470547DF8EBFDAD67FA50D19120AFF74C5E911C7C0FFBC",
+        "output/fachchats-20261201/ge/p23-h07c-bound-monet-reflection-20261202/BEGLEITUNG.md": "0EEF2F8284E581CB7F9573DBC77E06C4E19A7988340E86D23DDA0A7194F66227",
+        "output/fachchats-20261201/ku/p18-malerei-s6-artwork-sources/16571-commons-image.jpg": "7A41DA8101D0F7FF38B97DF5D4D237DB1FE8C3ABEC2E7BE8E0C896CC100F1F77",
+        "output/koordination-20261203/ge-p23-existing-compact-access-intake/root-access-adoption.json": "1A6C57F930F1E5C2E5DC588B2D230C5DB906BA977507468C231177BBF968CF0E"
+      },
+      "releaseEvidence": {
+        "primaryLocalPdf": "pdf/LP_GY_Ge_Fassung_20210913.pdf",
+        "primarySha256": "ADEF1D39DEC54EA6ACF27F2EA8EB0FFB2B31417952358C3F7197CF9DCBE5C4BA",
+        "competencyRef": "Geschichte2021 §2.2.2/PDF22,Druck24: Industrielle Revolution als Wegbereiter der Moderne; enger Verkehr-/Kommunikationsvergleich bis Ende8. Papier- und lokaler Zugangsstand 18.11.2026. Freiwilliger 0-Punkte-Anschluss H07c: Thüringer Lehrplan Geschichte Gymnasium 2021, § 2.2.2, PDF-S. 22 / Druck-S. 24, H07c. Ein vorbereiteter freiwilliger Teilweg zur künstlerischen Widerspiegelung von Industrialisierungsfolgen: eine eigene Deutung der Pariser Bahnhofsdarstellung (1877) mit begrenztem Bezug zum Reisebericht Nürnberg–Fürth (1835). Ziel Ende Klasse 8. Örtliche Auswahl und Reihenfolge offen.",
+        "validFor": "Freiwilliger Ende8-Teilzugang; bestätigte Übersicht2026/27 Klasse7–10 ersetzt keine individuelle Schulfolge.",
+        "checkedAt": "2026-12-03",
+        "reviewNote": "Der H07b-Papierweg mit lokalem Zugang blieb in seinem angenommenen Umfang vom 18.11.2026 erhalten. Der kompakte Monet-Teilweg ist am 03.12.2026 angenommen. Die neue gemeinsame App-Ausgabe und ihre Veröffentlichung sind getrennt zu prüfen."
+      },
+      "schoolModes": [
+        "gymnasium"
+      ]
     }
   ]
 };

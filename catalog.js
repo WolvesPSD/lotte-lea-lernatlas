@@ -1,5 +1,5 @@
 window.LOTTE_CATALOG = {
-  "version": "2026.12.03-spanisch-llamarse.1",
+  "version": "2026.12.03-musik-nussknacker.1",
   "status": "familienversion",
   "subjects": [
     {
@@ -29058,6 +29058,92 @@ window.LOTTE_CATALOG = {
       "schoolModes": [
         "gymnasium-6"
       ]
+    },
+    {
+      "id": "mu08-nussknacker-musik-und-tanz",
+      "subjectId": "mu",
+      "title": "Der Nussknacker · Wie Musik und Tanz zusammenwirken",
+      "scope": "Freiwilliger Einstieg in Klasse 7. Musik 2012, Ziel Ende Klasse 8; Unterrichtsfolge offen.",
+      "levelStatus": "grade78-flex",
+      "levelLabel": "Freiwillig · Ziel Ende Klasse 8",
+      "schoolModes": [
+        "gymnasium"
+      ],
+      "released": true,
+      "materialOnly": true,
+      "tasks": [],
+      "introduction": "Schriftlicher Quellenfall mit getrenntem Kinderblatt, Worthilfe und Begleitung.",
+      "practice": {
+        "outputMode": "paper-access-only",
+        "title": "Zu den Materialien",
+        "childNote": "Öffne das Kinderblatt. Die Worthilfe ist dort verlinkt und kann auch separat geöffnet werden.",
+        "childSteps": [],
+        "adultGuide": [],
+        "adultCriteria": [],
+        "childHandouts": [
+          {
+            "path": "assets/mu08-nussknacker/kinder.html",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/mu08-nussknacker/kinder.html",
+            "label": "Kinderblatt · im Browser"
+          },
+          {
+            "path": "assets/mu08-nussknacker/kinder.pdf",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/mu08-nussknacker/kinder.pdf",
+            "label": "Kinderblatt · A4-PDF"
+          },
+          {
+            "path": "assets/mu08-nussknacker/hilfe.html",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/mu08-nussknacker/hilfe.html",
+            "label": "Worthilfe · im Browser"
+          },
+          {
+            "path": "assets/mu08-nussknacker/hilfe.pdf",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/mu08-nussknacker/hilfe.pdf",
+            "label": "Worthilfe · A4-PDF"
+          }
+        ],
+        "childHandoutsNote": "Die Worthilfe kann separat genutzt werden. Der freiwillige Transfer steht im Kinderblatt.",
+        "childHandoutsPrintNote": "Öffne und drucke das Kinderblatt und bei Bedarf die Worthilfe separat.",
+        "adultNote": "Kinderblatt und Hilfe zuerst ausgeben. Die getrennte Begleitung enthält Modelle und Rückmeldung.",
+        "handoutsNote": "Die Begleitung getrennt bereithalten und die Modelle nach dem eigenen Versuch besprechen.",
+        "handouts": [
+          {
+            "path": "assets/mu08-nussknacker/kinder.html",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/mu08-nussknacker/kinder.html",
+            "label": "Kinderblatt · im Browser"
+          },
+          {
+            "path": "assets/mu08-nussknacker/kinder.pdf",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/mu08-nussknacker/kinder.pdf",
+            "label": "Kinderblatt · A4-PDF"
+          },
+          {
+            "path": "assets/mu08-nussknacker/hilfe.html",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/mu08-nussknacker/hilfe.html",
+            "label": "Worthilfe · im Browser"
+          },
+          {
+            "path": "assets/mu08-nussknacker/hilfe.pdf",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/mu08-nussknacker/hilfe.pdf",
+            "label": "Worthilfe · A4-PDF"
+          },
+          {
+            "path": "assets/mu08-nussknacker/begleitung.html",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/mu08-nussknacker/begleitung.html",
+            "label": "Begleitung · im Browser"
+          },
+          {
+            "path": "assets/mu08-nussknacker/begleitung.pdf",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/mu08-nussknacker/begleitung.pdf",
+            "label": "Begleitung · A4-PDF"
+          }
+        ]
+      },
+      "releaseEvidence": {
+        "competencyRef": "Thüringer Lehrplan Musik 2012, § 2.2.3.2 Musiktheater, PDF- und Druckseite 24, Ziel Ende Klasse 8. Freiwilliger schriftlicher Ballettfall: Handlung wiedergeben und beschriebene Musik- und Bewegungsmittel mit einer möglichen Wirkung verbinden. Vier Felder gliedern den beschriebenen Tanzabschnitt. Die Deutung beruht auf der Produktionsbeschreibung; Unterrichtsfolge, eigene Aufführungsbeobachtung und Hör- oder Tanzpraxis bleiben offen.",
+        "checkedAt": "2026-12-02",
+        "reviewNote": "Datum des gebundenen Quellen- und Rollenreviews. Der schriftliche Fall ergänzt den Opernweg und belegt weder den gesamten Originaloperator zum musikalischen Aufbau noch das ganze Musiktheater."
+      }
     }
   ]
 };

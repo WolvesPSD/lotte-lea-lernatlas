@@ -1,192 +1,137 @@
 {
-  "status": "ISOLATED_ES6_LLAMARSE_SCOPED_LOCAL_RUNTIME_ACCEPTED_PUBLIC_DELIVERY_PENDING",
-  "version": "2026.12.03-spanisch-llamarse.1",
-  "releaseVersion": "2026.12.03-spanisch-llamarse.1",
-  "files": 210,
+  "status": "ISOLATED_MU08_SCOPED_LOCAL_ROLE_AND_APP_OUTPUT_ACCEPTED_PUBLIC_PENDING",
+  "version": "2026.12.03-musik-nussknacker.1",
+  "releaseVersion": "2026.12.03-musik-nussknacker.1",
+  "files": 216,
   "catalogSubjects": 16,
-  "catalogTopics": 265,
+  "catalogTopics": 266,
   "catalogTaskObjects": 1104,
-  "topicId": "es6-llamarse-rollenwechsel",
-  "parentCommit": "0ee0129854a581e4b66e463449b8e3f7ea123f74",
-  "parentTree": "7e5a609ba904f289b70f5db50bba7694b4306892",
+  "parentCommit": "d5e381dc4809a1fd40db145f29b445d7dca68d56",
+  "parentTree": "d70dcfbcccdb92cf776f9d9fd1adfe6bdc9fcdf0",
   "historicalReleaseCheck": {
-    "path": "app/output/release-candidate-go-g04-windstrom-20261203-final/RELEASE-CHECK.json",
-    "bytes": 3655,
-    "sha256": "30885CBF4AB9FF7434ACBD8530CFA2B63161FF917CF6CD84A0AE0B990AE91EFA"
+    "path": "app/output/release-candidate-es6-llamarse-20261203-final/RELEASE-CHECK.json",
+    "bytes": 9261,
+    "sha256": "278DD69F9166E298002D7ACC94CD410735609D1C6C4AFB9F6F838589572BB31D"
   },
-  "g04PublicClose": {
-    "path": "output/koordination-20261203/go-g04-existing-theme-output/root-public-close.json",
-    "bytes": 8739,
-    "sha256": "0A89BAC40C51C2AD1E4E8BA718E54D527620A2925178C7C001100A5D7DB449AE"
+  "scopedMaterial": {
+    "path": "output/koordination-20261203/mu08-existing-written-theme-output/root-prepared-material-adoption.json",
+    "bytes": 2858,
+    "sha256": "583A1086283885F0C7F8032C801A12D4121ACBCF66BFD4AE22ED2C3E2461C24F"
   },
-  "acceptedManuscript": {
-    "path": "output/koordination-20261203/es-existing-return-intake/root-metadata-handshake-adoption.json",
-    "bytes": 3819,
-    "sha256": "936BA4F6EC52622C95DEEEC92D761B52896AA5F8C5ABBBBCE4EAF91238A85B9B"
+  "scopedRoleHtmlA4": {
+    "path": "output/koordination-20261203/mu08-existing-written-theme-output/root-role-output-adoption-v2.json",
+    "bytes": 3594,
+    "sha256": "60782503CE49B45866B4743F92FB99DF7418CFC59FC5C6F978734739040B515F"
   },
-  "subjectId": "es",
-  "schoolMode": "gymnasium-6",
-  "sourceEditionId": "es-2026",
-  "sourceScope": "Bestehender gestützter schriftlicher Teilweg, freiwilliger Zusatz separat, Schulbelegung und Unterrichtsfolge offen.",
-  "preparedMainPoints": 20,
-  "optionalLaterPoints": 6,
-  "supportDraft": true,
-  "audioPending": true,
-  "audioCreated": false,
   "candidateAccepted": false,
-  "integrationRuntimeAccepted": true,
+  "appRuntimeAccepted": true,
   "appA4Accepted": true,
-  "syntheticBackupImportAccepted": true,
   "publicAccepted": false,
-  "nativePdfViewerVerified": false,
-  "physicalPrintVerified": false,
-  "actualChildObservation": false,
   "annualAccepted": false,
-  "scopedLocalOutput": {
-    "topicId": "es6-llamarse-rollenwechsel",
-    "schoolMode": "gymnasium-6",
-    "staticTransfer": {
-      "path": "output/koordination-20261203/es-llamarse-existing-theme-output/root-static-integration-adoption.json",
-      "bytes": 2581,
-      "sha256": "E8713135B30008DD1721DF9796ABCA30E64A991A6B53169A5092EA18D5892319"
-    },
-    "runtimeAdoption": {
-      "path": "output/koordination-20261203/es-llamarse-existing-theme-output/root-local-runtime-adoption.json",
-      "bytes": 8271,
-      "sha256": "71E025AD1292317F4C7986B14E8A3F950BCC34F7D3060B4C9964D533D0CE3E35"
-    },
-    "independentRuntimeReview": {
-      "path": "output/koordination-20261203/es-llamarse-existing-theme-output/integration-preparation/runtime-preparation/independent-combined-runtime-review/manifest.json",
-      "bytes": 83075,
-      "sha256": "32C4C49322292ECB95E3D522F688D3BF5EAEFFB8B591C5F7C0733D03E64CC6EF"
+  "actualLearnerAccepted": false,
+  "physicalPrintAccepted": false,
+  "nativePdfAccepted": false,
+  "heardOrSeenPerformanceAccepted": false,
+  "syntheticSelectionImportAccepted": true,
+  "scopedLocalApp": {
+    "rootRuntime": {
+      "path": "output/koordination-20261203/mu08-existing-written-theme-output/root-local-app-runtime-adoption.json",
+      "bytes": 6196,
+      "sha256": "08721E246ACD08C7229AD80156CBEB92107819E73CCC7B77A8F25250DF06F60B"
     },
     "probe": {
-      "path": "output/koordination-20261203/es-llamarse-existing-theme-output/integration-preparation/runtime-preparation/actual-probe/result.json",
-      "bytes": 12798,
-      "sha256": "EB03B89C5EB619E3A629A7180DB362AB312CB7B7AAB146E55982AB4436D50E70"
+      "path": "output/koordination-20261203/mu08-existing-written-theme-output/app-runtime-preparation/actual-probe/result.json",
+      "bytes": 11676,
+      "sha256": "97435246E6CD58E20D87A78E29F4AE1EEE9E15852C05B24C6BB0C81BA1458400"
     },
-    "partialMain": {
-      "path": "output/koordination-20261203/es-llamarse-existing-theme-output/integration-preparation/runtime-preparation/actual-main/result.json",
-      "bytes": 16669,
-      "sha256": "920AFEBA6129A99CCEDFA3270A2396AF71CD04FA80250627795D6DFF28530DA3"
+    "appMain": {
+      "path": "output/koordination-20261203/mu08-existing-written-theme-output/app-runtime-preparation/actual-main/result.json",
+      "bytes": 35119,
+      "sha256": "43111CA864C110DC529DDEFCE0F62EB8405B15C4B49FCEB24ECA1C35771E2A81"
     },
-    "originalMainExit": 1,
-    "offlineAuditAdoption": {
-      "path": "output/koordination-20261203/es-llamarse-existing-theme-output/root-offline-audit-adoption.json",
-      "bytes": 1649,
-      "sha256": "2F8AC245395519FE684F1B21F72131DA7D524D96BB28363B48B0EEB04B0C5793"
+    "originalAppMainExit": 0,
+    "personalAppSight": {
+      "path": "output/koordination-20261203/mu08-existing-written-theme-output/root-app-sight-state.json",
+      "bytes": 7990,
+      "sha256": "86A5277EA6634E3783C528D8F9E088756B2B87D0A3D599146A98381CC4995D2F"
     },
-    "tail": {
-      "path": "output/koordination-20261203/es-llamarse-existing-theme-output/integration-preparation/runtime-preparation/a4-state-tail/actual/result.json",
-      "bytes": 23254,
-      "sha256": "E3E36FE40C5993DC8FB7A495BBC6B2B053C3A5CC19473DC6D5BE249BFF45A7D5"
+    "independentAppReview": {
+      "path": "output/koordination-20261203/mu08-existing-written-theme-output/app-runtime-preparation/independent-actual-review/manifest.json",
+      "bytes": 94811,
+      "sha256": "B598C1CE806DC71633BE4E493C76052F7882B79F3DD626E211F65C7EABBDF19A"
     },
-    "tailExit": 0,
-    "appA4": [
+    "appViews": 7,
+    "textRectangles": 91,
+    "textHits": 819,
+    "loopbackResponses": 20,
+    "roleAssetResponses": {
+      "path": "output/koordination-20261203/mu08-existing-written-theme-output/app-runtime-preparation/actual-main/assets/role-requests.json",
+      "bytes": 3046,
+      "sha256": "D49D1F55BB681D286348F34B43C0B9E489E4A554A4EB7A753CB4F79CF4164FA5"
+    },
+    "acceptedRoleHtmlA4": {
+      "path": "output/koordination-20261203/mu08-existing-written-theme-output/root-role-output-adoption-v2.json",
+      "bytes": 3594,
+      "sha256": "60782503CE49B45866B4743F92FB99DF7418CFC59FC5C6F978734739040B515F"
+    },
+    "roleMainExit": 1,
+    "adultRoleOfflineAuditExit": 0,
+    "rolePdfPages": [
+      1,
+      1,
+      1
+    ],
+    "appA4Overviews": [
       {
         "role": "child",
-        "phase": "before",
-        "pages": 3,
         "pdf": {
-          "path": "output/koordination-20261203/es-llamarse-existing-theme-output/integration-preparation/runtime-preparation/actual-main/print-child-before/output.pdf",
-          "bytes": 82024,
-          "sha256": "8052754EA10FA987B6A317E66907FC343069C959A84742A937E0600D2A8CF17C"
+          "path": "output/koordination-20261203/mu08-existing-written-theme-output/app-runtime-preparation/actual-main/print-child/output.pdf",
+          "bytes": 63566,
+          "sha256": "C25FC1755689FB208E6180630B0201C26E9209AA7E92CFE7D415C3273CAC592D"
         },
-        "dom": {
-          "path": "output/koordination-20261203/es-llamarse-existing-theme-output/integration-preparation/runtime-preparation/actual-main/print-child-before/print-dom.json",
-          "bytes": 10375,
-          "sha256": "72E5234A4D4F333759E91D3D6AFFCC53050D86C1B73E777677A68CFF75771919"
+        "printDom": {
+          "path": "output/koordination-20261203/mu08-existing-written-theme-output/app-runtime-preparation/actual-main/print-child/print-dom.json",
+          "bytes": 4403,
+          "sha256": "DA404472127BCD91F7906953FDF8383DF0BF760DA2BF8EA492BDC1D6821C1B0B"
+        },
+        "audit": {
+          "path": "output/koordination-20261203/mu08-existing-written-theme-output/app-runtime-preparation/actual-main/print-child/pdf-audit.json",
+          "bytes": 2153,
+          "sha256": "B37EF71A9B9B0317C6D9FFE946B89231445245D77BD496E46D4721D656C16285"
         },
         "pageImages": {
-          "path": "output/koordination-20261203/es-llamarse-existing-theme-output/integration-preparation/runtime-preparation/actual-main/print-child-before/page-images.json",
-          "bytes": 826,
-          "sha256": "68D5CEA66BE973B3B4AB5749A33AC8DD049ADE34373720811C71100D821A46C6"
-        }
+          "path": "output/koordination-20261203/mu08-existing-written-theme-output/app-runtime-preparation/actual-main/print-child/page-images.json",
+          "bytes": 252,
+          "sha256": "7681A6D10D757D911C8DC91F700B99E4735E5C3BB10CBC0C3DA34D56FCFB1BDD"
+        },
+        "pages": 1
       },
       {
         "role": "adult",
-        "phase": "before",
-        "pages": 3,
         "pdf": {
-          "path": "output/koordination-20261203/es-llamarse-existing-theme-output/integration-preparation/runtime-preparation/actual-main/print-adult-before/output.pdf",
-          "bytes": 105623,
-          "sha256": "5A1925806B629D0B2A7739475C560FC2F49595BC005D474026364AB7859F5798"
+          "path": "output/koordination-20261203/mu08-existing-written-theme-output/app-runtime-preparation/actual-main/print-adult/output.pdf",
+          "bytes": 66049,
+          "sha256": "C92CA1BD60EC874D3D8E0DF09A1AE7318AFF68120BE92B90072A28B8FBD8CA44"
         },
-        "dom": {
-          "path": "output/koordination-20261203/es-llamarse-existing-theme-output/integration-preparation/runtime-preparation/actual-main/print-adult-before/print-dom.json",
-          "bytes": 19629,
-          "sha256": "02953A0BD6BFA9F0EA101BFE11D51C8AF3C405D0736A7F1B30E5D21D618D3621"
+        "printDom": {
+          "path": "output/koordination-20261203/mu08-existing-written-theme-output/app-runtime-preparation/actual-main/print-adult/print-dom.json",
+          "bytes": 7077,
+          "sha256": "6389A28796CA35CB7F39A9C96DA5ABBE70B04289BFEF61E55731BE166607F0B0"
+        },
+        "audit": {
+          "path": "output/koordination-20261203/mu08-existing-written-theme-output/app-runtime-preparation/actual-main/print-adult/pdf-audit.json",
+          "bytes": 3111,
+          "sha256": "BAC4A48F5787509279A8BDCA29948310C77EC969E2B0621E8D82DE878DEF9078"
         },
         "pageImages": {
-          "path": "output/koordination-20261203/es-llamarse-existing-theme-output/integration-preparation/runtime-preparation/actual-main/print-adult-before/page-images.json",
-          "bytes": 827,
-          "sha256": "DC993BC516A4C43D82135734FAF3DEBAB5348E1AEC12F005A219098309D6E61A"
-        }
-      },
-      {
-        "role": "child",
-        "phase": "after",
-        "pages": 4,
-        "pdf": {
-          "path": "output/koordination-20261203/es-llamarse-existing-theme-output/integration-preparation/runtime-preparation/a4-state-tail/actual/print-child-after/output.pdf",
-          "bytes": 87529,
-          "sha256": "3810034BE30B82ECC92780E025B18FB4581569AA0C6382DF3EB198296D1EB552"
+          "path": "output/koordination-20261203/mu08-existing-written-theme-output/app-runtime-preparation/actual-main/print-adult/page-images.json",
+          "bytes": 252,
+          "sha256": "38AE9353C48C85A204CF37FA7B0352999C4278B2145F68A8083A8E85E6AA4C7F"
         },
-        "dom": {
-          "path": "output/koordination-20261203/es-llamarse-existing-theme-output/integration-preparation/runtime-preparation/a4-state-tail/actual/print-child-after/print-dom.json",
-          "bytes": 12695,
-          "sha256": "594F62E7B5D95FC32C2A6CDD09147E51D71BEC5F1C85DCC8F4447D2EC27B85DE"
-        },
-        "pageImages": {
-          "path": "output/koordination-20261203/es-llamarse-existing-theme-output/integration-preparation/runtime-preparation/a4-state-tail/actual/print-child-after/page-images.json",
-          "bytes": 1132,
-          "sha256": "014A409EA130C7FF9E4A7F4903B68811F76392478ADEAB255EF81A4989A3014E"
-        }
-      },
-      {
-        "role": "adult",
-        "phase": "after",
-        "pages": 3,
-        "pdf": {
-          "path": "output/koordination-20261203/es-llamarse-existing-theme-output/integration-preparation/runtime-preparation/a4-state-tail/actual/print-adult-after/output.pdf",
-          "bytes": 105623,
-          "sha256": "3B37F2C0EF608057D9693D7ADDA3D53A868BB75BC3F6C502E7080AE960C17034"
-        },
-        "dom": {
-          "path": "output/koordination-20261203/es-llamarse-existing-theme-output/integration-preparation/runtime-preparation/a4-state-tail/actual/print-adult-after/print-dom.json",
-          "bytes": 19629,
-          "sha256": "02953A0BD6BFA9F0EA101BFE11D51C8AF3C405D0736A7F1B30E5D21D618D3621"
-        },
-        "pageImages": {
-          "path": "output/koordination-20261203/es-llamarse-existing-theme-output/integration-preparation/runtime-preparation/a4-state-tail/actual/print-adult-after/page-images.json",
-          "bytes": 851,
-          "sha256": "21AFA7C6BA2CCA36F2672C0BDE4EC8B9618991E87358FEE2C3D8C9D17A72BB54"
-        }
+        "pages": 1
       }
     ],
-    "acceptedScope": {
-      "mainViewsInherited": 7,
-      "mainRectsInherited": 820,
-      "mainHitsInherited": 7380,
-      "newViews": 1,
-      "newRects": 11,
-      "newHits": 99,
-      "newLoopbackResponses": 14,
-      "distinctTailBodies": 7,
-      "candidateBodies": 210,
-      "childBeforeTasks": 4,
-      "childAfterTasks": 5,
-      "childBeforePages": 3,
-      "childAfterPages": 4,
-      "adultBeforePages": 3,
-      "adultAfterPages": 3,
-      "adultModelsEachPhase": 5,
-      "newPdfPagesPersonallySeen": 7,
-      "newScreensPersonallySeen": 1,
-      "syntheticRestore": true,
-      "grade7ControlPreserved": true
-    },
-    "syntheticBackupImport": "Ein synthetischer Gymnasium-6-Fall mit fünf Texten, Auswahl und Phasenmarker; Erwachsenenexport, Mutation, bestätigter Import und Reload. Die separat gesetzte Gymnasium-7-Kontrolle blieb erhalten.",
-    "limit": "Nur der vorbereitete Schriftweg mit 20 Hauptpunkten und getrenntem freiwilligem Zusatz von 6 Punkten. Lokale A4-Dateien und lokale Laufzeit. Schulbelegung und Reihenfolge, tatsächliche Lernhandlung, Sprechen/Hören, physischer Druck, nativer PDF-Viewer, Veröffentlichung und Jahresannahme bleiben offen."
+    "syntheticSelectionImport": "Ein bestätigter Gymnasium-7-Auswahlexport und Wiederimport mit Reload und leerem Antwortobjekt. Keine eingegebenen Lernantworten.",
+    "limit": "Drei getrennte Rollen-PDFs und zwei digitale App-A4-Übersichten. Nur der vorbereitete 20+6-Schriftfall. Keine öffentliche Ausgabe, tatsächliche Lernhandlung, Hör- oder Sichtleistung, physischer Druck, native PDF-Anzeige oder Jahresannahme."
   }
 }

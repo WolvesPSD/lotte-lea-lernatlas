@@ -1640,7 +1640,8 @@
       }
       const published = availableTopics.filter(topic => topic.subjectId === subject.id && topic.released);
       const windPaper = subject.id === 'go' && published.find(topic => topic.id === 'go-g04-windstrom' && isPaperAccessOnly(topic));
-      const topics = published.filter(topic => !hasMaterialGuide(topic) && topic !== windPaper);
+      const nutcrackerPaper = subject.id === 'mu' && published.find(topic => topic.id === 'mu08-nussknacker-musik-und-tanz' && isPaperAccessOnly(topic));
+      const topics = published.filter(topic => !hasMaterialGuide(topic) && topic !== windPaper && topic !== nutcrackerPaper);
       const guides = published.filter(hasMaterialGuide);
       if (windPaper) {
         const detail = create('details', 'source-detail');
@@ -1648,6 +1649,14 @@
         const list = create('ul');
         const evidence = windPaper.releaseEvidence;
         appendText(list, 'li', '', windPaper.title + ' · Materialweg · ' + levelLabel(windPaper) + '. ' + evidence.competencyRef + ' Quellen- und Materialstand geprüft am ' + evidence.checkedAt + '.');
+        detail.append(list); card.append(detail);
+      }
+      if (nutcrackerPaper) {
+        const detail = create('details', 'source-detail');
+        appendText(detail, 'summary', '', 'Belegstelle zum freiwilligen Nussknackermaterial');
+        const list = create('ul');
+        const evidence = nutcrackerPaper.releaseEvidence;
+        appendText(list, 'li', '', nutcrackerPaper.title + ' · Materialweg · ' + levelLabel(nutcrackerPaper) + '. ' + evidence.competencyRef + ' Quellen- und Materialstand geprüft am ' + evidence.checkedAt + '.');
         detail.append(list); card.append(detail);
       }
       if (topics.length || !guides.length) appendText(card, 'p', 'source-status', `Themenableitung: ${topics.length ? topics.map(topic => topic.title).join('; ') : 'Noch kein nutzbares Themenpaket aus diesem Fach.'}`);

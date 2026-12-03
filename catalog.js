@@ -1,5 +1,5 @@
 window.LOTTE_CATALOG = {
-  "version": "2026.12.03-geografie-windstrom.1",
+  "version": "2026.12.03-spanisch-llamarse.1",
   "status": "familienversion",
   "subjects": [
     {
@@ -28943,6 +28943,121 @@ window.LOTTE_CATALOG = {
         "checkedAt": "2026-12-03",
         "reviewNote": "Angenommene statische Rollen, Papierausgaben und korrigierter Begleiteinstieg. App-Integration, App-Druck und öffentliche Auslieferung bleiben bis zu ihren eigenen Nachweisen offen."
       }
+    },
+    {
+      "id": "es6-llamarse-rollenwechsel",
+      "subjectId": "es",
+      "title": "¿Cómo te llamas? · Ich, du und eine dritte Figur",
+      "released": true,
+      "levelStatus": "grade6",
+      "scope": "Freiwilliger gestützter schriftlicher Teilweg für Gymnasium Klasse6, Spanisch als zweite Fremdsprache ab2026/27. Erprobungsfassung2026, §2.5, Seiten46–47: el verbo reflexivo llamarse. Nur me llamo, te llamas und se llama im Singular, keine vollständige Konjugation. Produktive/rezeptive Auswahl, Schulbelegung und Reihenfolge offen. Keine Klasse7-Abdeckung. Historische Herleitung: Entwurf2025/PDF19, Einführungsbezug2025/26; DLE/RAE llamar2.b und Singularformen geprüft am16.11.2026. Kein neuer DLE-Abruf oder Sprachprüftermin.",
+      "prerequisite": "Alle Figuren und Namen sind erfunden. Keine eigenen Namen oder Erfahrungen nötig. Nutze die Wortstütze; richtige Texteingaben beweisen weder Sprechen noch Hören.",
+      "introduction": "Vier Hauptaufträge mit 3+6+6+5 = 20 Kriterienpunkten und späteren 6 getrennten Zusatzpunkten. Gemeinsames Besprechen, keine Schulnote und keine automatische Sprachbewertung. Dieser Weg übt Schriftformen und Rollenbezüge, keine gesprochene Vorstellung.",
+      "passage": "WORTSTÜTZE\nme llamo – ich heisse\nte llamas – du heisst\nse llama – er/sie/es heisst\n¿Cómo te llamas? – Wie heisst du?\n¿Cómo se llama? – Wie heisst er/sie/es?\nNur die drei hier behandelten Singularformen, keine vollständige Verb- oder Pronomenregel.",
+      "stagedUpdate": {
+        "kind": "variant",
+        "mainLabel": "A–D",
+        "childPrintAfterUnlock": true,
+        "buttonLabel": "A–D festhalten und neue Namenskarten öffnen",
+        "text": "NEUE ERFUNDENE KARTEN NACH A–D · Nora: „Me llamo Nora.“ Tomás: „Me llamo Tomás.“ Eine andere Person schreibt dazu: „Nora se llama Tomás.“ Die sechs Zusatzpunkte bleiben getrennt von den 20 Hauptpunkten."
+      },
+      "tasks": [
+        {
+          "id": "es6-llamarse-1",
+          "kind": "reflection",
+          "points": 3,
+          "prompt": "A · Wer spricht? · 3 Punkte. Setze bei jeder erfundenen Person das passende Pronomen ein.\n\n1. Ich, Alba: _____ llamo Alba.\n2. Du, angesprochen als Dani: _____ llamas Dani.\n3. Leo: _____ llama Leo.\n\nWortstütze: me · te · se. Je richtige Form 1 Punkt.",
+          "sample": "1 me; 2 te; 3 se. Hier werden die Pronomen aus dem vorgegebenen Muster eingesetzt, keine Subjektpronomen wie yo/tú.",
+          "criteria": [
+            "Je 1 Punkt für me, te, se in der passenden Zeile, zusammen 3.",
+            "Nur die vorgegebenen Muster; me/te/se sind hier nicht die Subjektpronomen ich/du/er."
+          ],
+          "adultOnlySolution": true,
+          "writingLines": 7,
+          "inputRows": 8,
+          "hint": "Welche Rolle ist mit ich, du oder Leo gemeint? Wähle aus me, te und se."
+        },
+        {
+          "id": "es6-llamarse-2",
+          "kind": "reflection",
+          "points": 6,
+          "prompt": "B · Satzmuster ergänzen · 6 Punkte. Setze jeweils die passende Form von llamarse ein. Je Satz gibt es 1 Punkt für das passende Pronomen und 1 Punkt für die Verbform.\n\n1. Ich heisse Alba. _____ _____ Alba.\n2. Du heisst Dani. _____ _____ Dani.\n3. Sie heisst Inés. _____ _____ Inés.\n\nWortstütze: me · te · se · llamo · llamas · llama.",
+          "sample": "1 Me llamo Alba. 2 Te llamas Dani. 3 Se llama Inés. Die passenden Paare sind me+llamo, te+llamas, se+llama.",
+          "criteria": [
+            "Je Satz 1 Punkt für das passende Pronomen und 1 für die Verbform, zusammen 6.",
+            "Deutsch ist Bedeutungshilfe, keine wörtliche Einzelwortübersetzung der Pronomen."
+          ],
+          "adultOnlySolution": true,
+          "writingLines": 9,
+          "inputRows": 8,
+          "hint": "Lies die deutsche Bedeutung und nutze beide Teile der spanischen Wortstütze."
+        },
+        {
+          "id": "es6-llamarse-3",
+          "kind": "reflection",
+          "points": 6,
+          "prompt": "C · Frage und Antwort zusammenbringen · 6 Punkte. Ordne jeder Frage die passende Antwort zu. Schreibe die Nummer und den Buchstaben auf. Je richtige Zuordnung 2 Punkte.\n\nErfundene Situation: Du antwortest als Dani. Das Mädchen heisst Inés; der Roboter heisst Nube. Wortstütze: la niña = das Mädchen; el robot = der Roboter.\n\nFragen: 1. ¿Cómo te llamas? · 2. ¿Cómo se llama la niña? · 3. ¿Cómo se llama el robot?\n\nAntworten: a Se llama Inés. · b Me llamo Dani. · c Se llama Nube.",
+          "sample": "1→b: Dani antwortet als Ich mit Me llamo Dani. 2→a: Das Mädchen heisst Inés, daher Se llama Inés. 3→c: Der Roboter heisst Nube, daher Se llama Nube.",
+          "criteria": [
+            "Je vollständige passende Zuordnung 2 Punkte, zusammen 6. Die fiktive Situation bestimmt die Namen eindeutig."
+          ],
+          "adultOnlySolution": true,
+          "writingLines": 8,
+          "inputRows": 8,
+          "hint": "Ordne zuerst die Figur zu: Wer wird angesprochen, über wen wird gesprochen? Nutze die erfundene Situation."
+        },
+        {
+          "id": "es6-llamarse-4",
+          "kind": "reflection",
+          "points": 5,
+          "prompt": "D · Mini-Dialog ordnen · 5 Punkte. Bringe die drei Zeilen in eine passende Reihenfolge. Beginne mit der Begrüssung. Schreibe die Buchstabenfolge auf und ergänze bei Zeile c die passende Frageform. Schreibe danach ausdrücklich: Wer stellt die Frage, A oder B? Wer antwortet darauf, A oder B?\n\na · B Me llamo Alba.  \nb · A Hola. Soy Dani.  \nc · A ¿_____ _____ llamas?\n\nWortstütze: Hola = Hallo; soy = ich bin. Diese beiden Wörter werden nicht bewertet. Ergänze in Zeile c die passende Frageform. Reihenfolge 1 Punkt; die zwei fehlenden Wörter 2 Punkte; Zuordnung der Frage-Antwort-Beziehung 2 Punkte.",
+          "sample": "b–c–a. Zeile c: ¿Cómo te llamas? A stellt die Frage, B antwortet Me llamo Alba.",
+          "criteria": [
+            "Reihenfolge mit Begrüssung b–c–a: 1 Punkt. Cómo und te je 1, zusammen 2. A als fragende und B als antwortende Figur je 1, zusammen 2. Insgesamt 5.",
+            "Cómo ist das Fragewort, te ein Pronomen. Die Antwort soll die beiden Rollen ausdrücklich nennen."
+          ],
+          "adultOnlySolution": true,
+          "writingLines": 10,
+          "inputRows": 8,
+          "hint": "Beginne mit der Begrüssung und halte Frage und Antwort zusammen. Nenne auch, wer fragt und wer antwortet."
+        },
+        {
+          "id": "es6-llamarse-transfer",
+          "kind": "reflection",
+          "points": 6,
+          "variant": true,
+          "prompt": "Zusatz · 6 getrennte Punkte: 1 Ist „Nora se llama Tomás“ gleich oder verändert wiedergegeben? (1 Punkt) 2 Gib beide Karten jeweils als Ich-Aussage der betreffenden Figur wieder; schreibe davor Nora: bzw. Tomás:. (2 Punkte) 3 Erkläre auf Deutsch, woran du hier erkennst, ob me llamo oder se llama passt. (3 Punkte)",
+          "sample": "1 Verändert wiedergegeben. 2 Nora: Me llamo Nora. Tomás: Me llamo Tomás. 3 Me llamo gehört in den beiden Karten zur eigenen Ich-Angabe. Se llama passt hier zu einem Bericht über Nora oder Tomás; die Kartenbeispiele zeigen die unterschiedliche Perspektive. Keine allgemeine Regel für alle Personenformen daraus ableiten.",
+          "criteria": [
+            "Urteil verändert 1; die zwei Ich-Aussagen je 1; Erklärung mit Ich-Bezug, Drittpersonbezug und Bezug auf das Kartenbeispiel je 1. Zusammen 6 Zusatzpunkte, getrennt von 20.",
+            "Nur schriftlicher Rollen-/Formvergleich. Keine reale Namensauskunft oder spontane Sprechleistung behaupten."
+          ],
+          "hint": "Achte auf die Figur vor dem Satz und darauf, ob sie selbst spricht oder ob über sie berichtet wird.",
+          "adultOnlySolution": true,
+          "writingLines": 11,
+          "inputRows": 9
+        }
+      ],
+      "sourceBindings": {
+        "wissen/recherche/spanisch-es6-llamarse-kinderblatt-2026-11-16.md": "F4EA48D465E3C57B42640F728BE43C86358220A472D42E8D0BE399D9830EBAEC",
+        "wissen/recherche/spanisch-es6-llamarse-erwachsenenloesung-2026-11-16.md": "4D31C99992C2DB10EB7D9A31324A3F2053214ED9ABA26AB004F6868FF5FE927F",
+        "wissen/recherche/spanisch-es6-llamarse-quellen-2026-11-16.md": "99F95D781AFD121C9FED34CE127C99257A286E543586DBD59C4454B4DC9D432C",
+        "wissen/recherche/spanisch-es6-llamarse-qa-2026-11-16.md": "70DB56753E5BB631B1EBD7EB0234D7EAF39F36C6DCE3E0C4E9C13CE9CE4F2203"
+      },
+      "releaseEvidence": {
+        "primaryLocalPdf": "output/koordination-20261201/recherche-r3-es2026-basis/Spanisch-2026-original.pdf",
+        "primarySha256": "657464AB048265E636F26D0048F96AAC53D3A8B7F5E9DEDD004D278859D972E1",
+        "primaryUrl": "https://www.schulportal-thueringen.de/tip/resources/medien/69181?dateiname=LP_Spanisch_GY_Erprobung_2026-11-13.pdf",
+        "competencyRef": "Erprobungsfassung2026, §2.5, Klassenstufe6, PDF/Druck47: ES26-LG-M-1-3 «el verbo reflexivo llamarse», Erstbegegnungs-/Lehrkräfteauswahlrahmen Seite46. Gestützter schriftlicher Singularwechsel, A–D20 und spätere6 getrennt, keine ganze Lexikogrammatikabdeckung. Zielbezogene Quellenzuordnung und vorbereiteter Schriftkern von der Hauptleitung am03.12.2026 angenommen. Historische Herleitung: Entwurf2025/PDF19, Einführungsbezug2025/26; DLE/RAE llamar2.b und Singularformen geprüft am16.11.2026. Kein neuer DLE-Abruf oder Sprachprüftermin.",
+        "checkedAt": "2026-12-03",
+        "validFor": "Gymnasium Klasse6, Spanisch als zweite Fremdsprache, ab2026/27. Erstbegegnungs-/Auswahlrahmen erhalten; produktive/rezeptive Auswahl, Schulbelegung und Unterrichtsfolge offen.",
+        "gradeBand": "6",
+        "reviewNote": "Datum03.12.2026 bezeichnet die Rootannahme der gezielten2026-Quellenzuordnung und des vorbereiteten Schriftkerns. Historische Herleitung: Entwurf2025/PDF19, Einführungsbezug2025/26; DLE/RAE llamar2.b und Singularformen geprüft am16.11.2026. Kein neuer DLE-Abruf oder Sprachprüftermin. Historische Quellenbindungen unverändert. Keine Hör-/Sprech-/Kinderprüfung oder aktuelle technische Ausgabeannahme. Forschungs-Kinder-MD mit Adultlink ist kein isolierter digitaler Kinderpass.",
+        "sourceEditionId": "es-2026"
+      },
+      "schoolModes": [
+        "gymnasium-6"
+      ]
     }
   ]
 };

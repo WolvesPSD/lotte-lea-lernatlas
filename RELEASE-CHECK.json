@@ -1,72 +1,192 @@
 {
-  "status": "ISOLATED_GO_G04_SCOPED_LOCAL_OUTPUT_ACCEPTED_PUBLIC_DELIVERY_PENDING",
-  "version": "2026.12.03-geografie-windstrom.1",
-  "releaseVersion": "2026.12.03-geografie-windstrom.1",
+  "status": "ISOLATED_ES6_LLAMARSE_SCOPED_LOCAL_RUNTIME_ACCEPTED_PUBLIC_DELIVERY_PENDING",
+  "version": "2026.12.03-spanisch-llamarse.1",
+  "releaseVersion": "2026.12.03-spanisch-llamarse.1",
   "files": 210,
   "catalogSubjects": 16,
-  "catalogTopics": 264,
-  "catalogTaskObjects": 1099,
-  "parentCommit": "ee0f233d5346910e7790cbb533ecd1f4954d7b4a",
-  "parentTree": "954b4305a5d57b130991133dfcb1e3f26e3c65d2",
+  "catalogTopics": 265,
+  "catalogTaskObjects": 1104,
+  "topicId": "es6-llamarse-rollenwechsel",
+  "parentCommit": "0ee0129854a581e4b66e463449b8e3f7ea123f74",
+  "parentTree": "7e5a609ba904f289b70f5db50bba7694b4306892",
   "historicalReleaseCheck": {
-    "path": "app/output/release-candidate-ku-p19-gemaeldevergleich-20261203-final/RELEASE-CHECK.json",
-    "bytes": 3679,
-    "sha256": "B58307D6A3C12614B00CDAC02187C9A251550323EEE445C99CF8A2047C0408AB"
+    "path": "app/output/release-candidate-go-g04-windstrom-20261203-final/RELEASE-CHECK.json",
+    "bytes": 3655,
+    "sha256": "30885CBF4AB9FF7434ACBD8530CFA2B63161FF917CF6CD84A0AE0B990AE91EFA"
   },
-  "scopedStaticOutput": {
-    "path": "output/koordination-20261203/go-g04-existing-theme-output/root-local-output-adoption.json",
-    "bytes": 125140,
-    "sha256": "F8A929AA9458E821D8E65908507FAFE2E002D00C1114B57DF95DAB4B83FB1824"
+  "g04PublicClose": {
+    "path": "output/koordination-20261203/go-g04-existing-theme-output/root-public-close.json",
+    "bytes": 8739,
+    "sha256": "0A89BAC40C51C2AD1E4E8BA718E54D527620A2925178C7C001100A5D7DB449AE"
   },
+  "acceptedManuscript": {
+    "path": "output/koordination-20261203/es-existing-return-intake/root-metadata-handshake-adoption.json",
+    "bytes": 3819,
+    "sha256": "936BA4F6EC52622C95DEEEC92D761B52896AA5F8C5ABBBBCE4EAF91238A85B9B"
+  },
+  "subjectId": "es",
+  "schoolMode": "gymnasium-6",
+  "sourceEditionId": "es-2026",
+  "sourceScope": "Bestehender gestützter schriftlicher Teilweg, freiwilliger Zusatz separat, Schulbelegung und Unterrichtsfolge offen.",
+  "preparedMainPoints": 20,
+  "optionalLaterPoints": 6,
+  "supportDraft": true,
+  "audioPending": true,
+  "audioCreated": false,
   "candidateAccepted": false,
   "integrationRuntimeAccepted": true,
   "appA4Accepted": true,
+  "syntheticBackupImportAccepted": true,
   "publicAccepted": false,
   "nativePdfViewerVerified": false,
   "physicalPrintVerified": false,
   "actualChildObservation": false,
   "annualAccepted": false,
   "scopedLocalOutput": {
-    "staticIntegration": {
-      "path": "output/koordination-20261203/go-g04-existing-theme-output/root-static-integration-adoption.json",
-      "bytes": 3226,
-      "sha256": "A3CD267DB08C1F89C98182DB2F6112A46002832ED6DB7F96C1A9DCDB0FE5F9C3"
+    "topicId": "es6-llamarse-rollenwechsel",
+    "schoolMode": "gymnasium-6",
+    "staticTransfer": {
+      "path": "output/koordination-20261203/es-llamarse-existing-theme-output/root-static-integration-adoption.json",
+      "bytes": 2581,
+      "sha256": "E8713135B30008DD1721DF9796ABCA30E64A991A6B53169A5092EA18D5892319"
     },
-    "acceptedStaticRoleOutput": {
-      "path": "output/koordination-20261203/go-g04-existing-theme-output/root-local-output-adoption.json",
-      "bytes": 125140,
-      "sha256": "F8A929AA9458E821D8E65908507FAFE2E002D00C1114B57DF95DAB4B83FB1824"
+    "runtimeAdoption": {
+      "path": "output/koordination-20261203/es-llamarse-existing-theme-output/root-local-runtime-adoption.json",
+      "bytes": 8271,
+      "sha256": "71E025AD1292317F4C7986B14E8A3F950BCC34F7D3060B4C9964D533D0CE3E35"
     },
-    "localRuntimeAdoption": {
-      "path": "output/koordination-20261203/go-g04-existing-theme-output/root-local-runtime-adoption.json",
-      "bytes": 5571,
-      "sha256": "9BE4EAD3E3470554A7D276109A849C4026797E32F9DE04B19072ABA167848CCE"
+    "independentRuntimeReview": {
+      "path": "output/koordination-20261203/es-llamarse-existing-theme-output/integration-preparation/runtime-preparation/independent-combined-runtime-review/manifest.json",
+      "bytes": 83075,
+      "sha256": "32C4C49322292ECB95E3D522F688D3BF5EAEFFB8B591C5F7C0733D03E64CC6EF"
     },
     "probe": {
-      "path": "output/koordination-20261203/go-g04-existing-theme-output/integration-preparation/runtime-preparation/actual-probe/result.json",
-      "bytes": 13951,
-      "sha256": "C6452B0015954C4B0232D30ACF1B45FA939C1CD861E44C0E5EBBA7B8D70DB76F"
+      "path": "output/koordination-20261203/es-llamarse-existing-theme-output/integration-preparation/runtime-preparation/actual-probe/result.json",
+      "bytes": 12798,
+      "sha256": "EB03B89C5EB619E3A629A7180DB362AB312CB7B7AAB146E55982AB4436D50E70"
     },
     "partialMain": {
-      "path": "output/koordination-20261203/go-g04-existing-theme-output/integration-preparation/runtime-preparation/actual-main/result.json",
-      "bytes": 22475,
-      "sha256": "A83B9A7BE6FBF921C07619BE391FBECB2FE2719AE932F2C8864731EB6BF3ECBF"
+      "path": "output/koordination-20261203/es-llamarse-existing-theme-output/integration-preparation/runtime-preparation/actual-main/result.json",
+      "bytes": 16669,
+      "sha256": "920AFEBA6129A99CCEDFA3270A2396AF71CD04FA80250627795D6DFF28530DA3"
     },
-    "isolatedSyntheticStateTail": {
-      "path": "output/koordination-20261203/go-g04-existing-theme-output/integration-preparation/runtime-preparation/state-tail/actual/result.json",
-      "bytes": 18753,
-      "sha256": "2449FB7F0C7CB4CE5AC7F04EFD96B4E6AE67644D4AF8D51703C399288F0A7A15"
+    "originalMainExit": 1,
+    "offlineAuditAdoption": {
+      "path": "output/koordination-20261203/es-llamarse-existing-theme-output/root-offline-audit-adoption.json",
+      "bytes": 1649,
+      "sha256": "2F8AC245395519FE684F1B21F72131DA7D524D96BB28363B48B0EEB04B0C5793"
     },
-    "independentAppAndPrintReview": {
-      "path": "output/koordination-20261203/go-g04-existing-theme-output/integration-preparation/independent-runtime-review/manifest-main.json",
-      "bytes": 98888,
-      "sha256": "25CB69F399FE3A9ABDC429118F6BA6896124C25D7CE8EB502F92CAB358D758AD"
+    "tail": {
+      "path": "output/koordination-20261203/es-llamarse-existing-theme-output/integration-preparation/runtime-preparation/a4-state-tail/actual/result.json",
+      "bytes": 23254,
+      "sha256": "E3E36FE40C5993DC8FB7A495BBC6B2B053C3A5CC19473DC6D5BE249BFF45A7D5"
     },
-    "independentJoinedRuntimeReview": {
-      "path": "output/koordination-20261203/go-g04-existing-theme-output/integration-preparation/independent-runtime-review/manifest.json",
-      "bytes": 20412,
-      "sha256": "EC3B074E55E7C78AA0ED632A93895E708145F75FAA07ABDBC28C655F38CD2808"
+    "tailExit": 0,
+    "appA4": [
+      {
+        "role": "child",
+        "phase": "before",
+        "pages": 3,
+        "pdf": {
+          "path": "output/koordination-20261203/es-llamarse-existing-theme-output/integration-preparation/runtime-preparation/actual-main/print-child-before/output.pdf",
+          "bytes": 82024,
+          "sha256": "8052754EA10FA987B6A317E66907FC343069C959A84742A937E0600D2A8CF17C"
+        },
+        "dom": {
+          "path": "output/koordination-20261203/es-llamarse-existing-theme-output/integration-preparation/runtime-preparation/actual-main/print-child-before/print-dom.json",
+          "bytes": 10375,
+          "sha256": "72E5234A4D4F333759E91D3D6AFFCC53050D86C1B73E777677A68CFF75771919"
+        },
+        "pageImages": {
+          "path": "output/koordination-20261203/es-llamarse-existing-theme-output/integration-preparation/runtime-preparation/actual-main/print-child-before/page-images.json",
+          "bytes": 826,
+          "sha256": "68D5CEA66BE973B3B4AB5749A33AC8DD049ADE34373720811C71100D821A46C6"
+        }
+      },
+      {
+        "role": "adult",
+        "phase": "before",
+        "pages": 3,
+        "pdf": {
+          "path": "output/koordination-20261203/es-llamarse-existing-theme-output/integration-preparation/runtime-preparation/actual-main/print-adult-before/output.pdf",
+          "bytes": 105623,
+          "sha256": "5A1925806B629D0B2A7739475C560FC2F49595BC005D474026364AB7859F5798"
+        },
+        "dom": {
+          "path": "output/koordination-20261203/es-llamarse-existing-theme-output/integration-preparation/runtime-preparation/actual-main/print-adult-before/print-dom.json",
+          "bytes": 19629,
+          "sha256": "02953A0BD6BFA9F0EA101BFE11D51C8AF3C405D0736A7F1B30E5D21D618D3621"
+        },
+        "pageImages": {
+          "path": "output/koordination-20261203/es-llamarse-existing-theme-output/integration-preparation/runtime-preparation/actual-main/print-adult-before/page-images.json",
+          "bytes": 827,
+          "sha256": "DC993BC516A4C43D82135734FAF3DEBAB5348E1AEC12F005A219098309D6E61A"
+        }
+      },
+      {
+        "role": "child",
+        "phase": "after",
+        "pages": 4,
+        "pdf": {
+          "path": "output/koordination-20261203/es-llamarse-existing-theme-output/integration-preparation/runtime-preparation/a4-state-tail/actual/print-child-after/output.pdf",
+          "bytes": 87529,
+          "sha256": "3810034BE30B82ECC92780E025B18FB4581569AA0C6382DF3EB198296D1EB552"
+        },
+        "dom": {
+          "path": "output/koordination-20261203/es-llamarse-existing-theme-output/integration-preparation/runtime-preparation/a4-state-tail/actual/print-child-after/print-dom.json",
+          "bytes": 12695,
+          "sha256": "594F62E7B5D95FC32C2A6CDD09147E51D71BEC5F1C85DCC8F4447D2EC27B85DE"
+        },
+        "pageImages": {
+          "path": "output/koordination-20261203/es-llamarse-existing-theme-output/integration-preparation/runtime-preparation/a4-state-tail/actual/print-child-after/page-images.json",
+          "bytes": 1132,
+          "sha256": "014A409EA130C7FF9E4A7F4903B68811F76392478ADEAB255EF81A4989A3014E"
+        }
+      },
+      {
+        "role": "adult",
+        "phase": "after",
+        "pages": 3,
+        "pdf": {
+          "path": "output/koordination-20261203/es-llamarse-existing-theme-output/integration-preparation/runtime-preparation/a4-state-tail/actual/print-adult-after/output.pdf",
+          "bytes": 105623,
+          "sha256": "3B37F2C0EF608057D9693D7ADDA3D53A868BB75BC3F6C502E7080AE960C17034"
+        },
+        "dom": {
+          "path": "output/koordination-20261203/es-llamarse-existing-theme-output/integration-preparation/runtime-preparation/a4-state-tail/actual/print-adult-after/print-dom.json",
+          "bytes": 19629,
+          "sha256": "02953A0BD6BFA9F0EA101BFE11D51C8AF3C405D0736A7F1B30E5D21D618D3621"
+        },
+        "pageImages": {
+          "path": "output/koordination-20261203/es-llamarse-existing-theme-output/integration-preparation/runtime-preparation/a4-state-tail/actual/print-adult-after/page-images.json",
+          "bytes": 851,
+          "sha256": "21AFA7C6BA2CCA36F2672C0BDE4EC8B9618991E87358FEE2C3D8C9D17A72BB54"
+        }
+      }
+    ],
+    "acceptedScope": {
+      "mainViewsInherited": 7,
+      "mainRectsInherited": 820,
+      "mainHitsInherited": 7380,
+      "newViews": 1,
+      "newRects": 11,
+      "newHits": 99,
+      "newLoopbackResponses": 14,
+      "distinctTailBodies": 7,
+      "candidateBodies": 210,
+      "childBeforeTasks": 4,
+      "childAfterTasks": 5,
+      "childBeforePages": 3,
+      "childAfterPages": 4,
+      "adultBeforePages": 3,
+      "adultAfterPages": 3,
+      "adultModelsEachPhase": 5,
+      "newPdfPagesPersonallySeen": 7,
+      "newScreensPersonallySeen": 1,
+      "syntheticRestore": true,
+      "grade7ControlPreserved": true
     },
-    "note": "Nur der G04-Windstromweg ist lokal belegt. Hauptlauf Exit 1 nach App-/Druck-Teilbelegen. Der getrennte Tail schloss den einen synthetischen Sicherungsfall. Die App-A4-Annahme gilt für zwei digitale Übersichten. Die vier statischen Rollen-PDFs behalten ihren separat angenommenen Umfang."
+    "syntheticBackupImport": "Ein synthetischer Gymnasium-6-Fall mit fünf Texten, Auswahl und Phasenmarker; Erwachsenenexport, Mutation, bestätigter Import und Reload. Die separat gesetzte Gymnasium-7-Kontrolle blieb erhalten.",
+    "limit": "Nur der vorbereitete Schriftweg mit 20 Hauptpunkten und getrenntem freiwilligem Zusatz von 6 Punkten. Lokale A4-Dateien und lokale Laufzeit. Schulbelegung und Reihenfolge, tatsächliche Lernhandlung, Sprechen/Hören, physischer Druck, nativer PDF-Viewer, Veröffentlichung und Jahresannahme bleiben offen."
   }
 }

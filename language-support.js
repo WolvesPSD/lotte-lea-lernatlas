@@ -1019,5 +1019,27 @@ window.LOTTE_LANGUAGE_SUPPORT = Object.freeze({
         "path": "assets/es6-leo-wortstuetze-20261103.wav"
       }
     ]
+  },
+  "es6-llamarse-rollenwechsel": {
+    "draft": true,
+    "audioPending": true,
+    "translations": {
+      "initialDe": [
+        "Wortstütze: me llamo = ich heisse; te llamas = du heisst; se llama = er/sie/es heisst. Die Ausdrücke werden als ganze Muster erklärt: me bedeutet allein nicht ich. Keine vollständige Pronomen-/Verbparadigma-Abdeckung.",
+        "A/B: Die erfundenen Figuren verwenden Ich-, angesprochene Du- und Drittpersonangaben. C: Du antwortest als Dani; das Mädchen heisst Inés, der Roboter Nube. ¿Cómo te llamas? = Wie heisst du? ¿Cómo se llama la niña? = Wie heisst das Mädchen? ¿Cómo se llama el robot? = Wie heisst der Roboter?",
+        "C-Antwortkarten: Se llama Inés. = Sie heisst Inés. Me llamo Dani. = Ich heisse Dani. Se llama Nube. = Es heisst Nube. D: Hola. Soy Dani. = Hallo. Ich bin Dani. Me llamo Alba. = Ich heisse Alba. Die Lückenfrage wird vom Kind ergänzt."
+      ],
+      "afterPredictionDe": [],
+      "afterMainDe": [
+        "Neue erfundene Karten: Nora sagt: Ich heisse Nora. Tomás sagt: Ich heisse Tomás. Die andere Person schreibt: Nora heisst Tomás. Die Aufgabe fragt nach der Wiedergabe dieser Karten und nach Ich-/Drittpersonformen, nicht nach einer wirklichen Person."
+      ],
+      "adultSolutionDe": [
+        "A: me / te / se, je ein Punkt. B: Me llamo Alba. / Te llamas Dani. / Se llama Inés. Je passendes Pronomen und Verb ein Punkt, sechs Punkte.",
+        "C: 1→b, 2→a, 3→c; je zwei Punkte. Die fiktive Situation legt die Zuordnung fest. D: b–c–a, ¿Cómo te llamas?, A fragt, B antwortet. Ein Punkt Reihenfolge, zwei für Cómo/te, zwei für die ausdrücklich genannten Rollen.",
+        "Zusatz: verändert; Nora: Me llamo Nora. / Tomás: Me llamo Tomás. Die Figuren sprechen in den Karten als Ich; se llama würde hier über eine dritte Figur berichten. Urteil ein, beide Ich-Aussagen je ein, Erklärung drei Kriterienpunkte, zusammen sechs getrennte Zusatzpunkte. Keine tatsächliche Sprech-/Hörleistung oder persönliche Offenlegung verlangen."
+      ],
+      "fixedReadAloudDe": []
+    },
+    "clips": []
   }
 });

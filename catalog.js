@@ -1,5 +1,5 @@
 window.LOTTE_CATALOG = {
-  "version": "2026.12.02-bild-b-sehen-pruefen.1",
+  "version": "2026.12.02-gleichheitsideen-europa.1",
   "status": "familienversion",
   "subjects": [
     {
@@ -28582,6 +28582,74 @@ window.LOTTE_CATALOG = {
         "checkedAt": "2026-12-02",
         "competencyRef": "Geschichte Gymnasium Thüringen 2021, § 2.2.2 Zentrale Inhalte, PDF-S. 21/Druck-S. 23, Lernbereich «Formen der Herrschaft im Vergleich»: Herrschaftsverständnis, Herrschaftsstrukturen und Herrschaftsinszenierungen an ausgewählten Beispielen der antiken, mittelalterlichen und frühneuzeitlichen Geschichte. Der Vergleichsrahmen stammt aus dem Lernbereichstitel. Nur vorbereiteter Bild-B-Teilweg: eigene Beobachtung und begründete Deutung sowie Prüfung der sicheren Identifikation und der Aussagekraft des Bildes; kein vollständiger Epochenvergleich. Geschichte 2021 ist die Planbasis für Klasse 7 im Schuljahr 2026/27; schulische Auswahl und Reihenfolge bleiben offen.",
         "reviewNote": "Die getrennten Bild-B-Kinder- und Begleitdateien wurden als lokale HTML- und A4-Ausgaben geprüft. Der Zugang umfasst nur die vorhandenen Anteile 2B und 3b, keinen vollständigen Epochenvergleich. App-Anbindung und öffentliche Auslieferung haben eigene Prüfungen."
+      }
+    },
+    {
+      "id": "ge-h05b-europa-papier",
+      "subjectId": "ge",
+      "title": "Gleichheitsideen in zwei Räumen",
+      "scope": "Freiwilliger Frankreich-/Westphalen-Vergleich 1808; Zielraum Klasse 7/8, schulische Auswahl und Reihenfolge offen.",
+      "levelStatus": "grade78-flex",
+      "released": true,
+      "materialOnly": true,
+      "tasks": [],
+      "introduction": "Öffne das Kinderblatt. Dort findest du die Westphalen-Karten A–C, die heutige Einordnung und die Frage für deine eigene Erklärung.",
+      "practice": {
+        "outputMode": "paper-access-only",
+        "title": "Zu den Materialien",
+        "childNote": "Wähle das Kinderblatt für den Browser oder als A4-PDF. Du kannst erzählen oder auf Papier antworten.",
+        "childSteps": [
+          "Dieser freiwillige Anschluss gibt keine Zusatzpunkte. Bereits abgeschlossene Grundaufgaben musst du nicht nochmals bearbeiten."
+        ],
+        "adultNote": "Geben Sie das Kinderblatt mit den Karten A–C aus. Vorlesen und die Denkstütze sind bei Bedarf während des eigenen Versuchs möglich. Das konkrete Modell und die Rückmeldung in der Begleitung erst danach nutzen.",
+        "adultGuide": [
+          "Die Erklärung verbindet den Frankreich-/Westphalen-Unterschied mit den Hinweisen im Kinderblatt. Hilfen als solche kennzeichnen.",
+          "0 Zusatzpunkte. Die bestehenden 20 Hauptpunkte und die getrennte 6-Punkte-Variante werden hier nicht wiederholt und bleiben unverändert. Der Zugang enthält keinen vollständigen Europa- oder Epochenüberblick."
+        ],
+        "adultCriteria": [],
+        "childHandouts": [
+          {
+            "path": "assets/ge-h05b-europa/kind.html",
+            "label": "Kinderblatt · im Browser",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/ge-h05b-europa/kind.html"
+          },
+          {
+            "path": "assets/ge-h05b-europa/kind.pdf",
+            "label": "Kinderblatt · A4-PDF",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/ge-h05b-europa/kind.pdf"
+          }
+        ],
+        "handouts": [
+          {
+            "path": "assets/ge-h05b-europa/kind.html",
+            "label": "Kinderblatt · im Browser",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/ge-h05b-europa/kind.html"
+          },
+          {
+            "path": "assets/ge-h05b-europa/kind.pdf",
+            "label": "Kinderblatt · A4-PDF",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/ge-h05b-europa/kind.pdf"
+          },
+          {
+            "path": "assets/ge-h05b-europa/begleitung.html",
+            "label": "Begleitung für Erwachsene · im Browser",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/ge-h05b-europa/begleitung.html"
+          },
+          {
+            "path": "assets/ge-h05b-europa/begleitung.pdf",
+            "label": "Begleitung für Erwachsene · A4-PDF",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/ge-h05b-europa/begleitung.pdf"
+          }
+        ],
+        "childHandoutsNote": "Hier findest du das Kinderblatt mit Karten, Einordnung, Frage und Denkstütze in beiden Formaten.",
+        "childHandoutsPrintNote": "Das Kinderblatt separat öffnen oder drucken. Du kannst erzählen oder auf Papier antworten; diese Übersicht enthält nicht die verlinkten Blätter.",
+        "handoutsNote": "Für das Kind eines der beiden Kinderformate wählen. Die Begleitung kann neutrale Hilfe beim eigenen Versuch unterstützen; ihr konkretes Modell und die Rückmeldung erst zur späteren Besprechung nutzen. Getrennte Links sind keine technische Zugriffssperre.",
+        "printAdultHandoutsNote": "Kinderblatt · im Browser: https://wolvespsd.github.io/lotte-lea-lernatlas/assets/ge-h05b-europa/kind.html · Kinderblatt · A4-PDF: https://wolvespsd.github.io/lotte-lea-lernatlas/assets/ge-h05b-europa/kind.pdf · Begleitung für Erwachsene · im Browser: https://wolvespsd.github.io/lotte-lea-lernatlas/assets/ge-h05b-europa/begleitung.html · Begleitung für Erwachsene · A4-PDF: https://wolvespsd.github.io/lotte-lea-lernatlas/assets/ge-h05b-europa/begleitung.pdf"
+      },
+      "releaseEvidence": {
+        "checkedAt": "2026-12-02",
+        "competencyRef": "Geschichte Gymnasium Thüringen 2021, § 2.2.2 Zentrale Inhalte, PDF-S. 21/Druck-S. 23: «Auswirkungen der Revolution auf Deutschland und Europa in der ersten Hälfte des 19. Jahrhunderts». Nur vorbereiteter Frankreich-/Westphalen-Teilweg: eigene quellengebundene Erklärung, heutige Einordnung, Norm und örtlichen Bericht unterscheiden sowie eine Aussagegrenze benennen. Ende Klasse 8 als Horizont; Geschichte 2021 ist die amtlich zugeordnete Planbasis für Klasse 7 im Schuljahr 2026/27. Schulische Auswahl und Reihenfolge bleiben offen.",
+        "reviewNote": "Die getrennten P19-Kinder- und Begleitdateien sind als lokale HTML- und A4-Ausgaben geprüft. Am 03.12.2026 wurden der lokale App-Zugang in sechs Rollenansichten, die konkrete Quellenzeile, zwei Materialübersichten und ein Auswahl-Export mit bestätigtem Import und Neuladen geprüft. Die Sicherungsprobe enthielt keine Antworten. Die gedruckten Übersichtsadressen sind Text, keine geprüften klickbaren PDF-Links. Der Zugang bleibt ein freiwilliger Frankreich-/Westphalen-Teilweg; tatsächliche Kinderhandlung, physischer Druck, ganze Lehrplanabdeckung und öffentliche Auslieferung sind getrennte Nachweise."
       }
     }
   ]

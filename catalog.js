@@ -1,5 +1,5 @@
 window.LOTTE_CATALOG = {
-  "version": "2026.12.03-kunst-gemaeldevergleich.1",
+  "version": "2026.12.03-geografie-windstrom.1",
   "status": "familienversion",
   "subjects": [
     {
@@ -28839,6 +28839,109 @@ window.LOTTE_CATALOG = {
         "checkedAt": "2026-12-03",
         "competencyRef": "Thüringer Lehrplan Kunst am Gymnasium 2012, § 2.2.1.1 Malerei, Sachkompetenz, PDF-S. 21, Band 7/8, Ziel Ende Klasse 8. Der vorbereitete Vergleich zweier Gemälde verbindet eigene Bildstellen mit Raumillusion, Ruhe, Bewegung und ihrer Gestaltungswirkung. Unsicherheit kann auch im Vergleich offenbleiben. Die Zuordnung zu Klasse 7 im Schuljahr 2026/27 und die konkrete Unterrichtsfolge sind offen.",
         "reviewNote": "Bestehender Original- und Rollenbeleg; getrennte lokale HTML-/A4-Ausgabe angenommen. Die App-Einbindung, ihre Druckübersicht sowie die öffentliche Auslieferung sind noch zu prüfen. Keine beobachtete Kinderhandlung und keine ganze S6- oder Jahresabdeckung."
+      }
+    },
+    {
+      "id": "go-g04-windstrom",
+      "subjectId": "go",
+      "title": "Windstromanteil erklären, Wind und Kohle beurteilen",
+      "scope": "Freiwilliger Vorgriff im Band 7/8 auf ein Ziel bis Ende Klasse 8. Der Klasse-7-Bezug beruht auf einer dokumentierten Kontinuitätsfolgerung. Die ausdrückliche Geltung 2026/27 und die Unterrichtsfolge bleiben offen.",
+      "levelStatus": "grade78-flex",
+      "levelLabel": "Freiwillig · Ziel Ende Klasse 8",
+      "schoolModes": [
+        "gymnasium"
+      ],
+      "released": true,
+      "materialOnly": true,
+      "tasks": [],
+      "introduction": "Zwei getrennte Fälle behandeln den Windstromanteil und den Vergleich von Wind- und Kohlestrom. Öffne das gewählte Kinderblatt.",
+      "practice": {
+        "outputMode": "paper-access-only",
+        "title": "Zu den Materialien",
+        "childNote": "Wähle das Kinderblatt für deinen Fall im Browser oder als A4-PDF. Die Karten und Hilfen stehen im jeweiligen Blatt.",
+        "childSteps": [],
+        "adultGuide": [],
+        "adultCriteria": [],
+        "childHandoutsNote": "Die freiwillige Variante steht jeweils am Ende des eigenen Kinderblatts.",
+        "childHandoutsPrintNote": "Öffne und drucke das gewählte Kinderblatt separat. Datenkarten, Hilfe und freiwillige Variante stehen dort.",
+        "childHandouts": [
+          {
+            "path": "assets/go-g04-windstrom/windanteil-kinder.html",
+            "label": "Windstromanteil · Kinderblatt · im Browser",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/go-g04-windstrom/windanteil-kinder.html"
+          },
+          {
+            "path": "assets/go-g04-windstrom/windanteil-kinder.pdf",
+            "label": "Windstromanteil · Kinderblatt · A4-PDF",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/go-g04-windstrom/windanteil-kinder.pdf"
+          },
+          {
+            "path": "assets/go-g04-windstrom/wind-kohle-kinder.html",
+            "label": "Wind und Kohle · Kinderblatt · im Browser",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/go-g04-windstrom/wind-kohle-kinder.html"
+          },
+          {
+            "path": "assets/go-g04-windstrom/wind-kohle-kinder.pdf",
+            "label": "Wind und Kohle · Kinderblatt · A4-PDF",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/go-g04-windstrom/wind-kohle-kinder.pdf"
+          }
+        ],
+        "adultNote": "Geben Sie jeweils nur das passende Kinderblatt aus. Modelle und Rückmeldung aus der Begleitung folgen auf den eigenen Versuch.",
+        "handoutsNote": "Beide Fälle sind getrennt. Der Einstieg für die Begleitung führt zu den passenden Fassungen.",
+        "handouts": [
+          {
+            "path": "assets/go-g04-windstrom/windanteil-kinder.html",
+            "label": "Windstromanteil · Kinderblatt · im Browser",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/go-g04-windstrom/windanteil-kinder.html"
+          },
+          {
+            "path": "assets/go-g04-windstrom/windanteil-kinder.pdf",
+            "label": "Windstromanteil · Kinderblatt · A4-PDF",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/go-g04-windstrom/windanteil-kinder.pdf"
+          },
+          {
+            "path": "assets/go-g04-windstrom/wind-kohle-kinder.html",
+            "label": "Wind und Kohle · Kinderblatt · im Browser",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/go-g04-windstrom/wind-kohle-kinder.html"
+          },
+          {
+            "path": "assets/go-g04-windstrom/wind-kohle-kinder.pdf",
+            "label": "Wind und Kohle · Kinderblatt · A4-PDF",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/go-g04-windstrom/wind-kohle-kinder.pdf"
+          },
+          {
+            "path": "assets/go-g04-windstrom/windanteil-begleitung.html",
+            "label": "Windstromanteil · Begleitung · im Browser",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/go-g04-windstrom/windanteil-begleitung.html"
+          },
+          {
+            "path": "assets/go-g04-windstrom/windanteil-begleitung.pdf",
+            "label": "Windstromanteil · Begleitung · A4-PDF",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/go-g04-windstrom/windanteil-begleitung.pdf"
+          },
+          {
+            "path": "assets/go-g04-windstrom/wind-kohle-begleitung.html",
+            "label": "Wind und Kohle · Begleitung · im Browser",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/go-g04-windstrom/wind-kohle-begleitung.html"
+          },
+          {
+            "path": "assets/go-g04-windstrom/wind-kohle-begleitung.pdf",
+            "label": "Wind und Kohle · Begleitung · A4-PDF",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/go-g04-windstrom/wind-kohle-begleitung.pdf"
+          },
+          {
+            "path": "assets/go-g04-windstrom/begleit-einstieg.html",
+            "label": "Einstieg für die Begleitung",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/go-g04-windstrom/begleit-einstieg.html"
+          }
+        ],
+        "printAdultNote": "Drucken Sie das gewählte Kinderblatt und die zugehörige Begleitung separat.",
+        "printAdultHandoutsNote": "Windstromanteil · Kinderblatt · im Browser: https://wolvespsd.github.io/lotte-lea-lernatlas/assets/go-g04-windstrom/windanteil-kinder.html · Windstromanteil · Kinderblatt · A4-PDF: https://wolvespsd.github.io/lotte-lea-lernatlas/assets/go-g04-windstrom/windanteil-kinder.pdf · Wind und Kohle · Kinderblatt · im Browser: https://wolvespsd.github.io/lotte-lea-lernatlas/assets/go-g04-windstrom/wind-kohle-kinder.html · Wind und Kohle · Kinderblatt · A4-PDF: https://wolvespsd.github.io/lotte-lea-lernatlas/assets/go-g04-windstrom/wind-kohle-kinder.pdf · Windstromanteil · Begleitung · im Browser: https://wolvespsd.github.io/lotte-lea-lernatlas/assets/go-g04-windstrom/windanteil-begleitung.html · Windstromanteil · Begleitung · A4-PDF: https://wolvespsd.github.io/lotte-lea-lernatlas/assets/go-g04-windstrom/windanteil-begleitung.pdf · Wind und Kohle · Begleitung · im Browser: https://wolvespsd.github.io/lotte-lea-lernatlas/assets/go-g04-windstrom/wind-kohle-begleitung.html · Wind und Kohle · Begleitung · A4-PDF: https://wolvespsd.github.io/lotte-lea-lernatlas/assets/go-g04-windstrom/wind-kohle-begleitung.pdf · Einstieg für die Begleitung: https://wolvespsd.github.io/lotte-lea-lernatlas/assets/go-g04-windstrom/begleit-einstieg.html"
+      },
+      "releaseEvidence": {
+        "competencyRef": "Thüringer Lehrplan Geografie am Gymnasium 2012, § 2.2, PDF-S. 15 / Druck-S. 17, zweiter Sachstrich: «die Entwicklung der Anteile von Energieträgern an der Energieerzeugung erklären und die Nachhaltigkeit nicht regenerativer und regenerativer Energieträger beurteilen». Zwei vorbereitete Windstromfälle. Ziel Ende Klasse 8. Klasse 7 aus dokumentierter Kontinuitätsfolgerung; ausdrückliche Geltung 2026/27 und Schulfolge offen.",
+        "checkedAt": "2026-12-03",
+        "reviewNote": "Angenommene statische Rollen, Papierausgaben und korrigierter Begleiteinstieg. App-Integration, App-Druck und öffentliche Auslieferung bleiben bis zu ihren eigenen Nachweisen offen."
       }
     }
   ]

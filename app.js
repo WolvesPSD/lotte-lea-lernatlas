@@ -1639,8 +1639,17 @@
         card.append(schoolLink);
       }
       const published = availableTopics.filter(topic => topic.subjectId === subject.id && topic.released);
-      const topics = published.filter(topic => !hasMaterialGuide(topic));
+      const windPaper = subject.id === 'go' && published.find(topic => topic.id === 'go-g04-windstrom' && isPaperAccessOnly(topic));
+      const topics = published.filter(topic => !hasMaterialGuide(topic) && topic !== windPaper);
       const guides = published.filter(hasMaterialGuide);
+      if (windPaper) {
+        const detail = create('details', 'source-detail');
+        appendText(detail, 'summary', '', 'Belegstelle zum freiwilligen Windstrommaterial');
+        const list = create('ul');
+        const evidence = windPaper.releaseEvidence;
+        appendText(list, 'li', '', windPaper.title + ' · Materialweg · ' + levelLabel(windPaper) + '. ' + evidence.competencyRef + ' Quellen- und Materialstand geprüft am ' + evidence.checkedAt + '.');
+        detail.append(list); card.append(detail);
+      }
       if (topics.length || !guides.length) appendText(card, 'p', 'source-status', `Themenableitung: ${topics.length ? topics.map(topic => topic.title).join('; ') : 'Noch kein nutzbares Themenpaket aus diesem Fach.'}`);
       appendText(card, 'p', 'source-status', `Aufgabenprüfung: ${topics.length ? `${topics.length} intern geprüft${topics.length === 1 ? 'es Paket' : 'e Pakete'} mit Musterlösung` : 'Keine Aufgabe freigegeben'}. Keine Aussage über den aktuellen Schulstoff.`);
       if (topics.length) {

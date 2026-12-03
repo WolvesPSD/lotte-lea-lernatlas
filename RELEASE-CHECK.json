@@ -1,77 +1,72 @@
 {
-  "releaseVersion": "2026.12.03-kunst-gemaeldevergleich.1",
-  "version": "2026.12.03-kunst-gemaeldevergleich.1",
-  "files": 201,
+  "status": "ISOLATED_GO_G04_SCOPED_LOCAL_OUTPUT_ACCEPTED_PUBLIC_DELIVERY_PENDING",
+  "version": "2026.12.03-geografie-windstrom.1",
+  "releaseVersion": "2026.12.03-geografie-windstrom.1",
+  "files": 210,
   "catalogSubjects": 16,
-  "catalogTopics": 263,
+  "catalogTopics": 264,
   "catalogTaskObjects": 1099,
-  "status": "ISOLATED_KU_P19_SCOPED_LOCAL_OUTPUT_ACCEPTED_PUBLIC_DELIVERY_PENDING",
-  "parentCommit": "4a28da36deed14f3a9b60ab14698c9a757701a14",
-  "parentTree": "f16fcff2ddb969f16be48cec4a365e2515d19a4e",
+  "parentCommit": "ee0f233d5346910e7790cbb533ecd1f4954d7b4a",
+  "parentTree": "954b4305a5d57b130991133dfcb1e3f26e3c65d2",
   "historicalReleaseCheck": {
-    "path": "app/output/release-candidate-mbi-en-gespraeche-20261203-final/RELEASE-CHECK.json",
-    "bytes": 3973,
-    "sha256": "7033B1B7F7A5920B12B844D066C4C796E3396015D35B3C99D0C3ACBE0C45E333"
+    "path": "app/output/release-candidate-ku-p19-gemaeldevergleich-20261203-final/RELEASE-CHECK.json",
+    "bytes": 3679,
+    "sha256": "B58307D6A3C12614B00CDAC02187C9A251550323EEE445C99CF8A2047C0408AB"
   },
-  "localArtifacts": {
-    "path": "output/koordination-20261203/kunst-p19-existing-output/root-local-output-adoption.json",
-    "bytes": 2034,
-    "sha256": "F7DAE73342BA9AC2C7FC2AFAC940308C0162C0D6FB7E1BBEE6FEE4062054EEBF"
+  "scopedStaticOutput": {
+    "path": "output/koordination-20261203/go-g04-existing-theme-output/root-local-output-adoption.json",
+    "bytes": 125140,
+    "sha256": "F8A929AA9458E821D8E65908507FAFE2E002D00C1114B57DF95DAB4B83FB1824"
   },
-  "packageAccepted": false,
+  "candidateAccepted": false,
   "integrationRuntimeAccepted": true,
   "appA4Accepted": true,
   "publicAccepted": false,
-  "actualChildObservation": false,
-  "physicalPrintVerified": false,
   "nativePdfViewerVerified": false,
+  "physicalPrintVerified": false,
+  "actualChildObservation": false,
   "annualAccepted": false,
   "scopedLocalOutput": {
-    "integration": {
-      "path": "output/koordination-20261203/kunst-p19-existing-output/root-integration-v2-adoption.json",
-      "bytes": 3236,
-      "sha256": "0AD05D7406C95404DE199D8E0314DF64C846C2F92057FF0EA5A75C02A1706F89"
+    "staticIntegration": {
+      "path": "output/koordination-20261203/go-g04-existing-theme-output/root-static-integration-adoption.json",
+      "bytes": 3226,
+      "sha256": "A3CD267DB08C1F89C98182DB2F6112A46002832ED6DB7F96C1A9DCDB0FE5F9C3"
     },
-    "integratedCandidate": {
-      "path": "output/koordination-20261203/kunst-p19-existing-output/integration-preparation/manifest-v2.json",
-      "bytes": 181477,
-      "sha256": "8679B7C7C5115898406BC236038C5B9D081C7153781E4D9A57C693B4D881D8F2"
+    "acceptedStaticRoleOutput": {
+      "path": "output/koordination-20261203/go-g04-existing-theme-output/root-local-output-adoption.json",
+      "bytes": 125140,
+      "sha256": "F8A929AA9458E821D8E65908507FAFE2E002D00C1114B57DF95DAB4B83FB1824"
     },
-    "locallyAcceptedStaticRolesAndPaper": {
-      "path": "output/koordination-20261203/kunst-p19-existing-output/root-local-output-adoption.json",
-      "bytes": 2034,
-      "sha256": "F7DAE73342BA9AC2C7FC2AFAC940308C0162C0D6FB7E1BBEE6FEE4062054EEBF"
+    "localRuntimeAdoption": {
+      "path": "output/koordination-20261203/go-g04-existing-theme-output/root-local-runtime-adoption.json",
+      "bytes": 5571,
+      "sha256": "9BE4EAD3E3470554A7D276109A849C4026797E32F9DE04B19072ABA167848CCE"
     },
-    "pdfLinkDelta": {
-      "path": "output/koordination-20261203/kunst-p19-existing-output/integration-preparation/pdf-link-delta.json",
-      "bytes": 6950,
-      "sha256": "C213DF9617CA4F9A3B6FC7F34384B3C66C0010E7CA8DCFD5C0F3480C35B9E0A0"
+    "probe": {
+      "path": "output/koordination-20261203/go-g04-existing-theme-output/integration-preparation/runtime-preparation/actual-probe/result.json",
+      "bytes": 13951,
+      "sha256": "C6452B0015954C4B0232D30ACF1B45FA939C1CD861E44C0E5EBBA7B8D70DB76F"
     },
-    "localhostRuntime": {
-      "path": "output/koordination-20261203/kunst-p19-existing-output/root-local-runtime-adoption.json",
-      "bytes": 4686,
-      "sha256": "86CA5F2885798B61CC35005769E8A201A0FEF1106C84467930C7F94F7AC0147B"
+    "partialMain": {
+      "path": "output/koordination-20261203/go-g04-existing-theme-output/integration-preparation/runtime-preparation/actual-main/result.json",
+      "bytes": 22475,
+      "sha256": "A83B9A7BE6FBF921C07619BE391FBECB2FE2719AE932F2C8864731EB6BF3ECBF"
     },
-    "localProbe": {
-      "path": "output/koordination-20261203/kunst-p19-existing-output/integration-preparation/runtime-preparation/actual-probe-v3/result.json",
-      "bytes": 13363,
-      "sha256": "1C434858E11069817D12EC594EC3001A85394EA80D62C3E77DC9BEFC0944007D"
+    "isolatedSyntheticStateTail": {
+      "path": "output/koordination-20261203/go-g04-existing-theme-output/integration-preparation/runtime-preparation/state-tail/actual/result.json",
+      "bytes": 18753,
+      "sha256": "2449FB7F0C7CB4CE5AC7F04EFD96B4E6AE67644D4AF8D51703C399288F0A7A15"
     },
-    "localMain": {
-      "path": "output/koordination-20261203/kunst-p19-existing-output/integration-preparation/runtime-preparation/actual-main-v3/result.json",
-      "bytes": 31130,
-      "sha256": "630B870AD5CDFF9773D63E422EB611E9F5ECAF1323571D1B8F534DEBE2BE2303"
+    "independentAppAndPrintReview": {
+      "path": "output/koordination-20261203/go-g04-existing-theme-output/integration-preparation/independent-runtime-review/manifest-main.json",
+      "bytes": 98888,
+      "sha256": "25CB69F399FE3A9ABDC429118F6BA6896124C25D7CE8EB502F92CAB358D758AD"
     },
-    "syntheticBackupImport": {
-      "path": "output/koordination-20261203/kunst-p19-existing-output/root-local-runtime-adoption.json",
-      "bytes": 4686,
-      "sha256": "86CA5F2885798B61CC35005769E8A201A0FEF1106C84467930C7F94F7AC0147B"
+    "independentJoinedRuntimeReview": {
+      "path": "output/koordination-20261203/go-g04-existing-theme-output/integration-preparation/independent-runtime-review/manifest.json",
+      "bytes": 20412,
+      "sha256": "EC3B074E55E7C78AA0ED632A93895E708145F75FAA07ABDBC28C655F38CD2808"
     },
-    "localAppA4Overviews": {
-      "path": "output/koordination-20261203/kunst-p19-existing-output/root-local-runtime-adoption.json",
-      "bytes": 4686,
-      "sha256": "86CA5F2885798B61CC35005769E8A201A0FEF1106C84467930C7F94F7AC0147B"
-    },
-    "note": "Nur der gebundene Kunst-Materialweg. Die statischen Papierrollen und ihre lokalen A4-Sichten sind der angenommene Vorgänger. App-Druckübersichten und synthetischer Auswahl-/Export-/Importfall sind separat lokal gebunden."
+    "note": "Nur der G04-Windstromweg ist lokal belegt. Hauptlauf Exit 1 nach App-/Druck-Teilbelegen. Der getrennte Tail schloss den einen synthetischen Sicherungsfall. Die App-A4-Annahme gilt für zwei digitale Übersichten. Die vier statischen Rollen-PDFs behalten ihren separat angenommenen Umfang."
   }
 }

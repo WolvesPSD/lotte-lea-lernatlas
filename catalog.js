@@ -1,5 +1,5 @@
 window.LOTTE_CATALOG = {
-  "version": "2026.12.04-geografie-erfurt.1",
+  "version": "2026.12.04-biologie-falter.1",
   "status": "familienversion",
   "subjects": [
     {
@@ -29319,6 +29319,78 @@ window.LOTTE_CATALOG = {
       },
       "releaseEvidence": {
         "competencyRef": "Thüringer Lehrplan Geografie Gymnasium 2012, vorliegende Fassung 2013, §2.2, PDF-S.14 / Druck-S.16: Inszenierung, Kommerzialisierung und Virtualisierung alltäglicher Lebenswelten. Ein vorbereiteter schriftlicher Virtualisierungs- und Abwägungsfall; keine vollständige Abdeckung dieses Sachstrichs. Anbieterbeschreibung vom25.02.2021 und Reiseplaner2026 S.23 bleiben datierte Aussagen. Daraus folgt keine Bestätigung heutiger Funktion, Nutzung oder Verkäufe. Freiwilliger Ende-8-Vorgriff; ausdrückliche Klasse-7-Geltung2026/27 und Schulfolge offen. Quellenaussagen nach den Belegen vom03.12.2026; Zuordnung und getrennte Blätter geprüft04.12.2026.",
+        "checkedAt": "2026-12-04"
+      }
+    },
+    {
+      "id": "bi-falter-koerperbau-entwicklung",
+      "subjectId": "bi",
+      "title": "Falter: Körperbau und Entwicklung lesen",
+      "scope": "Freiwilliger, gestützter Klasse-7-Vorgriff auf ein Biologieziel bis Ende Klasse 8 (§2.1.1.1). Die konkrete Schulfolge und MNT-Zuordnung bleiben offen. Ein erfundener schriftlicher Kartenfall, keine Beobachtung echter Tiere.",
+      "levelStatus": "grade8-outlook",
+      "levelLabel": "Freiwilliger Vorgriff · Ziel Ende Klasse 8",
+      "schoolModes": [
+        "gymnasium"
+      ],
+      "released": true,
+      "materialOnly": true,
+      "tasks": [],
+      "introduction": "Der vollständige schriftliche Fall mit Hilfekarte, Aufgaben1–5 und freiwilliger Zusatzkarte steht im Kinderblatt. 20 Hauptpunkte und 6 getrennte Zusatzpunkte; der kurze Beschreibungsauftrag zur Hülle bleibt unbewertet.",
+      "practice": {
+        "outputMode": "paper-access-only",
+        "title": "Zu den Materialien",
+        "childNote": "Öffne das Kinderblatt im Browser oder als A4-PDF. Bearbeite den vollständigen Fall dort.",
+        "childSteps": [],
+        "adultGuide": [],
+        "adultCriteria": [],
+        "childHandoutsNote": "Hilfekarte, erfundene Falterkarten und freiwillige Zusatzkarte stehen vollständig im Kinderblatt. Bearbeite beide Seiten zusammen; du musst keine Tiere sammeln oder externe Quellen öffnen.",
+        "childHandoutsPrintNote": "Diese Übersicht ist nicht das Arbeitsblatt. Öffne und drucke beide Seiten des Kinderblatts separat; Hilfekarte und Zusatzkarte gehören dazu.",
+        "childHandouts": [
+          {
+            "path": "assets/bi-falter/kinder.html",
+            "label": "Kinderblatt · im Browser",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/bi-falter/kinder.html"
+          },
+          {
+            "path": "assets/bi-falter/kinder.pdf",
+            "label": "Kinderblatt · A4-PDF",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/bi-falter/kinder.pdf"
+          }
+        ],
+        "adultNote": "Geben Sie beide Seiten des Kinderblatts zusammen aus. Die getrennte Begleitung enthält Modelle und Rückmeldung für die gemeinsame Prüfung nach dem eigenen Versuch.",
+        "handoutsNote": "Das vollständige Kinderblatt und die getrennte Begleitung gehören zum selben erfundenen Falterfall. Das Quellenmemo ist für die Begleitung.",
+        "handouts": [
+          {
+            "path": "assets/bi-falter/kinder.html",
+            "label": "Kinderblatt · im Browser",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/bi-falter/kinder.html"
+          },
+          {
+            "path": "assets/bi-falter/kinder.pdf",
+            "label": "Kinderblatt · A4-PDF",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/bi-falter/kinder.pdf"
+          },
+          {
+            "path": "assets/bi-falter/begleitung.html",
+            "label": "Begleitung · im Browser",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/bi-falter/begleitung.html"
+          },
+          {
+            "path": "assets/bi-falter/begleitung.pdf",
+            "label": "Begleitung · A4-PDF",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/bi-falter/begleitung.pdf"
+          },
+          {
+            "path": "assets/bi-falter/quellen.html",
+            "label": "Quellenmemo · für die Begleitung",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/bi-falter/quellen.html"
+          }
+        ],
+        "printAdultNote": "Drucken Sie das Kinderblatt und die getrennte Begleitung separat. Diese Materialübersicht enthält keine Modellantworten.",
+        "printAdultHandoutsNote": "Kinderblatt · im Browser: https://wolvespsd.github.io/lotte-lea-lernatlas/assets/bi-falter/kinder.html · Kinderblatt · A4-PDF: https://wolvespsd.github.io/lotte-lea-lernatlas/assets/bi-falter/kinder.pdf · Begleitung · im Browser: https://wolvespsd.github.io/lotte-lea-lernatlas/assets/bi-falter/begleitung.html · Begleitung · A4-PDF: https://wolvespsd.github.io/lotte-lea-lernatlas/assets/bi-falter/begleitung.pdf · Quellenmemo · für die Begleitung: https://wolvespsd.github.io/lotte-lea-lernatlas/assets/bi-falter/quellen.html"
+      },
+      "releaseEvidence": {
+        "competencyRef": "Thüringer Biologie-Erprobungsfassung2026, PDF-S.2: Fachplan für Klasse7 ab2026/27. §2.1/§2.1.1.1, PDF-S.24–25: Ziele bis Ende Klasse8. Ein vorbereiteter schriftlicher Modellfall zu Falterkörperbau und Entwicklung mit Hilfekarte, eigener kartenbezogener Erklärung, getrenntem Modell und Rückmeldung. Der kurze Hüllenauftrag verbindet Außenskelett und enthaltenes Chitin am selben Gegenstand, ohne Zusatzpunkte. Keine vollständige Abdeckung des Bereichs, keine echte Entwicklungs-/Artenbeobachtung. Konkrete Schulfolge und MNT-Zuordnung offen; freiwilliger gestützter Klasse7-Vorgriff. Quellenstand25.10.2026 und spätere eng gebundene Teilprüfungen bleiben datiert; vollständige lokale Rollen-/A4-Ausgabe geprüft04.12.2026. Reale Verständlichkeit und Kinderhandlung nicht belegt.",
         "checkedAt": "2026-12-04"
       }
     }

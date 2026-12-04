@@ -1,65 +1,49 @@
 {
-  "status": "LOCAL_GO_G02_OUTPUT_ACCEPTED_PENDING_FINAL_METADATA_REVIEW_AND_PUBLIC",
-  "version": "2026.12.04-geografie-erfurt.1",
-  "releaseVersion": "2026.12.04-geografie-erfurt.1",
+  "status": "FINAL_BIO_FALTER_LOCAL_OUTPUT_ACCEPTED_PENDING_PUBLIC",
+  "version": "2026.12.04-biologie-falter.1",
+  "releaseVersion": "2026.12.04-biologie-falter.1",
   "metadataDate": "2026-12-04",
-  "files": 227,
+  "files": 232,
   "catalogSubjects": 16,
-  "catalogTopics": 268,
+  "catalogTopics": 269,
   "catalogTaskObjects": 1104,
-  "parentCommit": "b82bcd37cfbb89d57fef6cfd1a84e924475c3f52",
-  "parentTree": "ecd7c1738cd387da14ca0a043d1539fec0ba8745",
-  "topicId": "go-g02-erfurt-virtueller-alltagsraum",
+  "parentCommit": "446dd055bf90ca547ada7d0c07502c6744bbe361",
+  "parentTree": "a9c342b8b4174a9df8aca4c56f185b3e85b08fbf",
+  "topicId": "bi-falter-koerperbau-entwicklung",
   "points": {
     "basePaper": 20,
     "voluntaryPaper": 6,
-    "optionalTalk": 0,
+    "chitinDescription": 0,
     "newAppTaskObjects": 0
   },
   "previousPublicPin": {
-    "path": "E:/gpt/Lotte & Lea/output/koordination-20261203/ge-p23-existing-compact-theme-output/activation-preparation/fresh-main-f1-v2/after-pin.json",
-    "bytes": 76289,
-    "sha256": "AB51FE9897F0D9133B8F46C1D8D54A32C76085AF47ED1C40859F359DA91EB581"
+    "path": "E:/gpt/Lotte & Lea/output/koordination-20261204/bio-falter-existing-theme-output/candidate-preparation/before/source-pin.bin",
+    "bytes": 84079,
+    "sha256": "F1ADAEC8BBDD3A20BB60F131F40E4AB5058B7646CF043A701A419959B7880B18"
   },
   "previousReleaseCheck": {
-    "path": "app/output/release-candidate-ge-h07b-monet-20261203-final/RELEASE-CHECK.json",
-    "bytes": 7715,
-    "sha256": "E185F8EB2B9B54480E21D6CC3170FD3F92EB20E9DC51D8A974F97A5448B3472F"
+    "path": "E:/gpt/Lotte & Lea/app/output/release-candidate-go-erfurt-20261204-final/RELEASE-CHECK.json",
+    "bytes": 3968,
+    "sha256": "4FB37B55D4C10EC2803BC4B8B354640FD6CA76F819EABF4D6D461B6AEFF7E0FF"
   },
-  "currentYearBaseline": {
-    "pin": {
-      "path": "E:/gpt/Lotte & Lea/output/koordination-20261203/go-g02-existing-theme-output/candidate-preparation/before/pin-current.json",
-      "bytes": 76289,
-      "sha256": "AB51FE9897F0D9133B8F46C1D8D54A32C76085AF47ED1C40859F359DA91EB581"
-    },
-    "checkpoint": {
-      "path": "E:/gpt/Lotte & Lea/output/koordination-20261203/go-g02-existing-theme-output/candidate-preparation/before/checkpoint-current.json",
-      "bytes": 344182,
-      "sha256": "0FCF81C63613EB25758B1AB684B3289E210C9385850019476708E725772CF64A"
-    },
-    "index": {
-      "path": "E:/gpt/Lotte & Lea/output/koordination-20261203/go-g02-existing-theme-output/candidate-preparation/before/index-current.json",
-      "bytes": 405153,
-      "sha256": "9CB9EAD468613A3A568ACA56E26EB9F4915DFA309FEFA494EA1BA60CDDB7C049"
-    },
-    "ledger": {
-      "path": "E:/gpt/Lotte & Lea/output/koordination-20261203/go-g02-existing-theme-output/candidate-preparation/before/ledger-current.json",
-      "bytes": 534593,
-      "sha256": "A097A60ECF037AE372EB84A760437BAA3ACC4AD73FE53C311E5A4A814ED72B05"
-    }
+  "sourceFinalManifest": {
+    "path": "E:/gpt/Lotte & Lea/output/koordination-20261203/go-g02-existing-theme-output/final-metadata-actual/candidate-manifest.json",
+    "bytes": 136838,
+    "sha256": "2835E0A60B726CCAF25BBDBA0AD7BB03F8A0020F1EF26DE057DFCAE56A5708F0"
   },
-  "scopeDecision": {
-    "path": "E:/gpt/Lotte & Lea/output/koordination-20261203/go-g02-existing-theme-output/root-output-route-decision.json",
-    "bytes": 3265,
-    "sha256": "3B7B5C03771FB99629DC7550E2560FB67C637879177A24A8807B284258DB617C"
+  "rootIntegrationContract": {
+    "path": "E:/gpt/Lotte & Lea/output/koordination-20261204/bio-falter-existing-theme-output/integration-contract/root-contract.json",
+    "bytes": 4332,
+    "sha256": "7E0FF69C891A893E87415F0276A51784286E717999B98A9098487BECA5CF5849"
   },
   "roleOutputAdoption": {
-    "path": "E:/gpt/Lotte & Lea/output/koordination-20261203/go-g02-existing-theme-output/root-role-output-adoption.json",
-    "bytes": 4339,
-    "sha256": "57470DEAA19C278B5A3CC4F2F512A87FC59F7C1151D317FE4372918C3D792C8E"
+    "path": "E:/gpt/Lotte & Lea/output/koordination-20261204/bio-falter-existing-theme-output/root-local-role-output-adoption.json",
+    "bytes": 4904,
+    "sha256": "D7FF48D4A4765A840E9CE8C81F270A644E04446508A656A6ED56364DC1E80B3E"
   },
   "roleHtmlAccepted": true,
   "roleA4Accepted": true,
+  "sourceMemoPdfNotPublished": true,
   "candidateAccepted": true,
   "appRuntimeAccepted": true,
   "appA4Accepted": true,
@@ -69,21 +53,51 @@
   "actualLearnerAccepted": false,
   "physicalPrintAccepted": false,
   "wholeOriginalAccepted": false,
+  "wholeSubjectAccepted": false,
   "annualAccepted": false,
-  "localStaticAdoption": {
-    "path": "E:/gpt/Lotte & Lea/output/koordination-20261203/go-g02-existing-theme-output/root-actual-static-candidate-adoption.json",
-    "bytes": 1965,
-    "sha256": "45833398ACD5F4344D41AC218C4A4BACF7521BD4C3D94D6C5F505A26F5087A45"
+  "localAppEvidence": {
+    "result": {
+      "path": "E:/gpt/Lotte & Lea/output/koordination-20261204/bio-falter-existing-theme-output/app-runtime-preparation/actual-main/result.json",
+      "bytes": 34723,
+      "sha256": "5158B8717EB908945079B7CE2C716A2E3CEFAC9AEEDE81933F4647A05B1C66D1"
+    },
+    "rootSight": {
+      "path": "E:/gpt/Lotte & Lea/output/koordination-20261204/bio-falter-existing-theme-output/app-runtime-preparation/root-actual-main-sight.json",
+      "bytes": 4896,
+      "sha256": "A19AB86952BDCF2312949D902B068ADD93040EC656A100196017D66B5E4E8454"
+    },
+    "process": {
+      "path": "E:/gpt/Lotte & Lea/output/koordination-20261204/bio-falter-existing-theme-output/app-runtime-preparation/actual-main/actual-node-process.json",
+      "bytes": 1430,
+      "sha256": "2B06DBEC19A12EBB7242D3E4FB17AE6C52A997B0DB39CC765FD4D2A5DF5CD0AE"
+    },
+    "review": {
+      "path": "E:/gpt/Lotte & Lea/output/koordination-20261204/bio-falter-existing-theme-output/actual-app-runtime-review/review.json",
+      "bytes": 1661,
+      "sha256": "0990AE5B30A2B1DE6C51264FF5678D51FF86E36364A4F561EA340BE92C690B68"
+    },
+    "reviewManifest": {
+      "path": "E:/gpt/Lotte & Lea/output/koordination-20261204/bio-falter-existing-theme-output/actual-app-runtime-review/manifest.json",
+      "bytes": 153509,
+      "sha256": "DD8CBF886F1FB19D0CC4D82C95BCC6D6CB3FC08DA67BFDE7AD1C6F1DD22C5838"
+    }
   },
-  "localAppOutputAdoption": {
-    "path": "E:/gpt/Lotte & Lea/output/koordination-20261203/go-g02-existing-theme-output/root-local-app-output-adoption.json",
-    "bytes": 4877,
-    "sha256": "E97121C180100E1E08B51B6CF7C5339DAE995440079A7672379F778791ABE768"
+  "actualRuntime": {
+    "mainExit": 0,
+    "naturalWorkerExit": 0,
+    "signal": null,
+    "views": 8,
+    "textRectangles": 166,
+    "hitTests": 1494,
+    "appOverviewPages": 2,
+    "roleWorksheetsInherited": true,
+    "ownCleanupObserved": true,
+    "independentAppReviewAccepted": true,
+    "rootAppAdoptionAccepted": true
   },
-  "runtimeProcessExits": {
-    "domProbe": 0,
-    "originalAppMain": 1,
-    "separateStateTail": 0
-  },
-  "gateMeaning": "Local scopes accepted through independent actual partial review plus separately reviewed successful state tail. Original MainExit1 retained. No actual learner, physical print, whole original or annual acceptance."
+  "localAppAdoption": {
+    "path": "E:/gpt/Lotte & Lea/output/koordination-20261204/bio-falter-existing-theme-output/root-local-app-output-adoption.json",
+    "bytes": 2867,
+    "sha256": "709206B44C916A7E7B800C2EBBC5B7BD33E30A7D6515C8744D40F5D661BAFAB7"
+  }
 }

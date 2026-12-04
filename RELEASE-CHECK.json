@@ -1,167 +1,89 @@
 {
-  "status": "ISOLATED_GE_H07B_P23_SCOPED_LOCAL_ROLE_AND_APP_OUTPUT_ACCEPTED_PUBLIC_PENDING",
-  "version": "2026.12.03-geschichte-bahn-monet.1",
-  "releaseVersion": "2026.12.03-geschichte-bahn-monet.1",
-  "files": 223,
+  "status": "LOCAL_GO_G02_OUTPUT_ACCEPTED_PENDING_FINAL_METADATA_REVIEW_AND_PUBLIC",
+  "version": "2026.12.04-geografie-erfurt.1",
+  "releaseVersion": "2026.12.04-geografie-erfurt.1",
+  "metadataDate": "2026-12-04",
+  "files": 227,
   "catalogSubjects": 16,
-  "catalogTopics": 267,
+  "catalogTopics": 268,
   "catalogTaskObjects": 1104,
-  "parentCommit": "ff5f4f8054bdc739946de8559f201979f31beb40",
-  "parentTree": "5ebcc60dc5a8d7c17434c0fbce2fc3d7a54779e0",
-  "topicId": "ge-h07b-techniknetze-papier",
+  "parentCommit": "b82bcd37cfbb89d57fef6cfd1a84e924475c3f52",
+  "parentTree": "ecd7c1738cd387da14ca0a043d1539fec0ba8745",
+  "topicId": "go-g02-erfurt-virtueller-alltagsraum",
   "points": {
     "basePaper": 20,
     "voluntaryPaper": 6,
-    "separateMonet": 0,
+    "optionalTalk": 0,
     "newAppTaskObjects": 0
   },
-  "historicalReleaseCheck": {
-    "path": "app/output/release-candidate-mu08-nussknacker-20261203-final/RELEASE-CHECK.json",
-    "bytes": 6445,
-    "sha256": "CCA2C7AFBA69D136F8F7031C6E5A684CAE47DA65ADFFFA8EC7A0A8E17883F8BF"
+  "previousPublicPin": {
+    "path": "E:/gpt/Lotte & Lea/output/koordination-20261203/ge-p23-existing-compact-theme-output/activation-preparation/fresh-main-f1-v2/after-pin.json",
+    "bytes": 76289,
+    "sha256": "AB51FE9897F0D9133B8F46C1D8D54A32C76085AF47ED1C40859F359DA91EB581"
   },
-  "previousPublicClose": {
-    "path": "output/koordination-20261203/mu08-existing-written-theme-output/root-public-close.json",
-    "bytes": 7972,
-    "sha256": "5B61F0D5D758F2EA257E849723937D6A255D2C883A0BA045FB2DFF14528ED8B5"
+  "previousReleaseCheck": {
+    "path": "app/output/release-candidate-ge-h07b-monet-20261203-final/RELEASE-CHECK.json",
+    "bytes": 7715,
+    "sha256": "E185F8EB2B9B54480E21D6CC3170FD3F92EB20E9DC51D8A974F97A5448B3472F"
   },
-  "previousYearClose": {
-    "path": "output/koordination-20261203/year-evidence-g04-mu08-versioned-preparation/root-registration-close.json",
-    "bytes": 6984,
-    "sha256": "D9D92FCB79A82E71C4978B7526377F9908EEB735D4A9134940338DE74DBFBA30"
+  "currentYearBaseline": {
+    "pin": {
+      "path": "E:/gpt/Lotte & Lea/output/koordination-20261203/go-g02-existing-theme-output/candidate-preparation/before/pin-current.json",
+      "bytes": 76289,
+      "sha256": "AB51FE9897F0D9133B8F46C1D8D54A32C76085AF47ED1C40859F359DA91EB581"
+    },
+    "checkpoint": {
+      "path": "E:/gpt/Lotte & Lea/output/koordination-20261203/go-g02-existing-theme-output/candidate-preparation/before/checkpoint-current.json",
+      "bytes": 344182,
+      "sha256": "0FCF81C63613EB25758B1AB684B3289E210C9385850019476708E725772CF64A"
+    },
+    "index": {
+      "path": "E:/gpt/Lotte & Lea/output/koordination-20261203/go-g02-existing-theme-output/candidate-preparation/before/index-current.json",
+      "bytes": 405153,
+      "sha256": "9CB9EAD468613A3A568ACA56E26EB9F4915DFA309FEFA494EA1BA60CDDB7C049"
+    },
+    "ledger": {
+      "path": "E:/gpt/Lotte & Lea/output/koordination-20261203/go-g02-existing-theme-output/candidate-preparation/before/ledger-current.json",
+      "bytes": 534593,
+      "sha256": "A097A60ECF037AE372EB84A760437BAA3ACC4AD73FE53C311E5A4A814ED72B05"
+    }
   },
   "scopeDecision": {
-    "path": "output/koordination-20261203/ge-p23-existing-compact-theme-output/root-h07b-monet-output-route.json",
-    "bytes": 10208,
-    "sha256": "00D1A75E9A2FFA0E4F0754C36E851043CAAF68F37628805C75CDA94C74DA8E69"
+    "path": "E:/gpt/Lotte & Lea/output/koordination-20261203/go-g02-existing-theme-output/root-output-route-decision.json",
+    "bytes": 3265,
+    "sha256": "3B7B5C03771FB99629DC7550E2560FB67C637879177A24A8807B284258DB617C"
   },
-  "paperAndLocalRoles": {
-    "path": "output/koordination-20261203/ge-p23-existing-compact-theme-output/root-role-output-adoption.json",
-    "bytes": 4584,
-    "sha256": "26820534218A6F8C85D3875790F8B1AF2FFCBF82B63F39A8FB526D2C7324F7D9"
-  },
-  "selectedRoles": {
-    "path": "output/koordination-20261203/ge-p23-existing-compact-theme-output/root-selected-role-output-adoption.json",
-    "bytes": 4418,
-    "sha256": "C39EC0F55998BD12E3D07B3CB037152997CBE0FCDD06B5E55AC36A029D777BC2"
-  },
-  "originalRoleMainExit": 1,
-  "offlineRoleAudit": {
-    "path": "output/koordination-20261203/ge-p23-existing-compact-theme-output/root-offline-adult-audit-adoption.json",
-    "bytes": 3365,
-    "sha256": "3FAEEADFD7409978775739F2999DADE7F0D84C298224D590805AD3E6985A5C8D"
+  "roleOutputAdoption": {
+    "path": "E:/gpt/Lotte & Lea/output/koordination-20261203/go-g02-existing-theme-output/root-role-output-adoption.json",
+    "bytes": 4339,
+    "sha256": "57470DEAA19C278B5A3CC4F2F512A87FC59F7C1151D317FE4372918C3D792C8E"
   },
   "roleHtmlAccepted": true,
   "roleA4Accepted": true,
-  "inheritedExactH07bPaper": true,
-  "candidateAccepted": false,
+  "candidateAccepted": true,
   "appRuntimeAccepted": true,
   "appA4Accepted": true,
-  "syntheticSelectionAccepted": true,
+  "selectionBackupImportAccepted": true,
   "publicAuthorized": false,
   "publicAccepted": false,
   "actualLearnerAccepted": false,
   "physicalPrintAccepted": false,
-  "nativePdfAccepted": false,
   "wholeOriginalAccepted": false,
   "annualAccepted": false,
-  "scopedLocalApp": {
-    "rootRuntime": {
-      "path": "output/koordination-20261203/ge-p23-existing-compact-theme-output/root-local-app-output-adoption.json",
-      "bytes": 5592,
-      "sha256": "22E1CB165A1D87327709C59DB587D5550852AC1F02A8E99373D8786491D5C2E4"
-    },
-    "staticIntegration": {
-      "path": "output/koordination-20261203/ge-p23-existing-compact-theme-output/root-static-integration-adoption.json",
-      "bytes": 1779,
-      "sha256": "C2E62391971A6805D7F099120F11BADFB91735456F0E1ED3138477660DA9F8E9"
-    },
-    "rootRoleOutput": {
-      "path": "output/koordination-20261203/ge-p23-existing-compact-theme-output/root-role-output-adoption.json",
-      "bytes": 4584,
-      "sha256": "26820534218A6F8C85D3875790F8B1AF2FFCBF82B63F39A8FB526D2C7324F7D9"
-    },
-    "probe": {
-      "path": "output/koordination-20261203/ge-p23-existing-compact-theme-output/app-runtime-preparation/source-label-f1-v2/actual-probe/result.json",
-      "bytes": 13181,
-      "sha256": "A41FCF631603E7EC73C1E165C6C3D008468D46E1BF56AE409623DAD66774B794"
-    },
-    "appMain": {
-      "path": "output/koordination-20261203/ge-p23-existing-compact-theme-output/app-runtime-preparation/source-label-f1-v2/actual-main/result.json",
-      "bytes": 29480,
-      "sha256": "535D48773605687E1A4A05D58DBB99175B4BA9E2B6115F22D935DC9EF9008361"
-    },
-    "originalAppMainExit": 0,
-    "independentAppReview": {
-      "path": "output/koordination-20261203/ge-p23-existing-compact-theme-output/actual-app-output-review/manifest.json",
-      "bytes": 31223,
-      "sha256": "9D9DCE53C2C0B266122A5546E87719AC6537610D9B71B463A300B9FEF4118775"
-    },
-    "appViews": 7,
-    "textRectangles": 237,
-    "textHits": 2133,
-    "loopbackResponses": 14,
-    "roleMainExit": 1,
-    "adultRoleOfflineAuditExit": 0,
-    "rolePdfPages": [
-      2,
-      2
-    ],
-    "inheritedH07bPaperPages": [
-      3,
-      2
-    ],
-    "appA4Overviews": [
-      {
-        "role": "child",
-        "pdf": {
-          "path": "output/koordination-20261203/ge-p23-existing-compact-theme-output/app-runtime-preparation/source-label-f1-v2/actual-main/print-child/output.pdf",
-          "bytes": 70209,
-          "sha256": "79A36CFEBDAEEBC396A1CF84ECBC77E389BF55334B74D1597515E8118296D1BF"
-        },
-        "printDom": {
-          "path": "output/koordination-20261203/ge-p23-existing-compact-theme-output/app-runtime-preparation/source-label-f1-v2/actual-main/print-child/print-dom.json",
-          "bytes": 7774,
-          "sha256": "62A0B0F054327B6E769B10CCD636A3B57F4D08FA876D26DBC8477946E0958F94"
-        },
-        "audit": {
-          "path": "output/koordination-20261203/ge-p23-existing-compact-theme-output/app-runtime-preparation/source-label-f1-v2/actual-main/print-child/pdf-audit.json",
-          "bytes": 3423,
-          "sha256": "B57FE534B0AD4309F0A3F6C365886515E5E7BC6372F365A057DA7E48E9152302"
-        },
-        "pageImages": {
-          "path": "output/koordination-20261203/ge-p23-existing-compact-theme-output/app-runtime-preparation/source-label-f1-v2/actual-main/print-child/page-images.json",
-          "bytes": 273,
-          "sha256": "98F934EBE18DFD855F02DCA954684E73E7191C51BB8A198D802B02CD958581F8"
-        },
-        "pages": 1
-      },
-      {
-        "role": "adult",
-        "pdf": {
-          "path": "output/koordination-20261203/ge-p23-existing-compact-theme-output/app-runtime-preparation/source-label-f1-v2/actual-main/print-adult/output.pdf",
-          "bytes": 70242,
-          "sha256": "73797C3AABE60BBA8E40473D83993612CB7CA04C196FFA2FC3794F13E04E8157"
-        },
-        "printDom": {
-          "path": "output/koordination-20261203/ge-p23-existing-compact-theme-output/app-runtime-preparation/source-label-f1-v2/actual-main/print-adult/print-dom.json",
-          "bytes": 9359,
-          "sha256": "6178B6C624CA806E64BE76765A70FF8929F10EBEF2211CC6FA5956F6FD7E51F2"
-        },
-        "audit": {
-          "path": "output/koordination-20261203/ge-p23-existing-compact-theme-output/app-runtime-preparation/source-label-f1-v2/actual-main/print-adult/pdf-audit.json",
-          "bytes": 3935,
-          "sha256": "65FCDBB068F1C3320AD3C8D187E04B50DB2F23D08A3436C3C52646D3A4F113B4"
-        },
-        "pageImages": {
-          "path": "output/koordination-20261203/ge-p23-existing-compact-theme-output/app-runtime-preparation/source-label-f1-v2/actual-main/print-adult/page-images.json",
-          "bytes": 273,
-          "sha256": "FED9D52D0B56A2D22E0C9F1F367F2CC39AB8B103CD5B604A1242C0C80544341D"
-        },
-        "pages": 1
-      }
-    ],
-    "syntheticSelectionImport": "Ein bestätigter Gymnasium-7-Auswahlexport und Wiederimport mit Reload und leerem Antwortobjekt.",
-    "limit": "Die neuen Monet-Rollen-PDFs und die zwei App-A4-Übersichten wurden lokal getrennt geprüft. Die geprüften H07b-Papierrollen werden unverändert übernommen. Öffentliche Ausgabe, tatsächliche Kinderleistung, physischer Druck, nativer PDF-Viewer, ganzes H07 und Jahresannahme bleiben offen."
-  }
+  "localStaticAdoption": {
+    "path": "E:/gpt/Lotte & Lea/output/koordination-20261203/go-g02-existing-theme-output/root-actual-static-candidate-adoption.json",
+    "bytes": 1965,
+    "sha256": "45833398ACD5F4344D41AC218C4A4BACF7521BD4C3D94D6C5F505A26F5087A45"
+  },
+  "localAppOutputAdoption": {
+    "path": "E:/gpt/Lotte & Lea/output/koordination-20261203/go-g02-existing-theme-output/root-local-app-output-adoption.json",
+    "bytes": 4877,
+    "sha256": "E97121C180100E1E08B51B6CF7C5339DAE995440079A7672379F778791ABE768"
+  },
+  "runtimeProcessExits": {
+    "domProbe": 0,
+    "originalAppMain": 1,
+    "separateStateTail": 0
+  },
+  "gateMeaning": "Local scopes accepted through independent actual partial review plus separately reviewed successful state tail. Original MainExit1 retained. No actual learner, physical print, whole original or annual acceptance."
 }

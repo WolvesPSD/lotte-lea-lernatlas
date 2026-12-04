@@ -1,5 +1,5 @@
 window.LOTTE_CATALOG = {
-  "version": "2026.12.03-geschichte-bahn-monet.1",
+  "version": "2026.12.04-geografie-erfurt.1",
   "status": "familienversion",
   "subjects": [
     {
@@ -29254,6 +29254,73 @@ window.LOTTE_CATALOG = {
       "schoolModes": [
         "gymnasium"
       ]
+    },
+    {
+      "id": "go-g02-erfurt-virtueller-alltagsraum",
+      "subjectId": "go",
+      "title": "Ein Erfurter Laden als digitaler Rundgang",
+      "scope": "Freiwilliger Vorgriff im Band 7/8 auf ein Ziel bis Ende Klasse 8. Der Klasse-7-Bezug beruht auf dokumentierter Kontinuitätsfolgerung. Ausdrückliche Geltung 2026/27 und konkrete Unterrichtsfolge bleiben offen.",
+      "levelStatus": "grade8-outlook",
+      "levelLabel": "Freiwilliger Vorgriff · Ziel Ende Klasse 8",
+      "schoolModes": [
+        "gymnasium"
+      ],
+      "released": true,
+      "materialOnly": true,
+      "tasks": [],
+      "introduction": "Der schriftliche Fall vergleicht einen realen Ort, seine digitale Darstellung und mögliche nächste Schritte. Aufgaben, Quellenkarten, Hilfe und freiwillige Variante stehen im Kinderblatt.",
+      "practice": {
+        "outputMode": "paper-access-only",
+        "title": "Zu den Materialien",
+        "childNote": "Öffne das Kinderblatt im Browser oder als A4-PDF. Bearbeite den vollständigen Fall dort.",
+        "childSteps": [],
+        "adultGuide": [],
+        "adultCriteria": [],
+        "childHandoutsNote": "Quellenkarten, Hilfe und freiwillige Variante stehen im selben Kinderblatt. Für den schriftlichen Weg musst du keine externe Seite öffnen und nichts buchen.",
+        "childHandoutsPrintNote": "Diese Übersicht ist nicht das Arbeitsblatt. Öffne und drucke das Kinderblatt separat; Quellenkarten, Hilfe und freiwillige Variante stehen dort.",
+        "childHandouts": [
+          {
+            "path": "assets/go-g02-erfurt/kinder.html",
+            "label": "Kinderblatt · im Browser",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/go-g02-erfurt/kinder.html"
+          },
+          {
+            "path": "assets/go-g02-erfurt/kinder.pdf",
+            "label": "Kinderblatt · A4-PDF",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/go-g02-erfurt/kinder.pdf"
+          }
+        ],
+        "adultNote": "Geben Sie nur das Kinderblatt aus. Modelle und Rückmeldung aus der getrennten Begleitung folgen erst nach dem eigenen Versuch.",
+        "handoutsNote": "Kinderblatt und Begleitung gehören zum selben schriftlichen Fall. Die Begleitung bleibt getrennt.",
+        "handouts": [
+          {
+            "path": "assets/go-g02-erfurt/kinder.html",
+            "label": "Kinderblatt · im Browser",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/go-g02-erfurt/kinder.html"
+          },
+          {
+            "path": "assets/go-g02-erfurt/kinder.pdf",
+            "label": "Kinderblatt · A4-PDF",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/go-g02-erfurt/kinder.pdf"
+          },
+          {
+            "path": "assets/go-g02-erfurt/begleitung.html",
+            "label": "Begleitung · im Browser",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/go-g02-erfurt/begleitung.html"
+          },
+          {
+            "path": "assets/go-g02-erfurt/begleitung.pdf",
+            "label": "Begleitung · A4-PDF",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/go-g02-erfurt/begleitung.pdf"
+          }
+        ],
+        "printAdultNote": "Drucken Sie das Kinderblatt und die getrennte Begleitung separat. Diese Materialübersicht enthält keine Modellantworten.",
+        "printAdultHandoutsNote": "Kinderblatt · im Browser: https://wolvespsd.github.io/lotte-lea-lernatlas/assets/go-g02-erfurt/kinder.html · Kinderblatt · A4-PDF: https://wolvespsd.github.io/lotte-lea-lernatlas/assets/go-g02-erfurt/kinder.pdf · Begleitung · im Browser: https://wolvespsd.github.io/lotte-lea-lernatlas/assets/go-g02-erfurt/begleitung.html · Begleitung · A4-PDF: https://wolvespsd.github.io/lotte-lea-lernatlas/assets/go-g02-erfurt/begleitung.pdf"
+      },
+      "releaseEvidence": {
+        "competencyRef": "Thüringer Lehrplan Geografie Gymnasium 2012, vorliegende Fassung 2013, §2.2, PDF-S.14 / Druck-S.16: Inszenierung, Kommerzialisierung und Virtualisierung alltäglicher Lebenswelten. Ein vorbereiteter schriftlicher Virtualisierungs- und Abwägungsfall; keine vollständige Abdeckung dieses Sachstrichs. Anbieterbeschreibung vom25.02.2021 und Reiseplaner2026 S.23 bleiben datierte Aussagen. Daraus folgt keine Bestätigung heutiger Funktion, Nutzung oder Verkäufe. Freiwilliger Ende-8-Vorgriff; ausdrückliche Klasse-7-Geltung2026/27 und Schulfolge offen. Quellenaussagen nach den Belegen vom03.12.2026; Zuordnung und getrennte Blätter geprüft04.12.2026.",
+        "checkedAt": "2026-12-04"
+      }
     }
   ]
 };

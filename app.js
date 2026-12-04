@@ -1642,7 +1642,8 @@
       const windPaper = subject.id === 'go' && published.find(topic => topic.id === 'go-g04-windstrom' && isPaperAccessOnly(topic));
       const nutcrackerPaper = subject.id === 'mu' && published.find(topic => topic.id === 'mu08-nussknacker-musik-und-tanz' && isPaperAccessOnly(topic));
       const h07bPaper = subject.id === 'ge' && published.find(topic => topic.id === 'ge-h07b-techniknetze-papier' && isPaperAccessOnly(topic));
-      const topics = published.filter(topic => !hasMaterialGuide(topic) && topic !== windPaper && topic !== nutcrackerPaper && topic !== h07bPaper);
+      const erfurtPaper = subject.id === 'go' && published.find(topic => topic.id === 'go-g02-erfurt-virtueller-alltagsraum' && isPaperAccessOnly(topic) && topic.materialOnly === true && Array.isArray(topic.tasks) && topic.tasks.length === 0);
+      const topics = published.filter(topic => !hasMaterialGuide(topic) && topic !== windPaper && topic !== nutcrackerPaper && topic !== h07bPaper && topic !== erfurtPaper);
       const guides = published.filter(hasMaterialGuide);
       if (windPaper) {
         const detail = create('details', 'source-detail');
@@ -1666,6 +1667,14 @@
         const list = create('ul');
         const evidence = h07bPaper.releaseEvidence;
         appendText(list, 'li', '', h07bPaper.title + ' · Materialweg · ' + levelLabel(h07bPaper) + '. ' + evidence.competencyRef + ' Quellen- und Materialstand geprüft am ' + evidence.checkedAt + '.');
+        detail.append(list); card.append(detail);
+      }
+      if (erfurtPaper) {
+        const detail = create('details', 'source-detail');
+        appendText(detail, 'summary', '', 'Belegstelle zum freiwilligen Erfurt-Material');
+        const list = create('ul');
+        const evidence = erfurtPaper.releaseEvidence;
+        appendText(list, 'li', '', erfurtPaper.title + ' · Papiermaterial · ' + levelLabel(erfurtPaper) + '. ' + evidence.competencyRef + ' Quellen- und Materialstand geprüft am ' + evidence.checkedAt + '.');
         detail.append(list); card.append(detail);
       }
       if (topics.length || !guides.length) appendText(card, 'p', 'source-status', `Themenableitung: ${topics.length ? topics.map(topic => topic.title).join('; ') : 'Noch kein nutzbares Themenpaket aus diesem Fach.'}`);

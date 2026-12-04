@@ -1,53 +1,42 @@
 {
-  "status": "FINAL_BIO_FALTER_LOCAL_OUTPUT_ACCEPTED_PENDING_PUBLIC",
-  "version": "2026.12.04-biologie-falter.1",
-  "releaseVersion": "2026.12.04-biologie-falter.1",
+  "status": "FINAL_EN_FRIDAY_LOCAL_ROLES_STATE_AND_A4_ACCEPTED_PENDING_PUBLIC",
+  "version": "2026.12.04-englisch-friday-rollen.1",
+  "releaseVersion": "2026.12.04-englisch-friday-rollen.1",
   "metadataDate": "2026-12-04",
   "files": 232,
   "catalogSubjects": 16,
   "catalogTopics": 269,
   "catalogTaskObjects": 1104,
-  "parentCommit": "446dd055bf90ca547ada7d0c07502c6744bbe361",
-  "parentTree": "a9c342b8b4174a9df8aca4c56f185b3e85b08fbf",
-  "topicId": "bi-falter-koerperbau-entwicklung",
-  "points": {
-    "basePaper": 20,
-    "voluntaryPaper": 6,
-    "chitinDescription": 0,
-    "newAppTaskObjects": 0
+  "parentCommit": "e11ba9345bf46c08a47c6ff1626090588cd8f598",
+  "parentTree": "9bd1ae2c41ce231f5a000efd6eb594ebd6b9e554",
+  "topicId": "en-friday-activity-email",
+  "delta": "Only adultOnlySolution=true on existing tasks A/B/C; all learning content/rubrics/24 formative points unchanged.",
+  "points": [
+    4,
+    16,
+    4
+  ],
+  "staticContractAdoption": {
+    "path": "E:/gpt/Lotte & Lea/output/koordination-20261204/en-friday-three-role-flags/root-static-contract-adoption.json",
+    "bytes": 1095,
+    "sha256": "62472EA3776FDBD8B5DACD186B7B4A3313E2318469BA2EF50CBCB8B461587E9E"
   },
   "previousPublicPin": {
-    "path": "E:/gpt/Lotte & Lea/output/koordination-20261204/bio-falter-existing-theme-output/candidate-preparation/before/source-pin.bin",
-    "bytes": 84079,
-    "sha256": "F1ADAEC8BBDD3A20BB60F131F40E4AB5058B7646CF043A701A419959B7880B18"
+    "path": "E:/gpt/Lotte & Lea/output/koordination-20261204/en-friday-three-role-flags/candidate-preparation/before/source-pin.bin",
+    "bytes": 89221,
+    "sha256": "966EA9107B498EFF5BDCDB8DC18CBC41BA7C4BC8C920C52C55F53AF6939D609A"
   },
   "previousReleaseCheck": {
-    "path": "E:/gpt/Lotte & Lea/app/output/release-candidate-go-erfurt-20261204-final/RELEASE-CHECK.json",
-    "bytes": 3968,
-    "sha256": "4FB37B55D4C10EC2803BC4B8B354640FD6CA76F819EABF4D6D461B6AEFF7E0FF"
+    "path": "E:/gpt/Lotte & Lea/app/output/release-candidate-bio-falter-20261204-final/RELEASE-CHECK.json",
+    "bytes": 4340,
+    "sha256": "6577D80ECEA0471DDF4DA63F38B24DD51555B02AD9FB6E49921D032C6A4D7E56"
   },
-  "sourceFinalManifest": {
-    "path": "E:/gpt/Lotte & Lea/output/koordination-20261203/go-g02-existing-theme-output/final-metadata-actual/candidate-manifest.json",
-    "bytes": 136838,
-    "sha256": "2835E0A60B726CCAF25BBDBA0AD7BB03F8A0020F1EF26DE057DFCAE56A5708F0"
-  },
-  "rootIntegrationContract": {
-    "path": "E:/gpt/Lotte & Lea/output/koordination-20261204/bio-falter-existing-theme-output/integration-contract/root-contract.json",
-    "bytes": 4332,
-    "sha256": "7E0FF69C891A893E87415F0276A51784286E717999B98A9098487BECA5CF5849"
-  },
-  "roleOutputAdoption": {
-    "path": "E:/gpt/Lotte & Lea/output/koordination-20261204/bio-falter-existing-theme-output/root-local-role-output-adoption.json",
-    "bytes": 4904,
-    "sha256": "D7FF48D4A4765A840E9CE8C81F270A644E04446508A656A6ED56364DC1E80B3E"
-  },
-  "roleHtmlAccepted": true,
-  "roleA4Accepted": true,
-  "sourceMemoPdfNotPublished": true,
+  "rendererUnchanged": true,
+  "stylesUnchanged": true,
   "candidateAccepted": true,
-  "appRuntimeAccepted": true,
-  "appA4Accepted": true,
-  "selectionBackupImportAccepted": true,
+  "runtimeAccepted": true,
+  "printingAccepted": true,
+  "stateRoundtripAccepted": true,
   "publicAuthorized": false,
   "publicAccepted": false,
   "actualLearnerAccepted": false,
@@ -55,49 +44,42 @@
   "wholeOriginalAccepted": false,
   "wholeSubjectAccepted": false,
   "annualAccepted": false,
-  "localAppEvidence": {
-    "result": {
-      "path": "E:/gpt/Lotte & Lea/output/koordination-20261204/bio-falter-existing-theme-output/app-runtime-preparation/actual-main/result.json",
-      "bytes": 34723,
-      "sha256": "5158B8717EB908945079B7CE2C716A2E3CEFAC9AEEDE81933F4647A05B1C66D1"
-    },
-    "rootSight": {
-      "path": "E:/gpt/Lotte & Lea/output/koordination-20261204/bio-falter-existing-theme-output/app-runtime-preparation/root-actual-main-sight.json",
-      "bytes": 4896,
-      "sha256": "A19AB86952BDCF2312949D902B068ADD93040EC656A100196017D66B5E4E8454"
-    },
-    "process": {
-      "path": "E:/gpt/Lotte & Lea/output/koordination-20261204/bio-falter-existing-theme-output/app-runtime-preparation/actual-main/actual-node-process.json",
-      "bytes": 1430,
-      "sha256": "2B06DBEC19A12EBB7242D3E4FB17AE6C52A997B0DB39CC765FD4D2A5DF5CD0AE"
-    },
-    "review": {
-      "path": "E:/gpt/Lotte & Lea/output/koordination-20261204/bio-falter-existing-theme-output/actual-app-runtime-review/review.json",
-      "bytes": 1661,
-      "sha256": "0990AE5B30A2B1DE6C51264FF5678D51FF86E36364A4F561EA340BE92C690B68"
-    },
-    "reviewManifest": {
-      "path": "E:/gpt/Lotte & Lea/output/koordination-20261204/bio-falter-existing-theme-output/actual-app-runtime-review/manifest.json",
-      "bytes": 153509,
-      "sha256": "DD8CBF886F1FB19D0CC4D82C95BCC6D6CB3FC08DA67BFDE7AD1C6F1DD22C5838"
-    }
+  "localRoleAccepted": true,
+  "localStateAccepted": true,
+  "localA4Accepted": true,
+  "rootCandidateAdoption": {
+    "path": "E:/gpt/Lotte & Lea/output/koordination-20261204/en-friday-three-role-flags/root-candidate-adoption.json",
+    "bytes": 1189,
+    "sha256": "81AFADCAD34606E71D136711C763BE895044B8CCE7F79D2546F06FA2AD665378"
   },
-  "actualRuntime": {
-    "mainExit": 0,
-    "naturalWorkerExit": 0,
-    "signal": null,
-    "views": 8,
-    "textRectangles": 166,
-    "hitTests": 1494,
-    "appOverviewPages": 2,
-    "roleWorksheetsInherited": true,
-    "ownCleanupObserved": true,
-    "independentAppReviewAccepted": true,
-    "rootAppAdoptionAccepted": true
+  "rootLocalOutputAdoption": {
+    "path": "E:/gpt/Lotte & Lea/output/koordination-20261204/en-friday-three-role-flags/root-local-output-adoption.json",
+    "bytes": 1601,
+    "sha256": "8DC572643381F1CE96D1135C581327B97BB006E05D122B2DB6C928FEBC1A4E56"
   },
-  "localAppAdoption": {
-    "path": "E:/gpt/Lotte & Lea/output/koordination-20261204/bio-falter-existing-theme-output/root-local-app-output-adoption.json",
-    "bytes": 2867,
-    "sha256": "709206B44C916A7E7B800C2EBBC5B7BD33E30A7D6515C8744D40F5D661BAFAB7"
+  "localOutputReview": {
+    "path": "E:/gpt/Lotte & Lea/output/koordination-20261204/en-friday-three-role-flags/independent-actual-local-runtime-review/review.json",
+    "bytes": 5956,
+    "sha256": "93A458FC3210F9DE0D28C83D1714F9FE4F520A0AC4CF02AB5C38A4896BC98D76"
+  },
+  "localOutputReviewManifest": {
+    "path": "E:/gpt/Lotte & Lea/output/koordination-20261204/en-friday-three-role-flags/independent-actual-local-runtime-review/manifest.json",
+    "bytes": 130198,
+    "sha256": "EC97055C9579C020744B35F491BBD8DCAA41CA8E22A006501BD06E24E304B2A8"
+  },
+  "localActualScope": {
+    "mainRootTerminalExit": 0,
+    "mainWorkerExit": 0,
+    "sourceVersion": "2026.12.04-englisch-friday-rollen.1",
+    "roleTasks": 3,
+    "answerChecks": 21,
+    "childA4Pages": 2,
+    "adultA4Pages": 2,
+    "allFourPagesRootAndPeerSeen": true,
+    "wholeScrollAccepted": false,
+    "actualLearnerAccepted": false,
+    "physicalPrintAccepted": false,
+    "physicalDeviceAccepted": false,
+    "screenreaderAccepted": false
   }
 }

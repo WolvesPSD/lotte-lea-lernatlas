@@ -1,5 +1,5 @@
 window.LOTTE_CATALOG = {
-  "version": "2026.12.04-biologie-falter.1",
+  "version": "2026.12.04-englisch-friday-rollen.1",
   "status": "familienversion",
   "subjects": [
     {
@@ -9663,7 +9663,8 @@ window.LOTTE_CATALOG = {
             "1 point: four seats short at the lab if all 24 attend.",
             "1 point: one confirmed walk advantage, such as 30 places or provided materials.",
             "1 point: heavy-rain cancellation or unconfirmed backup as an open condition."
-          ]
+          ],
+          "adultOnlySolution": true
         },
         {
           "id": "en-friday-2",
@@ -9685,7 +9686,8 @@ window.LOTTE_CATALOG = {
             "1 point: useful question that does not assume an answer.",
             "1 point: understandable order and English; minor language errors without loss of meaning are not extra fact errors.",
             "1 point: polite closing. Equal wording and a shorter complete email count. One fact error is not deducted twice."
-          ]
+          ],
+          "adultOnlySolution": true
         },
         {
           "id": "en-friday-3",
@@ -9699,7 +9701,8 @@ window.LOTTE_CATALOG = {
             "1 point: rewrites the lab statement with 20 seats and a correct condition.",
             "1 point: identifies “definitely happen” as unsupported.",
             "1 point: rewrites the walk statement with the heavy-rain/open-decision condition."
-          ]
+          ],
+          "adultOnlySolution": true
         }
       ],
       "releaseEvidence": {

@@ -1,5 +1,5 @@
 window.LOTTE_CATALOG = {
-  "version": "2026.12.04-englisch-friday-rollen.1",
+  "version": "2026.12.04-geografie-stationsdiagramm.1",
   "status": "familienversion",
   "subjects": [
     {
@@ -29394,6 +29394,112 @@ window.LOTTE_CATALOG = {
       },
       "releaseEvidence": {
         "competencyRef": "Thüringer Biologie-Erprobungsfassung2026, PDF-S.2: Fachplan für Klasse7 ab2026/27. §2.1/§2.1.1.1, PDF-S.24–25: Ziele bis Ende Klasse8. Ein vorbereiteter schriftlicher Modellfall zu Falterkörperbau und Entwicklung mit Hilfekarte, eigener kartenbezogener Erklärung, getrenntem Modell und Rückmeldung. Der kurze Hüllenauftrag verbindet Außenskelett und enthaltenes Chitin am selben Gegenstand, ohne Zusatzpunkte. Keine vollständige Abdeckung des Bereichs, keine echte Entwicklungs-/Artenbeobachtung. Konkrete Schulfolge und MNT-Zuordnung offen; freiwilliger gestützter Klasse7-Vorgriff. Quellenstand25.10.2026 und spätere eng gebundene Teilprüfungen bleiben datiert; vollständige lokale Rollen-/A4-Ausgabe geprüft04.12.2026. Reale Verständlichkeit und Kinderhandlung nicht belegt.",
+        "checkedAt": "2026-12-04"
+      }
+    },
+    {
+      "id": "go-gm07-stationsdaten-diagramm",
+      "subjectId": "go",
+      "title": "Valley und Watnall: zwei Monate selbst darstellen",
+      "scope": "Freiwilliger schriftlicher Zeichenweg im Band7/8 mit Ziel Ende8. Reale Stationsnormalwerte1991–2020 für Januar/Juli, keine Jahreskurve. Ausdrückliche Klasse7-Geltungszelle2026/27 und Schulfolge offen.",
+      "levelStatus": "grade8-outlook",
+      "levelLabel": "Freiwilliger Vorgriff · Ziel Ende Klasse 8",
+      "schoolModes": [
+        "gymnasium"
+      ],
+      "released": true,
+      "materialOnly": true,
+      "tasks": [],
+      "practice": {
+        "outputMode": "paper-access-only",
+        "title": "Zu den getrennten Materialien",
+        "childNote": "Öffne zuerst das Kinderblatt. Wähle und zeichne dein eigenes Diagramm, prüfe es an der Tabelle. Die Hilfe erst nach deinem eigenen Versuch, die freiwillige Variante später verwenden.",
+        "childSteps": [],
+        "adultGuide": [],
+        "adultCriteria": [],
+        "childHandoutsNote": "Kinderblatt, Hilfe nach eigenem Versuch und spätere freiwillige Variante bleiben getrennt. Die Begleitung enthält Modelle und wird von der erwachsenen Person getrennt ausgegeben.",
+        "childHandoutsPrintNote": "Diese Übersicht ersetzt die Arbeitsblätter nicht. Kinderblatt separat öffnen und drucken; Hilfe erst nach eigenem Versuch, freiwillige Variante später.",
+        "childHandouts": [
+          {
+            "path": "assets/go-gm07-stationsdiagramm/kinder.html",
+            "label": "Kinderblatt · im Browser",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/go-gm07-stationsdiagramm/kinder.html"
+          },
+          {
+            "path": "assets/go-gm07-stationsdiagramm/kinder.pdf",
+            "label": "Kinderblatt · A4-PDF",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/go-gm07-stationsdiagramm/kinder.pdf"
+          },
+          {
+            "path": "assets/go-gm07-stationsdiagramm/hilfe.html",
+            "label": "Getrennte Hilfe nach eigenem Versuch · im Browser",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/go-gm07-stationsdiagramm/hilfe.html"
+          },
+          {
+            "path": "assets/go-gm07-stationsdiagramm/hilfe.pdf",
+            "label": "Getrennte Hilfe nach eigenem Versuch · A4-PDF",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/go-gm07-stationsdiagramm/hilfe.pdf"
+          },
+          {
+            "path": "assets/go-gm07-stationsdiagramm/variante.html",
+            "label": "Spätere freiwillige Variante · im Browser",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/go-gm07-stationsdiagramm/variante.html"
+          },
+          {
+            "path": "assets/go-gm07-stationsdiagramm/variante.pdf",
+            "label": "Spätere freiwillige Variante · A4-PDF",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/go-gm07-stationsdiagramm/variante.pdf"
+          }
+        ],
+        "adultNote": "Geben Sie das Kinderblatt zuerst aus. Hilfe nach eigenem Versuch, Variante später; die getrennte Begleitung enthält Modelle, Kriterien und Fehlerfeedback. 5+9+6=20 Grundpunkte, separate freiwillige Variante6.",
+        "handoutsNote": "Vier kanonische Rollen bleiben getrennt. Die Links bilden eine organisatorische Reihenfolge, keine technische Zugriffssperre.",
+        "handouts": [
+          {
+            "path": "assets/go-gm07-stationsdiagramm/kinder.html",
+            "label": "Kinderblatt · im Browser",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/go-gm07-stationsdiagramm/kinder.html"
+          },
+          {
+            "path": "assets/go-gm07-stationsdiagramm/kinder.pdf",
+            "label": "Kinderblatt · A4-PDF",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/go-gm07-stationsdiagramm/kinder.pdf"
+          },
+          {
+            "path": "assets/go-gm07-stationsdiagramm/hilfe.html",
+            "label": "Getrennte Hilfe nach eigenem Versuch · im Browser",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/go-gm07-stationsdiagramm/hilfe.html"
+          },
+          {
+            "path": "assets/go-gm07-stationsdiagramm/hilfe.pdf",
+            "label": "Getrennte Hilfe nach eigenem Versuch · A4-PDF",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/go-gm07-stationsdiagramm/hilfe.pdf"
+          },
+          {
+            "path": "assets/go-gm07-stationsdiagramm/variante.html",
+            "label": "Spätere freiwillige Variante · im Browser",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/go-gm07-stationsdiagramm/variante.html"
+          },
+          {
+            "path": "assets/go-gm07-stationsdiagramm/variante.pdf",
+            "label": "Spätere freiwillige Variante · A4-PDF",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/go-gm07-stationsdiagramm/variante.pdf"
+          },
+          {
+            "path": "assets/go-gm07-stationsdiagramm/begleitung.html",
+            "label": "Getrennte Begleitung · im Browser",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/go-gm07-stationsdiagramm/begleitung.html"
+          },
+          {
+            "path": "assets/go-gm07-stationsdiagramm/begleitung.pdf",
+            "label": "Getrennte Begleitung · A4-PDF",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/go-gm07-stationsdiagramm/begleitung.pdf"
+          }
+        ],
+        "printAdultNote": "Kinderblatt, Hilfe, spätere Variante und Begleitung separat drucken und passend zur Phase aushändigen. Diese Materialübersicht enthält keine Modellantworten.",
+        "printAdultHandoutsNote": "Kinderblatt · im Browser: https://wolvespsd.github.io/lotte-lea-lernatlas/assets/go-gm07-stationsdiagramm/kinder.html · Kinderblatt · A4-PDF: https://wolvespsd.github.io/lotte-lea-lernatlas/assets/go-gm07-stationsdiagramm/kinder.pdf · Getrennte Hilfe nach eigenem Versuch · im Browser: https://wolvespsd.github.io/lotte-lea-lernatlas/assets/go-gm07-stationsdiagramm/hilfe.html · Getrennte Hilfe nach eigenem Versuch · A4-PDF: https://wolvespsd.github.io/lotte-lea-lernatlas/assets/go-gm07-stationsdiagramm/hilfe.pdf · Spätere freiwillige Variante · im Browser: https://wolvespsd.github.io/lotte-lea-lernatlas/assets/go-gm07-stationsdiagramm/variante.html · Spätere freiwillige Variante · A4-PDF: https://wolvespsd.github.io/lotte-lea-lernatlas/assets/go-gm07-stationsdiagramm/variante.pdf · Getrennte Begleitung · im Browser: https://wolvespsd.github.io/lotte-lea-lernatlas/assets/go-gm07-stationsdiagramm/begleitung.html · Getrennte Begleitung · A4-PDF: https://wolvespsd.github.io/lotte-lea-lernatlas/assets/go-gm07-stationsdiagramm/begleitung.pdf"
+      },
+      "releaseEvidence": {
+        "competencyRef": "Thüringer Lehrplan Geografie Gymnasium 2012, vorliegende Fassung 2013, § 2.2 Methodenkompetenz siebter Elternstrich, PDF 16 / Druck 18: „Daten in eine geeignete Diagrammform umsetzen“. Begrenzter vorbereiteter Fall mit eigener Formwahl / Zeichnung und vier Wert-Gegenprobe an realen Valley / Watnall-Jan / Jul-Normalwerten 1991–2020; unabhängige vorhandene Quellen-/Materialbelege vom 02.12.2026 und Rootmaterialannahme 04.12.2026 wiederverwendet. Keine ganze G-M07-/Jahresannahme; Klasse 7 nur Kontinuitätsinferenz, konkrete 2026/27 Zelle / Schulfolge offen.",
         "checkedAt": "2026-12-04"
       }
     }

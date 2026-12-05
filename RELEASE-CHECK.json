@@ -1,85 +1,91 @@
 {
-  "status": "FINAL_EN_FRIDAY_LOCAL_ROLES_STATE_AND_A4_ACCEPTED_PENDING_PUBLIC",
-  "version": "2026.12.04-englisch-friday-rollen.1",
-  "releaseVersion": "2026.12.04-englisch-friday-rollen.1",
+  "status": "FINAL_GM07_LOCAL_GATES_ACCEPTED_PENDING_FINAL_CANDIDATE_REVIEW_AND_PUBLIC_AUTHORIZATION",
+  "version": "2026.12.04-geografie-stationsdiagramm.1",
+  "releaseVersion": "2026.12.04-geografie-stationsdiagramm.1",
   "metadataDate": "2026-12-04",
-  "files": 232,
+  "files": 240,
   "catalogSubjects": 16,
-  "catalogTopics": 269,
+  "catalogTopics": 270,
   "catalogTaskObjects": 1104,
-  "parentCommit": "e11ba9345bf46c08a47c6ff1626090588cd8f598",
-  "parentTree": "9bd1ae2c41ce231f5a000efd6eb594ebd6b9e554",
-  "topicId": "en-friday-activity-email",
-  "delta": "Only adultOnlySolution=true on existing tasks A/B/C; all learning content/rubrics/24 formative points unchanged.",
-  "points": [
-    4,
-    16,
-    4
-  ],
-  "staticContractAdoption": {
-    "path": "E:/gpt/Lotte & Lea/output/koordination-20261204/en-friday-three-role-flags/root-static-contract-adoption.json",
-    "bytes": 1095,
-    "sha256": "62472EA3776FDBD8B5DACD186B7B4A3313E2318469BA2EF50CBCB8B461587E9E"
+  "parentCommit": "655475a9fecc6130c3ac1bd0e4f968582f418037",
+  "parentTree": "b3f969e6903150178e095f5fd8f6eb20c03c0137",
+  "topicId": "go-gm07-stationsdaten-diagramm",
+  "points": {
+    "basePaper": 20,
+    "voluntaryPaper": 6,
+    "newAppTaskObjects": 0
   },
   "previousPublicPin": {
-    "path": "E:/gpt/Lotte & Lea/output/koordination-20261204/en-friday-three-role-flags/candidate-preparation/before/source-pin.bin",
-    "bytes": 89221,
-    "sha256": "966EA9107B498EFF5BDCDB8DC18CBC41BA7C4BC8C920C52C55F53AF6939D609A"
+    "path": "E:/gpt/Lotte & Lea/output/koordination-20261204/go-gm07-existing-stations-output/app-candidate-preparation/before/source-pin.bin",
+    "bytes": 92390,
+    "sha256": "A4FECC933DA545DB731B5B94C19C790FE0B3E73BF1401FE5A230E586C0ED0DA6"
   },
   "previousReleaseCheck": {
-    "path": "E:/gpt/Lotte & Lea/app/output/release-candidate-bio-falter-20261204-final/RELEASE-CHECK.json",
-    "bytes": 4340,
-    "sha256": "6577D80ECEA0471DDF4DA63F38B24DD51555B02AD9FB6E49921D032C6A4D7E56"
+    "path": "E:/gpt/Lotte & Lea/output/koordination-20261204/go-gm07-existing-stations-output/app-candidate-preparation/before/RELEASE-CHECK.json",
+    "bytes": 3415,
+    "sha256": "77AEB8CCE7C81CB3EDBABC4DE0B76D5494688BB101C254CE94F4152EA717DA9C"
   },
-  "rendererUnchanged": true,
-  "stylesUnchanged": true,
+  "rootIntegrationAdoption": {
+    "path": "E:/gpt/Lotte & Lea/output/koordination-20261204/go-gm07-existing-stations-output/root-integration-contract-adoption.json",
+    "bytes": 1756,
+    "sha256": "3F7A0293062D101BEEC6144A53AA02140810A44BEB5A1A8E2D42398904FBF16A"
+  },
+  "rootRoleA4Adoption": {
+    "path": "E:/gpt/Lotte & Lea/output/koordination-20261204/go-gm07-existing-stations-output/root-four-role-a4-adoption.json",
+    "bytes": 5215,
+    "sha256": "6F8B53CF16844F06FE60AF21D6A59C3402942DB444C931B1F4C4E5C3E05DBE99"
+  },
+  "roleHtmlAndFourA4Accepted": true,
+  "originalFourRoleMainExit": 1,
+  "adultOnlyCorrectionExit": 0,
+  "combinedMainExitZeroClaimed": false,
   "candidateAccepted": true,
-  "runtimeAccepted": true,
-  "printingAccepted": true,
-  "stateRoundtripAccepted": true,
+  "appRuntimeAccepted": true,
+  "appA4Accepted": true,
+  "selectionBackupImportAccepted": true,
   "publicAuthorized": false,
   "publicAccepted": false,
-  "actualLearnerAccepted": false,
   "physicalPrintAccepted": false,
-  "wholeOriginalAccepted": false,
+  "actualLearnerAccepted": false,
+  "wholeGM07Accepted": false,
   "wholeSubjectAccepted": false,
   "annualAccepted": false,
-  "localRoleAccepted": true,
-  "localStateAccepted": true,
-  "localA4Accepted": true,
-  "rootCandidateAdoption": {
-    "path": "E:/gpt/Lotte & Lea/output/koordination-20261204/en-friday-three-role-flags/root-candidate-adoption.json",
-    "bytes": 1189,
-    "sha256": "81AFADCAD34606E71D136711C763BE895044B8CCE7F79D2546F06FA2AD665378"
-  },
-  "rootLocalOutputAdoption": {
-    "path": "E:/gpt/Lotte & Lea/output/koordination-20261204/en-friday-three-role-flags/root-local-output-adoption.json",
-    "bytes": 1601,
-    "sha256": "8DC572643381F1CE96D1135C581327B97BB006E05D122B2DB6C928FEBC1A4E56"
-  },
-  "localOutputReview": {
-    "path": "E:/gpt/Lotte & Lea/output/koordination-20261204/en-friday-three-role-flags/independent-actual-local-runtime-review/review.json",
-    "bytes": 5956,
-    "sha256": "93A458FC3210F9DE0D28C83D1714F9FE4F520A0AC4CF02AB5C38A4896BC98D76"
-  },
-  "localOutputReviewManifest": {
-    "path": "E:/gpt/Lotte & Lea/output/koordination-20261204/en-friday-three-role-flags/independent-actual-local-runtime-review/manifest.json",
-    "bytes": 130198,
-    "sha256": "EC97055C9579C020744B35F491BBD8DCAA41CA8E22A006501BD06E24E304B2A8"
-  },
-  "localActualScope": {
-    "mainRootTerminalExit": 0,
-    "mainWorkerExit": 0,
-    "sourceVersion": "2026.12.04-englisch-friday-rollen.1",
-    "roleTasks": 3,
-    "answerChecks": 21,
-    "childA4Pages": 2,
-    "adultA4Pages": 2,
-    "allFourPagesRootAndPeerSeen": true,
-    "wholeScrollAccepted": false,
-    "actualLearnerAccepted": false,
-    "physicalPrintAccepted": false,
-    "physicalDeviceAccepted": false,
-    "screenreaderAccepted": false
+  "responsiveContractGateAccepted": true,
+  "rootAcceptedLocalGates": {
+    "candidate": {
+      "path": "E:/gpt/Lotte & Lea/output/koordination-20261204/go-gm07-existing-stations-output/root-actual-app-candidate-adoption.json",
+      "bytes": 2608,
+      "sha256": "ADFC68822198DFE6B89324F12AF342C80A5547D1DDA6268C521DCD04EE350E7F"
+    },
+    "sourceReadability": {
+      "path": "E:/gpt/Lotte & Lea/output/koordination-20261204/go-gm07-existing-stations-output/root-source-readability-f1-adoption.json",
+      "bytes": 2956,
+      "sha256": "80E724E1E1B4AE7D2CD4EBB99A5E1967DF6DC4F9870948BBF407105AD8328434"
+    },
+    "roleA4": {
+      "path": "E:/gpt/Lotte & Lea/output/koordination-20261204/go-gm07-existing-stations-output/root-four-role-a4-adoption.json",
+      "bytes": 5215,
+      "sha256": "6F8B53CF16844F06FE60AF21D6A59C3402942DB444C931B1F4C4E5C3E05DBE99"
+    },
+    "roleAssets": {
+      "path": "E:/gpt/Lotte & Lea/output/koordination-20261204/go-gm07-existing-stations-output/root-role-assets-adoption.json",
+      "bytes": 2356,
+      "sha256": "5BD76F401536B94AECF251AC9F2188078A0E3EB80EB4520E29BAB3F05F343C3F"
+    },
+    "state": {
+      "path": "E:/gpt/Lotte & Lea/output/koordination-20261204/go-gm07-existing-stations-output/root-state-roundtrip-adoption.json",
+      "bytes": 2716,
+      "sha256": "D20DB7648804092A755FA7D6026F089FDC85796120BDA2D6065C491935A88070"
+    },
+    "appA4": {
+      "path": "E:/gpt/Lotte & Lea/output/koordination-20261204/go-gm07-existing-stations-output/root-app-print-adoption.json",
+      "bytes": 3556,
+      "sha256": "13D47874B50B5BBBD8108806CFB36F9EC414A7494EA59AC9070FA4A8D2A001D2"
+    },
+    "responsive": {
+      "path": "E:/gpt/Lotte & Lea/output/koordination-20261204/go-gm07-existing-stations-output/root-responsive-completion-adoption.json",
+      "bytes": 2618,
+      "sha256": "3B35E97E490FAA116C0525A77DBD5C8A82A5ADB4F2EA34125B2B8D07C43B17B8"
+    }
   }
 }

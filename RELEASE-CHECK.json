@@ -1,59 +1,109 @@
 {
-  "version": "2026.12.05-grundschule1-farbe.1",
-  "status": "LOCAL_SCOPED_GS1_OUTPUT_CONTEXT_STATE_RESPONSIVE_ACCEPTED_PENDING_PUBLICATION",
-  "parentVersion": "2026.12.04-geografie-stationsdiagramm.1",
-  "rootImplementationStart": {
-    "path": "E:/gpt/Lotte & Lea/output/koordination-20261205/gs1-ku-p180-structure-contract-preparation/root-contract-adoption-and-isolated-implementation-start.json",
-    "bytes": 3666,
-    "sha256": "2ED81FD683D192265B99EF33B5A36F12ACF60780DEE22A74C02485D4A15AF6F4"
+  "status": "ISOLATED_ES6_FUNDBUERO_FINAL_LOCAL_OUTPUT_ACCEPTED_PENDING_FINAL_METADATA_REVIEW",
+  "version": "2026.12.05-spanisch-fundbuero.1",
+  "parentVersion": "2026.12.05-grundschule1-farbe.1",
+  "parentCommit": "e4c05e8b25443c4e5834766bf4ae080af6da719b",
+  "parentTree": "08167488a666d0d35dbfffd3dd187438c9be884e",
+  "metadataDate": "2026-12-05",
+  "rootMaterialAdoption": {
+    "path": "E:/gpt/Lotte & Lea/output/koordination-20261205/existing-four-case-root-intake/root-fundbuero-v3-adoption.json",
+    "bytes": 2768,
+    "sha256": "94118002AE98D8F55418ECE4B911226DC6FAA9ED628CC622B963E09A7D1486C1"
   },
-  "constructionTestEnable": {
-    "topicId": "ku-gs1-farbe-veraendern",
+  "sourceTopicV3": {
+    "path": "E:/gpt/Lotte & Lea/output/fachchats-20261201/es/fundbuero-transfer-role-completeness-v2-20261205/delta-v3/topic-proposed.json",
+    "bytes": 13736,
+    "sha256": "2472F0557CDCC38BD32F1F970C04CD22C396DA72996E50C81904B086CD9C8A60"
+  },
+  "supportUnchanged": {
+    "path": "E:/gpt/Lotte & Lea/output/fachchats-20261201/es/fundbuero-transfer-role-completeness-v2-20261205/delta-v3/support-unchanged.json",
+    "bytes": 2116,
+    "sha256": "53F49EB54A4BB60D71FA94959392AD69D7266A9AB5FF3C05C7DC8DE287321FB0"
+  },
+  "topicId": "es6-fundbuero-kongruenz",
+  "constructionEnable": {
     "released": true,
-    "draftOnly": false,
-    "reason": "Exactly selected topic enabled inside isolated unpublished candidate for actual upcoming tests; no authorization to publish."
+    "onlyInsideIsolatedCandidate": true
   },
-  "sourceRoleMaterialScope": "Exact prepared P180-F1 roles and limited first GS1 context accepted locally; real child/paint/device/whole-subject/year evidence remains open.",
+  "historicalLanguageCheckedAt": "2026-11-17",
+  "sourceEditionId": "es-2026",
+  "scope": "Exactly supported written Class6 second-language 2026/27 subsection: noun singular/plural, selected definite article and adjective gender/number; A-D20 plus later6, adult models after own attempt, five existing task models and seven feedback rows. No whole grammar system, individual school sequence or Class7 coverage.",
+  "inventory": {
+    "files": 243,
+    "subjects": 17,
+    "topics": 272,
+    "tasks": 1109,
+    "es6Offers": 5,
+    "notAnnualCoverage": true
+  },
   "gates": {
+    "preparedMaterialAccepted": true,
     "candidateStaticAccepted": true,
-    "roleOutputAccepted": true,
-    "contextRuntimeAccepted": true,
-    "storageRuntimeAccepted": true,
-    "printAccepted": true,
-    "responsiveAccepted": true,
+    "roleRuntimeAccepted": true,
+    "printingAccepted": true,
+    "stateImportAccepted": true,
     "publicAuthorized": false,
     "publicAccepted": false,
     "pinAccepted": false,
-    "deviceAccepted": false,
     "actualChildAccepted": false,
-    "physicalPaintAccepted": false,
+    "physicalPrintAccepted": false,
     "wholeSubjectAccepted": false,
     "annualAccepted": false
   },
-  "inventory": {
-    "topics": 271,
-    "subjects": 17,
-    "tasks": 1104,
-    "files": 243
+  "previousReleaseCheck": {
+    "path": "E:/gpt/Lotte & Lea/app/output/release-candidate-gs1-ku-p180-20261205-final-v5/RELEASE-CHECK.json",
+    "bytes": 2551,
+    "sha256": "8F6F6FB4BF0D42745C1911E143C8C6C1FA2BD1519DBCF4589BDD014CA0B4C68C"
   },
-  "history": {
-    "previousReleaseCheck": {
-      "path": "E:/gpt/Lotte & Lea/app/output/release-candidate-go-gm07-stationsdiagramm-20261204-final-v3/RELEASE-CHECK.json",
-      "bytes": 4101,
-      "sha256": "93C11DCEC8092883A90FBA304875169294761600F61340866C6A060914ED6DE2"
+  "historyNote": "Earlier GS1 acceptance remains in its original exact evidence, not reused as Fundbuero runtime success.",
+  "localOutputEvidence": {
+    "rootAdoption": {
+      "path": "E:/gpt/Lotte & Lea/output/koordination-20261205/es6-fundbuero-existing-output-preparation/runtime-v3-remaining-output-preparation/root-local-output-adoption.json",
+      "bytes": 2903,
+      "sha256": "D2FB337092C621B9E204A2D1C83A79CE5E995C17E1DEBDE5C98267DAF0B71D15"
     },
-    "previousReleaseCheckSha256": "93C11DCEC8092883A90FBA304875169294761600F61340866C6A060914ED6DE2"
+    "review": {
+      "path": "E:\\gpt\\Lotte & Lea\\output\\koordination-20261205\\es6-fundbuero-existing-output-preparation\\runtime-v3-remaining-output-preparation\\independent-actual-local-output-review\\review.json",
+      "bytes": 1591,
+      "sha256": "5EFD3124665026851C0A471376AB6A843AF9C893E5A4BBD7528AF953AE025043"
+    },
+    "independentManifest": {
+      "path": "E:\\gpt\\Lotte & Lea\\output\\koordination-20261205\\es6-fundbuero-existing-output-preparation\\runtime-v3-remaining-output-preparation\\independent-actual-local-output-review\\final-manifest.json",
+      "bytes": 189677,
+      "sha256": "0BC7CE5E1E2B1F11515E0329451BF6DE6523BB75B9F55E5622552B625F6B9E2A"
+    },
+    "result": {
+      "path": "E:/gpt/Lotte & Lea/output/koordination-20261205/es6-fundbuero-existing-output-preparation/runtime-v3-remaining-output-preparation/actual-tail/result.json",
+      "bytes": 28351,
+      "sha256": "B3F13A2EF5F203154215596C9AA3190CA04A7D3A3E076E04DD348B9F470189AA"
+    },
+    "rootPageAndNativeObservation": {
+      "path": "E:\\gpt\\Lotte & Lea\\output\\koordination-20261205\\es6-fundbuero-existing-output-preparation\\runtime-v3-remaining-output-preparation\\actual-tail\\root-native-and-page-observation.json",
+      "bytes": 5729,
+      "sha256": "CC17256FFCDEE2D4683B40FBE3FB324157EA3D717FB212841E8E280AEE09B5DD"
+    },
+    "acceptedCandidateManifest": {
+      "path": "E:/gpt/Lotte & Lea/output/koordination-20261205/es6-fundbuero-existing-output-preparation/source-screen-wrap-v3-preparation/actual-build/candidate-manifest.json",
+      "bytes": 81959,
+      "sha256": "76E2D158E4431C09D1CFC3CC4C961D72CF832F08B98E161D4B017B0F8D386D87"
+    },
+    "scope": "Exactly supported written Class6 second-language Fundbuero20+later6. Five task models/seven feedback rows; actual local source, role, phase, print and synthetic state scope only.",
+    "localGates": {
+      "roles": true,
+      "phase": true,
+      "sourceDisplay": true,
+      "printing": true,
+      "syntheticBackupImportReload": true
+    },
+    "actualV3TailExit": 0,
+    "historicalWholeMainExit0Claimed": false,
+    "printOutputs": 3,
+    "printPages": 10,
+    "freshSourceCases": 5,
+    "sourceTextRects": 167,
+    "sourceOwnHits": 1503,
+    "historicalMappedGroups": 15,
+    "limits": "Actual local scoped roles/phase/source/printing/synthetic state; no physical/device/learner/whole-subject/year/public or Pin acceptance."
   },
-  "localGateEvidenceCandidate": {
-    "path": "E:/gpt/Lotte & Lea/output/koordination-20261205/gs1-final-context-help-and-metadata-build-preparation/candidate-manifest.json",
-    "bytes": 81801,
-    "sha256": "A7C5F6A4F671DB0C2F882DA6D35C2F4571FBF28895EDC4775BF8863B41C8A19F"
-  },
-  "localRootScopeAdoption": {
-    "path": "E:/gpt/Lotte & Lea/output/koordination-20261205/gs1-scoped-local-aggregate-and-final-release/root-scoped-local-adoption.json",
-    "bytes": 4547,
-    "sha256": "19EC1B93CDE89646B6C51B316A00393B5BCDB1089AAAB3402B9B43F6817BFC9C"
-  },
-  "constructionTestEnableIsHistorical": true,
-  "publicationOutcomeRecordedSeparately": true
+  "finalMetadataReviewAccepted": false
 }

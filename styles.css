@@ -591,3 +591,5 @@ body[data-print-mode^="child"] #print-surface .print-topic:has(.print-task[data-
 
 /* Context-controlled static MBI cards: explicit hidden cascade, no global hidden change. */
 #mbi-cards-home[hidden],#mbi-cards-adult[hidden]{display:none!important}
+
+@media screen{#parent-source-list .source-detail li{overflow-wrap:anywhere}}

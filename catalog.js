@@ -1,5 +1,5 @@
 window.LOTTE_CATALOG = {
-  "version": "2026.12.05-grundschule1-farbe.1",
+  "version": "2026.12.05-spanisch-fundbuero.1",
   "status": "familienversion",
   "subjects": [
     {
@@ -29575,6 +29575,141 @@ window.LOTTE_CATALOG = {
         ],
         "handoutsNote": "Kinderkarte und Hilfe passend aushändigen; Begleitung mit erfundenem Modell organisatorisch getrennt halten.",
         "printAdultHandoutsNote": "Drei getrennte HTML-Karten: Kinderkarte zuerst; Hilfe freiwillig; Begleitung mit erfundenem Modell nach dem eigenen Versuch. Die Übersicht ist keine beobachtete Leistung oder zweite Punkteskala. https://wolvespsd.github.io/lotte-lea-lernatlas/assets/gs1-ku-farbe/kinder.html · https://wolvespsd.github.io/lotte-lea-lernatlas/assets/gs1-ku-farbe/hilfe.html · https://wolvespsd.github.io/lotte-lea-lernatlas/assets/gs1-ku-farbe/begleitung.html"
+      }
+    },
+    {
+      "id": "es6-fundbuero-kongruenz",
+      "subjectId": "es",
+      "title": "Objetos perdidos · passende Beschriftungen wählen",
+      "schoolModes": [
+        "gymnasium-6"
+      ],
+      "levelStatus": "grade6",
+      "released": true,
+      "scope": "Eng angenommener vorbereiteter, freiwilliger stark gestützter schriftlicher Teilweg (Materialentscheid vom 05.12.2026): Gymnasium Klasse6, Spanisch als zweite Fremdsprache ab2026/27. Erprobungsfassung2026 §2.5, S46–47, ausgewählte Nomenzahl/bestimmte Artikel und Adjektivgenus/-zahl. Sechs Nomen und rojo/azul; kein ganzes Artikel-/Kongruenzsystem. Lehrkraftauswahl produktiver/rezeptiver Mittel, Schulbelegung und Reihenfolge offen. Keine Klasse7-Abdeckung. Historische Materialherleitung: Spanischentwurf2025/PDF19, Einführungsbezug2025/26; RAE/ASALE DPD2 concordancia1.a und plural1.1/1.7.a sowie DLE24 azul am17.11.2026 geprüft. Kein neuer Sprachquellenabruf.",
+      "prerequisite": "Alle Fundstücke sind erfunden. Keine eigenen Verluste, Namen oder Sachen nötig. Die Wörterhilfe darfst du nutzen; nur kurze Wortgruppen, keine ganzen spanischen Sätze verlangt. Dieser schriftliche Weg setzt keine Aufnahme voraus und prüft weder Hören noch Sprechen.",
+      "introduction": "In einem erfundenen Fundbüro helfen genaue Beschriftungen beim Unterscheiden. In den spanischen Beschriftungen verwendest du das passende Wort für „der/die/das“ oder „die“ in der Mehrzahl; die Einzelaufträge sagen dir, was du ergänzen oder erklären sollst. Vier Hauptaufträge mit 4 + 4 + 6 + 6 = 20 Kriterienpunkten; danach 6 getrennte Transferpunkte. Gemeinsam manuell besprechen, keine automatische Sprachbewertung oder Schulnote.",
+      "cardsHeading": "Wörter und Formen für diesen schriftlichen Auftrag",
+      "sourceCards": [
+        {
+          "title": "el libro / los libros",
+          "text": "das Buch / die Bücher; spanisch grammatisch männlich"
+        },
+        {
+          "title": "la mochila / las mochilas",
+          "text": "der Rucksack / die Rucksäcke; spanisch grammatisch weiblich"
+        },
+        {
+          "title": "rojo / roja / rojos / rojas",
+          "text": "rot; die passende Form hängt hier vom spanischen Nomen ab"
+        },
+        {
+          "title": "azul / azules",
+          "text": "blau; azul in der Einzahl bei beiden Geschlechtern, azules in der Mehrzahl"
+        },
+        {
+          "title": "Formenhilfe",
+          "text": "In diesen Wortgruppen passen Artikel und Farbadjektiv zum spanischen Nomen. Bei rojo unterscheiden wir männlich/weiblich und Einzahl/Mehrzahl. Bei azul ist die Einzahl für beide Geschlechter gleich; die Mehrzahl ist azules. Das grammatische Geschlecht des deutschen Übersetzungswortes entscheidet nicht über die spanische Form. Dies ist keine Regel für alle spanischen Adjektive oder Farbnamen."
+        }
+      ],
+      "stagedUpdate": {
+        "kind": "variant",
+        "mainTaskCount": 4,
+        "mainLabel": "A–D",
+        "childPrintAfterUnlock": true,
+        "buttonLabel": "A–D festhalten und neue Fundstücke öffnen",
+        "text": "NEUE ERFUNDENE FUNDSTÜCKE NACH A–D\nla carpeta / las carpetas = die Mappe / die Mappen, spanisch weiblich. El cuaderno / los cuadernos = das Heft / die Hefte, spanisch männlich. Die Farbformen und Formenhilfe vom Hauptblatt darfst du weiter nutzen.",
+        "printNote": "Die neue Fundstückkarte folgt auf die vier Hauptaufgaben; sechs Transferpunkte getrennt halten."
+      },
+      "tasks": [
+        {
+          "id": "es6-fundbuero-1",
+          "kind": "reflection",
+          "points": 4,
+          "adultOnlySolution": true,
+          "writingLines": 8,
+          "inputRows": 6,
+          "prompt": "A · 1. el libro rojo\n2. la mochila roja\n3. los libros azules\n4. las mochilas azules\n\nNotiere zu jeder Beschriftung auf Deutsch Gegenstand, Farbe und Einzahl oder Mehrzahl. Je vollständiger Bedeutung 1 Punkt. Du musst die Zahl der Gegenstände in der Mehrzahl nicht erraten.",
+          "sample": "1. das rote Buch, Einzahl;\n2. der rote Rucksack, Einzahl;\n3. die blauen Bücher, Mehrzahl;\n4. die blauen Rucksäcke, Mehrzahl.\n\nJe 1 Punkt für Gegenstand, Farbe und Zahl gemeinsam richtig. „Ein rotes Buch“ beziehungsweise „mehrere blaue Bücher“ ist als Sinnwiedergabe in A gleichwertig, da hier nicht die Übersetzung des Artikels einzeln geprüft wird. In D und der Transferkarte wird dagegen ausdrücklich eine bestimmte spanische Wortgruppe verlangt. Eine genaue Anzahl in der Mehrzahl ist nicht verlangt und aus den Beschriftungen nicht belegt. Zusätzliche erfundene Zahlen als unbelegt besprechen, keine neue Mengenaufgabe daraus machen.",
+          "criteria": [
+            "Vier vollständige Bedeutungen je 1; Gegenstand, Farbe und Einzahl/Mehrzahl gemeinsam. Keine genaue Mehrzahlmenge verlangt."
+          ],
+          "hint": "Nutze die Wörterhilfe und unterscheide eine einzelne Sache von mehreren."
+        },
+        {
+          "id": "es6-fundbuero-2",
+          "kind": "reflection",
+          "points": 4,
+          "adultOnlySolution": true,
+          "writingLines": 8,
+          "inputRows": 6,
+          "prompt": "B · Ergänze jeweils genau ein Farbadjektiv in passender Form. Die gewünschte Farbe steht in Klammern.\n\n1. los libros ___ (rot)\n2. la mochila ___ (blau)\n3. las mochilas ___ (rot)\n4. el libro ___ (blau)\n\nJe passende Form 1 Punkt. Nutze die Wörterhilfe; ihre Formen müssen nicht auswendig bekannt sein.",
+          "sample": "1. los libros rojos;\n2. la mochila azul;\n3. las mochilas rojas;\n4. el libro azul.\n\nJe richtige eingesetzte Form 1 Punkt. Andere Reihenfolge nur anerkennen, wenn die Zuordnung ausdrücklich erkennbar ist. Für azul gibt es hier keine feminine Form azula. Die Formenwahl bezieht sich auf die Nominalgruppe, nicht auf das Geschlecht einer Person.",
+          "criteria": [
+            "Vier passende Farbformen je 1."
+          ],
+          "hint": "Suche erst das spanische Nomen und seine Zahl, dann die passende Farbform."
+        },
+        {
+          "id": "es6-fundbuero-3",
+          "kind": "reflection",
+          "points": 6,
+          "adultOnlySolution": true,
+          "writingLines": 12,
+          "inputRows": 10,
+          "prompt": "C · Es sind mehrere rote Rucksäcke und mehrere blaue Bücher gemeint. Die folgenden Beschriftungen passen noch nicht:\n\n1. las mochila rojos\n2. los libros azul\n\nSchreibe jede ganze Wortgruppe richtig. Nenne jeweils ausdrücklich, welche Form oder Formen du geändert hast, und begründe mit dem spanischen Nomen und Einzahl/Mehrzahl, weshalb die Änderung nötig ist. Je Fall: richtige Gesamtgruppe 1, konkrete Änderung benannt 1, passende grammatische Begründung 1.",
+          "sample": "1. las mochilas rojas. Änderungen: mochila → mochilas, rojos → rojas. Grund: Das spanische Nomen mochila ist weiblich; mehrere Rucksäcke verlangen Mehrzahl, daher passen las, mochilas und rojas zusammen. Gesamtgruppe 1; beide tatsächlichen Änderungen benannt 1; begründeter Bezug auf weibliches Nomen und Mehrzahl 1. Nur eine der zwei Änderungen benannt: den Änderungspunkt noch nicht vergeben, gezielt nachfragen.\n2. los libros azules. Änderung: azul → azules. Grund: libros steht in der Mehrzahl; das Farbadjektiv bekommt hier die Mehrzahlform azules. Gesamtgruppe 1; tatsächliche Änderung benannt 1; passender Zahlbezug 1. Azul unterscheidet hier im Singular keine männliche/weibliche Form; eine zusätzliche Behauptung „männlich macht azules“ ist falsch.\n\nGleichwertige deutsche Erklärungen zulassen. Eine korrekte Abschrift allein erreicht jeweils nur den Gruppenpunkt, nicht automatisch Änderung und Begründung.",
+          "criteria": [
+            "Je Fall Gesamtgruppe 1, konkrete Änderung(en) 1, passende grammatische Begründung 1; zusammen 6."
+          ],
+          "hint": "Vergleiche jede Wortgruppe mit dem gemeinten Fundstück. Benenne Änderungen und ihren Grund."
+        },
+        {
+          "id": "es6-fundbuero-4",
+          "kind": "reflection",
+          "points": 6,
+          "adultOnlySolution": true,
+          "writingLines": 10,
+          "inputRows": 8,
+          "prompt": "D · Neue Wörterhilfe: el estuche / los estuches = das Mäppchen (Etui) / die Mäppchen, spanisch männlich; la regla / las reglas = das Lineal / die Lineale, spanisch weiblich.\n\nSchreibe je eine bestimmte spanische Wortgruppe für:\n\n1. die blauen Lineale\n2. das rote Mäppchen, genau eines\n\nKontrolliere bei jedem Auftrag Artikel, Nomen und Farbadjektiv. Je Auftrag 3 Punkte: passender Artikel 1, passende Nomenform 1, passende Adjektivform 1. Die Wörterhilfe darfst du nutzen. Eine eigene ganze spanische Satzkonstruktion ist nicht verlangt.",
+          "sample": "1. las reglas azules: las 1, reglas 1, azules 1.\n2. el estuche rojo: el 1, estuche 1, rojo 1.\n\nEin Zusatzsatz wird nicht verlangt und nicht zusätzlich bewertet. Das deutsche „Rucksack“ ist männlich; das spanische mochila ist weiblich. Eine falsche Artikelwahl lässt die unabhängig richtigen Nomen- und Adjektivpunkte nicht automatisch entfallen. Derselbe frühere Fehler in B oder C wird nicht als zusätzlicher pauschaler Abzug verwendet; jeder Auftrag bewertet seine eigene Antwort.",
+          "criteria": [
+            "JeAuftrag Artikel 1, Nomenform 1, Adjektivform 1; zusammen 6."
+          ],
+          "hint": "Die neue Wörterhilfe nennt das spanische Geschlecht und beide Nomenformen; nutze sie statt des deutschen Artikels."
+        },
+        {
+          "id": "es6-fundbuero-transfer",
+          "kind": "reflection",
+          "points": 6,
+          "variant": true,
+          "adultOnlySolution": true,
+          "writingLines": 12,
+          "inputRows": 10,
+          "prompt": "Beschrifte zwei neue Fundstückgruppen mit je einer bestimmten spanischen Wortgruppe:\n\n1. die roten Mappen\n2. die blauen Hefte\n\nSchreibe zu jeder Wortgruppe einen kurzen deutschen Grund, der das spanische Nomen und die nötige Farbform verbindet. Je Fall: Artikel und Nomen zusammen richtig 1, Farbadjektiv richtig 1, passende Begründung 1. 2 × 3 = 6 Transferpunkte, getrennt von den 20 Hauptpunkten.\n\nDie neuen Nomen sind vorgegeben; dies ist kein Wortschatz-Gedächtnistest. Keine mündliche oder reale Fundbürohandlung wird beobachtet.",
+          "sample": "1. las carpetas rojas. Artikel und Nomen las carpetas 1; rojas 1; Grund mit weiblichem Nomen und Mehrzahl, deshalb passende Form rojas, 1.\n2. los cuadernos azules. Artikel und Nomen los cuadernos 1; azules 1; Grund mit Mehrzahl, deshalb azules bei diesem Adjektiv, 1.\n\nDie neue Wörterhilfe nennt Nomenformen und grammatisches Geschlecht. Sie gibt nicht die vollständigen gesuchten Beschriftungen vor. Keine zusätzliche Bewertung für auswendig gewusste Wörter oder Aussprache. 6 Punkte getrennt halten.",
+          "criteria": [
+            "Je Fall Artikel und Nomen zusammen 1, Farbform 1 und passende Begründung 1; 6 getrennte Transferpunkte, keine Aussprachewertung."
+          ]
+        }
+      ],
+      "sourceBindings": {
+        "wissen/recherche/spanisch-es6-fundbuero-kongruenz-kinderblatt-2026-11-17.md": "93D490C88A457C6C7F1661EE6B308E5C40AF62E2B49B727E3B4253F501947156",
+        "wissen/recherche/spanisch-es6-fundbuero-kongruenz-variante-2026-11-17.md": "00AF3F13911CD00A7E805F0E6D8372BF9A4AB5C61546B93B6F38E59F231D37A4",
+        "wissen/recherche/spanisch-es6-fundbuero-kongruenz-erwachsenenloesung-2026-11-17.md": "F7F96CBCA697CFCBBCA55CBFD90EE21D9100917FB01434858609772A7C0B01EB",
+        "wissen/recherche/spanisch-es6-fundbuero-kongruenz-quellen-2026-11-17.md": "FC27F365216D5B49634D7315EB547466CAAA389ABAD260F8B4ECE5D97C8C9084",
+        "wissen/recherche/spanisch-es6-fundbuero-kongruenz-qa-2026-11-17.md": "5A355E5D07515B19D1017CBED5197E1894BF560C3B145487CF3F289F38E74A90"
+      },
+      "releaseEvidence": {
+        "primaryLocalPdf": "output/koordination-20261201/recherche-r3-es2026-basis/Spanisch-2026-original.pdf",
+        "primarySha256": "657464AB048265E636F26D0048F96AAC53D3A8B7F5E9DEDD004D278859D972E1",
+        "primaryUrl": "https://www.schulportal-thueringen.de/tip/resources/medien/69181?dateiname=LP_Spanisch_GY_Erprobung_2026-11-13.pdf",
+        "competencyRef": "Erprobungsfassung2026 §2.5/S47: ES26-LG-M-2-1 (Nomen Singular/Plural), ausgewählter bestimmter Artikelanteil aus ES26-LG-M-2-2 und ES26-LG-M-3-1/-3-2 (Adjektivgenus und Singular/Plural). Rahmen für Erstbegegnung und die Auswahl sprachlicher Mittel durch die Lehrkraft: Seite 46. Voller vorhandener Fundbürofall A–D20 und spätere6 getrennt, nur gezeigte Muster. Keine spanische Indefinitartikelwahl oder Kontraktionen al/del damit belegt. Quellenzuordnung vom 04.12.2026 auf Basis der begrenzten unabhängigen P103/P104-Befunde; der bestehende schriftliche Fundbüro-Lernweg mit getrennter Begleitung ist mit Materialentscheid vom 05.12.2026 eng angenommen. Historische Materialherleitung: Spanischentwurf2025/PDF19, Einführungsbezug2025/26; RAE/ASALE DPD2 concordancia1.a und plural1.1/1.7.a sowie DLE24 azul am17.11.2026 geprüft. Kein neuer Sprachquellenabruf. Das angezeigte Prüfdatum 17.11.2026 bezeichnet ausschliesslich den historischen Sprach- und Materialcheck dieser bestehenden Fassung. Die zielbezogene Quellen-/Metadatenzuordnung vom 04.12.2026 und der begrenzte Materialentscheid vom 05.12.2026 bleiben vom historischen Sprachcheck getrennt. Sie belegen keinen neuen Sprachquellenabruf, keine technische Ausgabe oder ganze Lehrplanabdeckung.",
+        "validFor": "Begrenzter Materialentscheid vom 05.12.2026: Gymnasium Klasse 6, zweite Fremdsprache ab 2026/27; Auswahl, Schulbelegung und Unterrichtsfolge offen. Nur der beschriebene gestützte Schriftweg, keine Klasse-7-Abdeckung. Technische Ausgabe, tatsächliche Kinderhandlung und Jahresannahme bleiben gesondert.",
+        "gradeBand": "6",
+        "checkedAt": "2026-11-17",
+        "reviewNote": "Die Quellenzuordnung vom 04.12.2026 und der begrenzte Materialentscheid vom 05.12.2026 sind keine neuen Sprachprüftermine. Historische Materialherleitung: Spanischentwurf2025/PDF19, Einführungsbezug2025/26; RAE/ASALE DPD2 concordancia1.a und plural1.1/1.7.a sowie DLE24 azul am17.11.2026 geprüft. Kein neuer Sprachquellenabruf. Vollständiger bestehender Lernkern und Sprachhilfe unverändert; die V3-Metadaten-/Begleitfassung ist eng als vorbereitetes Material angenommen. Aktuelle technische Rollen-/State-/Import-/Druck-/Publicannahme bleibt offen. Allgemeine Ausspracheanforderung nicht erlassen.",
+        "sourceEditionId": "es-2026"
       }
     }
   ]

@@ -1041,5 +1041,30 @@ window.LOTTE_LANGUAGE_SUPPORT = Object.freeze({
       "fixedReadAloudDe": []
     },
     "clips": []
+  },
+  "es6-fundbuero-kongruenz": {
+    "draft": true,
+    "audioPending": true,
+    "translations": {
+      "initialDe": [
+        "Die Wortgruppen bedeuten: el libro/los libros = das Buch/die Bücher; la mochila/las mochilas = der Rucksack/die Rucksäcke. Spanisch: libro männlich, mochila weiblich; der deutsche Artikel entscheidet nicht. Rojo/roja/rojos/rojas = rot mit den hier benötigten Formen; azul/azules = blau in Einzahl/Mehrzahl.",
+        "D: el estuche/los estuches = das Mäppchen oder Etui/die Mäppchen; männlich. La regla/las reglas = das Lineal/die Lineale; weiblich. Objetos perdidos bedeutet verlorene Gegenstände; alle Fälle sind erfunden."
+      ],
+      "afterPredictionDe": [],
+      "afterMainDe": [
+        "Neue Wörter: la carpeta/las carpetas = die Mappe/die Mappen, weiblich; el cuaderno/los cuadernos = das Heft/die Hefte, männlich. Die spanischen Nomenformen sind gegeben; kein Vokabelgedächtnistest."
+      ],
+      "adultSolutionDe": [
+        "A: rotes Buch, roter Rucksack, blaue Bücher, blaue Rucksäcke; erste zwei Einzahl, letzte zwei Mehrzahl. B: rojos / azul / rojas / azul.",
+        "C: las mochilas rojas, weil weibliches Nomen in Mehrzahl; los libros azules, weil Plural azules. D: las reglas azules / el estuche rojo. Zusatz: las carpetas rojas / los cuadernos azules mit passender Nomen-/Farbformbegründung. Vollständige Bewertungsraster bei den Aufgaben beachten.",
+        "el mochila — Prüfe das spanische Wort in der Wörterhilfe; die deutsche Übersetzung bestimmt seinen Artikel nicht.",
+        "las mochilas rojos — Vergleiche die Farbform mit dem weiblichen Nomen und der Mehrzahl.",
+        "las mochilas azulas — Bei diesem Farbwort ist die Einzahl azul und die Mehrzahl azules; keine neue feminine Form erfinden.",
+        "Richtige Beschriftung ohne Grund in C/Transfer — Zeige zusätzlich, welche Form du geändert hast beziehungsweise warum das Nomen diese Farbform verlangt.",
+        "„Alle spanischen Adjektive bilden weiblich mit a.“ — Beschränke die Aussage auf das hier gezeigte rojo-Muster; azul zeigt bereits eine andere Formengruppe."
+      ],
+      "fixedReadAloudDe": []
+    },
+    "clips": []
   }
 });

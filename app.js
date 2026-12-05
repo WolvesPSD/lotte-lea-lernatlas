@@ -9,10 +9,41 @@
   const params = new URLSearchParams(window.location.search);
   const preview = params.get('preview') === '1';
   const supportedSchoolTypes = new Set(['gymnasium', 'gymnasium-6', 'regelschule', 'gemeinschaftsschule', 'gesamtschule']);
-  const requestedSchoolType = params.get('school');
-  let activeSchoolType = requestedSchoolType === null ? (params.get('profile') === 'lea' ? 'regelschule' : 'gymnasium') : supportedSchoolTypes.has(requestedSchoolType) ? requestedSchoolType : null;
-  let activeProfile = activeSchoolType === 'gymnasium' || activeSchoolType === 'gymnasium-6' ? 'lotte' : 'lea';
-  let activeGymMode = activeSchoolType === 'gymnasium-6' ? 'gymnasium-6' : 'gymnasium';
+  const gsMode = 'grundschule-1-2026-27';
+  const gsContext = Object.freeze({ id: gsMode, school: 'grundschule', grade: '1', year: '2026/27', profile: gsMode, key: 'grundschule-grade1-2026-27-progress-v1', curriculumStatus: 'curricular', localTeachingStatus: 'unknown' });
+  supportedSchoolTypes.add(gsMode);
+  function resolveInitialSchool(query) {
+    const school = query.get('school');
+    if (school === 'grundschule') return query.get('grade') === '1' && query.get('year') === '2026-27' ? gsMode : null;
+    const mode = school === null ? query.get('profile') === 'lea' ? 'regelschule' : 'gymnasium' : school !== gsMode && supportedSchoolTypes.has(school) ? school : null;
+    if (mode === 'gymnasium' || mode === 'gymnasium-6') {
+      const grade = mode === 'gymnasium-6' ? '6' : '7';
+      if (query.has('grade') && query.get('grade') !== grade) return null;
+      if (query.has('year') && query.get('year') !== '2026-27') return null;
+      return mode;
+    }
+    // Other legacy school routes remain unavailable; explicit class/year never maps to Gym.
+    return query.has('grade') || query.has('year') ? null : mode;
+  }
+  let activeSchoolType = resolveInitialSchool(params);
+  let activeProfile = activeSchoolType === gsMode ? gsMode : activeSchoolType === 'gymnasium' || activeSchoolType === 'gymnasium-6' ? 'lotte' : 'lea';
+  let activeGymMode = activeSchoolType === gsMode ? gsMode : activeSchoolType === 'gymnasium-6' ? 'gymnasium-6' : activeProfile === 'lotte' ? 'gymnasium' : null;
+  let contextEpoch = 0;
+  const isGs = () => activeSchoolType === gsMode && activeGymMode === gsMode;
+  const learningContextAvailable = () => activeProfile === 'lotte' || (activeProfile === gsMode && isGs());
+  function storageDescriptor(mode) {
+    if (mode === gsMode) return { key: gsContext.key, profile: gsMode, localVersion: 1, backupVersion: 3 };
+    if (mode === 'gymnasium-6') return { key: gymnasium6Key, profile: 'gymnasium-6', localVersion: 1, backupVersion: 2 };
+    if (mode === 'gymnasium') return { key: lotteKey, profile: 'lotte', localVersion: 1, backupVersion: 1 };
+    return null;
+  }
+  function classificationLabel(curriculumStatus, localTeachingStatus, optionalStep = false, privateWork = false) {
+    let text = curriculumStatus === 'curricular' ? 'Lehrplaninhalt' : curriculumStatus === 'outside-curriculum' && localTeachingStatus === 'evidenced' ? 'Zusätzlicher Unterricht im belegten Kontext' : 'Lehrplan- und Fachzuordnung offen';
+    if (curriculumStatus === 'curricular') text += localTeachingStatus === 'teacher-shortage' ? ' · Unterrichtsausfall ändert den Lehrplanstatus nicht' : localTeachingStatus === 'unknown' ? ' · Unterricht vor Ort unbekannt' : '';
+    if (optionalStep) text += ' · einzelne Hilfe freiwillig';
+    if (privateWork) text += ' · privater Arbeitsweg ohne Speicherung';
+    return text;
+  }
   const hasMaterialGuide = topic => topic != null && Object.hasOwn(topic, 'materialGuide');
   const materialGuideIds = new Set(catalog.topics.filter(hasMaterialGuide).map(topic => topic.id));
   const guideTopicFields = new Set([
@@ -99,6 +130,7 @@
   let topicById = new Map(availableTopics.map(topic => [topic.id, topic]));
   const subjectById = new Map(catalog.subjects.map(subject => [subject.id, subject]));
   const visibleSubjects = () => catalog.subjects.filter(subject =>
+    (activeGymMode !== gsMode || availableTopics.some(topic => topic.subjectId === subject.id)) &&
     (!Array.isArray(subject.schoolModes) || subject.schoolModes.includes(activeGymMode))
     && (activeGymMode !== 'gymnasium-6' || subject.schoolModes?.includes('gymnasium-6')
       || availableTopics.some(topic => topic.subjectId === subject.id)));
@@ -267,22 +299,36 @@
   if (!preview && availableTopics.length === 0) $('#home-lead').textContent = 'Die Übungsmodule werden intern geprüft. Bis zur Freigabe sind hier keine Lernaufgaben verfügbar.';
   function load() {
     try {
-      const grade6 = activeGymMode === 'gymnasium-6';
-      const parsed = JSON.parse(grade6 ? localStorage.getItem(gymnasium6Key) : localStorage.getItem(lotteKey) ?? localStorage.getItem(legacyLotteKey));
+      const descriptor = storageDescriptor(activeGymMode);
+      if (!descriptor) return structuredClone(initial);
+      const raw = activeGymMode === 'gymnasium' ? localStorage.getItem(lotteKey) ?? localStorage.getItem(legacyLotteKey) : localStorage.getItem(descriptor.key);
+      const parsed = JSON.parse(raw);
       if (!parsed || parsed.version !== 1) return structuredClone(initial);
-      if (grade6 ? parsed.profile !== 'gymnasium-6' : parsed.profile !== undefined && parsed.profile !== 'lotte') return structuredClone(initial);
+      if (activeGymMode === gsMode ? parsed.profile !== gsMode || parsed.contextId !== gsMode : activeGymMode === 'gymnasium-6' ? parsed.profile !== 'gymnasium-6' : parsed.profile !== undefined && parsed.profile !== 'lotte') return structuredClone(initial);
+      if (activeGymMode === gsMode && (!parsed.answers || typeof parsed.answers !== 'object' || Array.isArray(parsed.answers) || Object.keys(parsed.answers).length)) return structuredClone(initial);
       const selected = Array.isArray(parsed.selected) ? [...new Set(parsed.selected.filter(id => topicById.has(id)))] : [];
       const active = selected.includes(parsed.active) ? parsed.active : selected[0] || null;
       const answers = parsed.answers && typeof parsed.answers === 'object' && !Array.isArray(parsed.answers) ? parsed.answers : {};
       return { selected, active, answers };
     } catch { return structuredClone(initial); }
   }
-  function writeState(nextState) {
-    localStorage.setItem(activeGymMode === 'gymnasium-6' ? gymnasium6Key : lotteKey,
-      JSON.stringify({ version: 1, profile: activeGymMode === 'gymnasium-6' ? 'gymnasium-6' : 'lotte', ...nextState }));
+  function writeState(nextState, mode = activeGymMode) {
+    const descriptor = storageDescriptor(mode);
+    if (!descriptor) throw new Error('Kein freigegebener Speicherbereich.');
+    if (mode === gsMode && Object.keys(nextState.answers).length) throw new Error('Dieser Materialweg speichert keine Antworten.');
+    localStorage.setItem(descriptor.key, JSON.stringify({ version: 1, profile: descriptor.profile, ...(mode === gsMode ? { contextId: gsMode } : {}), ...nextState }));
+  }
+  function commitGsState(nextState) {
+    try { writeState(nextState); }
+    catch { $('#storage-status').textContent = 'Die Auswahl konnte nicht gespeichert werden. Der bisherige Stand bleibt erhalten.'; return false; }
+    state = nextState; return true;
+  }
+  function activateTopic(id) {
+    if (isGs()) return commitGsState({ ...state, active: id });
+    state.active = id; save(); return true;
   }
   function save() {
-    if (activeProfile !== 'lotte') return;
+    if (!learningContextAvailable()) return;
     try { writeState(state); }
     catch { const status = $('#storage-status'); if (status) status.textContent = 'Speichern ist in diesem Browser gerade nicht möglich.'; }
     refreshProgressIndicators();
@@ -318,7 +364,7 @@
     }
   }
   function commitPhaseMarker(marker, trigger) {
-    if (activeProfile !== 'lotte') return false;
+    if (!learningContextAvailable()) return false;
     const nextState = { ...state, answers: { ...state.answers, [marker]: 'ja' } };
     try { writeState(nextState); }
     catch {
@@ -376,6 +422,7 @@
     updateVoiceGuideButtons();
   }
   async function toggleVoiceGuide(key) {
+    if (isGs() && ['choose', 'work'].includes(key)) { stopVoiceGuide(); return; }
     if (activeVoiceGuide === key) { stopVoiceGuide(); return; }
     stopLanguageAudio();
     stopVoiceGuide();
@@ -470,7 +517,7 @@
     if (activeProfile === 'lea') view = 'lea';
     if (view === 'lea' && activeProfile !== 'lea') view = 'home';
     overviewGuideButton.hidden = view !== 'home';
-    areaGuideButton.hidden = !['home', 'choose', 'work', 'adult', 'feedback'].includes(view);
+    areaGuideButton.hidden = !['home', 'choose', 'work', 'adult', 'feedback'].includes(view) || (isGs() && ['choose', 'work'].includes(view));
     if (!areaGuideButton.hidden) areaGuideButton.dataset.voiceGuide = view;
     updateVoiceGuideButtons();
     document.body.dataset.view = view;
@@ -488,19 +535,25 @@
   document.querySelectorAll('[data-nav]').forEach(el => el.addEventListener('click', () => show(el.dataset.nav)));
   // Closed UI adapter: these are existing contexts, not a new grade/content registry.
   function adapterMode(school, grade) {
+    if (school === 'grundschule') return grade === '1' ? gsMode : null;
     if (school === 'gymnasium') return grade === '6' ? 'gymnasium-6' : grade === '7' ? 'gymnasium' : null;
     return ['regelschule', 'gemeinschaftsschule', 'gesamtschule'].includes(school) && grade === '' ? school : null;
   }
   function syncContextControls(mode) {
-    const gym = mode === 'gymnasium' || mode === 'gymnasium-6';
-    $('#school-choice').value = gym ? 'gymnasium' : supportedSchoolTypes.has(mode) ? mode : '';
-    $('#grade-choice').value = gym ? mode === 'gymnasium-6' ? '6' : '7' : '';
-    $('#grade-choice').disabled = !gym;
-    $('#grade-choice').options[0].textContent = gym ? 'Klasse wählen' : 'Noch keine Klasse verfügbar';
-    $('#context-selection-status').textContent = gym ? '' : mode ? 'Für diese Schulart ist noch kein Klassenbereich freigegeben.' : 'Diese Auswahl ist nicht verfügbar. Bitte Schulart und Klasse wählen.';
+    const gym = mode === 'gymnasium' || mode === 'gymnasium-6', gs = mode === gsMode;
+    // Preserve accepted Gym6/7 cards; no inherited MBI cards in GS or unavailable contexts.
+    for (const id of ['mbi-cards-home', 'mbi-cards-adult']) $('#' + id).hidden = !gym;
+    $('#school-choice').value = gs ? 'grundschule' : gym ? 'gymnasium' : supportedSchoolTypes.has(mode) ? mode : '';
+    const grade = $('#grade-choice'); grade.replaceChildren();
+    for (const [value, label] of [['', gym || gs ? 'Klasse wählen' : 'Noch keine Klasse verfügbar'], ...(gs ? [['1','1']] : gym ? [['6','6'],['7','7']] : [])]) { const option = create('option', '', label); option.value = value; grade.append(option); }
+    grade.value = gs ? '1' : gym ? mode === 'gymnasium-6' ? '6' : '7' : ''; grade.disabled = !(gym || gs);
+    $('#context-year-label').textContent = gs ? 'Schuljahr 2026/27' : '';
+    $('#context-selection-status').textContent = gs ? 'Ein Materialweg · Orientierung bis Ende Schuleingangsphase' : gym ? '' : mode ? 'Für diese Schulart ist noch kein Klassenbereich freigegeben.' : 'Diese Auswahl ist nicht verfügbar. Bitte Schulart und Klasse wählen.';
   }
   function closeUnavailableContext() {
-    activeSchoolType = null; activeProfile = 'lea';
+    contextEpoch++;
+    activeSchoolType = null; activeGymMode = null; activeProfile = 'lea';
+    availableTopics = []; topicById = new Map(); state = structuredClone(initial);
     document.body.dataset.profile = 'lea'; delete document.body.dataset.gymnasiumGrade;
     $('#school-type').value = ''; syncContextControls(null);
     $('#release-status').textContent = 'Für diese Auswahl ist noch kein geprüfter Lernbereich freigegeben.';
@@ -515,19 +568,22 @@
     selectSchoolType(mode);
   }
   function selectSchoolType(schoolType) {
+    contextEpoch++;
     if (!supportedSchoolTypes.has(schoolType)) { closeUnavailableContext(); return; }
-    const profile = schoolType === 'gymnasium' || schoolType === 'gymnasium-6' ? 'lotte' : 'lea';
-    const nextGymMode = schoolType === 'gymnasium-6' ? 'gymnasium-6' : 'gymnasium';
+    const profile = schoolType === gsMode ? gsMode : schoolType === 'gymnasium' || schoolType === 'gymnasium-6' ? 'lotte' : 'lea';
+    const nextGymMode = schoolType === gsMode ? gsMode : schoolType === 'gymnasium-6' ? 'gymnasium-6' : profile === 'lotte' ? 'gymnasium' : null;
     activeSchoolType = schoolType;
     activeProfile = profile;
-    if (profile === 'lotte' && nextGymMode !== activeGymMode) {
+    if (nextGymMode !== activeGymMode) {
       activeGymMode = nextGymMode;
       availableTopics = topicsForMode(activeGymMode);
       topicById = new Map(availableTopics.map(topic => [topic.id, topic]));
       state = load();
     }
     document.body.dataset.profile = profile;
-    document.body.dataset.gymnasiumGrade = activeGymMode === 'gymnasium-6' ? '6' : '7';
+    if (isGs() || profile === 'lea') delete document.body.dataset.gymnasiumGrade;
+    else document.body.dataset.gymnasiumGrade = activeGymMode === 'gymnasium-6' ? '6' : '7';
+    document.body.dataset.learningContext = isGs() ? gsMode : activeGymMode || 'unavailable';
     $('#school-type').value = schoolType;
     syncContextControls(schoolType);
     $('#release-status').textContent = profile === 'lea'
@@ -535,23 +591,28 @@
       : preview ? 'Interner Prüfmodus · diese Ansicht kann ungeprüfte Aufgaben enthalten.'
         : availableTopics.length ? `${availableTopics.length} intern geprüfte Übungsthemen verfügbar · Die Jahresabdeckung ist noch im Aufbau.`
           : 'Für Gymnasium Klasse 6 sind noch keine eigens geprüften Aufgaben freigegeben.';
-    $('#choose-grade-label').textContent = `Gymnasium · Klasse ${activeGymMode === 'gymnasium-6' ? '6' : '7'}`;
+    $('#choose-grade-label').textContent = isGs() ? 'Grundschule · Klasse 1 · 2026/27' : `Gymnasium · Klasse ${activeGymMode === 'gymnasium-6' ? '6' : '7'}`;
     $('#choose-description').textContent = activeGymMode === 'gymnasium-6'
       ? 'Hier erscheinen nur ausdrücklich für Gymnasium Klasse 6 geprüfte und freigegebene Themen.'
       : preview ? 'Interner Prüfmodus: Zusätzlich sind gesperrte Entwürfe zur Technik- und Fachprüfung sichtbar.'
         : availableTopics.length ? 'Wähle ein Thema aus eurem Unterricht oder eines, das du zusätzlich üben möchtest. Bei jedem Thema steht, für welchen Jahrgang es gedacht ist und worauf es sich stützt.'
           : 'Intern geprüfte Übungsmodule werden hier nach Prüfung auswählbar.';
     $('#backup-intro').textContent = `Diese Sicherung gehört zum Gymnasium Klasse ${activeGymMode === 'gymnasium-6' ? '6' : '7'} dieses Browsers. Antworten werden hier im Browserprofil gespeichert; beim Download entsteht zusätzlich eine private Datei mit allen Antworten. Andere Personen mit demselben Browserprofil oder Zugriff auf die Datei können sie sehen. Beim Löschen der Websitedaten kann der Browserstand verloren gehen. Du kannst die Datei später bewusst auf einem anderen Gerät im passenden Jahrgang importieren. Der Import ersetzt nur den Stand dieses Jahrgangs vollständig.`;
-    $('#topic-stage-controls').hidden = activeGymMode === 'gymnasium-6';
-    $('#topic-stage-filter').value = activeGymMode === 'gymnasium-6' ? 'all' : 'grade7-and-flex';
+    $('#topic-stage-controls').hidden = isGs() || activeGymMode === 'gymnasium-6';
+    $('#topic-stage-filter').value = isGs() || activeGymMode === 'gymnasium-6' ? 'all' : 'grade7-and-flex';
+    if (isGs()) {
+      $('#release-status').textContent = 'Grundschule · Klasse 1 · 2026/27 · ein Materialweg';
+      $('#choose-description').textContent = classificationLabel(gsContext.curriculumStatus, gsContext.localTeachingStatus) + '. Orientierung bis Ende Schuleingangsphase, keine vollständige Klasse-1-Jahresfolge.';
+      $('#backup-intro').textContent = 'Diese Sicherung gehört nur zu Grundschule Klasse 1 im Schuljahr 2026/27. Sie enthält die Themenauswahl, keine Farbproben oder Antworten. Die Datei ersetzt nur diesen Kontext; andere Lernbereiche bleiben getrennt. Bitte privat aufbewahren.';
+    }
     $('#topic-search-input').value = '';
     openGroupsBeforeFilter = null;
     $('#backup-status').textContent = '';
     updateFeedbackTopics();
     const url = new URL(window.location.href);
     url.searchParams.delete('profile');
-    if (schoolType !== 'gymnasium') url.searchParams.set('school', schoolType);
-    else url.searchParams.delete('school');
+    if (isGs()) { url.searchParams.set('school', 'grundschule'); url.searchParams.set('grade', '1'); url.searchParams.set('year', '2026-27'); }
+    else { url.searchParams.delete('grade'); url.searchParams.delete('year'); if (schoolType !== 'gymnasium') url.searchParams.set('school', schoolType); else url.searchParams.delete('school'); }
     history.replaceState(null, '', url);
     $('#print-surface').replaceChildren();
     delete document.body.dataset.printMode;
@@ -565,9 +626,9 @@
   }
   $('#school-type').addEventListener('change', event => selectSchoolType(event.target.value));
   $('#school-choice').addEventListener('change', () => {
-    if ($('#school-choice').value === 'gymnasium') $('#grade-choice').value = activeGymMode === 'gymnasium-6' ? '6' : '7';
-    else $('#grade-choice').value = '';
-    commitContextControls();
+    const school = $('#school-choice').value;
+    const mode = school === 'grundschule' ? gsMode : school === 'gymnasium' ? activeGymMode === 'gymnasium-6' ? 'gymnasium-6' : 'gymnasium' : school;
+    syncContextControls(mode); commitContextControls();
   });
   $('#grade-choice').addEventListener('change', commitContextControls);
   document.querySelectorAll('[data-school-type]').forEach(el => el.addEventListener('click', () => selectSchoolType(el.dataset.schoolType)));
@@ -582,7 +643,7 @@
   function renderHome() {
     const selectedTopics = state.selected.map(id => topicById.get(id)).filter(Boolean);
     const guideActive = hasMaterialGuide(topicById.get(state.active));
-    $('#feedback-from-home').hidden = guideActive;
+    $('#feedback-from-home').hidden = isGs() || guideActive;
     $('#print-home-child strong').textContent = guideActive ? 'Meine Anleitung' : 'Mein Arbeitsblatt';
     $('#print-home-child span').textContent = guideActive ? 'Aktuelle Anleitung drucken →' : state.active
       ? 'Aktuelles Thema ohne Lösungen drucken →'
@@ -624,7 +685,7 @@
       appendText(card, 'h3', '', topic.title);
       appendText(card, 'p', 'home-topic-level', levelLabel(topic));
       appendText(card, 'p', 'home-topic-teaser', `${hasMaterialGuide(topic) ? materialRouteLabel(topic) : isMaterialOnly(topic) ? (isMapMaterial(topic) ? 'Kartenarbeit · keine automatische Leistungsmessung' : 'Papiermaterial · keine automatische Leistungsmessung') : topic.practiceBeforeLastTask ? `${topic.tasks.length} Notizfelder und getrennte Praxis` : `${topic.tasks.length} Aufgabe${topic.tasks.length === 1 ? '' : 'n'}`} · ${topic.scope}`);
-      card.append(button(answered ? 'Weiterlernen →' : 'Thema öffnen →', () => { state.active = topic.id; save(); show('work'); }, 'home-topic-open'));
+      card.append(button(answered ? 'Weiterlernen →' : 'Thema öffnen →', () => { if (activateTopic(topic.id)) show('work'); }, 'home-topic-open'));
       host.append(card);
     }
     const hasGuide = selectedTopics.some(hasMaterialGuide);
@@ -688,7 +749,7 @@
     $('#home-progress-button').hidden = selectedTopics.length === 0;
     $('#home-next-button').onclick = () => {
       if (!nextTopic) { show('choose'); return; }
-      state.active = nextTopic.id; save(); show('work');
+      if (activateTopic(nextTopic.id)) show('work');
     };
   }
   $('#home-progress-button').addEventListener('click', () => show('work'));
@@ -757,6 +818,12 @@
           const choice = create('label', 'topic-card-choice');
           const checkbox = create('input'); checkbox.type = 'checkbox'; checkbox.value = topic.id; checkbox.checked = state.selected.includes(topic.id);
           checkbox.addEventListener('change', () => {
+            if (isGs()) {
+              const selected = checkbox.checked ? [...state.selected, topic.id] : state.selected.filter(id => id !== topic.id);
+              const next = { ...state, selected, active: selected.includes(state.active) ? state.active : selected[0] || null };
+              if (!commitGsState(next)) { checkbox.checked = state.selected.includes(topic.id); return; }
+              updateSelection(); return;
+            }
             state.selected = checkbox.checked ? [...state.selected, topic.id] : state.selected.filter(id => id !== topic.id);
             if (!state.selected.includes(state.active)) state.active = state.selected[0] || null;
             save(); updateSelection();
@@ -819,7 +886,7 @@
     $('#start-learning').disabled = state.selected.length === 0;
     $('#choose-view').classList.toggle('has-selection', state.selected.length > 0);
   }
-  $('#start-learning').addEventListener('click', () => { state.active ||= state.selected[0]; save(); show('work'); });
+  $('#start-learning').addEventListener('click', () => { if (activateTopic(state.active || state.selected[0])) show('work'); });
   $('#switch-topic').addEventListener('click', () => {
     const expanded = $('#switch-topic').getAttribute('aria-expanded') === 'true';
     $('#switch-topic').setAttribute('aria-expanded', String(!expanded));
@@ -856,7 +923,7 @@
     $('#work-empty').hidden = !empty; $('#work-layout').hidden = empty;
     const guideActive = hasMaterialGuide(topicById.get(state.active || state.selected[0]));
     const storageIntro = $('#work-view .section-heading p:not(.eyebrow)');
-    $('#feedback-from-work').hidden = guideActive;
+    $('#feedback-from-work').hidden = isGs() || guideActive;
     $('.work-tools-jump').textContent = guideActive ? 'Werkzeuge und Druck ↓' : 'Arbeitsblatt & Rückmeldung ↓';
     if (empty) {
       if (storageIntro?.firstChild?.textContent === 'Die App speichert nur deine Themenauswahl. ')
@@ -870,7 +937,7 @@
     route.prepend(create('p', 'route-heading', 'Deine Lernroute'));
     for (const id of state.selected) {
       const topic = topicById.get(id);
-      const tab = button('', () => { state.active = id; save(); renderWork(); });
+      const tab = button('', () => { if (activateTopic(id)) renderWork(); });
       const answered = topic.tasks.filter(task => String(state.answers[task.id] || '').trim()).length;
       appendText(tab, 'strong', '', subjectById.get(topic.subjectId).name);
       appendText(tab, 'span', '', topic.title);
@@ -1265,7 +1332,7 @@
     }
     if (topic.practice && !topic.practiceBeforeLastTask && !placeMntHelpBeforeVariant(topic)) host.append(renderPractice(topic, false));
     if (topic.autoCheck) host.append(renderAutoCheck(topic));
-    const storage = appendText(host, 'p', 'privacy-note', isMaterialOnly(topic) ? (isMapMaterial(topic) ? 'Hier wird nur deine Themenauswahl gespeichert. Deine Kartenwahl, Vergleiche und Erklärungen werden nicht gespeichert oder automatisch als erledigt markiert. Öffne beide Karten im Kartenbetrachter.' : 'Hier wird nur deine Themenauswahl gespeichert. Papierantworten, Vorlesen und Gespräche werden nicht gespeichert oder automatisch als erledigt markiert. Die verlinkten PDFs öffnest und druckst du getrennt.') : 'Deine Antworten werden in diesem Browser gespeichert. Eine private Sicherungsdatei kannst du selbst herunterladen.'); storage.id = 'storage-status';
+    const storage = appendText(host, 'p', 'privacy-note', isMaterialOnly(topic) ? (isMapMaterial(topic) ? 'Hier wird nur deine Themenauswahl gespeichert. Deine Kartenwahl, Vergleiche und Erklärungen werden nicht gespeichert oder automatisch als erledigt markiert. Öffne beide Karten im Kartenbetrachter.' : isGs() && topic.id === 'ku-gs1-farbe-veraendern' ? 'Hier wird nur deine Themenauswahl gespeichert. Farbproben, Zeigen und Erzählen werden nicht gespeichert oder automatisch als erledigt markiert. Die Kinderkarte und die freiwillige Hilfe öffnest du getrennt im Browser. Bei Bedarf kannst du sie drucken.' : 'Hier wird nur deine Themenauswahl gespeichert. Papierantworten, Vorlesen und Gespräche werden nicht gespeichert oder automatisch als erledigt markiert. Die verlinkten PDFs öffnest und druckst du getrennt.') : 'Deine Antworten werden in diesem Browser gespeichert. Eine private Sicherungsdatei kannst du selbst herunterladen.'); storage.id = 'storage-status';
   }
   function renderAutoCheck(topic) {
     const check = topic.autoCheck;
@@ -1564,6 +1631,16 @@
     const overview = 'https://www.schulportal-thueringen.de/web/guest/lehrplaene/gymnasium';
     const currentIds = new Set(['de', 'en', 'fr', 'ma', 'mbi', 'bi', 'ch', 'ph', 'sp']);
     for (const subject of visibleSubjects()) {
+      if (isGs() && subject.id === 'ku-gs') {
+        const card = create('article', 'source-card'); card.dataset.contextId = gsMode;
+        appendText(card, 'h3', '', subject.name);
+        appendText(card, 'p', 'source-status', 'Grundschule · Klasse 1 · 2026/27. ' + classificationLabel(gsContext.curriculumStatus, gsContext.localTeachingStatus));
+        appendText(card, 'p', '', subject.scope);
+        const sourceLink = create('a', 'source-link', 'Amtlichen Kunsterziehungs-Lehrplan 2026 öffnen ↗'); sourceLink.href = subject.source; sourceLink.target = '_blank'; sourceLink.rel = 'noopener noreferrer'; card.append(sourceLink);
+        const detail = create('details', 'source-detail'); appendText(detail, 'summary', '', 'Belegstelle des Farbmaterials');
+        for (const topic of availableTopics.filter(topic => topic.subjectId === 'ku-gs')) appendText(detail, 'p', 'source-small', topic.title + ' · ' + topic.releaseEvidence.competencyRef + ' Materialfassung: ' + topic.releaseEvidence.checkedAt + '.');
+        card.append(detail); host.append(card); continue;
+      }
       if (subject.id === 'ku' && activeGymMode === 'gymnasium') {
         const card = create('article', 'source-card');
         appendText(card, 'h3', '', subject.name);
@@ -1733,17 +1810,21 @@
   }
 
   function preparePrint(mode, ids = state.selected) {
-    if (activeProfile !== 'lotte') return;
+    if (!learningContextAvailable()) return;
     const topics = ids.map(id => topicById.get(id)).filter(Boolean);
     if (topics.length === 0) { show('choose'); return; }
     const page = $('#print-surface'); page.replaceChildren();
+    if (isGs()) appendText(page, 'p', 'print-context', 'Grundschule · Klasse 1 · 2026/27 · Kunsterziehung. ' + classificationLabel(gsContext.curriculumStatus, gsContext.localTeachingStatus));
     const legacyTopics = topics.filter(topic => !hasMaterialGuide(topic));
     const hasGuide = legacyTopics.length !== topics.length;
     const format = legacyTopics.length ? legacyPrintFormat(legacyTopics) : {materialOnly: true};
     const kicker = preview ? 'Lotte & Lea · Prüfmodus: kann ungeprüfte Aufgaben enthalten' : 'Lotte & Lea · Lernmaterial mit Quellenstand im Themenkatalog';
     if (!hasGuide) {
       appendText(page, 'p', 'print-kicker', kicker);
-      appendLegacyPrintHeader(page, mode, format);
+      if (isGs()) {
+        appendText(page, 'h1', '', mode === 'adult' ? 'Materialübersicht für Erwachsene' : 'Materialübersicht');
+        appendText(page, 'p', '', 'Diese Übersicht enthält die getrennten HTML-Karten als Verweise, keine Farbproben und keine beobachtete Leistung. Öffne die Karten separat; Zeigen und Sprechen reichen.');
+      } else appendLegacyPrintHeader(page, mode, format);
     }
     for (const topic of topics) {
       const section = create('section', 'print-topic');
@@ -1785,7 +1866,7 @@
         const childPrintContext = typeof topic.practice?.childHandoutsPrintNote === 'string'
           ? topic.practice.childHandoutsPrintNote.trim() : '';
         appendText(section, 'p', 'print-context', mode === 'adult'
-          ? (isMapMaterial(topic) ? 'Kartenarbeit: Die Beispielstellen und Rückmeldung folgen im Erwachsenenabschnitt. Beide Karten im Kartenbetrachter öffnen. Die eigene Auswahl und Auswertung des Kindes abwarten. Keine automatische Leistungsmessung.' : 'Papier-/Praxisweg: Diese Übersicht ist keine Erwachsenenlösung. Die getrennten Erwachsenen-PDFs separat öffnen und drucken; die dort genannte Reihenfolge und Darbietungsgrenzen beachten. Keine automatische Leistungsmessung.')
+          ? (isGs() ? 'Materialübersicht: Kinderkarte und freiwillige Hilfe getrennt; Begleitung erst nach dem eigenen Versuch. Die verlinkten HTML-Karten separat öffnen und bei Bedarf drucken. Keine automatische Leistungsmessung.' : isMapMaterial(topic) ? 'Kartenarbeit: Die Beispielstellen und Rückmeldung folgen im Erwachsenenabschnitt. Beide Karten im Kartenbetrachter öffnen. Die eigene Auswahl und Auswertung des Kindes abwarten. Keine automatische Leistungsmessung.' : 'Papier-/Praxisweg: Diese Übersicht ist keine Erwachsenenlösung. Die getrennten Erwachsenen-PDFs separat öffnen und drucken; die dort genannte Reihenfolge und Darbietungsgrenzen beachten. Keine automatische Leistungsmessung.')
           : (childPrintContext || 'Papier-/Praxisweg: Diese Übersicht enthält nicht die verlinkten Arbeitsblätter. Öffne und drucke die Kinder-PDFs separat mit einer erwachsenen Person; verdeckte und spätere Blätter bleiben unter deren Kontrolle. Keine automatische Leistungsmessung.'));
       }
       if (mode === 'adult') appendAdultLanguageSupport(section, topic, true);
@@ -2054,22 +2135,22 @@
   $('#print-home-child').addEventListener('click', () => preparePrint('child', state.active ? [state.active] : []));
 
   $('#export-progress').addEventListener('click', () => {
-    if (activeProfile !== 'lotte') return;
-    const grade6 = activeGymMode === 'gymnasium-6';
-    const content = JSON.stringify({ format: 'lotte-lea-local-backup', version: grade6 ? 2 : 1,
-      profile: grade6 ? 'gymnasium-6' : 'lotte', ...(grade6 ? { schoolMode: 'gymnasium-6' } : {}),
+    if (!learningContextAvailable()) return;
+    const descriptor = storageDescriptor(activeGymMode); if (!descriptor) return;
+    const grade6 = activeGymMode === 'gymnasium-6', gs = isGs();
+    const content = JSON.stringify({ format: 'lotte-lea-local-backup', version: descriptor.backupVersion, profile: descriptor.profile,
+      ...(gs ? { contextId: gsMode, schoolMode: gsMode, schoolYear: '2026/27' } : grade6 ? { schoolMode: 'gymnasium-6' } : {}),
       exportedAt: new Date().toISOString(), selected: state.selected, active: state.active, answers: state.answers }, null, 2);
     const url = URL.createObjectURL(new Blob([content], { type: 'application/json' }));
-    const link = create('a'); link.href = url; link.download = `${grade6 ? 'gymnasium-klasse6-lernstand' : 'gymnasium-lernstand'}-${new Date().toISOString().slice(0, 10)}.json`;
-    document.body.append(link); link.click(); link.remove();
-    setTimeout(() => URL.revokeObjectURL(url), 60000);
-    $('#backup-status').textContent = 'Private Sicherung heruntergeladen. Bitte geschützt aufbewahren; sie enthält Antworten.';
+    const link = create('a'); link.href = url; link.download = `${gs ? 'grundschule-klasse1-2026-27-auswahl' : grade6 ? 'gymnasium-klasse6-lernstand' : 'gymnasium-lernstand'}-${new Date().toISOString().slice(0, 10)}.json`;
+    document.body.append(link); link.click(); link.remove(); setTimeout(() => URL.revokeObjectURL(url), 60000);
+    $('#backup-status').textContent = gs ? 'Private Themenauswahl heruntergeladen; keine Antworten oder Farbproben enthalten.' : 'Private Sicherung heruntergeladen. Bitte geschützt aufbewahren; sie enthält Antworten.';
   });
   $('#import-progress').addEventListener('change', async event => {
-    if (activeProfile !== 'lotte') { event.target.value = ''; return; }
+    if (!learningContextAvailable()) { event.target.value = ''; return; }
     const file = event.target.files?.[0];
     if (!file) return;
-    const importMode = activeGymMode;
+    const importMode = activeGymMode, importEpoch = contextEpoch, importTopicIds = new Set(topicById.keys());
     const status = $('#backup-status');
     try {
       const validTaskIds = new Set(availableTopics.flatMap(topic => topic.tasks.map(task => task.id)));
@@ -2107,18 +2188,20 @@
         + availableTopics.reduce((sum, topic) => sum + 6 * topic.id.length + 8, 0));
       if (file.size > maxBackupBytes) throw new Error('Datei ist für diesen Lernbereich zu groß. Bitte verwende eine unveränderte Lernstand-Sicherung.');
       const imported = JSON.parse(await file.text());
-      if (activeProfile !== 'lotte' || activeGymMode !== importMode) throw new Error('Der Lernbereich wurde während des Imports gewechselt.');
-      const matchingBackup = importMode === 'gymnasium-6'
+      if (!learningContextAvailable() || activeGymMode !== importMode || contextEpoch !== importEpoch) throw new Error('Der Lernbereich wurde während des Imports gewechselt.');
+      const matchingBackup = importMode === gsMode
+        ? imported.version === 3 && imported.profile === gsMode && imported.contextId === gsMode && imported.schoolMode === gsMode && imported.schoolYear === '2026/27' && imported.answers && typeof imported.answers === 'object' && !Array.isArray(imported.answers) && Object.keys(imported.answers).length === 0
+        : importMode === 'gymnasium-6'
         ? imported.version === 2 && imported.profile === 'gymnasium-6' && imported.schoolMode === 'gymnasium-6'
         : imported.version === 1 && (imported.profile === undefined || imported.profile === 'lotte');
       if (imported.format !== 'lotte-lea-local-backup' || !matchingBackup || !Array.isArray(imported.selected) || !imported.answers || typeof imported.answers !== 'object' || Array.isArray(imported.answers)) throw new Error('Dateiformat, Version oder Lernbereich passt nicht.');
-      if (imported.selected.some(id => !topicById.has(id)) || Object.entries(imported.answers).some(([id, value]) =>
+      if (imported.selected.some(id => !importTopicIds.has(id)) || Object.entries(imported.answers).some(([id, value]) =>
         typeof value !== 'string' || (validMarkerIds.has(id) ? value !== 'ja' : !validTaskIds.has(id) || value.length > 5000))) throw new Error('Sicherung enthält unbekannte Themen oder ungültige Antworten.');
       for (const topic of availableTopics) validateImportedPhaseAnswers(topic, imported.answers);
-      if (!window.confirm(`Diese Sicherung ersetzt den bisherigen Lernstand für Gymnasium Klasse ${importMode === 'gymnasium-6' ? '6' : '7'} in diesem Browser. Fortfahren?`)) { status.textContent = 'Import abgebrochen; bisheriger Stand bleibt erhalten.'; return; }
-      if (activeProfile !== 'lotte' || activeGymMode !== importMode) throw new Error('Der Lernbereich wurde während des Imports gewechselt.');
+      if (!window.confirm(`Diese Sicherung ersetzt den bisherigen Stand für ${importMode === gsMode ? 'Grundschule Klasse 1 · 2026/27' : 'Gymnasium Klasse ' + (importMode === 'gymnasium-6' ? '6' : '7')} in diesem Browser. Fortfahren?`)) { status.textContent = 'Import abgebrochen; bisheriger Stand bleibt erhalten.'; return; }
+      if (!learningContextAvailable() || activeGymMode !== importMode || contextEpoch !== importEpoch) throw new Error('Der Lernbereich wurde während des Imports gewechselt.');
       const nextState = { selected: [...new Set(imported.selected)], active: imported.selected.includes(imported.active) ? imported.active : imported.selected[0] || null, answers: imported.answers };
-      try { writeState(nextState); }
+      try { writeState(nextState, importMode); }
       catch { throw new Error('Der neue Stand konnte im Browser nicht gespeichert werden. Der bisherige Stand bleibt erhalten. Bewahre die Sicherungsdatei auf.'); }
       state = nextState;
       renderAdult();
@@ -2131,7 +2214,7 @@
   $('#contact-setup-status').textContent = recipient ? 'Der Entwurf ist an Robert adressiert. Prüfe ihn vor dem Senden im E-Mail-Programm.' : 'Der E-Mail-Kontakt ist noch nicht eingerichtet.';
   const feedbackTopic = $('#feedback-topic');
   function allowedFeedbackTopic(id) {
-    if (materialGuideIds.has(id)) return undefined;
+    if (isGs() || materialGuideIds.has(id)) return undefined;
     return topicById.get(id);
   }
 
@@ -2146,6 +2229,14 @@
   }
 
   function updateFeedbackTopics() {
+    if (isGs()) {
+      // GS has no contextual contact route; generic contact remains manually unassigned.
+      $('#feedback-profile').value = '';
+      feedbackTopic.value = ''; feedbackTopic.disabled = true;
+      if ($('#feedback-area').value === 'Lernen und Antwortprüfung') $('#feedback-area').value = '';
+      const preview = $('#feedback-preview'); preview.hidden = true; preview.querySelector('pre').textContent = '';
+      $('#feedback-open-mail').setAttribute('href', '#');
+    }
     clearGuideFeedbackReference();
     feedbackTopic.replaceChildren();
     const empty = create('option', '', 'Optional wählen'); empty.value = ''; feedbackTopic.append(empty);
@@ -2174,7 +2265,7 @@
     heading.scrollIntoView({ block: 'start', behavior: 'smooth' });
   }));
   function openLotteFeedback() {
-    if (activeProfile !== 'lotte' || materialGuideIds.has(state.active)) return;
+    if (isGs() || !learningContextAvailable() || materialGuideIds.has(state.active)) return;
     show('feedback');
     $('[data-contact-choice="feedback"]').click();
     $('#feedback-profile').value = 'Gymnasium';

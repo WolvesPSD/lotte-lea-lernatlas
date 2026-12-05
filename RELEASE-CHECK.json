@@ -1,91 +1,59 @@
 {
-  "status": "FINAL_GM07_LOCAL_GATES_ACCEPTED_PENDING_FINAL_CANDIDATE_REVIEW_AND_PUBLIC_AUTHORIZATION",
-  "version": "2026.12.04-geografie-stationsdiagramm.1",
-  "releaseVersion": "2026.12.04-geografie-stationsdiagramm.1",
-  "metadataDate": "2026-12-04",
-  "files": 240,
-  "catalogSubjects": 16,
-  "catalogTopics": 270,
-  "catalogTaskObjects": 1104,
-  "parentCommit": "655475a9fecc6130c3ac1bd0e4f968582f418037",
-  "parentTree": "b3f969e6903150178e095f5fd8f6eb20c03c0137",
-  "topicId": "go-gm07-stationsdaten-diagramm",
-  "points": {
-    "basePaper": 20,
-    "voluntaryPaper": 6,
-    "newAppTaskObjects": 0
+  "version": "2026.12.05-grundschule1-farbe.1",
+  "status": "LOCAL_SCOPED_GS1_OUTPUT_CONTEXT_STATE_RESPONSIVE_ACCEPTED_PENDING_PUBLICATION",
+  "parentVersion": "2026.12.04-geografie-stationsdiagramm.1",
+  "rootImplementationStart": {
+    "path": "E:/gpt/Lotte & Lea/output/koordination-20261205/gs1-ku-p180-structure-contract-preparation/root-contract-adoption-and-isolated-implementation-start.json",
+    "bytes": 3666,
+    "sha256": "2ED81FD683D192265B99EF33B5A36F12ACF60780DEE22A74C02485D4A15AF6F4"
   },
-  "previousPublicPin": {
-    "path": "E:/gpt/Lotte & Lea/output/koordination-20261204/go-gm07-existing-stations-output/app-candidate-preparation/before/source-pin.bin",
-    "bytes": 92390,
-    "sha256": "A4FECC933DA545DB731B5B94C19C790FE0B3E73BF1401FE5A230E586C0ED0DA6"
+  "constructionTestEnable": {
+    "topicId": "ku-gs1-farbe-veraendern",
+    "released": true,
+    "draftOnly": false,
+    "reason": "Exactly selected topic enabled inside isolated unpublished candidate for actual upcoming tests; no authorization to publish."
   },
-  "previousReleaseCheck": {
-    "path": "E:/gpt/Lotte & Lea/output/koordination-20261204/go-gm07-existing-stations-output/app-candidate-preparation/before/RELEASE-CHECK.json",
-    "bytes": 3415,
-    "sha256": "77AEB8CCE7C81CB3EDBABC4DE0B76D5494688BB101C254CE94F4152EA717DA9C"
+  "sourceRoleMaterialScope": "Exact prepared P180-F1 roles and limited first GS1 context accepted locally; real child/paint/device/whole-subject/year evidence remains open.",
+  "gates": {
+    "candidateStaticAccepted": true,
+    "roleOutputAccepted": true,
+    "contextRuntimeAccepted": true,
+    "storageRuntimeAccepted": true,
+    "printAccepted": true,
+    "responsiveAccepted": true,
+    "publicAuthorized": false,
+    "publicAccepted": false,
+    "pinAccepted": false,
+    "deviceAccepted": false,
+    "actualChildAccepted": false,
+    "physicalPaintAccepted": false,
+    "wholeSubjectAccepted": false,
+    "annualAccepted": false
   },
-  "rootIntegrationAdoption": {
-    "path": "E:/gpt/Lotte & Lea/output/koordination-20261204/go-gm07-existing-stations-output/root-integration-contract-adoption.json",
-    "bytes": 1756,
-    "sha256": "3F7A0293062D101BEEC6144A53AA02140810A44BEB5A1A8E2D42398904FBF16A"
+  "inventory": {
+    "topics": 271,
+    "subjects": 17,
+    "tasks": 1104,
+    "files": 243
   },
-  "rootRoleA4Adoption": {
-    "path": "E:/gpt/Lotte & Lea/output/koordination-20261204/go-gm07-existing-stations-output/root-four-role-a4-adoption.json",
-    "bytes": 5215,
-    "sha256": "6F8B53CF16844F06FE60AF21D6A59C3402942DB444C931B1F4C4E5C3E05DBE99"
+  "history": {
+    "previousReleaseCheck": {
+      "path": "E:/gpt/Lotte & Lea/app/output/release-candidate-go-gm07-stationsdiagramm-20261204-final-v3/RELEASE-CHECK.json",
+      "bytes": 4101,
+      "sha256": "93C11DCEC8092883A90FBA304875169294761600F61340866C6A060914ED6DE2"
+    },
+    "previousReleaseCheckSha256": "93C11DCEC8092883A90FBA304875169294761600F61340866C6A060914ED6DE2"
   },
-  "roleHtmlAndFourA4Accepted": true,
-  "originalFourRoleMainExit": 1,
-  "adultOnlyCorrectionExit": 0,
-  "combinedMainExitZeroClaimed": false,
-  "candidateAccepted": true,
-  "appRuntimeAccepted": true,
-  "appA4Accepted": true,
-  "selectionBackupImportAccepted": true,
-  "publicAuthorized": false,
-  "publicAccepted": false,
-  "physicalPrintAccepted": false,
-  "actualLearnerAccepted": false,
-  "wholeGM07Accepted": false,
-  "wholeSubjectAccepted": false,
-  "annualAccepted": false,
-  "responsiveContractGateAccepted": true,
-  "rootAcceptedLocalGates": {
-    "candidate": {
-      "path": "E:/gpt/Lotte & Lea/output/koordination-20261204/go-gm07-existing-stations-output/root-actual-app-candidate-adoption.json",
-      "bytes": 2608,
-      "sha256": "ADFC68822198DFE6B89324F12AF342C80A5547D1DDA6268C521DCD04EE350E7F"
-    },
-    "sourceReadability": {
-      "path": "E:/gpt/Lotte & Lea/output/koordination-20261204/go-gm07-existing-stations-output/root-source-readability-f1-adoption.json",
-      "bytes": 2956,
-      "sha256": "80E724E1E1B4AE7D2CD4EBB99A5E1967DF6DC4F9870948BBF407105AD8328434"
-    },
-    "roleA4": {
-      "path": "E:/gpt/Lotte & Lea/output/koordination-20261204/go-gm07-existing-stations-output/root-four-role-a4-adoption.json",
-      "bytes": 5215,
-      "sha256": "6F8B53CF16844F06FE60AF21D6A59C3402942DB444C931B1F4C4E5C3E05DBE99"
-    },
-    "roleAssets": {
-      "path": "E:/gpt/Lotte & Lea/output/koordination-20261204/go-gm07-existing-stations-output/root-role-assets-adoption.json",
-      "bytes": 2356,
-      "sha256": "5BD76F401536B94AECF251AC9F2188078A0E3EB80EB4520E29BAB3F05F343C3F"
-    },
-    "state": {
-      "path": "E:/gpt/Lotte & Lea/output/koordination-20261204/go-gm07-existing-stations-output/root-state-roundtrip-adoption.json",
-      "bytes": 2716,
-      "sha256": "D20DB7648804092A755FA7D6026F089FDC85796120BDA2D6065C491935A88070"
-    },
-    "appA4": {
-      "path": "E:/gpt/Lotte & Lea/output/koordination-20261204/go-gm07-existing-stations-output/root-app-print-adoption.json",
-      "bytes": 3556,
-      "sha256": "13D47874B50B5BBBD8108806CFB36F9EC414A7494EA59AC9070FA4A8D2A001D2"
-    },
-    "responsive": {
-      "path": "E:/gpt/Lotte & Lea/output/koordination-20261204/go-gm07-existing-stations-output/root-responsive-completion-adoption.json",
-      "bytes": 2618,
-      "sha256": "3B35E97E490FAA116C0525A77DBD5C8A82A5ADB4F2EA34125B2B8D07C43B17B8"
-    }
-  }
+  "localGateEvidenceCandidate": {
+    "path": "E:/gpt/Lotte & Lea/output/koordination-20261205/gs1-final-context-help-and-metadata-build-preparation/candidate-manifest.json",
+    "bytes": 81801,
+    "sha256": "A7C5F6A4F671DB0C2F882DA6D35C2F4571FBF28895EDC4775BF8863B41C8A19F"
+  },
+  "localRootScopeAdoption": {
+    "path": "E:/gpt/Lotte & Lea/output/koordination-20261205/gs1-scoped-local-aggregate-and-final-release/root-scoped-local-adoption.json",
+    "bytes": 4547,
+    "sha256": "19EC1B93CDE89646B6C51B316A00393B5BCDB1089AAAB3402B9B43F6817BFC9C"
+  },
+  "constructionTestEnableIsHistorical": true,
+  "publicationOutcomeRecordedSeparately": true
 }

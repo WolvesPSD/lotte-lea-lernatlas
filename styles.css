@@ -588,3 +588,6 @@ body[data-print-mode^="child"] #print-surface .print-topic:has(.print-task[data-
 
 @media screen{.header-context .context-field{display:grid;gap:.15rem;min-width:0;max-width:100%}.header-context .context-select{min-height:44px;max-width:100%;padding:.45rem .7rem;border:2px solid var(--petrol);border-radius:.7rem;background:#fff;color:var(--petrol);font:inherit;font-weight:700;cursor:pointer}.header-context .context-select:focus-visible{outline:3px solid #b56b20;outline-offset:2px}.header-context .context-select:disabled{cursor:default}.header-context [hidden]{display:none!important}.context-selection-status{max-width:24rem;overflow-wrap:anywhere}.context-selection-status:empty{display:none}.context-scope-note{max-width:70ch} }
 @media screen and (max-width:740px){.header-context .context-select{font-size:.82rem;min-width:0}.context-selection-status{flex-basis:100%;font-size:.78rem}}
+
+/* Context-controlled static MBI cards: explicit hidden cascade, no global hidden change. */
+#mbi-cards-home[hidden],#mbi-cards-adult[hidden]{display:none!important}

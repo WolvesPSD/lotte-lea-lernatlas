@@ -1,5 +1,5 @@
 window.LOTTE_CATALOG = {
-  "version": "2026.12.04-geografie-stationsdiagramm.1",
+  "version": "2026.12.05-grundschule1-farbe.1",
   "status": "familienversion",
   "subjects": [
     {
@@ -135,6 +135,16 @@ window.LOTTE_CATALOG = {
       "plan": "Thüringer Gymnasiallehrplan Kunst 2012",
       "scope": "Band 7/8 mit Ziel Ende Klasse 8; Schulfolge und Klasse-7-Geltung 2026/27 offen",
       "source": "https://www.schulportal-thueringen.de/tip/resources/medien/15755?dateiname=LP_GY_Kunst_Endfassung_030614.pdf"
+    },
+    {
+      "id": "ku-gs",
+      "name": "Kunsterziehung",
+      "plan": "Kunsterziehung 2026 · Grundschule",
+      "scope": "Kunst2026 Klasse1 ab2026/27; Klasse2 neue Fassung erst2027/28. SEP-Endorientierung, keine Klasse1-Pflichtjahresfolge.",
+      "source": "https://www.schulportal-thueringen.de/tip/resources/medien/68299?dateiname=LP_Kunsterziehung_GS_Erprobung_Korrektur_2026-08-13.pdf",
+      "schoolModes": [
+        "grundschule-1-2026-27"
+      ]
     }
   ],
   "topics": [
@@ -29501,6 +29511,70 @@ window.LOTTE_CATALOG = {
       "releaseEvidence": {
         "competencyRef": "Thüringer Lehrplan Geografie Gymnasium 2012, vorliegende Fassung 2013, § 2.2 Methodenkompetenz siebter Elternstrich, PDF 16 / Druck 18: „Daten in eine geeignete Diagrammform umsetzen“. Begrenzter vorbereiteter Fall mit eigener Formwahl / Zeichnung und vier Wert-Gegenprobe an realen Valley / Watnall-Jan / Jul-Normalwerten 1991–2020; unabhängige vorhandene Quellen-/Materialbelege vom 02.12.2026 und Rootmaterialannahme 04.12.2026 wiederverwendet. Keine ganze G-M07-/Jahresannahme; Klasse 7 nur Kontinuitätsinferenz, konkrete 2026/27 Zelle / Schulfolge offen.",
         "checkedAt": "2026-12-04"
+      }
+    },
+    {
+      "id": "ku-gs1-farbe-veraendern",
+      "subjectId": "ku-gs",
+      "title": "Eine Farbe verändert sich",
+      "schoolModes": [
+        "grundschule-1-2026-27"
+      ],
+      "levelStatus": "sep-orientation",
+      "levelLabel": "Grundschule · Klasse 1 · 2026/27 · Orientierung bis Ende Schuleingangsphase",
+      "scope": "Kunst2026 Klasse1 ab2026/27; Klasse2 neue Fassung erst2027/28. SEP-Endorientierung, keine Klasse1-Pflichtjahresfolge.",
+      "prerequisite": "Nur bereits erlaubte, vertraute und miteinander mischbare Schulmalfarben verwenden. Fehlt Material, bleibt das Mischen offen.",
+      "materialOnly": true,
+      "tasks": [],
+      "released": true,
+      "draftOnly": false,
+      "introduction": "Öffne die Kinderkarte. Du kannst zeigen und erzählen; die Fragen dürfen vorgelesen werden.",
+      "releaseEvidence": {
+        "competencyRef": "Kunsterziehung 2026 · Grundschule · Lernbereich Farbe · PDF-Seite 13: „Farben durch Aufhellen, Abdunkeln und Trüben verändern sowie die Wirkung beschreiben,“ Klasse 1: ab 2026/27; Klasse 2: ab 2027/28. Orientierung bis Ende der Schuleingangsphase, keine feste Pflichtfolge für Klasse 1.",
+        "checkedAt": "2026-12-05"
+      },
+      "practice": {
+        "outputMode": "paper-access-only",
+        "title": "Farbproben und getrennte Karten",
+        "childNote": "Die Kinderkarte führt durch deine eigenen Farbproben. Die Hilfe ist freiwillig. Eine Beschreibung oder ein Plan ist noch keine gemalte Probe.",
+        "childSteps": [],
+        "childHandouts": [
+          {
+            "label": "Kinderkarte: Eine Farbe verändert sich",
+            "path": "assets/gs1-ku-farbe/kinder.html",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/gs1-ku-farbe/kinder.html"
+          },
+          {
+            "label": "Freiwillige Hilfe beim Vergleichen",
+            "path": "assets/gs1-ku-farbe/hilfe.html",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/gs1-ku-farbe/hilfe.html"
+          }
+        ],
+        "childHandoutsNote": "Beginne mit der Kinderkarte. Die Hilfe kannst du bei Bedarf getrennt öffnen.",
+        "childHandoutsPrintNote": "Materialübersicht: Kinderkarte und freiwillige Hilfe separat öffnen und bei Bedarf drucken. Zeigen und Sprechen reichen; keine Schreibpflicht.",
+        "adultNote": "Begleitung erst nach dem eigenen Versuch verwenden. Nur tatsächlich entstandene Proben betrachten; keine Note oder automatische Punkte.",
+        "adultGuide": [
+          "Unterstützung und nicht ausgeführte Arbeit getrennt halten. Nur bereits erlaubte, vertraute, zusammen mischbare Farben verwenden."
+        ],
+        "handouts": [
+          {
+            "label": "Kinderkarte",
+            "path": "assets/gs1-ku-farbe/kinder.html",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/gs1-ku-farbe/kinder.html"
+          },
+          {
+            "label": "Freiwillige Hilfe",
+            "path": "assets/gs1-ku-farbe/hilfe.html",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/gs1-ku-farbe/hilfe.html"
+          },
+          {
+            "label": "Begleitung nach dem eigenen Versuch",
+            "path": "assets/gs1-ku-farbe/begleitung.html",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/gs1-ku-farbe/begleitung.html"
+          }
+        ],
+        "handoutsNote": "Kinderkarte und Hilfe passend aushändigen; Begleitung mit erfundenem Modell organisatorisch getrennt halten.",
+        "printAdultHandoutsNote": "Drei getrennte HTML-Karten: Kinderkarte zuerst; Hilfe freiwillig; Begleitung mit erfundenem Modell nach dem eigenen Versuch. Die Übersicht ist keine beobachtete Leistung oder zweite Punkteskala. https://wolvespsd.github.io/lotte-lea-lernatlas/assets/gs1-ku-farbe/kinder.html · https://wolvespsd.github.io/lotte-lea-lernatlas/assets/gs1-ku-farbe/hilfe.html · https://wolvespsd.github.io/lotte-lea-lernatlas/assets/gs1-ku-farbe/begleitung.html"
       }
     }
   ]

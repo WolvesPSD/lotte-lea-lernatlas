@@ -593,3 +593,5 @@ body[data-print-mode^="child"] #print-surface .print-topic:has(.print-task[data-
 #mbi-cards-home[hidden],#mbi-cards-adult[hidden]{display:none!important}
 
 @media screen{#parent-source-list .source-detail li{overflow-wrap:anywhere}}
+
+@media print{body[data-print-mode^="adult"] .print-task[data-task-id="ma-termstruktur-2"]{break-inside:avoid;page-break-inside:avoid}}

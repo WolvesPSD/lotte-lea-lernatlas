@@ -1,5 +1,5 @@
 window.LOTTE_CATALOG = {
-  "version": "2026.12.14-spanisch-escultura.1",
+  "version": "2026.12.14-mathematik-karton-schritte.1",
   "status": "familienversion",
   "subjects": [
     {
@@ -5515,7 +5515,7 @@ window.LOTTE_CATALOG = {
           "points": 9,
           "writingLines": 13,
           "inputRows": 13,
-          "prompt": "B. Drei Umformungen (9 Kriterienpunkte): Multipliziere jede der drei Klammern aus. Fasse die gleichartigen n-Terme und reinen Zahlen zusammen. Klammere aus dem vereinfachten Term den grössten gemeinsamen positiven ganzzahligen Faktor aus und notiere alle Fassungen. Setze n=4 in den ursprünglichen und den vereinfachten Term ein, vergleiche die Werte und erkläre ihren Sachbezug. Eine Einsetzung allein beweist die Gleichheit nicht für alle n.",
+          "prompt": "B · Drei verschiedene Umformungen, 9 Kriterienpunkte.\n\n1. Multipliziere jede der drei Klammern aus. Schreibe den ganzen entstehenden Term auf.\n2. Fasse die gleichartigen n-Terme und Zahlenterme zusammen. Schreibe den vereinfachten Term auf.\n3. Klammere aus diesem Term den grössten gemeinsamen positiven ganzzahligen Faktor aus. Schreibe auch diese Fassung auf.\n4. Setze n=4 in den ursprünglichen und in den vereinfachten Term ein. Vergleiche die Werte. Erkläre, was sie in der Kartongeschichte bedeuten.\n\nDie Einsetzung ist eine Gegenprobe für diesen Wert. Sie ist allein kein Beweis für alle n.",
           "sample": "3(n+2)=3n+6; 2(n+2)=2n+4; −(n+2)=−n−2. Zusammen: 3n+6+2n+4−n−2=(3+2−1)n+(6+4−2)=4n+8. Ausgeklammert: 4(n+2). Bei n=4: ursprünglich 3·6+2·6−6=24; vereinfacht 4·4+8=24 Karten in vier Kartons. Die symbolischen Schritte zeigen die Gleichwertigkeit, n=4 kontrolliert nur einen Wert.",
           "criteria": [
             "1 Punkt: 3(n+2)=3n+6.",

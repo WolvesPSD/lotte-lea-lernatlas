@@ -1,53 +1,58 @@
 {
-  "status": "ISOLATED_ES6_ESCULTURA_FINAL_LOCAL_OUTPUT_ACCEPTED_PENDING_FINAL_METADATA_REVIEW",
-  "version": "2026.12.14-spanisch-escultura.1",
-  "parentVersion": "2026.12.05-spanisch-fundbuero.1",
-  "parentCommit": "66cce413f0997492728ddacaf40418d0eb714b25",
+  "status": "ISOLATED_MA_M3_KARTON_FINAL_LOCAL_OUTPUT_ACCEPTED_PENDING_FINAL_METADATA_REVIEW",
+  "version": "2026.12.14-mathematik-karton-schritte.1",
+  "parentVersion": "2026.12.14-spanisch-escultura.1",
+  "parentCommit": "cf9408d62e08f3e5eb70e7f5f5e0a5d20c8c2b1f",
   "metadataDate": "2026-12-14",
-  "topicId": "es6-museo-escultura",
-  "rootSourceDisplayAdoption": {
-    "path": "E:/gpt/Lotte & Lea/output/koordination-20261214/es6-escultura-existing-output/root-source-display-adoption.json",
-    "bytes": 7542,
-    "sha256": "171105B7FE711802737ED2DC10BE62278A53E54376EB9C6BE4AE6E513150392C"
+  "topicId": "ma-termstruktur-kartons",
+  "taskId": "ma-termstruktur-2",
+  "rootSelection": {
+    "path": "E:/gpt/Lotte & Lea/output/koordination-20261214/ma-m3-existing-output/root-selection.json",
+    "bytes": 13538,
+    "sha256": "B778A89BA0F08217D9923807F2FB42F7B505CA83EEA78C66D1381C28258F7FCB"
   },
-  "metadataHandshake": {
-    "path": "E:/gpt/Lotte & Lea/output/koordination-20261214/es6-escultura-existing-output/metadata-handshake/manifest.json",
-    "bytes": 9872,
-    "sha256": "77529B9BB20462D93A459EF97EB3F5B187CF03E99A2CB05FA7108E00E6F896B3"
+  "rootMaterialAdoption": {
+    "path": "E:/gpt/Lotte & Lea/output/koordination-20261205/existing-four-case-root-intake/root-ma-m3-b-and-start-adoption.json",
+    "bytes": 2356,
+    "sha256": "E7C9D4B3AA8F9D6593D70E67047B106F3970770213962ED6417E3CD8201FCA98"
   },
-  "topic": {
-    "path": "E:/gpt/Lotte & Lea/output/koordination-20261214/es6-escultura-existing-output/metadata-handshake/topic.after.json",
-    "bytes": 12604,
-    "sha256": "2411A6B6EFC7AFFDA6D797AA64D6B244858A648980BDFC876EEC9CD190FC14B5"
+  "authorContract": {
+    "path": "E:/gpt/Lotte & Lea/output/fachchats-20261201/ma/resumption-20261214/m3-accepted-b-current-output-contract/manifest.json",
+    "bytes": 5499,
+    "sha256": "B260A0F51B95177E5CD05FEACFF81AD827CB07BD2967F55330B70F161B4244F8"
   },
-  "support": {
-    "path": "E:/gpt/Lotte & Lea/output/koordination-20261214/es6-escultura-existing-output/metadata-handshake/support.after.json",
-    "bytes": 3502,
-    "sha256": "1FAEF5BE56B85694EBB3799715D6146FCD6696D00BE1A309431EC5F99C5F068C"
+  "fieldPlan": {
+    "path": "E:/gpt/Lotte & Lea/output/koordination-20261214/ma-m3-existing-output/prepare/manifest.json",
+    "bytes": 8799,
+    "sha256": "DE31D0F4DAAE7D7684BB2C997BEF88F2202F0844B4DC0E8444D045DAC351E67D"
   },
-  "constructionEnable": {
-    "released": true,
-    "onlyInsideIsolatedCandidate": true
+  "historicalSourceMetadata": {
+    "validFor": "2027/28",
+    "gradeBand": "8",
+    "competencyRef": "PDF-S. 2: Klasse 7 ab 2026/27, Klasse 8 ab 2027/28. § 2.2.3 PDF-S. 25–26 nennt unter Klassenstufe 8 Termstrukturen sowie äquivalentes Zusammenfassen, Ausmultiplizieren und Ausklammern; eigene Fehler gezielt korrigieren.",
+    "checkedAt": "2026-10-22"
   },
-  "historicalLanguageCheckedAt": "2026-11-17",
-  "museumUpdate": "2019-05-03",
-  "sourceEditionId": "es-2026",
-  "scope": "Class6 second foreign language; one supported didactic historical cultural reading and voluntary same-object interest/question. Treatment/order/emphasis remain teacher decisions, not a fixed school sequence or full T5/year acceptance.",
+  "scope": "Exactly accepted B four-step prompt in existing Karton/Termstruktur case. A4+B9+C7=20; voluntary transfer6 separate. Given term, no own term-construction/equation-solving/fullM3 or currentClass7 school-sequence claim.",
+  "points": {
+    "main": 20,
+    "B": 9,
+    "separateTransfer": 6
+  },
   "inventory": {
     "files": 243,
     "subjects": 17,
     "topics": 273,
     "tasks": 1118,
-    "es6Offers": 6,
     "notAnnualCoverage": true
   },
   "gates": {
     "preparedMaterialAccepted": true,
-    "sourceMappingAccepted": true,
+    "newOriginalMathReviewPerformed": false,
     "candidateStaticAccepted": true,
     "roleRuntimeAccepted": true,
     "printingAccepted": true,
     "stateImportAccepted": true,
+    "responsiveAccepted": true,
     "publicAuthorized": false,
     "publicAccepted": false,
     "pinAccepted": false,
@@ -55,64 +60,156 @@
     "physicalPrintAccepted": false,
     "wholeSubjectAccepted": false,
     "annualAccepted": false,
-    "responsiveAccepted": true
+    "childPrintAccepted": true,
+    "adultPrintContentAccepted": true,
+    "adultPrintLayoutAccepted": true,
+    "outputAccepted": true
   },
   "previousReleaseCheck": {
-    "path": "E:/gpt/Lotte & Lea/app/output/release-candidate-es6-fundbuero-20261205-final-v4/RELEASE-CHECK.json",
-    "bytes": 5423,
-    "sha256": "80289478B94B99D15530D94DFAA1DF09F6051DBCED2D579D9E4B46C910D0C94B"
+    "path": "E:/gpt/Lotte & Lea/app/output/release-candidate-ma-m3-karton-20261214-v1/RELEASE-CHECK.json",
+    "bytes": 3063,
+    "sha256": "6716C0218C1EE2204403E8573BD9E4B5C8FAFA7052E9F6342D4F55B76E25C7CE"
   },
-  "historyNote": "Existing Fundbuero/GS1 acceptance remains in its own immutable evidence; no Escultura runtime success is inferred.",
+  "historyNote": "Escultura and all earlier acceptances stay in their immutable predecessor evidence; none is relabelled as new Karton runtime/print/state/public acceptance.",
+  "adultPrintLayoutCorrection": {
+    "rootPartialAdoption": {
+      "path": "E:/gpt/Lotte & Lea/output/koordination-20261214/ma-m3-existing-output/root-main-partial-adoption.json",
+      "bytes": 3580,
+      "sha256": "9D5547857C03B978C126424902CA833092535CB10A00B8CF530D39D12D32B327"
+    },
+    "rootExactCssSelection": {
+      "path": "E:/gpt/Lotte & Lea/output/koordination-20261214/ma-m3-existing-output/root-adult-print-exact-plan-selection.json",
+      "bytes": 1904,
+      "sha256": "19CDB7AF4DCBDA8DCCED2ED002FD5ACC8EC8A0E8350B7E9075A86C15F5097F87"
+    },
+    "previousCandidateManifest": {
+      "path": "E:/gpt/Lotte & Lea/output/koordination-20261214/ma-m3-existing-output/candidate-preparation/actual-build/candidate-manifest.json",
+      "bytes": 81049,
+      "sha256": "F72AC4A525243943E69632D131DCDC22B7A7ACE4D3579D4CF7B5C904266FEEB9"
+    },
+    "previousMainResult": {
+      "path": "E:\\gpt\\Lotte & Lea\\output\\koordination-20261214\\ma-m3-existing-output/runtime-preparation/disabled-witness-f1/actual-main/result.json",
+      "bytes": 21174,
+      "sha256": "523438B8FE75220615E7A039840FF1A1587A55CB661B3528F856471C5ADBAEB5"
+    },
+    "previousMainTechnicalExit": 0,
+    "reused": {
+      "runtime": true,
+      "stateImport": true,
+      "responsiveText": true,
+      "childA4": true,
+      "adultContent": true
+    },
+    "adultPrintLayoutAccepted": true,
+    "actualAdultTailExecuted": true,
+    "outputAccepted": true,
+    "localOutputAdoption": {
+      "path": "E:/gpt/Lotte & Lea/output/koordination-20261214/ma-m3-existing-output/root-local-output-adoption.json",
+      "bytes": 5224,
+      "sha256": "7CA60CECC7E6DCB5B5202871169DCE859BAF38E678C8F5E615A004AAA37B2BE5"
+    }
+  },
   "localOutputEvidence": {
     "rootAdoption": {
-      "path": "E:/gpt/Lotte & Lea/output/koordination-20261214/es6-escultura-existing-output/root-local-output-adoption.json",
-      "bytes": 4596,
-      "sha256": "B778B8776A6FB7C77EB2D7391A5D6016CF22202241D1D28BB438799E6EADBC9E"
+      "path": "E:/gpt/Lotte & Lea/output/koordination-20261214/ma-m3-existing-output/root-local-output-adoption.json",
+      "bytes": 5224,
+      "sha256": "7CA60CECC7E6DCB5B5202871169DCE859BAF38E678C8F5E615A004AAA37B2BE5"
+    },
+    "candidateManifest": {
+      "path": "E:/gpt/Lotte & Lea/output/koordination-20261214/ma-m3-existing-output/adult-print-layout-preparation/v2-candidate-preparation/actual-build/candidate-manifest.json",
+      "bytes": 81045,
+      "sha256": "A484F9682F03704F2C365F53BE387DDFB0281CCBABD69FE4CE72BE00E19A1DD2"
+    },
+    "candidateAdoption": {
+      "path": "E:/gpt/Lotte & Lea/output/koordination-20261214/ma-m3-existing-output/root-v2-candidate-adoption.json",
+      "bytes": 2076,
+      "sha256": "08BAAE3116E0AE589B1790E6127A23FEEFF32322D8A25F9F98E4BDAF761C4586"
+    },
+    "mainResult": {
+      "path": "E:\\gpt\\Lotte & Lea\\output\\koordination-20261214\\ma-m3-existing-output/runtime-preparation/disabled-witness-f1/actual-main/result.json",
+      "bytes": 21174,
+      "sha256": "523438B8FE75220615E7A039840FF1A1587A55CB661B3528F856471C5ADBAEB5"
+    },
+    "mainProcess": {
+      "path": "E:\\gpt\\Lotte & Lea\\output\\koordination-20261214\\ma-m3-existing-output/runtime-preparation/disabled-witness-f1/actual-main/actual-node-process.json",
+      "bytes": 1435,
+      "sha256": "EFF9C751F50DF53CEC4E4B5DC0B47FBF6016A27BF65D30D726C225CAE5EED022"
+    },
+    "tailResult": {
+      "path": "E:\\gpt\\Lotte & Lea\\output\\koordination-20261214\\ma-m3-existing-output/adult-print-layout-preparation/adult-tail-preparation/actual-tail/result.json",
+      "bytes": 12835,
+      "sha256": "CE397702D9442482553E8C94103880EDAA2BA9BA7B66200313583A59A8AD6D4C"
+    },
+    "tailProcess": {
+      "path": "E:\\gpt\\Lotte & Lea\\output\\koordination-20261214\\ma-m3-existing-output/adult-print-layout-preparation/adult-tail-preparation/actual-tail/actual-node-process.json",
+      "bytes": 1463,
+      "sha256": "35ED7FEFFED2142DFF4EA9705F0E37B820CE088D26762E9CF4449FC287F754F4"
     },
     "review": {
-      "path": "output/koordination-20261214/es6-escultura-existing-output/runtime-preparation/two-neutral-paragraphs-remaining/actual-main/independent-review/review.json",
-      "bytes": 2247,
-      "sha256": "0C7594E4A98739B8137D118760BE17AFA7CFB2F8603C1FE7664EB9C5FD5D963C"
+      "path": "E:\\gpt\\Lotte & Lea\\output\\koordination-20261214\\ma-m3-existing-output/adult-print-layout-preparation/adult-tail-preparation/actual-tail/independent-review/review.json",
+      "bytes": 4129,
+      "sha256": "8DF4774727A3051FF2E8A9C50902091414FABB8E3D1EA5205D12F06A03D8749B"
     },
     "independentManifest": {
-      "path": "output/koordination-20261214/es6-escultura-existing-output/runtime-preparation/two-neutral-paragraphs-remaining/actual-main/independent-review/manifest.json",
-      "bytes": 243105,
-      "sha256": "7059EFB421DA8040F4A7AA8D60D0C7AD6EC84EA9F15E7F74925F164048DED96B"
+      "path": "E:\\gpt\\Lotte & Lea\\output\\koordination-20261214\\ma-m3-existing-output/adult-print-layout-preparation/adult-tail-preparation/actual-tail/independent-review/manifest.json",
+      "bytes": 92141,
+      "sha256": "C271E693AD94FE677042F49E83D4751FE551C7732824E86F51F9985EE598D777"
     },
-    "actualResult": {
-      "path": "E:/gpt/Lotte & Lea/output/koordination-20261214/es6-escultura-existing-output/runtime-preparation/two-neutral-paragraphs-remaining/actual-main/result.json",
-      "bytes": 24562,
-      "sha256": "3F7BDC05E8854274AC2AADECD2CD1CBA63264163492197CBBB3DF7D6AF2C24A7"
+    "partialAdoption": {
+      "path": "E:\\gpt\\Lotte & Lea\\output\\koordination-20261214\\ma-m3-existing-output/root-main-partial-adoption.json",
+      "bytes": 3580,
+      "sha256": "9D5547857C03B978C126424902CA833092535CB10A00B8CF530D39D12D32B327"
     },
-    "actualProcess": {
-      "path": "E:/gpt/Lotte & Lea/output/koordination-20261214/es6-escultura-existing-output/runtime-preparation/two-neutral-paragraphs-remaining/actual-main/actual-node-process.json",
-      "bytes": 1477,
-      "sha256": "FCCC25A0F394728B745821D1BF95E3BE3E05AB71A9371416A3F7A7FD628C66FC"
+    "rootMainObservation": {
+      "path": "E:\\gpt\\Lotte & Lea\\output\\koordination-20261214\\ma-m3-existing-output/root-main-output-observation.json",
+      "bytes": 6490,
+      "sha256": "DE8F6677E88ECD0DF5628FF791D3EEFBE6CC0B07C80707FC5E2196F988EBF5FF"
     },
-    "childOutputAdoption": {
-      "path": "E:\\gpt\\Lotte & Lea\\output\\koordination-20261214\\es6-escultura-existing-output\\root-child-reaudit-adoption.json",
-      "bytes": 2726,
-      "sha256": "2B2FD33B5EE340D23A3D46CA28A73C3F1174CCD1B66D251DAFF09F200FCB173B"
+    "rootTailObservation": {
+      "path": "E:\\gpt\\Lotte & Lea\\output\\koordination-20261214\\ma-m3-existing-output/root-adult-tail-observation.json",
+      "bytes": 3186,
+      "sha256": "0C6F6926516126DB855233B5525205B2A29FAD2939CC47241AD39269BF57770F"
     },
-    "adultOutputAdoption": {
-      "path": "E:/gpt/Lotte & Lea/output/koordination-20261214/es6-escultura-existing-output/root-adult-output-adoption.json",
-      "bytes": 3830,
-      "sha256": "719794E1A80664A566B9B367A0BB3969A6BBF984471F49C6B483850366BEA4BC"
+    "childPdf": {
+      "path": "E:\\gpt\\Lotte & Lea\\output\\koordination-20261214\\ma-m3-existing-output\\runtime-preparation\\disabled-witness-f1\\actual-main\\print-child\\output.pdf",
+      "bytes": 82554,
+      "sha256": "25A1CB0C454D93B47322FDCD9F05C529D55C8A5228DCE716EDF3C7DFDCAA5C6B"
     },
-    "scope": "Local nine-reflection cultural reading only: roles, source display and responsive1280/390/320, accepted child3+adult3 pages, synthetic nine-answer saveAs/confirmedImport/reload; no actual learner/device/physical print/whole-source/public/whole-subject/year acceptance.",
-    "geometryCases": 45,
-    "textRects": 642,
-    "ownHits": 5778,
-    "syntheticAnswerFields": 9,
-    "processes": {
-      "originalProbeWorker": 0,
-      "originalMainWorker": 1,
-      "childReaudit": 0,
-      "firstRemainderWorker": 1,
-      "responseGeometryStateWorker": 0,
-      "responseGeometryStateSupervisor": 0,
-      "wholeMainExit0Claimed": false
-    }
+    "childPages": 3,
+    "adultPdf": {
+      "path": "E:\\gpt\\Lotte & Lea\\output\\koordination-20261214\\ma-m3-existing-output\\adult-print-layout-preparation\\adult-tail-preparation\\actual-tail\\print-adult\\output.pdf",
+      "bytes": 101744,
+      "sha256": "E19FDC4EF9B9404914324C45020DD0DD9BB1D55113C0621562FE203839871041"
+    },
+    "adultPages": 3,
+    "gates": {
+      "static": true,
+      "roleRuntime": true,
+      "printing": true,
+      "stateImport": true,
+      "responsiveText": true,
+      "sourceDisplay": true
+    },
+    "history": {
+      "probeExit": 0,
+      "mainExit": 0,
+      "adultTailExit": 0,
+      "originalAdultOrphanRetained": true,
+      "generatedPdfBodies": 3,
+      "effectiveSelectedPdfBodies": 2,
+      "childReusedNotRegenerated": true,
+      "BwholeActualAdultPage": 2,
+      "initialDisabledWitnessCorrectedBeforeRuntime": true
+    },
+    "points": {
+      "main": 20,
+      "B": 9,
+      "separateTransfer": 6
+    },
+    "scope": "Accepted B four-step prompt; four model-free child checks,4adultmodels/B9,9geometry/136rectangles/1224hits,confirmed4-answer SaveAs/import/reload with Gym6/GS1 controls; oldChild3/newAdult3 A4 all pages personally+independently viewed. No whole-card/device/physical print or actual learner claim.",
+    "sourceBoundary": "Existing checkedAt2026-10-22/validFor2027-28/grade8 retained; voluntary end8 outlook, current individual Class7 school sequence not established. Not Dichte, no own term construction/equation-solving/fullM3.",
+    "newRuntimeExecutedByFinalBuild": false,
+    "newWholeMainClaimed": false
   },
   "finalMetadataReviewAccepted": false
 }

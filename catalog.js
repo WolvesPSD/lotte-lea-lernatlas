@@ -1,5 +1,5 @@
 window.LOTTE_CATALOG = {
-  "version": "2026.12.05-spanisch-fundbuero.1",
+  "version": "2026.12.14-spanisch-escultura.1",
   "status": "familienversion",
   "subjects": [
     {
@@ -29710,6 +29710,183 @@ window.LOTTE_CATALOG = {
         "checkedAt": "2026-11-17",
         "reviewNote": "Die Quellenzuordnung vom 04.12.2026 und der begrenzte Materialentscheid vom 05.12.2026 sind keine neuen Sprachprüftermine. Historische Materialherleitung: Spanischentwurf2025/PDF19, Einführungsbezug2025/26; RAE/ASALE DPD2 concordancia1.a und plural1.1/1.7.a sowie DLE24 azul am17.11.2026 geprüft. Kein neuer Sprachquellenabruf. Vollständiger bestehender Lernkern und Sprachhilfe unverändert; die V3-Metadaten-/Begleitfassung ist eng als vorbereitetes Material angenommen. Aktuelle technische Rollen-/State-/Import-/Druck-/Publicannahme bleibt offen. Allgemeine Ausspracheanforderung nicht erlassen.",
         "sourceEditionId": "es-2026"
+      }
+    },
+    {
+      "id": "es6-museo-escultura",
+      "subjectId": "es",
+      "title": "Im Museum: eine Aktivität mit Skulpturen",
+      "schoolModes": [
+        "gymnasium-6"
+      ],
+      "levelStatus": "grade6",
+      "grade6Label": "Spanisch Klasse 6 · freiwilliger Kulturteil",
+      "released": true,
+      "scope": "Du entnimmst einer gestützten spanischen Lesekarte Informationen über eine früher beschriebene Museumsaktivität. Dieser freiwillige schriftliche Kulturteil ist an Kunst und Kultur der Spanisch-Erprobungsfassung 2026 für Klasse 6 angebunden. Die konkrete Unterrichtsfolge und heutige Workshop-Verfügbarkeit bleiben offen; das Angebot belegt keine ganze Themenfeld- oder Jahresabdeckung.",
+      "prerequisite": "Alle Wörterhilfen dürfen jederzeit genutzt werden. Die Museumsseite beschreibt eine Aktivität und nennt eigene Zielgruppenklassen; das ist keine Zuordnung zu deutschen Jahrgängen. Du musst keine Statue darstellen und keine privaten Interessen nennen. Keine Hör-/Sprechprüfung.",
+      "introduction": "Neun Kriterienpunkte: A1–A5 je 1, B zusammen 3, D 1. Interessenwahl C und eigene Frage sind freiwillig/unbepunktet. Freie Antworten manuell mit Erwachsenenlösung besprechen; keine automatische Schulnote.",
+      "passage": "El Museo Nacional de Colombia describe un taller. El taller se llama «¡1,2, 3 congelados como esa estatua!». La página escribe: «Población: 4° a 7°». En la descripción se observan esculturas. Aparecen cuatro ideas: espacio, volumen, equilibrio y ritmo. Se propone formar una estatua con el propio cuerpo.\n\nQuellenhinweis zum Lesen: Der dokumentierte ältere Seitenstand zeigt als Aktualisierung den 3. Mai 2019. Diese Karte gibt die dort beschriebene Aktivität wieder; sie sagt nicht, ob der Workshop heute stattfindet. Die Klassenangabe gehört zum Museumsangebot und wird nicht mit deutschen Klassenstufen oder einem bestimmten Alter gleichgesetzt.",
+      "cardsHeading": "Wörter- und Fragenhilfe · jederzeit erlaubt",
+      "sourceCards": [
+        {
+          "title": "Wörterhilfe 1",
+          "text": "el museo = das Museum\nel taller = der Workshop\nla página indica = die Seite gibt an\nla población = die Zielgruppe\nobservar = betrachten\nla escultura = die Skulptur\nel espacio = der Raum\nel volumen = das Volumen / die Körperform\nel equilibrio = das Gleichgewicht\nel ritmo = der Rhythmus\nformar una estatua = eine Statue bilden\ncon el propio cuerpo = mit dem eigenen Körper",
+          "sourceLabel": "Eigene deutsch-spanische Lesehilfe"
+        },
+        {
+          "title": "Wortgruppen und Fragen",
+          "text": "describe / la descripción = beschreibt / die Beschreibung\nse llama = heisst\nla página escribe = die Seite schreibt\nse observan esculturas = es werden Skulpturen betrachtet\naparecen cuatro ideas = vier Ideen werden genannt\nse propone = es wird vorgeschlagen\n¿Qué se observa? = Was wird betrachtet?\n¿Qué dos palabras aparecen? = Welche zwei Wörter kommen vor?\n¿Qué cursos nombra la página para la población? = Welche Klassenstufen nennt die Seite für die Zielgruppe?\npintura = Malerei.\nhabla de = spricht von; nombra los cursos = nennt die Klassenstufen; el taller sigue disponible en2026 = der Workshop ist 2026 weiterhin verfügbar.\nDie Wortgruppen helfen beim Lesen. Du musst die Verbformen nicht selbst bilden oder erklären.",
+          "sourceLabel": "Eigene rezeptive Sprachhilfe"
+        },
+        {
+          "title": "Herkunft der kurzen Lesekarte",
+          "text": "Eigene stark gekürzte Lesekarte nach der Museumsbeschreibung. Erhaltener Seitenabruf zeigt Aktualisierung 3. Mai 2019. Die genannte Aktivität ist historisch beschrieben; heutige Verfügbarkeit oder Buchbarkeit ist damit weder bestätigt noch widerlegt. Kein Bild oder vollständiger Originaltext übernommen.",
+          "sourceLabel": "Museo Nacional de Colombia · historisch beschriebene Aktivität",
+          "sourceUrl": "https://www.museonacional.gov.co/servicios-educativos/Paginas/Talleres.aspx"
+        }
+      ],
+      "tasks": [
+        {
+          "id": "es6-escultura-a1",
+          "kind": "reflection",
+          "points": 1,
+          "adultOnlySolution": true,
+          "writingLines": 3,
+          "inputRows": 2,
+          "prompt": "¿Qué se observa? ____________________",
+          "hint": "Nutze die Lesekarte und die jederzeit erlaubte Wörterhilfe. Antworte mit dem passenden Wort oder der Zahl.",
+          "sample": "esculturas (oder una escultura) — die Karte sagt, dass Skulpturen betrachtet werden.",
+          "criteria": [
+            "Passende Information1P."
+          ]
+        },
+        {
+          "id": "es6-escultura-a2",
+          "kind": "reflection",
+          "points": 1,
+          "adultOnlySolution": true,
+          "writingLines": 3,
+          "inputRows": 2,
+          "prompt": "¿Qué se propone formar con el propio cuerpo? (Was wird vorgeschlagen, mit dem eigenen Körper zu bilden?) ____________________",
+          "hint": "Nutze die Lesekarte und die jederzeit erlaubte Wörterhilfe. Antworte mit dem passenden Wort oder der Zahl.",
+          "sample": "una estatua — die Beschreibung schlägt vor, mit dem eigenen Körper eine Statue zu bilden.",
+          "criteria": [
+            "Passende Information1P."
+          ]
+        },
+        {
+          "id": "es6-escultura-a3",
+          "kind": "reflection",
+          "points": 1,
+          "adultOnlySolution": true,
+          "writingLines": 3,
+          "inputRows": 2,
+          "prompt": "¿Qué dos palabras aparecen en la descripción: espacio, volumen, equilibrio, ritmo, pintura? Schreibe zwei Wörter ab. ____________________ / ____________________",
+          "hint": "Nutze die Lesekarte und die jederzeit erlaubte Wörterhilfe. Antworte mit dem passenden Wort oder der Zahl.",
+          "sample": "Zwei beliebige unterschiedliche Wörter aus espacio, volumen, equilibrio, ritmo. pintura zählt nicht.",
+          "criteria": [
+            "Zwei verschiedene passende Wörter zusammen1P."
+          ]
+        },
+        {
+          "id": "es6-escultura-a4",
+          "kind": "reflection",
+          "points": 1,
+          "adultOnlySolution": true,
+          "writingLines": 3,
+          "inputRows": 2,
+          "prompt": "¿Qué cursos nombra la página para la población? ____________________",
+          "hint": "Nutze die Lesekarte und die jederzeit erlaubte Wörterhilfe. Antworte mit dem passenden Wort oder der Zahl.",
+          "sample": "4° a 7° (auch 4.º a 7.º). Das sind die Klassenstufen, die die Quelle für ihre Zielgruppe nennt. Nicht in ein genaues deutsches Alter oder eine deutsche Klasse umrechnen.",
+          "criteria": [
+            "Passende Information1P."
+          ]
+        },
+        {
+          "id": "es6-escultura-a5",
+          "kind": "reflection",
+          "points": 1,
+          "adultOnlySolution": true,
+          "writingLines": 3,
+          "inputRows": 2,
+          "prompt": "Aus welchem Jahr stammt das dokumentierte Aktualisierungsdatum im Quellenhinweis? ____________________",
+          "hint": "Nutze die Lesekarte und die jederzeit erlaubte Wörterhilfe. Antworte mit dem passenden Wort oder der Zahl.",
+          "sample": "2019 — die Museumsseite zeigt im Aktualisierungsfeld den 3. Mai 2019. Das ist kein Nachweis, dass der Workshop 2019 noch buchbar war.",
+          "criteria": [
+            "Passende Information1P."
+          ]
+        },
+        {
+          "id": "es6-escultura-b",
+          "kind": "reflection",
+          "points": 3,
+          "adultOnlySolution": true,
+          "writingLines": 5,
+          "inputRows": 4,
+          "prompt": "Schreibe zu jeder Aussage sí, no oder no se dice. sí: Die Karte bestätigt die Aussage; no: Die Karte widerspricht ihr; no se dice: Die Karte macht dazu keine Angabe. 1. La descripción habla de esculturas. 2. La página nombra los cursos 4.º a 7.º. 3. El taller sigue disponible en 2026.",
+          "hint": "Die dritte Aussage betrifft das Jahr 2026. Ein altes Aktualisierungsdatum bestätigt oder widerlegt heutige Verfügbarkeit nicht.",
+          "sample": "1 sí. 2 sí. 3 no se dice. Die Lesekarte bestätigt Skulpturen und Zielgruppe, enthält aber keinen Beleg zur Verfügbarkeit 2026.",
+          "criteria": [
+            "Je passende Einordnung 1 P; altes Datum ist kein Gegenbeleg für heutige Verfügbarkeit."
+          ]
+        },
+        {
+          "id": "es6-escultura-c",
+          "kind": "reflection",
+          "points": 0,
+          "adultOnlySolution": true,
+          "writingLines": 3,
+          "inputRows": 2,
+          "prompt": "Freiwillig, ohne Punkte: Welches Wort findest du für eine Skulpturbetrachtung am interessantesten? Notiere ein Wort: espacio, volumen, equilibrio oder ritmo. Das ist deine eigene Auswahl, keine Wissensfrage.",
+          "hint": "Du darfst diese freiwillige Frage auslassen. Deine Vorliebe wird nicht bewertet.",
+          "sample": "Jedes der vier Wörter ist zulässig; mehrere Nennungen respektvoll nachfragen, keine erzwungene Präferenz.",
+          "criteria": [
+            "Keine Punkte und kein Kunstkompetenznachweis aus einer Interessenwahl."
+          ]
+        },
+        {
+          "id": "es6-escultura-d",
+          "kind": "reflection",
+          "points": 1,
+          "adultOnlySolution": true,
+          "writingLines": 3,
+          "inputRows": 2,
+          "prompt": "Vervollständige mit einer Wortgruppe aus der Karte: En el taller se observan ___. Es genügt, nur die Lücke auszufüllen.",
+          "hint": "Suche auf der Lesekarte, was betrachtet wird. Der Satzanfang ist schon vorgegeben.",
+          "sample": "esculturas. Vollständig: En el taller se observan esculturas. Auch sinngemäss se observa una escultura zulassen.",
+          "criteria": [
+            "1P für die passende Ergänzung; kein Punkt für den vorgegebenen Satzanfang und keine selbstständige Passivbildung verlangen."
+          ]
+        },
+        {
+          "id": "es6-escultura-pregunta",
+          "kind": "reflection",
+          "points": 0,
+          "adultOnlySolution": true,
+          "writingLines": 4,
+          "inputRows": 3,
+          "prompt": "Freiwillig, ohne Punkte: Was würdest du über eine Skulptur wissen wollen? Du darfst deutsch oder spanisch schreiben und um sprachliche Hilfe bitten.",
+          "hint": "Eine offene Frage darf zu einer Skulptur passen. Du brauchst keine schwierige spanische Frageform selbst zu bilden.",
+          "sample": "Individuelle Fragen zulassen; keine Antwort der Museumsseite erfinden. Deutsch oder Spanisch sind möglich.",
+          "criteria": [
+            "Keine Punkte; offene Frage ist keine bestätigte Museumsantwort."
+          ]
+        }
+      ],
+      "sourceBindings": {
+        "wissen/fachpakete/sprachen/spanisch-es6-t5-escultura-2026/ENTWURF.md": "21F1CE828545235F5E181AB8C1CD313C2D22AE0BCB63FD42AB39E674E5D47118",
+        "wissen/fachpakete/sprachen/spanisch-es6-t5-escultura-2026/ERWACHSENENLOESUNG.md": "FB844F47E7D6BFD7CE0D804F9E971C84B15B356859A732FEFDBFC2515308F079",
+        "wissen/fachpakete/sprachen/spanisch-es6-t5-escultura-2026/QUELLEN.md": "A3317A370E8A95A2273FCCD23A2D685DB7854768291A83F32E9EFC0030DCF7CC",
+        "wissen/fachpakete/sprachen/spanisch-es6-t5-escultura-2026/DELTA-PRUEFUNG-2026-11-17.md": "36A4C850F8B28AA17664A6113406C31CBD4528F0440F7F8CC7264390EEEA1E56",
+        "wissen/fachpakete/sprachen/spanisch-es6-t5-escultura-2026/QUELLEN-NACHCHECK-2026-11-17.md": "5C280A05DA48C40B098A1FA5832F7D2FF420B47D3817D58F5A22F7AAEED2010D"
+      },
+      "releaseEvidence": {
+        "primaryLocalPdf": "output/koordination-20261201/recherche-r3-es2026-basis/Spanisch-2026-original.pdf",
+        "primarySha256": "657464AB048265E636F26D0048F96AAC53D3A8B7F5E9DEDD004D278859D972E1",
+        "competencyRef": "Spanisch-Erprobungsfassung 2026, § 2.5.1, Seite 40, Klassenstufe 6: Kunst und Kultur – kulturelle Aktivitäten und kulturelle Interessen. Enger gestützter Leseweg über eine historisch beschriebene Museumsaktivität mit freiwilliger Interessenwahl und eigener Frage ohne Punkte; keine gesamte Themenfeldabdeckung. Quellenzuordnung durch die Hauptleitung am 14.12.2026 anhand des vorhandenen R5- und P129-Befunds. Historische Materialherleitung: Entwurfsfassung 2025, Seite 20; Sprach- und Manuskriptprüfung vom 17.11.2026. Diese Daten bleiben vom heutigen Zuordnungsentscheid getrennt. Museumsseitenstand 03.05.2019; heutige Verfügbarkeit und konkrete Schulfolge offen.",
+        "sourceEditionId": "es-2026",
+        "checkedAt": "2026-11-17",
+        "reviewNote": "Der bestehende schriftliche Museums-Leseweg mit getrennter Begleitung ist mit Materialentscheid vom 05.12.2026 eng angenommen. Die Quellenzuordnung zur Spanisch-Erprobungsfassung 2026 wurde am 14.12.2026 anhand des vorhandenen R5- und P129-Befunds eng angenommen. Die Sprach- und Manuskriptprüfung vom 17.11.2026 sowie die historische Herleitung aus der Entwurfsfassung 2025, Seite 20, bleiben davon getrennt; Museumsseitenstand 03.05.2019. Kein neuer Live- oder Sprachabruf und keine heutige Workshop-Verfügbarkeit belegt. Technische Ausgabe, Veröffentlichung, konkrete Schulfolge, Hör-/Sprechhandlung, tatsächliche Kinderhandlung und Jahresabnahme bleiben offen."
       }
     }
   ]

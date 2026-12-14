@@ -1066,5 +1066,31 @@ window.LOTTE_LANGUAGE_SUPPORT = Object.freeze({
       "fixedReadAloudDe": []
     },
     "clips": []
+  },
+  "es6-museo-escultura": {
+    "draft": true,
+    "audioPending": true,
+    "translations": {
+      "initialDe": [
+        "Una actividad en el museo bedeutet eine Aktivität im Museum. Alle Wörter- und Fragenhilfen stehen im Kinderbereich bereit und dürfen genutzt werden. Die Aufgabe ist schriftlich; keine Hör- oder Ausspracheprüfung."
+      ],
+      "afterPredictionDe": [],
+      "afterMainDe": [],
+      "adultSolutionDe": [
+        "A: Skulpturen; eine Statue; zwei der vier genannten Wörter;4bis7;2019. B: ja,ja,nicht gesagt. D: Skulpturen. Freiwillige Präferenz und eigene Frage sind unbepunktet.",
+        "Gehört zum bestehenden Escultura-Kinderblatt. Geben Sie die vollständige deutsche Bedeutung erst nach dem eigenen Leseversuch. Wenn das Kind vorher eine konkrete Lesehilfe erbittet, klären Sie nur die betreffende Stelle und berücksichtigen Sie diese Hilfe bei der Rückmeldung.",
+        "Das Nationalmuseum von Kolumbien beschreibt einen Workshop. Der Workshop heisst «¡1,2, 3 congelados como esa estatua!» – sinngemäss: «1, 2, 3 – erstarrt wie diese Statue!». Auf der Seite steht: «Zielgruppe: 4° bis 7°». In der Beschreibung werden Skulpturen betrachtet. Vier Ideen werden genannt: Raum, Volumen, Gleichgewicht und Rhythmus. Es wird vorgeschlagen, mit dem eigenen Körper eine Statue zu bilden.",
+        "Die Klassenangabe bleibt das Label des dort beschriebenen Angebots, keine Zuordnung zu deutschen Schulklassen oder einem Alter. Die vier Wörter werden hier als Begriffe der Beschreibung wiedergegeben, nicht kunstwissenschaftlich definiert. Der letzte Satz beschreibt einen Vorschlag in der Karte; diese Übung fordert keine körperliche Ausführung. Der separate deutsche Quellenhinweis auf dem Kinderblatt bleibt massgeblich: Aktualisierung3.Mai2019, keine daraus abgeleitete heutige Verfügbarkeit.",
+        "Diese Hilfe kann Verständnis unterstützen; vorab mitgeteilte deutsche Bedeutung ist keine selbstständige spanische Leseleistung. Tatsächlich verwendete Hilfe und eigenen Erstversuch getrennt einordnen. Keine Zusatzpunkte, Aufnahme oder reale Museums-/Bewegungsprobe.",
+        "`pintura` als eines der vier Wörter ausgewählt — „Vergleiche deine Auswahl noch einmal mit den vier Wörtern in der Karte. Suche die Wörter, die dort wirklich stehen.“",
+        "Aus der alten Seite wird heutige Verfügbarkeit abgeleitet — „Die Seite zeigt als Aktualisierungsdatum 2019. Sie sagt nicht, ob das Angebot heute noch stattfindet.“",
+        "Statt `una estatua` „una escultura“ in A2 — „Die Karte nennt hier eine Statue, die mit dem eigenen Körper gebildet wird. Unterstreiche `formar una estatua`.“ Bedeutung verstanden; bei enger Wortlautwertung den Ausdruck auf der Karte suchen lassen.",
+        "Aufgabe B3 mit `no` beantwortet — „Die Aussage lautet, dass der Workshop2026 verfügbar ist. Finden wir dazu eine Bestätigung, einen ausdrücklichen Gegenbeleg oder gar keine Angabe? Das alte Datum allein widerlegt die Verfügbarkeit nicht. Prüfe, ob `no se dice` passt.“",
+        "Die Klassenangabe wird als Lottes deutsche Jahrgangsstufe übernommen — „Die Seite nennt Klassenstufen ihres eigenen Angebots. Schreibe die Zahlen ab; übersetze sie nicht in ein deutsches Alter.“",
+        "Freie Frage lässt sich mit dem bisherigen Wortschatz nicht bilden — „Du kannst sie auf Deutsch stellen oder mit einem Fragewort anfangen und um Hilfe bitten. Dafür gibt es keine Punkte.“"
+      ],
+      "fixedReadAloudDe": []
+    },
+    "clips": []
   }
 });

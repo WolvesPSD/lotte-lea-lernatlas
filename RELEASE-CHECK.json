@@ -1,213 +1,310 @@
 {
-  "status": "ISOLATED_MA_M3_KARTON_FINAL_LOCAL_OUTPUT_ACCEPTED_PENDING_FINAL_METADATA_REVIEW",
-  "version": "2026.12.14-mathematik-karton-schritte.1",
-  "parentVersion": "2026.12.14-spanisch-escultura.1",
-  "parentCommit": "cf9408d62e08f3e5eb70e7f5f5e0a5d20c8c2b1f",
-  "metadataDate": "2026-12-14",
-  "topicId": "ma-termstruktur-kartons",
-  "taskId": "ma-termstruktur-2",
-  "rootSelection": {
-    "path": "E:/gpt/Lotte & Lea/output/koordination-20261214/ma-m3-existing-output/root-selection.json",
-    "bytes": 13538,
-    "sha256": "B778A89BA0F08217D9923807F2FB42F7B505CA83EEA78C66D1381C28258F7FCB"
+  "status": "ISOLATED_EN_P61_FINAL_LOCAL_APP_OUTPUT_ACCEPTED_PENDING_FINAL_METADATA_REVIEW",
+  "version": "2026.12.15-englisch-strategiezyklus.1",
+  "parentVersion": "2026.12.14-mathematik-karton-schritte.1",
+  "parentCommit": "967352aad2592e78b599b11cff16389a5e61b569",
+  "metadataDate": "2026-12-15",
+  "topicId": "en-r-m3-strategiezyklus",
+  "scope": "Exactly one existing written learning-strategy cycle, complete separated Child/Adult/voluntary variant. Main20 and optional later6 points remain separate; organizational cards, no technical phase/date gate. No long-term independence, wholeM3/currentClass7 school sequence/child/year claim.",
+  "historicalSource": {
+    "checkedAt": "14.11.2026",
+    "manuscriptHeader": "11.11.2026",
+    "adultClosingAdoption": "05.12.2026",
+    "exactRoleBinding": "14.12.2026"
   },
-  "rootMaterialAdoption": {
-    "path": "E:/gpt/Lotte & Lea/output/koordination-20261205/existing-four-case-root-intake/root-ma-m3-b-and-start-adoption.json",
-    "bytes": 2356,
-    "sha256": "E7C9D4B3AA8F9D6593D70E67047B106F3970770213962ED6417E3CD8201FCA98"
+  "contractAdoption": {
+    "path": "E:/gpt/Lotte & Lea/output/koordination-20261215/en-p61-existing-output/root-contract-adoption.json",
+    "bytes": 2878,
+    "sha256": "878D847FE555DFDC647DCFF1ADCF7AF4892452431F0F62BF073B81AE9804D3B4"
   },
-  "authorContract": {
-    "path": "E:/gpt/Lotte & Lea/output/fachchats-20261201/ma/resumption-20261214/m3-accepted-b-current-output-contract/manifest.json",
-    "bytes": 5499,
-    "sha256": "B260A0F51B95177E5CD05FEACFF81AD827CB07BD2967F55330B70F161B4244F8"
+  "topicMetadataDisposition": {
+    "path": "E:/gpt/Lotte & Lea/output/koordination-20261215/en-p61-existing-output/root-topic-metadata-disposition.json",
+    "bytes": 1690,
+    "sha256": "4B53D12D0994C3932D4D7B8ED2321C3B2ACB486D21E56FF581A76AD61664F25A"
   },
-  "fieldPlan": {
-    "path": "E:/gpt/Lotte & Lea/output/koordination-20261214/ma-m3-existing-output/prepare/manifest.json",
-    "bytes": 8799,
-    "sha256": "DE31D0F4DAAE7D7684BB2C997BEF88F2202F0844B4DC0E8444D045DAC351E67D"
+  "standaloneOutputAdoption": {
+    "path": "E:/gpt/Lotte & Lea/output/koordination-20261215/en-p61-existing-output/root-standalone-output-adoption.json",
+    "bytes": 5357,
+    "sha256": "2F8AA1BC97F9E0E186B5DB5C4D15972509CBC9BA25EE38DDC778CF5E3EE6A74B"
   },
-  "historicalSourceMetadata": {
-    "validFor": "2027/28",
-    "gradeBand": "8",
-    "competencyRef": "PDF-S. 2: Klasse 7 ab 2026/27, Klasse 8 ab 2027/28. § 2.2.3 PDF-S. 25–26 nennt unter Klassenstufe 8 Termstrukturen sowie äquivalentes Zusammenfassen, Ausmultiplizieren und Ausklammern; eigene Fehler gezielt korrigieren.",
-    "checkedAt": "2026-10-22"
-  },
-  "scope": "Exactly accepted B four-step prompt in existing Karton/Termstruktur case. A4+B9+C7=20; voluntary transfer6 separate. Given term, no own term-construction/equation-solving/fullM3 or currentClass7 school-sequence claim.",
-  "points": {
-    "main": 20,
-    "B": 9,
-    "separateTransfer": 6
-  },
+  "standaloneOutputCheckedAt": "15.12.2026",
+  "standaloneAcceptedAssets": [
+    {
+      "path": "assets/en-p61-strategiezyklus/kinder.html",
+      "file": {
+        "path": "E:/gpt/Lotte & Lea/output/koordination-20261215/en-p61-role-output-preparation/assets/en-p61-strategiezyklus/kinder.html",
+        "bytes": 8791,
+        "sha256": "AF6D14D977FFE9B1FA8CFBA7F4CCFE13E0A1E03AAF5DFA9D27D254385909FE46"
+      }
+    },
+    {
+      "path": "assets/en-p61-strategiezyklus/kinder.pdf",
+      "file": {
+        "path": "E:/gpt/Lotte & Lea/output/pdf/en-p61-strategiezyklus-20261215/kinder.pdf",
+        "bytes": 55359,
+        "sha256": "C3C4B62725951C46FB7E6022B7B260E10281641BD4114ADC2143D30533562D4A"
+      }
+    },
+    {
+      "path": "assets/en-p61-strategiezyklus/begleitung.html",
+      "file": {
+        "path": "E:/gpt/Lotte & Lea/output/koordination-20261215/en-p61-role-output-preparation/adult-print-layout-v2/begleitung.html",
+        "bytes": 12738,
+        "sha256": "4DDB1E261D1064283A8C311B00E9B7E3753C80731786DAC34D4B426208438690"
+      }
+    },
+    {
+      "path": "assets/en-p61-strategiezyklus/begleitung.pdf",
+      "file": {
+        "path": "E:/gpt/Lotte & Lea/output/pdf/en-p61-strategiezyklus-20261215-adult-v2/begleitung.pdf",
+        "bytes": 67252,
+        "sha256": "7BF3CBF40E1C67E25E2D16D1A4CFDBF993B12982EDA0249126A1489320BE2CEF"
+      }
+    },
+    {
+      "path": "assets/en-p61-strategiezyklus/variante.html",
+      "file": {
+        "path": "E:/gpt/Lotte & Lea/output/koordination-20261215/en-p61-role-output-preparation/assets/en-p61-strategiezyklus/variante.html",
+        "bytes": 5174,
+        "sha256": "652A89E376EF4F57EAE60476D2FA9A72BA9E1F4B25F726FB536E157D43A68CE1"
+      }
+    },
+    {
+      "path": "assets/en-p61-strategiezyklus/variante.pdf",
+      "file": {
+        "path": "E:/gpt/Lotte & Lea/output/pdf/en-p61-strategiezyklus-20261215/variante.pdf",
+        "bytes": 42604,
+        "sha256": "27DE2C1070B73A5C14593AA5AD9C85A9969CD6F6AC2EEB54B9FF2FBD05FAD208"
+      }
+    }
+  ],
   "inventory": {
-    "files": 243,
+    "files": 249,
     "subjects": 17,
-    "topics": 273,
+    "topics": 274,
     "tasks": 1118,
+    "annualAssignments": 129,
     "notAnnualCoverage": true
   },
   "gates": {
     "preparedMaterialAccepted": true,
-    "newOriginalMathReviewPerformed": false,
+    "standaloneHtmlAccepted": true,
+    "standaloneA4Accepted": true,
     "candidateStaticAccepted": true,
-    "roleRuntimeAccepted": true,
-    "printingAccepted": true,
+    "appRuntimeAccepted": true,
+    "appPrintOverviewAccepted": true,
     "stateImportAccepted": true,
-    "responsiveAccepted": true,
     "publicAuthorized": false,
     "publicAccepted": false,
     "pinAccepted": false,
-    "actualChildAccepted": false,
+    "actualLearnerAccepted": false,
+    "deviceAccepted": false,
     "physicalPrintAccepted": false,
     "wholeSubjectAccepted": false,
     "annualAccepted": false,
-    "childPrintAccepted": true,
-    "adultPrintContentAccepted": true,
-    "adultPrintLayoutAccepted": true,
-    "outputAccepted": true
+    "responsiveTextAccepted": true,
+    "localOutputAccepted": true
   },
-  "previousReleaseCheck": {
-    "path": "E:/gpt/Lotte & Lea/app/output/release-candidate-ma-m3-karton-20261214-v1/RELEASE-CHECK.json",
-    "bytes": 3063,
-    "sha256": "6716C0218C1EE2204403E8573BD9E4B5C8FAFA7052E9F6342D4F55B76E25C7CE"
-  },
-  "historyNote": "Escultura and all earlier acceptances stay in their immutable predecessor evidence; none is relabelled as new Karton runtime/print/state/public acceptance.",
-  "adultPrintLayoutCorrection": {
-    "rootPartialAdoption": {
-      "path": "E:/gpt/Lotte & Lea/output/koordination-20261214/ma-m3-existing-output/root-main-partial-adoption.json",
-      "bytes": 3580,
-      "sha256": "9D5547857C03B978C126424902CA833092535CB10A00B8CF530D39D12D32B327"
-    },
-    "rootExactCssSelection": {
-      "path": "E:/gpt/Lotte & Lea/output/koordination-20261214/ma-m3-existing-output/root-adult-print-exact-plan-selection.json",
-      "bytes": 1904,
-      "sha256": "19CDB7AF4DCBDA8DCCED2ED002FD5ACC8EC8A0E8350B7E9075A86C15F5097F87"
-    },
-    "previousCandidateManifest": {
-      "path": "E:/gpt/Lotte & Lea/output/koordination-20261214/ma-m3-existing-output/candidate-preparation/actual-build/candidate-manifest.json",
-      "bytes": 81049,
-      "sha256": "F72AC4A525243943E69632D131DCDC22B7A7ACE4D3579D4CF7B5C904266FEEB9"
-    },
-    "previousMainResult": {
-      "path": "E:\\gpt\\Lotte & Lea\\output\\koordination-20261214\\ma-m3-existing-output/runtime-preparation/disabled-witness-f1/actual-main/result.json",
-      "bytes": 21174,
-      "sha256": "523438B8FE75220615E7A039840FF1A1587A55CB661B3528F856471C5ADBAEB5"
-    },
-    "previousMainTechnicalExit": 0,
-    "reused": {
-      "runtime": true,
-      "stateImport": true,
-      "responsiveText": true,
-      "childA4": true,
-      "adultContent": true
-    },
-    "adultPrintLayoutAccepted": true,
-    "actualAdultTailExecuted": true,
-    "outputAccepted": true,
-    "localOutputAdoption": {
-      "path": "E:/gpt/Lotte & Lea/output/koordination-20261214/ma-m3-existing-output/root-local-output-adoption.json",
-      "bytes": 5224,
-      "sha256": "7CA60CECC7E6DCB5B5202871169DCE859BAF38E678C8F5E615A004AAA37B2BE5"
-    }
-  },
+  "pending": [
+    "Independent final RELEASE metadata and actual final candidate/body/inverse review",
+    "Separate Rootfinal acceptance and Git/Pages/HTTPS/PublicUI/PinCP gates"
+  ],
+  "history": "Original standalone probe0/Main0 retained; old Adult4-page orphan remains historical. Revised Adulttail1 remains1 at the generic-label global-uniqueness harness assertion; the real read-only whole-sequence postcheck0 and cumulative output review resolve only that boundary under RootStandaloneadoption. No old MA/Escultura acceptance is relabelled as new EN App acceptance.",
   "localOutputEvidence": {
     "rootAdoption": {
-      "path": "E:/gpt/Lotte & Lea/output/koordination-20261214/ma-m3-existing-output/root-local-output-adoption.json",
-      "bytes": 5224,
-      "sha256": "7CA60CECC7E6DCB5B5202871169DCE859BAF38E678C8F5E615A004AAA37B2BE5"
+      "path": "E:/gpt/Lotte & Lea/output/koordination-20261215/en-p61-existing-output/root-local-app-adoption.json",
+      "bytes": 10688,
+      "sha256": "4E31F69C8A1EC2955E0E46290844086C10B80E5EF237D94B52608E8349D21990"
     },
     "candidateManifest": {
-      "path": "E:/gpt/Lotte & Lea/output/koordination-20261214/ma-m3-existing-output/adult-print-layout-preparation/v2-candidate-preparation/actual-build/candidate-manifest.json",
-      "bytes": 81045,
-      "sha256": "A484F9682F03704F2C365F53BE387DDFB0281CCBABD69FE4CE72BE00E19A1DD2"
+      "path": "E:/gpt/Lotte & Lea/output/koordination-20261215/en-p61-candidate-preparation/source-pdf-binding-f1/actual-build/candidate-manifest.json",
+      "bytes": 84780,
+      "sha256": "8181A103F2F883C0434AA2FD312EB185ADC3C42FB79DB7D5A96CE20B5C1E24DB"
     },
     "candidateAdoption": {
-      "path": "E:/gpt/Lotte & Lea/output/koordination-20261214/ma-m3-existing-output/root-v2-candidate-adoption.json",
-      "bytes": 2076,
-      "sha256": "08BAAE3116E0AE589B1790E6127A23FEEFF32322D8A25F9F98E4BDAF761C4586"
+      "path": "E:/gpt/Lotte & Lea/output/koordination-20261215/en-p61-existing-output/root-candidate-adoption.json",
+      "bytes": 2382,
+      "sha256": "0DD54FB3672AD5D81F43282E1BFA6831F586FBF090D231327F5029AC89C7AA27"
     },
-    "mainResult": {
-      "path": "E:\\gpt\\Lotte & Lea\\output\\koordination-20261214\\ma-m3-existing-output/runtime-preparation/disabled-witness-f1/actual-main/result.json",
-      "bytes": 21174,
-      "sha256": "523438B8FE75220615E7A039840FF1A1587A55CB661B3528F856471C5ADBAEB5"
+    "standaloneAdoption": {
+      "path": "E:/gpt/Lotte & Lea/output/koordination-20261215/en-p61-existing-output/root-standalone-output-adoption.json",
+      "bytes": 5357,
+      "sha256": "2F8AA1BC97F9E0E186B5DB5C4D15972509CBC9BA25EE38DDC778CF5E3EE6A74B"
     },
-    "mainProcess": {
-      "path": "E:\\gpt\\Lotte & Lea\\output\\koordination-20261214\\ma-m3-existing-output/runtime-preparation/disabled-witness-f1/actual-main/actual-node-process.json",
-      "bytes": 1435,
-      "sha256": "EFF9C751F50DF53CEC4E4B5DC0B47FBF6016A27BF65D30D726C225CAE5EED022"
+    "probeAdoption": {
+      "path": "E:/gpt/Lotte & Lea/output/koordination-20261215/en-p61-existing-output/root-app-probe-adoption.json",
+      "bytes": 2991,
+      "sha256": "7AB78DC46491EC40EAEBBE5B82BA4FF4BDDEDA0F097F657345D60CADE7F9BCA1"
     },
-    "tailResult": {
-      "path": "E:\\gpt\\Lotte & Lea\\output\\koordination-20261214\\ma-m3-existing-output/adult-print-layout-preparation/adult-tail-preparation/actual-tail/result.json",
-      "bytes": 12835,
-      "sha256": "CE397702D9442482553E8C94103880EDAA2BA9BA7B66200313583A59A8AD6D4C"
+    "originalMainResult": {
+      "path": "E:/gpt/Lotte & Lea/output/koordination-20261215/en-p61-app-local-preparation/main-preparation/actual-main/result.json",
+      "bytes": 19408,
+      "sha256": "566912C1FA447EC663C74C580D35C50CB2E71127B089007BA42652F7CD81C584"
     },
-    "tailProcess": {
-      "path": "E:\\gpt\\Lotte & Lea\\output\\koordination-20261214\\ma-m3-existing-output/adult-print-layout-preparation/adult-tail-preparation/actual-tail/actual-node-process.json",
-      "bytes": 1463,
-      "sha256": "35ED7FEFFED2142DFF4EA9705F0E37B820CE088D26762E9CF4449FC287F754F4"
+    "originalMainProcess": {
+      "path": "E:/gpt/Lotte & Lea/output/koordination-20261215/en-p61-app-local-preparation/main-preparation/actual-main/actual-node-process.json",
+      "bytes": 1408,
+      "sha256": "39206838CA84CD3F84A639E4CD2D9E1BE210D33F4A0BC8D47B5B68625F4AE2D1"
+    },
+    "inheritedPartialReview": {
+      "path": "E:/gpt/Lotte & Lea/output/koordination-20261215/en-p61-app-local-preparation/main-preparation/actual-main/independent-partial-review/review.json",
+      "bytes": 1299,
+      "sha256": "089E2F1C5BDB3B94B5B1B2EBEF1D307302A6E17896858479B8EFFFCB4CE8742C"
+    },
+    "inheritedPartialManifest": {
+      "path": "E:/gpt/Lotte & Lea/output/koordination-20261215/en-p61-app-local-preparation/main-preparation/actual-main/independent-partial-review/manifest.json",
+      "bytes": 124382,
+      "sha256": "DD4194E04158D072BD62C0E04C872854C187C561AC7C7036E8E406B1BB50D44F"
+    },
+    "inheritedPartialClarification": {
+      "path": "E:/gpt/Lotte & Lea/output/koordination-20261215/en-p61-app-local-preparation/main-preparation/actual-main/independent-partial-review/clarification.json",
+      "bytes": 1564,
+      "sha256": "EE98147A008B76C5B3668FFEA37397B81C8BA763589ABC577A3BE15BEB161BD1"
+    },
+    "originalGs1TailResult": {
+      "path": "E:/gpt/Lotte & Lea/output/koordination-20261215/en-p61-app-local-preparation/main-preparation/gs1-fixture-tail-f1/actual-tail/result.json",
+      "bytes": 19209,
+      "sha256": "F951CB9FA05433521F816C8A7BAEB6CF470F14E7B1CBB5D5D166DE0D7C41C980"
+    },
+    "originalGs1TailProcess": {
+      "path": "E:/gpt/Lotte & Lea/output/koordination-20261215/en-p61-app-local-preparation/main-preparation/gs1-fixture-tail-f1/actual-tail/actual-node-process.json",
+      "bytes": 1450,
+      "sha256": "AFA4E5B1F23716E1BF735B0BF4A9AEB9A0934B0960C072A9F0C63220A002F191"
+    },
+    "inheritedGs1TailReview": {
+      "path": "E:/gpt/Lotte & Lea/output/koordination-20261215/en-p61-app-local-preparation/main-preparation/gs1-fixture-tail-f1/actual-tail/independent-partial-review/review.json",
+      "bytes": 1024,
+      "sha256": "617C8D106FB0218BF59190083294AD5B61912BFAF86507C8F270BB29840EE843"
+    },
+    "inheritedGs1TailManifest": {
+      "path": "E:/gpt/Lotte & Lea/output/koordination-20261215/en-p61-app-local-preparation/main-preparation/gs1-fixture-tail-f1/actual-tail/independent-partial-review/manifest.json",
+      "bytes": 135701,
+      "sha256": "6304EAF838878F2B6865475A3E96447CD8B0A8BB3E4A76331ACF6A8AF8B5D34C"
+    },
+    "adultTailResult": {
+      "path": "E:/gpt/Lotte & Lea/output/koordination-20261215/en-p61-app-local-preparation/main-preparation/gs1-fixture-tail-f1/adult-print-note-tail-f2/actual-adult-tail/result.json",
+      "bytes": 12234,
+      "sha256": "5F399446E6BD2E335742F3321CAE3F71568D8616E8DBEDEBAE4B6A17C7A41E81"
+    },
+    "adultTailProcess": {
+      "path": "E:/gpt/Lotte & Lea/output/koordination-20261215/en-p61-app-local-preparation/main-preparation/gs1-fixture-tail-f1/adult-print-note-tail-f2/actual-adult-tail/actual-node-process.json",
+      "bytes": 1508,
+      "sha256": "5703C8734ED320E9E8E938D9076FB5FBB5EFCC5F0333B524540FB0021EDBA612"
     },
     "review": {
-      "path": "E:\\gpt\\Lotte & Lea\\output\\koordination-20261214\\ma-m3-existing-output/adult-print-layout-preparation/adult-tail-preparation/actual-tail/independent-review/review.json",
-      "bytes": 4129,
-      "sha256": "8DF4774727A3051FF2E8A9C50902091414FABB8E3D1EA5205D12F06A03D8749B"
+      "path": "E:/gpt/Lotte & Lea/output/koordination-20261215/en-p61-app-local-preparation/main-preparation/gs1-fixture-tail-f1/adult-print-note-tail-f2/actual-adult-tail/independent-actual-review/review.json",
+      "bytes": 1032,
+      "sha256": "CC32EDDDCFA0A48F36CAE855D171229224172F6E03E8A6A08134B91607FAE937"
     },
     "independentManifest": {
-      "path": "E:\\gpt\\Lotte & Lea\\output\\koordination-20261214\\ma-m3-existing-output/adult-print-layout-preparation/adult-tail-preparation/actual-tail/independent-review/manifest.json",
-      "bytes": 92141,
-      "sha256": "C271E693AD94FE677042F49E83D4751FE551C7732824E86F51F9985EE598D777"
+      "path": "E:/gpt/Lotte & Lea/output/koordination-20261215/en-p61-app-local-preparation/main-preparation/gs1-fixture-tail-f1/adult-print-note-tail-f2/actual-adult-tail/independent-actual-review/manifest.json",
+      "bytes": 126453,
+      "sha256": "097FB09E6C9E371A63FE3B82902A56DAC927AA6524E3FE2901FD5582D67611AC"
     },
-    "partialAdoption": {
-      "path": "E:\\gpt\\Lotte & Lea\\output\\koordination-20261214\\ma-m3-existing-output/root-main-partial-adoption.json",
-      "bytes": 3580,
-      "sha256": "9D5547857C03B978C126424902CA833092535CB10A00B8CF530D39D12D32B327"
+    "executionObservation": {
+      "path": "E:/gpt/Lotte & Lea/output/koordination-20261215/en-p61-existing-output/root-adult-f2-execution-observation.json",
+      "bytes": 4645,
+      "sha256": "42132AB5840DCF76E2E1BE28376CE3F015432C7A28D71971D8DB65024C1A44E2"
     },
-    "rootMainObservation": {
-      "path": "E:\\gpt\\Lotte & Lea\\output\\koordination-20261214\\ma-m3-existing-output/root-main-output-observation.json",
-      "bytes": 6490,
-      "sha256": "DE8F6677E88ECD0DF5628FF791D3EEFBE6CC0B07C80707FC5E2196F988EBF5FF"
-    },
-    "rootTailObservation": {
-      "path": "E:\\gpt\\Lotte & Lea\\output\\koordination-20261214\\ma-m3-existing-output/root-adult-tail-observation.json",
-      "bytes": 3186,
-      "sha256": "0C6F6926516126DB855233B5525205B2A29FAD2939CC47241AD39269BF57770F"
-    },
-    "childPdf": {
-      "path": "E:\\gpt\\Lotte & Lea\\output\\koordination-20261214\\ma-m3-existing-output\\runtime-preparation\\disabled-witness-f1\\actual-main\\print-child\\output.pdf",
-      "bytes": 82554,
-      "sha256": "25A1CB0C454D93B47322FDCD9F05C529D55C8A5228DCE716EDF3C7DFDCAA5C6B"
-    },
-    "childPages": 3,
-    "adultPdf": {
-      "path": "E:\\gpt\\Lotte & Lea\\output\\koordination-20261214\\ma-m3-existing-output\\adult-print-layout-preparation\\adult-tail-preparation\\actual-tail\\print-adult\\output.pdf",
-      "bytes": 101744,
-      "sha256": "E19FDC4EF9B9404914324C45020DD0DD9BB1D55113C0621562FE203839871041"
-    },
-    "adultPages": 3,
+    "appOverviewPdfs": [
+      {
+        "role": "child",
+        "printDom": {
+          "path": "E:\\gpt\\Lotte & Lea\\output\\koordination-20261215\\en-p61-app-local-preparation\\main-preparation\\gs1-fixture-tail-f1\\actual-tail\\child\\print-dom.json",
+          "bytes": 10001,
+          "sha256": "6122657F57620C24B169E2C1A2311B601899814AAEEEDF8A888DC083354FA035"
+        },
+        "pdf": {
+          "path": "E:/gpt/Lotte & Lea/output/pdf/en-p61-app-overviews-20261215/child.pdf",
+          "bytes": 69866,
+          "sha256": "3E3F45B62CC2658059F9E1A214CE257E2384059738A13DB9410513B6D9006F7C"
+        },
+        "audit": {
+          "path": "E:\\gpt\\Lotte & Lea\\output\\koordination-20261215\\en-p61-app-local-preparation\\main-preparation\\gs1-fixture-tail-f1\\actual-tail\\child\\pdf-audit.json",
+          "bytes": 785906,
+          "sha256": "991E481C79D32FC435280143BAEA2B351BAAF26CB3E520931351514800652DCF"
+        },
+        "auditProcess": {
+          "path": "E:\\gpt\\Lotte & Lea\\output\\koordination-20261215\\en-p61-app-local-preparation\\main-preparation\\gs1-fixture-tail-f1\\actual-tail\\child\\audit-process.json",
+          "bytes": 768,
+          "sha256": "79C3DE630001CD946A801C36238268651EECAF4BC173609515C33304FCD6A727"
+        },
+        "renderProcess": {
+          "path": "E:\\gpt\\Lotte & Lea\\output\\koordination-20261215\\en-p61-app-local-preparation\\main-preparation\\gs1-fixture-tail-f1\\actual-tail\\child\\render-process.json",
+          "bytes": 543,
+          "sha256": "9A9F3024A4E30AEB915808C35800CE4B7DAD1C62AACA1B5F76D09622247EB65A"
+        },
+        "pageCount": 1,
+        "images": [
+          {
+            "path": "E:\\gpt\\Lotte & Lea\\output\\koordination-20261215\\en-p61-app-local-preparation\\main-preparation\\gs1-fixture-tail-f1\\actual-tail\\child\\page-1.png",
+            "bytes": 276783,
+            "sha256": "ECF6A2E3EFF8A9A48439B73B6AA5752CDD35A19AAF762F3B0F0D2E8FEA46F014"
+          }
+        ],
+        "allActualPagesRequireSight": true,
+        "nativePrintDialogTested": false
+      },
+      {
+        "role": "adult",
+        "printDom": {
+          "path": "E:\\gpt\\Lotte & Lea\\output\\koordination-20261215\\en-p61-app-local-preparation\\main-preparation\\gs1-fixture-tail-f1\\adult-print-note-tail-f2\\actual-adult-tail\\adult\\print-dom.json",
+          "bytes": 10754,
+          "sha256": "D80D101EDC609711D1722BDD76C2371975DAA27C594C65C3BCAE897E086D7766"
+        },
+        "pdf": {
+          "path": "E:/gpt/Lotte & Lea/output/pdf/en-p61-app-overviews-20261215/adult.pdf",
+          "bytes": 70926,
+          "sha256": "57EB7A8FD599724C844D608A834245B97C90849DE965E8CAFBBBC609496319B5"
+        },
+        "audit": {
+          "path": "E:\\gpt\\Lotte & Lea\\output\\koordination-20261215\\en-p61-app-local-preparation\\main-preparation\\gs1-fixture-tail-f1\\adult-print-note-tail-f2\\actual-adult-tail\\adult\\pdf-audit.json",
+          "bytes": 896738,
+          "sha256": "6C23DF69F363BA0AED8D029D3CE9E295946A1E5836B5EFAACFDFA7F56BD1945C"
+        },
+        "auditProcess": {
+          "path": "E:\\gpt\\Lotte & Lea\\output\\koordination-20261215\\en-p61-app-local-preparation\\main-preparation\\gs1-fixture-tail-f1\\adult-print-note-tail-f2\\actual-adult-tail\\adult\\audit-process.json",
+          "bytes": 826,
+          "sha256": "D06E61EBBF881596B0D6CB9B55D04650DC5F2A4585B303716BEF45B09B20CFE2"
+        },
+        "renderProcess": {
+          "path": "E:\\gpt\\Lotte & Lea\\output\\koordination-20261215\\en-p61-app-local-preparation\\main-preparation\\gs1-fixture-tail-f1\\adult-print-note-tail-f2\\actual-adult-tail\\adult\\render-process.json",
+          "bytes": 575,
+          "sha256": "92C8FC916FDAC3B16997BBC3EC9B9FCC08E1C067DA6C83B6F17129AB865BEC53"
+        },
+        "pageCount": 1,
+        "images": [
+          {
+            "path": "E:\\gpt\\Lotte & Lea\\output\\koordination-20261215\\en-p61-app-local-preparation\\main-preparation\\gs1-fixture-tail-f1\\adult-print-note-tail-f2\\actual-adult-tail\\adult\\page-1.png",
+            "bytes": 309307,
+            "sha256": "BF16EC38052D635E17C58808B4F3D3D36409256793E7594EDFDBB848969BF631"
+          }
+        ],
+        "allActualPagesRequireSight": true,
+        "nativePrintDialogTested": false
+      }
+    ],
     "gates": {
-      "static": true,
       "roleRuntime": true,
-      "printing": true,
+      "mobileText": true,
       "stateImport": true,
-      "responsiveText": true,
-      "sourceDisplay": true
+      "appPrintOverview": true
     },
     "history": {
       "probeExit": 0,
-      "mainExit": 0,
-      "adultTailExit": 0,
-      "originalAdultOrphanRetained": true,
-      "generatedPdfBodies": 3,
-      "effectiveSelectedPdfBodies": 2,
-      "childReusedNotRegenerated": true,
-      "BwholeActualAdultPage": 2,
-      "initialDisabledWitnessCorrectedBeforeRuntime": true
+      "mainExit": 1,
+      "gs1TailExit": 1,
+      "adultF2Exit": 0,
+      "originalMainReclassified": false,
+      "originalGs1TailReclassified": false
     },
-    "points": {
-      "main": 20,
-      "B": 9,
-      "separateTransfer": 6
+    "rootSight": {
+      "previousActualRoleMobileImages": 5,
+      "previousChildAppPages": 1,
+      "newAdultAppPages": 1,
+      "allActualAppPagesPersonallyViewed": true
     },
-    "scope": "Accepted B four-step prompt; four model-free child checks,4adultmodels/B9,9geometry/136rectangles/1224hits,confirmed4-answer SaveAs/import/reload with Gym6/GS1 controls; oldChild3/newAdult3 A4 all pages personally+independently viewed. No whole-card/device/physical print or actual learner claim.",
-    "sourceBoundary": "Existing checkedAt2026-10-22/validFor2027-28/grade8 retained; voluntary end8 outlook, current individual Class7 school sequence not established. Not Dichte, no own term construction/equation-solving/fullM3.",
+    "scope": "Combined affected local EN paper-route DOM/source, role popups, mobile text reachability, real synthetic export/confirmed import/reload and actual child/adult material overview A4; typed historical partials retained. Not a whole-site/all-device/learner/year acceptance.",
     "newRuntimeExecutedByFinalBuild": false,
     "newWholeMainClaimed": false
   },

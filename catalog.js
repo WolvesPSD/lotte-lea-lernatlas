@@ -1,5 +1,5 @@
 window.LOTTE_CATALOG = {
-  "version": "2026.12.14-mathematik-karton-schritte.1",
+  "version": "2026.12.15-englisch-strategiezyklus.1",
   "status": "familienversion",
   "subjects": [
     {
@@ -29887,6 +29887,98 @@ window.LOTTE_CATALOG = {
         "sourceEditionId": "es-2026",
         "checkedAt": "2026-11-17",
         "reviewNote": "Der bestehende schriftliche Museums-Leseweg mit getrennter Begleitung ist mit Materialentscheid vom 05.12.2026 eng angenommen. Die Quellenzuordnung zur Spanisch-Erprobungsfassung 2026 wurde am 14.12.2026 anhand des vorhandenen R5- und P129-Befunds eng angenommen. Die Sprach- und Manuskriptprüfung vom 17.11.2026 sowie die historische Herleitung aus der Entwurfsfassung 2025, Seite 20, bleiben davon getrennt; Museumsseitenstand 03.05.2019. Kein neuer Live- oder Sprachabruf und keine heutige Workshop-Verfügbarkeit belegt. Technische Ausgabe, Veröffentlichung, konkrete Schulfolge, Hör-/Sprechhandlung, tatsächliche Kinderhandlung und Jahresabnahme bleiben offen."
+      }
+    },
+    {
+      "id": "en-r-m3-strategiezyklus",
+      "subjectId": "en",
+      "title": "Meine Lernstrategie: wählen, prüfen und begründet entscheiden",
+      "released": true,
+      "levelStatus": "grade8-outlook",
+      "levelLabel": "Lehrplanziel Ende Klasse8 · freiwilliger Klasse7-Vorgriff · Unterrichtsfolge offen",
+      "scope": "Ein einzelner gestützter Strategiezyklus, keine langfristige Selbstständigkeit, vollständige M3- oder bestätigte Klasse7-Jahresabdeckung.",
+      "prerequisite": "Die Sätze und Bedeutungsstützen sind selbst verfasst. Keine privaten Namen oder Lernstände nötig. Mini-Einträge ersetzen keine vollständige Wörterbuchbedienung. Eine fehlende Formspur darf ehrlich notiert werden.",
+      "introduction": "Wähle deine Methode selbst und halte deinen Ausgangspunkt vor Kartenlesen fest. Nutze wirklich eine andere Prüfung; dieselbe Karte erneut lesen ist keine zweite Methode. Beibehalten, Präzisieren und Ändern sind mit Begründung gleichwertig. 20 Hauptpunkte und 6 getrennte Zusatzpunkte sind manuelles Lernfeedback, keine Schulnote. Vorzeitig gesehene Karten als Hilfe kennzeichnen.",
+      "materialOnly": true,
+      "tasks": [],
+      "practice": {
+        "outputMode": "paper-access-only",
+        "title": "Getrennte Blätter für deinen schriftlichen Lernweg",
+        "childNote": "Bearbeite das Kinderblatt A–E in der dort genannten Reihenfolge. Die Mini-Wörterbuchkarten bleiben bis zum gewählten Zeitpunkt abgedeckt oder werden am Bildschirm übersprungen. Haupt20 und freiwillige spätere Zusatzpunkte6 bleiben getrennt.",
+        "childSteps": [
+          "Öffne zuerst das Kinderblatt und halte deinen Ausgangspunkt vor dem Kartenlesen fest, wie dort beschrieben.",
+          "Die Zusatzkarte ist freiwillig und hat zwei tatsächliche Sitzungen an verschiedenen Tagen. Eine vorzeitig gesehene Karte als Hilfe notieren."
+        ],
+        "childHandoutsNote": "Hier stehen nur Kinderblatt und freiwillige Zusatzkarte. Die Begleitung wird getrennt ausgegeben. Auf Papier Karten zunächst abdecken; am Bildschirm erst zum passenden Zeitpunkt dorthin scrollen.",
+        "childHandoutsPrintNote": "Diese Übersicht ersetzt die Blätter nicht. Kinderblatt separat öffnen und drucken; Karten zunächst abdecken. Freiwillige Zusatzkarte nur bei Wahl, zwei Sitzungen an verschiedenen Tagen. Haupt20 und Zusatz6 getrennt.",
+        "childHandouts": [
+          {
+            "path": "assets/en-p61-strategiezyklus/kinder.html",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/en-p61-strategiezyklus/kinder.html",
+            "label": "Kinderblatt im Browser"
+          },
+          {
+            "path": "assets/en-p61-strategiezyklus/kinder.pdf",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/en-p61-strategiezyklus/kinder.pdf",
+            "label": "Kinderblatt als A4-PDF"
+          },
+          {
+            "path": "assets/en-p61-strategiezyklus/variante.html",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/en-p61-strategiezyklus/variante.html",
+            "label": "Freiwillige Zusatzkarte im Browser"
+          },
+          {
+            "path": "assets/en-p61-strategiezyklus/variante.pdf",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/en-p61-strategiezyklus/variante.pdf",
+            "label": "Freiwillige Zusatzkarte als A4-PDF"
+          }
+        ],
+        "adultNote": "Zuerst das vollständige Kinderblatt getrennt ausgeben. Die Begleitung enthält Modelle, Übersetzungen und das Raster; die freiwillige Zusatzkarte folgt nur bei Wahl. Keine automatische Bewertung, keine allgemeine Pflicht zu zwei Sitzungen oder einem Portfolio.",
+        "adultGuide": [
+          "Kartenfreigabe organisatorisch nach der tatsächlichen Methodenwahl im Kinderblatt handhaben: bei Wörterbuchstart nach der Ausgangsnotiz, sonst nach dem ersten Versuch. Die App erzwingt keine Kartensperre.",
+          "Nur die gewählte Variante verlangt zwei echte getrennte Anwendungen. Fehlende zweite Sitzung nicht erfinden; langfristige Selbstständigkeit und Unterrichtsfolge bleiben offen."
+        ],
+        "handoutsNote": "Drei vollständige Rollen getrennt verwenden: Kinderblatt zuerst, Begleitung getrennt, Zusatzkarte nur freiwillig. Browserblätter oder A4-PDFs jeweils separat öffnen.",
+        "handouts": [
+          {
+            "path": "assets/en-p61-strategiezyklus/kinder.html",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/en-p61-strategiezyklus/kinder.html",
+            "label": "Kinderblatt im Browser"
+          },
+          {
+            "path": "assets/en-p61-strategiezyklus/kinder.pdf",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/en-p61-strategiezyklus/kinder.pdf",
+            "label": "Kinderblatt als A4-PDF"
+          },
+          {
+            "path": "assets/en-p61-strategiezyklus/begleitung.html",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/en-p61-strategiezyklus/begleitung.html",
+            "label": "Getrennte Begleitung im Browser"
+          },
+          {
+            "path": "assets/en-p61-strategiezyklus/begleitung.pdf",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/en-p61-strategiezyklus/begleitung.pdf",
+            "label": "Getrennte Begleitung als A4-PDF"
+          },
+          {
+            "path": "assets/en-p61-strategiezyklus/variante.html",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/en-p61-strategiezyklus/variante.html",
+            "label": "Freiwillige Zusatzkarte im Browser"
+          },
+          {
+            "path": "assets/en-p61-strategiezyklus/variante.pdf",
+            "publicUrl": "https://wolvespsd.github.io/lotte-lea-lernatlas/assets/en-p61-strategiezyklus/variante.pdf",
+            "label": "Freiwillige Zusatzkarte als A4-PDF"
+          }
+        ],
+        "printAdultHandoutsNote": "Kinderblatt im Browser: https://wolvespsd.github.io/lotte-lea-lernatlas/assets/en-p61-strategiezyklus/kinder.html\nKinderblatt als A4-PDF: https://wolvespsd.github.io/lotte-lea-lernatlas/assets/en-p61-strategiezyklus/kinder.pdf\nGetrennte Begleitung im Browser: https://wolvespsd.github.io/lotte-lea-lernatlas/assets/en-p61-strategiezyklus/begleitung.html\nGetrennte Begleitung als A4-PDF: https://wolvespsd.github.io/lotte-lea-lernatlas/assets/en-p61-strategiezyklus/begleitung.pdf\nFreiwillige Zusatzkarte im Browser: https://wolvespsd.github.io/lotte-lea-lernatlas/assets/en-p61-strategiezyklus/variante.html\nFreiwillige Zusatzkarte als A4-PDF: https://wolvespsd.github.io/lotte-lea-lernatlas/assets/en-p61-strategiezyklus/variante.pdf\nKinderblatt zuerst; Begleitung getrennt. Zusatzkarte nur bei Wahl und zwei tatsächlichen getrennten Tagen. Haupt20 und Zusatz6 nicht vermischen."
+      },
+      "releaseEvidence": {
+        "checkedAt": "14.11.2026",
+        "primaryLocalPdf": "pdf/LP_Englisch_GY_Erprobungsfassung_2026-08-27.pdf",
+        "primarySha256": "685d0d3e16f3bfe39b508cc38d9376510b054ab4fc7e3648b67796903858ec6a",
+        "gradeBand": "8, freiwilliger Klasse7-Vorgriff",
+        "competencyRef": "Englisch2026 §2.2.6, PDF-S.31–32, M3: eigene Regeln/Methoden/Strategien überwiegend selbstständig formulieren und anwenden; nur gestützter Einzelfall, kein Langzeitnachweis. Historischer Quellen- und Manuskriptstand: 14.11.2026; die getrennte Begleitung wurde am 05.12.2026 angenommen. Die drei vollständigen getrennten Blätter wurden am 15.12.2026 auf ihre Ausgabe geprüft; diese technische Ausgabeprüfung ersetzt keine neue Quellen- oder Unterrichtsgeltungsprüfung."
       }
     }
   ]
